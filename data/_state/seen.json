@@ -124,6 +124,12 @@
     "last_seen": "2026-11-25T12:53:31.451Z",
     "pushed_at": "2026-11-11T19:10:31Z"
   },
+  "egeominotti/bunqueue": {
+    "repo": "egeominotti/bunqueue",
+    "last_seen": "2026-11-29T12:03:43.776Z",
+    "pushed_at": "2026-11-28T13:14:52Z",
+    "last_pr": 74
+  },
   "emollick/fable-refinery": {
     "repo": "emollick/fable-refinery",
     "last_seen": "2026-11-13T04:12:35Z",
@@ -457,8 +463,8 @@
   },
   "pydantic/genai-prices": {
     "repo": "pydantic/genai-prices",
-    "last_seen": "2026-11-28T11:54:53.898Z",
-    "pushed_at": "2026-11-28T00:44:31Z"
+    "last_seen": "2026-11-29T12:03:46.765Z",
+    "pushed_at": "2026-11-29T00:52:02Z"
   },
   "rgmarquez/claude-code-fable-game": {
     "repo": "rgmarquez/claude-code-fable-game",
@@ -495,8 +501,8 @@
   },
   "saschb2b/mega-man-battle-network-cyberworld-endless": {
     "repo": "saschb2b/mega-man-battle-network-cyberworld-endless",
-    "last_seen": "2026-11-26T12:45:10.693Z",
-    "pushed_at": "2026-11-26T09:56:14Z",
+    "last_seen": "2026-11-29T12:03:22.474Z",
+    "pushed_at": "2026-11-29T12:02:02Z",
     "last_pr": 71
   },
   "sashatchersunov6-rgb/lisenok-game": {
@@ -608,6 +614,12 @@
     "last_seen": "2026-11-23T12:55:28.719Z",
     "pushed_at": "2026-11-21T05:20:43Z",
     "last_pr": 61
+  },
+  "yc-e/flight-of-the-fenghuang": {
+    "repo": "yc-e/flight-of-the-fenghuang",
+    "last_seen": "2026-11-29T12:05:06.041Z",
+    "pushed_at": "2026-11-28T18:51:32Z",
+    "last_pr": 75
   },
   "zhgarylu/everyday-game": {
     "repo": "zhgarylu/everyday-game",
