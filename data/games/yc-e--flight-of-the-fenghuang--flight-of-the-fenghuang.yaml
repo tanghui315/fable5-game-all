@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: yc-e--flight-of-the-fenghuang--flight-of-the-fenghuang
+slug: flight-of-the-fenghuang
+kind: game
+status: published
+title:
+  zh: Flight of the Fenghuang
+  en: Flight of the Fenghuang
+summary:
+  zh: Flight of the Fenghuang - a 3D phoenix flight game in the browser, made with Claude Fable 5.2
+  en: Flight of the Fenghuang - a 3D phoenix flight game in the browser, made with Claude Fable 5.2
+author: yc-e
+repo:
+  url: https://github.com/yc-e/flight-of-the-fenghuang
+play:
+  url: https://yc-e.github.io/flight-of-the-fenghuang/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/yc-e--flight-of-the-fenghuang--flight-of-the-fenghuang/cover.webp
+genre: arcade
+tags:
+  - flight
+  - of
+  - the
+  - fenghuang
+  - game
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: README/描述引用：Flight of the Fenghuang - a 3D phoenix flight game in the browser, made with Claude Fable 5.2
+source:
+  discovered_by: github-search
+  discovered_at: 2026-11-29
