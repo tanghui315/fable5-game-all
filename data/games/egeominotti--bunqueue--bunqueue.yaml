@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: egeominotti--bunqueue--bunqueue
+slug: free-open-source-job-queue-for-your-stack-bunqueue
+kind: demo
+status: published
+title:
+  zh: Free, Open Source Job Queue for Your Stack | bunqueue
+  en: Free, Open Source Job Queue for Your Stack | bunqueue
+summary:
+  zh: ⚡ High-performance job queue for Bun. SQLite by default, PostgreSQL multi-broker when you scale. DLQ, cron, SQLite S3 backups, and native MCP. No Redis.
+  en: ⚡ High-performance job queue for Bun. SQLite by default, PostgreSQL multi-broker when you scale. DLQ, cron, SQLite S3 backups, and native MCP. No Redis.
+author: egeominotti
+repo:
+  url: https://github.com/egeominotti/bunqueue
+  license: MIT
+play:
+  url: https://bunqueue.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/egeominotti--bunqueue--bunqueue/cover.webp
+genre: tech-demo
+tags:
+  - ai
+  - ai-agents
+  - ai-scheduler
+  - background-jobs
+  - bullmq-alternative
+  - bun
+  - bun-queue
+  - cron-scheduler
+  - deno
+  - job-queue
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/egeominotti/bunqueue/blob/main/.agents/skills/bunqueue-dev/SKILL.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-11-29
