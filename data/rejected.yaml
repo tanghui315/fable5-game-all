@@ -271,3 +271,6 @@
 - repo: https://github.com/wendystar0628/ai-all-round-bench
   reason: not-a-game
   date: 2026-11-30
+- repo: https://github.com/egeominotti/bunqueue
+  reason: not-a-game
+  date: 2026-11-30
