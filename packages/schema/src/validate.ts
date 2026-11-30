@@ -243,6 +243,9 @@ export async function validateData(options: ValidateOptions = {}): Promise<Valid
     const timeoutMs = options.timeoutMs ?? ONLINE_TIMEOUT_MS;
     const byUrl = new Map<string, Set<string>>();
     for (const game of games) {
+      // Archived entries are hidden from listings and may be deliberately
+      // offline; the online gate must not keep every other PR red.
+      if (game.status !== 'published') continue;
       const file = gameFiles.get(game.id);
       if (file === undefined) continue;
       const files = byUrl.get(game.play.url) ?? new Set<string>();

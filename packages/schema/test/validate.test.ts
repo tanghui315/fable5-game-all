@@ -3,6 +3,7 @@ import {
   mkdirSync,
   mkdtempSync,
   readFileSync,
+  readdirSync,
   rmSync,
   truncateSync,
   writeFileSync,
@@ -207,6 +208,21 @@ describe('validateData', () => {
     it('returns 3xx as reachable', async () => {
       const fetchRedirect: typeof fetch = async () => new Response('', { status: 302 });
       const result = await runFixture('valid', { online: true, fetchImpl: fetchRedirect });
+      expect(result.ok).toBe(true);
+    });
+
+    it('skips archived entries even when their play.url is offline', async () => {
+      const rootDir = copyFixture('valid');
+      const gamesDir = path.join(rootDir, 'data', 'games');
+      const file = readdirSync(gamesDir)[0];
+      if (file === undefined) throw new Error('valid fixture has no game');
+      const gameFile = path.join(gamesDir, file);
+      writeFileSync(
+        gameFile,
+        readFileSync(gameFile, 'utf8').replace('status: published', 'status: archived'),
+      );
+      const fetchUnavailable: typeof fetch = async () => new Response('', { status: 503 });
+      const result = await validateData({ rootDir, online: true, fetchImpl: fetchUnavailable });
       expect(result.ok).toBe(true);
     });
   });
