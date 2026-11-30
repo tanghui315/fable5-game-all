@@ -379,6 +379,11 @@
     "last_seen": "2026-11-25T12:53:31.452Z",
     "pushed_at": "2026-11-20T17:19:54Z"
   },
+  "nexu-io/opengame": {
+    "repo": "nexu-io/opengame",
+    "last_seen": "2026-11-30T13:47:27.987Z",
+    "pushed_at": "2026-11-30T13:40:55Z"
+  },
   "nickthelegend/hydra-minecraft": {
     "repo": "nickthelegend/hydra-minecraft",
     "last_seen": "2026-11-13T04:12:35Z",
@@ -463,8 +468,8 @@
   },
   "pydantic/genai-prices": {
     "repo": "pydantic/genai-prices",
-    "last_seen": "2026-11-29T12:03:46.765Z",
-    "pushed_at": "2026-11-29T00:52:02Z"
+    "last_seen": "2026-11-30T13:47:31.069Z",
+    "pushed_at": "2026-11-30T13:00:41Z"
   },
   "rgmarquez/claude-code-fable-game": {
     "repo": "rgmarquez/claude-code-fable-game",
@@ -501,8 +506,8 @@
   },
   "saschb2b/mega-man-battle-network-cyberworld-endless": {
     "repo": "saschb2b/mega-man-battle-network-cyberworld-endless",
-    "last_seen": "2026-11-29T12:03:22.474Z",
-    "pushed_at": "2026-11-29T12:02:02Z",
+    "last_seen": "2026-11-30T13:47:11.642Z",
+    "pushed_at": "2026-11-30T01:30:41Z",
     "last_pr": 71
   },
   "sashatchersunov6-rgb/lisenok-game": {
@@ -528,8 +533,8 @@
   },
   "stefanknol/last-return": {
     "repo": "stefanknol/last-return",
-    "last_seen": "2026-11-26T12:45:43.718Z",
-    "pushed_at": "2026-11-26T11:19:08Z"
+    "last_seen": "2026-11-30T13:47:40.091Z",
+    "pushed_at": "2026-11-30T08:26:33Z"
   },
   "stefanknol/no-return": {
     "repo": "stefanknol/no-return",
