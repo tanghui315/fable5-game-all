@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: yc-e--flight-of-the-fenghuang--web
+slug: flight-of-the-fenghuang
+kind: game
+status: published
+title:
+  zh: Flight of the Fenghuang
+  en: Flight of the Fenghuang
+summary:
+  zh: 化作凤凰，穿过悬浮群岛和流动的雾海，点亮沿途的烽火，再冲过天门，在风暴海上完成一次黎明飞行。沿途还能收集天灯、擦过山岩寻找隐藏景点。
+  en: Fly a phoenix past hanging isles and shifting mist, light the beacon fires, then burst through Heaven's Gate over a storm sea. Thread fire rings, catch sky lanterns and brush past rocks to find hidden sights along the way.
+author: yc-e
+repo:
+  url: https://github.com/yc-e/flight-of-the-fenghuang
+play:
+  url: https://yc-e.github.io/flight-of-the-fenghuang/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/yc-e--flight-of-the-fenghuang--web/cover.webp
+genre: arcade
+tags:
+  - flight
+  - phoenix
+  - 3d
+  - exploration
+  - chinese-mythology
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: 仓库描述与 README 都写明「Flight of the Fenghuang — a 3D phoenix flight game in the browser, made with Claude Fable 5.2」（L1）。
+generation:
+  notes: 单页 WebGL 飞行游戏，含火环、烽火、天灯、隐藏景点与天门关卡目标。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-11-30
