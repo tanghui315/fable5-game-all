@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: collegeville--codefables--codefables
+slug: codefables
+kind: game
+status: published
+title:
+  zh: CodeFables
+  en: CodeFables
+summary:
+  zh: "CodeFables: a daily puzzle for reading and judging code"
+  en: "CodeFables: a daily puzzle for reading and judging code"
+author: collegeville
+repo:
+  url: https://github.com/collegeville/codefables
+  license: MIT
+play:
+  url: https://collegeville.github.io/CodeFables/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/collegeville--codefables--codefables/cover.webp
+genre: audio-demo
+tags:
+  - code
+  - fables-game
+  - codefables
+  - game
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "README/描述引用：CodeFables: a daily puzzle for reading and judging code | CodeFables | Spoiler notice:** the puzzles and their answers are open content, and you're welcome to browse them. Reading ahead will spoil your own fun, so play first: [play CodeFables](https://collegeville.github.io/CodeFables/)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-01
