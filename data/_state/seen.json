@@ -119,6 +119,11 @@
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-13T02:07:42Z"
   },
+  "dr-jun/claude-statusline": {
+    "repo": "dr-jun/claude-statusline",
+    "last_seen": "2026-12-03T02:19:59.736Z",
+    "pushed_at": "2026-12-02T19:01:54Z"
+  },
   "dwarkeshsp/clocktower": {
     "repo": "dwarkeshsp/clocktower",
     "last_seen": "2026-11-22T11:30:26.103Z",
@@ -392,8 +397,8 @@
   },
   "nexu-io/opengame": {
     "repo": "nexu-io/opengame",
-    "last_seen": "2026-12-01T21:10:57.611Z",
-    "pushed_at": "2026-12-01T20:03:19Z"
+    "last_seen": "2026-12-03T02:19:53.653Z",
+    "pushed_at": "2026-12-03T01:32:53Z"
   },
   "nickthelegend/hydra-minecraft": {
     "repo": "nickthelegend/hydra-minecraft",
@@ -479,8 +484,8 @@
   },
   "pydantic/genai-prices": {
     "repo": "pydantic/genai-prices",
-    "last_seen": "2026-12-01T21:11:00.847Z",
-    "pushed_at": "2026-12-01T10:40:14Z"
+    "last_seen": "2026-12-03T02:19:56.668Z",
+    "pushed_at": "2026-12-02T23:21:02Z"
   },
   "rgmarquez/claude-code-fable-game": {
     "repo": "rgmarquez/claude-code-fable-game",
