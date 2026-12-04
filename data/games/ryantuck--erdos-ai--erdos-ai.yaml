@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ryantuck--erdos-ai--erdos-ai
+slug: all-1179-erdo-s-problems-formalized-by-ai
+kind: demo
+status: published
+title:
+  zh: All 1179 Erdős Problems, Formalized by AI
+  en: All 1179 Erdős Problems, Formalized by AI
+summary:
+  zh: Formalizations of Erdos Problem conjectures in lean using AI
+  en: Formalizations of Erdos Problem conjectures in lean using AI
+author: ryantuck
+repo:
+  url: https://github.com/ryantuck/erdos-ai
+  license: Unlicense
+play:
+  url: http://ryantuck.io/erdos-ai/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ryantuck--erdos-ai--erdos-ai/cover.webp
+genre: procedural-demo
+tags:
+  - erdos
+  - ai
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-04
