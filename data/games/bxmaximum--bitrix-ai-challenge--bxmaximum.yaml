@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: bxmaximum--bitrix-ai-challenge--bxmaximum
+slug: telegram-view-bxmaximum
+kind: demo
+status: published
+title:
+  zh: "Telegram: View @bxmaximum"
+  en: "Telegram: View @bxmaximum"
+summary:
+  zh: AI челлендж для моделей в программировании под 1С-Битрикс
+  en: AI челлендж для моделей в программировании под 1С-Битрикс
+author: bxmaximum
+repo:
+  url: https://github.com/bxmaximum/bitrix_ai_challenge
+  path: bxmaximum
+play:
+  url: https://t.me/bxmaximum/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/bxmaximum--bitrix-ai-challenge--bxmaximum/cover.webp
+genre: procedural-demo
+tags:
+  - ai
+  - bitrix
+  - bxmaximum
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: README/描述引用：| Claude Code · Fable 5.2 High | 87.0 | 81.0 | **83.9** | 1 | 50 мин | 166% 5ч · Pro ($20) | [verdict](submissions/claude-code/fable-5-2-high/verdict.md) | [bxmax.ru](https://bxmax.ru/bitrix-ai/challenge/claude-code-fable-5-2-high) |
+generation:
+  prompt_url: https://github.com/bxmaximum/bitrix_ai_challenge/blob/main/harness/PROMPT.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-04
