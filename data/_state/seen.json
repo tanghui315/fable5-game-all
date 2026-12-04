@@ -64,6 +64,12 @@
     "pushed_at": "2026-11-13T04:45:07Z",
     "last_pr": 4
   },
+  "bxmaximum/bitrix_ai_challenge": {
+    "repo": "bxmaximum/bitrix_ai_challenge",
+    "last_seen": "2026-12-04T04:23:38.456Z",
+    "pushed_at": "2026-11-17T21:36:55Z",
+    "last_pr": 78
+  },
   "c4m3r0nn/epr-bench": {
     "repo": "c4m3r0nn/epr-bench",
     "last_seen": "2026-12-01T21:11:42.045Z",
@@ -397,8 +403,8 @@
   },
   "nexu-io/opengame": {
     "repo": "nexu-io/opengame",
-    "last_seen": "2026-12-03T02:19:53.653Z",
-    "pushed_at": "2026-12-03T01:32:53Z"
+    "last_seen": "2026-12-04T04:23:11.349Z",
+    "pushed_at": "2026-12-04T04:19:45Z"
   },
   "nickthelegend/hydra-minecraft": {
     "repo": "nickthelegend/hydra-minecraft",
@@ -484,8 +490,8 @@
   },
   "pydantic/genai-prices": {
     "repo": "pydantic/genai-prices",
-    "last_seen": "2026-12-03T02:19:56.668Z",
-    "pushed_at": "2026-12-02T23:21:02Z"
+    "last_seen": "2026-12-04T04:23:14.082Z",
+    "pushed_at": "2026-12-03T23:37:03Z"
   },
   "rgmarquez/claude-code-fable-game": {
     "repo": "rgmarquez/claude-code-fable-game",
@@ -514,6 +520,12 @@
     "repo": "rossinek/cold-boot",
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-12T11:49:54Z"
+  },
+  "ryantuck/erdos-ai": {
+    "repo": "ryantuck/erdos-ai",
+    "last_seen": "2026-12-04T04:24:08.083Z",
+    "pushed_at": "2026-11-17T20:11:18Z",
+    "last_pr": 79
   },
   "s77ffy/daedalus": {
     "repo": "s77ffy/daedalus",
