@@ -309,3 +309,6 @@
 - repo: https://github.com/collegeville/codefables
   reason: no-evidence
   date: 2026-12-05
+- repo: https://github.com/carl0sfelipe/llms.surf
+  reason: not-a-game
+  date: 2026-12-05
