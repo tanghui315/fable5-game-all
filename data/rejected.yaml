@@ -306,3 +306,6 @@
   reason: not-a-game
   note: WebXR 能力测试页，需要 AR 设备，页面本身只是功能状态表。
   date: 2026-11-30
+- repo: https://github.com/collegeville/codefables
+  reason: no-evidence
+  date: 2026-12-05
