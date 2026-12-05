@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: carl0sfelipe--llms-surf--qwen4-35b-a3b-no-cloud
+slug: qwen4-35b-a3b-no-llms-surf-cloud-200-tok-s-numa-rtx-3090-llm
+kind: demo
+status: published
+title:
+  zh: "Qwen4-35B-A3B no llms.surf cloud: ~200 tok/s numa RTX 3090 — llms.surf"
+  en: "Qwen4-35B-A3B no llms.surf cloud: ~200 tok/s numa RTX 3090 — llms.surf"
+summary:
+  zh: "Fable 5.x 网页作品：Qwen4-35B-A3B no llms.surf cloud: ~200 tok/s numa RTX 3090 — llms.surf"
+  en: "Fable 5.x 网页作品：Qwen4-35B-A3B no llms.surf cloud: ~200 tok/s numa RTX 3090 — llms.surf"
+author: carl0sfelipe
+repo:
+  url: https://github.com/carl0sfelipe/llms.surf
+  path: blog/qwen4-35b-a3b-no-cloud
+  license: AGPL-3.0
+play:
+  url: https://llms.surf/blog/qwen4-35b-a3b-no-cloud/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/carl0sfelipe--llms-surf--qwen4-35b-a3b-no-cloud/cover.webp
+genre: procedural-demo
+tags:
+  - qwen4
+  - 35b
+  - a3b
+  - no
+  - cloud
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "README/描述引用：| [docs/SMOKE-WITH-FIRE.md](docs/SMOKE-WITH-FIRE.md) | After v1 is live: Fable smokes the site, then dispatches GLM |"
+generation:
+  prompt_url: https://github.com/carl0sfelipe/llms.surf/blob/main/site/blog/posts/qwen4-35b-a3b-no-cloud.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-05

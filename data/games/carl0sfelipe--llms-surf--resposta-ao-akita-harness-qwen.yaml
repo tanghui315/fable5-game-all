@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: carl0sfelipe--llms-surf--resposta-ao-akita-harness-qwen
+slug: resposta-ao-akita-o-harness-muda-o-qwen-3-8-mais-do-que-a-ge
+kind: demo
+status: published
+title:
+  zh: "Resposta ao Akita: o harness muda o Qwen 3.8 mais do que a gente admite — llms.surf"
+  en: "Resposta ao Akita: o harness muda o Qwen 3.8 mais do que a gente admite — llms.surf"
+summary:
+  zh: "Fable 5.x 网页作品：Resposta ao Akita: o harness muda o Qwen 3.8 mais do que a gente admite — llms.surf"
+  en: "Fable 5.x 网页作品：Resposta ao Akita: o harness muda o Qwen 3.8 mais do que a gente admite — llms.surf"
+author: carl0sfelipe
+repo:
+  url: https://github.com/carl0sfelipe/llms.surf
+  path: blog/resposta-ao-akita-harness-qwen
+  license: AGPL-3.0
+play:
+  url: https://llms.surf/blog/resposta-ao-akita-harness-qwen/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/carl0sfelipe--llms-surf--resposta-ao-akita-harness-qwen/cover.webp
+genre: procedural-demo
+tags:
+  - resposta
+  - ao
+  - akita
+  - harness
+  - qwen
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "README/描述引用：| [docs/SMOKE-WITH-FIRE.md](docs/SMOKE-WITH-FIRE.md) | After v1 is live: Fable smokes the site, then dispatches GLM |"
+generation:
+  prompt_url: https://github.com/carl0sfelipe/llms.surf/blob/main/site/blog/posts/resposta-ao-akita-harness-qwen.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-05
