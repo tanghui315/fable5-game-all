@@ -312,3 +312,11 @@
 - repo: https://github.com/carl0sfelipe/llms.surf
   reason: not-a-game
   date: 2026-12-05
+- repo: https://github.com/bxmaximum/bitrix_ai_challenge
+  reason: not-a-game
+  note: 1C-Bitrix 的 AI 编程挑战排行榜/提交集合，不是游戏。
+  date: 2026-12-05
+- repo: https://github.com/ryantuck/erdos-ai
+  reason: not-a-game
+  note: Erdős 问题的 Lean 形式化仓库，不是游戏。
+  date: 2026-12-05
