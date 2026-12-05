@@ -75,6 +75,12 @@
     "last_seen": "2026-12-01T21:11:42.045Z",
     "pushed_at": null
   },
+  "carl0sfelipe/llms.surf": {
+    "repo": "carl0sfelipe/llms.surf",
+    "last_seen": "2026-12-05T12:04:52.791Z",
+    "pushed_at": null,
+    "last_pr": 80
+  },
   "chen-006/meow-ai-arena": {
     "repo": "chen-006/meow-ai-arena",
     "last_seen": "2026-11-28T11:54:51.220Z",
@@ -213,6 +219,11 @@
     "pushed_at": "2026-11-17T02:07:13Z",
     "last_pr": 39
   },
+  "galbenyosef/-neon-warden": {
+    "repo": "galbenyosef/-neon-warden",
+    "last_seen": "2026-12-05T12:03:32.486Z",
+    "pushed_at": "2026-09-01T19:37:29Z"
+  },
   "gavilanbe/makinamon-pulso": {
     "repo": "gavilanbe/makinamon-pulso",
     "last_seen": "2026-11-15T11:01:44.077Z",
@@ -241,8 +252,8 @@
   },
   "harleycoops/math-to-manim": {
     "repo": "harleycoops/math-to-manim",
-    "last_seen": "2026-11-16T11:23:35.955Z",
-    "pushed_at": "2026-11-15T23:48:34Z"
+    "last_seen": "2026-12-05T12:03:28.562Z",
+    "pushed_at": "2026-12-05T10:50:00Z"
   },
   "hero88go/melee-unlocked": {
     "repo": "hero88go/melee-unlocked",
@@ -403,8 +414,8 @@
   },
   "nexu-io/opengame": {
     "repo": "nexu-io/opengame",
-    "last_seen": "2026-12-04T04:23:11.349Z",
-    "pushed_at": "2026-12-04T04:19:45Z"
+    "last_seen": "2026-12-05T12:03:24.162Z",
+    "pushed_at": "2026-12-05T09:44:29Z"
   },
   "nickthelegend/hydra-minecraft": {
     "repo": "nickthelegend/hydra-minecraft",
