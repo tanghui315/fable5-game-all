@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: shioa2006-game
+name: shioa2006
+github: shioa2006-game
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/229545104?v=4
+claimed: false

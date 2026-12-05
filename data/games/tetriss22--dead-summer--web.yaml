@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tetriss22--dead-summer--web
+slug: dead-summer
+kind: game
+status: published
+title:
+  zh: DEAD SUMMER
+  en: DEAD SUMMER
+summary:
+  zh: 夏夜、月亮、雨和昼夜循环的开放世界僵尸游戏：走进任何建筑屋顶会自动揭开看到房间，可以下地铁；手电电池有限，僵尸会朝光扑过来。
+  en: "An open-world zombie game set on a rainy summer night: walk into any building and its roof tears away to show the rooms, descend into the subway, and watch your headlamp battery as zombies sprint at the light."
+author: tetriss22
+repo:
+  url: https://github.com/tetriss22/dead-summer
+play:
+  url: https://tetriss22.github.io/dead-summer/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tetriss22--dead-summer--web/cover.webp
+genre: survival
+tags:
+  - open-world
+  - zombies
+  - survival
+  - 3d
+  - day-night
+  - rain
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: README 明确写「Made with Claude Fable 5.2」；游戏标题页也标注 made with Claude Fable 5.2（L1）。
+generation:
+  notes: three.js 开放世界；建筑屋顶自动剖开、地铁层、昼夜与降雨；3D 角色来自 Sketchfab（CC BY 4.0），动画来自 Quaternius（CC0）。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-05
