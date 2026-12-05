@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: modelbehavioryt--claude-ai-kart-racer--1-hour
+slug: turbo-pals-grand-prix
+kind: game
+status: published
+title:
+  zh: Turbo Pals Grand Prix
+  en: Turbo Pals Grand Prix
+summary:
+  zh: 同一提示词分别给 1 分钟、10 分钟、1 小时，Fable 5.2 做了三版卡丁车；这是 1 小时版本：城堡赛道、道具、AI 对手，音乐和音效全部由代码生成。
+  en: "Fable 5.2 built the same kart racer three times with 1 minute, 10 minutes and 1 hour; this is the one-hour version, with castle tracks, items, AI rivals and music and sound made entirely in code."
+author: modelbehavioryt
+repo:
+  url: https://github.com/modelbehavioryt/claude-ai-kart-racer
+  path: 1-hour
+  license: MIT
+play:
+  url: https://modelbehavioryt.github.io/claude-ai-kart-racer/1-hour/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/modelbehavioryt--claude-ai-kart-racer--1-hour/cover.webp
+genre: racing
+tags:
+  - kart-racer
+  - racing
+  - 3d
+  - procedural
+  - music
+  - touch
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: README 写明 Claude Fable 5.2 在 Claude Code 里独立完成同一卡丁车提示词的三次限时版本，无人参与；本条目只收 1 小时版（L2）。
+generation:
+  duration_min: 60
+  notes: 同仓库另有 1 分钟版 Turbo Critters 和 10 分钟版 Zoomie Dash Grand Prix；本条目只收 1 小时版。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-05

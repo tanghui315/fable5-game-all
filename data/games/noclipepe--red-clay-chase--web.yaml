@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: noclipepe--red-clay-chase--web
+slug: red-clay-chase
+kind: game
+status: published
+title:
+  zh: Red Clay Chase
+  en: Red Clay Chase
+summary:
+  zh: GTA 风格的警匪追逐：开着红色敞篷车在浏览器里冲出五级通缉，甩开会撞你、包夹你、刹车阴你的警车。Fable 5.2 用 28 条消息、约 9.5 小时、约 $208 API 成本写成，零素材、无引擎。
+  en: "A GTA-style police chase in the browser: drive a red convertible through five wanted levels while cruisers ram you, box you in and brake-check you. Fable 5.2 built it from 28 chat messages in about 9.5 hours for roughly $208 in API cost, with zero assets and no engine."
+author: noclipepe
+repo:
+  url: https://github.com/noclipepe/red-clay-chase
+  license: MIT
+play:
+  url: https://noclipepe.com/chase/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/noclipepe--red-clay-chase--web/cover.webp
+genre: driving
+tags:
+  - police-chase
+  - driving
+  - open-world
+  - 3d
+  - procedural
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "README 写明完全由 Claude Fable 5.2 通过普通聊天消息写成，28 条消息、约 9.5 小时、约 $208 API 等价成本、约 5,400 行、零素材、无引擎（L3）。"
+generation:
+  turns: 28
+  duration_min: 570
+  cost_usd: 208
+  notes: 一个详细起始提示词加多轮反馈；驾驶、碰撞和车辆损坏全部手写在 three.js 上，贴图、模型和音效都由代码生成。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-05

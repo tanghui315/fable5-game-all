@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shioa2006-game--one-prompt-worlds--game8
+slug: hitsuji-ga-ippiki
+kind: game
+status: published
+title:
+  zh: 一只羊
+  en: One Sheep — A Day of Coro the Sheepdog
+summary:
+  zh: 鼠标带着牧羊犬コロ在草地上奔跑，把散落的羊群赶回羊圈，顺便避开池塘和花丛。一次提示词生成、由 Fable 5.2 自主完成的群追动作小品。
+  en: Move the mouse to run Coro the sheepdog and herd scattered sheep back to the pen, past ponds and flower patches. A one-prompt flock-chasing vignette from Fable 5.2.
+author: shioa2006-game
+repo:
+  url: https://github.com/shioa2006-game/one_prompt_worlds
+  path: game8
+play:
+  url: https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game8/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shioa2006-game--one-prompt-worlds--game8/cover.webp
+genre: action
+tags:
+  - sheep
+  - herding
+  - mouse-only
+  - cozy
+  - japanese
+  - one-prompt
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: ONE PROMPT WORLDS 的 README 作品表把本作标注为 Claude Fable 5.2（第 08 号），人类只给最初的一个提示词（L1）。
+generation:
+  notes: 来自 ONE PROMPT WORLDS 的第 08 号作品《ひつじが いっぴき ― 牧羊犬コロの一日》。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-05

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shioa2006-game--one-prompt-worlds--game4
+slug: lumen-reel
+kind: game
+status: published
+title:
+  zh: LUMEN REEL
+  en: LUMEN REEL
+summary:
+  zh: 旋转灯台与三条海路：把火焰、透镜和棱镜装进转盘，让光束照到正确的航线。一次提示词生成、由 Fable 5.2 自主完成的转盘解谜小品。
+  en: A rotating lighthouse and three sea routes. Load fire, lenses and prisms into the reel so the beam reaches the right lane — a one-prompt reel-building puzzle from Fable 5.2.
+author: shioa2006-game
+repo:
+  url: https://github.com/shioa2006-game/one_prompt_worlds
+  path: game4
+play:
+  url: https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game4/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shioa2006-game--one-prompt-worlds--game4/cover.webp
+genre: puzzle
+tags:
+  - puzzle
+  - lighthouse
+  - reel-building
+  - japanese
+  - one-prompt
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: ONE PROMPT WORLDS 的 README 作品表把本作标注为 Claude Fable 5.2（第 04 号），人类只给最初的一个提示词（L1）。
+generation:
+  notes: 来自 ONE PROMPT WORLDS 的第 04 号作品《LUMEN REEL ― まわる灯台と三つの海路》。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-05

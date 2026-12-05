@@ -390,6 +390,21 @@
     "pushed_at": "2026-11-09T21:23:19Z",
     "last_pr": 1
   },
+  "modelbehavioryt/claude-ai-kart-racer": {
+    "repo": "modelbehavioryt/claude-ai-kart-racer",
+    "last_seen": "2026-12-05T14:48:01.323Z",
+    "pushed_at": "2026-11-22T22:36:55Z"
+  },
+  "modelbehavioryt/claude-vs-chatgpt-ai-games": {
+    "repo": "modelbehavioryt/claude-vs-chatgpt-ai-games",
+    "last_seen": "2026-12-05T14:48:01.323Z",
+    "pushed_at": "2026-11-22T22:36:22Z"
+  },
+  "modelbehavioryt/claude-vs-chatgpt-dash-game": {
+    "repo": "modelbehavioryt/claude-vs-chatgpt-dash-game",
+    "last_seen": "2026-12-05T14:48:01.323Z",
+    "pushed_at": "2026-11-22T22:32:49Z"
+  },
   "modelbehavioryt/fable-vs-opus-block-game": {
     "repo": "modelbehavioryt/fable-vs-opus-block-game",
     "last_seen": "2026-11-23T13:45:53.575Z",
@@ -443,6 +458,11 @@
     "last_seen": "2026-11-14T10:35:21.758Z",
     "pushed_at": "2026-09-01T19:58:17Z",
     "last_pr": 18
+  },
+  "noclipepe/red-clay-chase": {
+    "repo": "noclipepe/red-clay-chase",
+    "last_seen": "2026-12-05T14:48:01.322Z",
+    "pushed_at": "2026-11-25T10:31:43Z"
   },
   "nosqlnull/sparkai-chatgpt-aiweb": {
     "repo": "nosqlnull/sparkai-chatgpt-aiweb",
@@ -559,6 +579,11 @@
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-11T19:13:50Z"
   },
+  "shioa2006-game/one_prompt_worlds": {
+    "repo": "shioa2006-game/one_prompt_worlds",
+    "last_seen": "2026-12-05T14:48:01.323Z",
+    "pushed_at": "2026-12-05T01:04:37Z"
+  },
   "sq-cm/claude-template": {
     "repo": "sq-cm/claude-template",
     "last_seen": "2026-11-13T12:39:30.846Z",
@@ -591,6 +616,11 @@
     "last_seen": "2026-11-14T10:34:07.249Z",
     "pushed_at": "2026-06-09T19:15:46Z",
     "last_pr": 17
+  },
+  "tetriss22/dead-summer": {
+    "repo": "tetriss22/dead-summer",
+    "last_seen": "2026-12-05T14:48:01.323Z",
+    "pushed_at": "2026-11-30T19:52:05Z"
   },
   "tetriss22/unwritten": {
     "repo": "tetriss22/unwritten",

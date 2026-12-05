@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shioa2006-game--one-prompt-worlds--game
+slug: pon-to-mori-wa-tomoru
+kind: game
+status: published
+title:
+  zh: 啪，森林亮起来
+  en: Pon, the Forest Lights Up
+summary:
+  zh: 把「柚子」弹进昏暗的森林，点亮沿途的灯。鼠标控制物理弹射与探索，一次提示词生成、由 Fable 5.2 自主完成的小品。
+  en: Flick a little citrus into a dark forest and light the way. A mouse-driven physics shooter and exploration vignette made from one prompt, planned and built by Fable 5.2 on its own.
+author: shioa2006-game
+repo:
+  url: https://github.com/shioa2006-game/one_prompt_worlds
+  path: game
+play:
+  url: https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shioa2006-game--one-prompt-worlds--game/cover.webp
+genre: puzzle
+tags:
+  - physics
+  - exploration
+  - mouse-only
+  - cozy
+  - japanese
+  - one-prompt
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: ONE PROMPT WORLDS 的 README 作品表把本作标注为 Claude Fable 5.2，并说明人类只给了最初的一个提示词（L1）。
+generation:
+  notes: 来自 ONE PROMPT WORLDS 的第 01 号作品；同仓库还有多款 Fable 5.2 与 Opus 5.5 的一提示词小品。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-05
