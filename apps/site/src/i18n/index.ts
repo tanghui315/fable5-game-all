@@ -34,24 +34,43 @@ export function otherLang(lang: Lang): Lang {
   return lang === 'en' ? 'zh' : 'en';
 }
 
+const FILE_EXT_RE = /\.(?:xml|txt|json|html)$/i;
+
 /**
- * Prefix a locale-neutral path (`/g/slug`) for a locale. English is
- * unprefixed; Chinese lives under `/zh/`.
+ * Prefix a locale-neutral path (`/g/slug/`) for a locale. English is
+ * unprefixed; Chinese lives under `/zh/`. Page paths always end in `/` to
+ * match Cloudflare Pages canonical URLs without 308 redirects.
  */
 export function localePath(lang: Lang, path: string): string {
   const clean = path.startsWith('/') ? path : `/${path}`;
-  if (lang === 'en') return clean;
-  return clean === '/' ? '/zh/' : `/zh${clean}`;
+  const normalized = clean.endsWith('/') || FILE_EXT_RE.test(clean) ? clean : `${clean}/`;
+  if (lang === 'en') return normalized;
+  return normalized === '/' ? '/zh/' : `/zh${normalized}`;
 }
 
 /** Locale-neutral path for a game detail page. */
 export function gamePath(slug: string): string {
-  return `/g/${slug}`;
+  return `/g/${slug}/`;
 }
 
 /** Locale-neutral path for an author page. */
 export function authorPath(id: string): string {
-  return `/a/${id}`;
+  return `/a/${id}/`;
+}
+
+/** Locale-neutral path for a model collection page. */
+export function modelPath(model: string): string {
+  return `/m/${model}/`;
+}
+
+/** Locale-neutral path for a tag collection page. */
+export function tagPath(tag: string): string {
+  return `/t/${tag}/`;
+}
+
+/** Locale-neutral path for the generation receipts page. */
+export function receiptsPath(): string {
+  return '/receipts/';
 }
 
 function lookup(lang: Lang, key: string, fallback: string): string {

@@ -18,6 +18,7 @@ export const zh: Record<MessageKey, string> = {
   'header.navLabel': '站点导航',
   'header.games': '游戏',
   'header.demos': '技术演示',
+  'header.receipts': '生成小票',
   'header.submit': '提交游戏',
   'header.about': '关于',
   'header.githubLabel': 'GitHub 源码',
@@ -32,9 +33,12 @@ export const zh: Record<MessageKey, string> = {
     '非官方社区收录，与 Anthropic 没有任何关联。作品中提到的 Fable、Claude 等名称归其各自所有者。',
   'footer.navLabel': '页脚导航',
   'footer.about': '关于本站',
+  'footer.fable52': 'Fable 5.2 作品',
+  'footer.receipts': '生成小票统计',
   'footer.submit': '提交游戏',
   'footer.takedown': '申请下架',
   'footer.form': '投稿表单',
+  'footer.rss': 'RSS 订阅',
   'footer.repo': 'GitHub 源码',
 
   'action.play': '开始游戏',
@@ -93,6 +97,13 @@ export const zh: Record<MessageKey, string> = {
   'home.allGames': '全部作品',
   'home.featured': '精选',
   'home.nowPlaying': '正在放映',
+  'home.seoTitle': '票根 Stub - AI 与 Fable 5.2 网页游戏收录，打开即玩并查看生成小票',
+  'home.heading': '可在线试玩的 AI 网页游戏',
+  'home.ledeBefore': '非官方 AI 网页游戏收录（以 ',
+  'home.ledeModel': 'Fable 5.2',
+  'home.ledeMid': ' 为主）——打开即玩，附带',
+  'home.ledeReceipts': '生成小票、提示词、轮数与成本',
+  'home.ledeAfter': '。',
   'home.noscript': '筛选和排序需要 JavaScript；全部作品已列出。',
   'home.emptyTitle': '还没有收录作品',
   'home.emptyBody':
@@ -139,6 +150,7 @@ export const zh: Record<MessageKey, string> = {
   'units.minute': '{value} 分钟',
 
   'detail.related': '同仓库的其他作品',
+  'detail.similar': '同类作品',
 
   'author.description': '{name} 用 AI 模型生成的网页游戏。',
   'author.games': '作品',
@@ -194,6 +206,45 @@ export const zh: Record<MessageKey, string> = {
   'about.disclaimerTitle': '非官方声明',
   'about.disclaimer':
     '本站是非官方社区收录，与 Anthropic 没有任何关联，也不代表 Anthropic 的立场。作品中提到的 Fable、Claude 等名称归其各自所有者。所有作品的版权归原作者所有，本站只做链接和嵌入。',
+  'about.faqWhatQ': '什么是票根（Stub / stubhall.com）？',
+
+  'breadcrumb.home': '首页',
+  'breadcrumb.models': '模型',
+  'breadcrumb.tags': '标签',
+
+  'collection.modelTitle': '{model} 网页游戏与演示',
+  'collection.modelDescription':
+    '收录 {count} 款使用 {model} 生成的网页游戏与技术演示，可在线试玩并查看源码和生成小票。',
+  'collection.modelIntro':
+    '共收录 {count} 款 {model} 可玩作品，其中 {receiptCount} 款公开了生成小票，{mobileCount} 款支持手机游玩。',
+  'collection.tagTitle': '{tag} 类 AI 网页游戏',
+  'collection.tagDescription':
+    '浏览并试玩 {count} 款 {tag} 主题 AI 网页游戏，附带开源地址与生成过程记录。',
+  'collection.tagIntro':
+    '共收录 {count} 款 {tag} AI 作品，其中 {receiptCount} 款公开了生成小票，{mobileCount} 款适配手机。',
+  'collection.relatedTags': '浏览更多标签',
+
+  'receipts.title': '生成小票',
+  'receipts.seoTitle': 'AI 网页游戏生成小票：提示词、轮数与 API 成本统计 - 票根 Stub',
+  'receipts.description':
+    '汇总 {count} 款公开提示词、轮数、耗时或 API 折算成本的 AI 网页游戏一手数据。',
+  'receipts.lede':
+    '在全站 {total} 款作品中，共有 {count} 款公开了制作过程（其中 {l3Count} 款为 L3 公开提示词或运行日志）。以下统计均直接汇总自作者公开数据。',
+  'receipts.statGames': '已公开小票',
+  'receipts.statCost': 'API 成本中位数',
+  'receipts.statTurns': '生成轮数中位数',
+  'receipts.statDuration': '耗时中位数',
+  'receipts.statRange': '范围 {min} – {max}（{count} 款）',
+  'receipts.tableTitle': '已公开生成数据一览',
+  'receipts.colGame': '作品',
+  'receipts.colModel': '模型',
+  'receipts.colEvidence': '证据',
+  'receipts.colTurns': '轮数',
+  'receipts.colDuration': '耗时',
+  'receipts.colCost': 'API 成本',
+  'receipts.colPrompt': '提示词',
+  'receipts.viewPrompt': '提示词',
+  'receipts.browseGrid': '带小票的可玩作品',
 
   'submit.title': '提交游戏',
   'submit.description': '通过 GitHub Issue 向票根提交用 AI 模型生成的网页游戏。',
@@ -237,9 +288,11 @@ export const zh: Record<MessageKey, string> = {
   'tag.materials': '材质',
   'tag.modeling': '建模',
   'tag.mobile': '手机',
+  'tag.model-duel': '模型对决',
   'tag.mouse': '鼠标',
   'tag.multiplayer': '多人',
   'tag.music': '音乐',
+  'tag.one-prompt': '单提示词',
   'tag.open-world': '开放世界',
   'tag.physics': '物理',
   'tag.pixel-art': '像素风',

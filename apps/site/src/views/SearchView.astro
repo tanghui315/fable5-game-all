@@ -25,6 +25,7 @@ const strings = {
   description={t(lang, 'search.description')}
   lang={lang}
   path="/search"
+  noindex
 >
   <h1 class="page-title">{t(lang, 'search.title')}</h1>
   <SearchBox client:load lang={lang} strings={strings} />

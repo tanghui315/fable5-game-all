@@ -1,0 +1,12 @@
+---
+import CollectionView from '../../../views/CollectionView.astro';
+import { tagStaticPaths } from '../../../lib/paths';
+
+export function getStaticPaths() {
+  return tagStaticPaths();
+}
+
+const { kind, value } = Astro.props;
+---
+
+<CollectionView lang="zh" kind={kind} value={value} />

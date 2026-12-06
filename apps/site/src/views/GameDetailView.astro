@@ -14,10 +14,14 @@ import {
   gameTitle,
   getSiteData,
   hasCoverArt,
+  qualifyingModelSet,
+  qualifyingTagSet,
   sameRepoGames,
+  similarGames,
   type GameView,
 } from '../lib/data';
-import { gamePath, kindLabel, localePath, t, tagLabel, type Lang } from '../i18n';
+import { gamePath, kindLabel, localePath, modelPath, t, tagLabel, tagPath, type Lang } from '../i18n';
+import { gameJsonLd } from '../lib/seo';
 
 interface Props {
   lang: Lang;
@@ -34,11 +38,16 @@ const title = gameTitle(view, lang);
 const summary = gameSummary(view, lang);
 const author = view.author;
 const related: GameView[] = sameRepoGames(view);
+const similar: GameView[] = similarGames(view, 6);
+const hasModelPage = qualifyingModelSet().has(game.model.name);
+const tagPages = qualifyingTagSet();
 const checkedAt = formatMonthDay(view.health?.checked_at, lang);
 const tags = game.tags;
 const homeHref = localePath(lang, '/');
 const tagHref = (tag: string) =>
-  `${homeHref}?${game.kind === 'demo' ? 'kind=demo&' : ''}tag=${encodeURIComponent(tag)}`;
+  tagPages.has(tag)
+    ? localePath(lang, tagPath(tag))
+    : `${homeHref}?${game.kind === 'demo' ? 'kind=demo&' : ''}tag=${encodeURIComponent(tag)}`;
 
 const playerStrings = {
   coverAlt: t(lang, 'common.coverAlt', { title }),
@@ -81,6 +90,7 @@ const playsSummary =
   pagefindBody
   ogImage={ogImage}
   ogImageAlt={ogImage ? t(lang, 'common.coverAlt', { title }) : undefined}
+  jsonLd={gameJsonLd(lang, view, hasModelPage)}
 >
   <a class="detail-back" href={homeHref} data-pagefind-ignore>{t(lang, 'common.backToAll')}</a>
 
@@ -141,7 +151,13 @@ const playsSummary =
         </p>
         <p class="fact">
           <span class="fact-label">{t(lang, 'common.model')}</span>
-          <span class="fact-value">{game.model.name}</span>
+          <span class="fact-value">
+            {hasModelPage ? (
+              <a href={localePath(lang, modelPath(game.model.name))}>{game.model.name}</a>
+            ) : (
+              game.model.name
+            )}
+          </span>
         </p>
         <p class="fact">
           <span class="fact-label">{t(lang, 'common.evidence')}</span>
@@ -262,6 +278,19 @@ const playsSummary =
         <h2 id="related-title">{t(lang, 'detail.related')}</h2>
         <div class="related-grid">
           {related.map((other) => (
+            <GameCard view={other} lang={lang} />
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    similar.length > 0 && (
+      <section class="related" aria-labelledby="similar-title" data-pagefind-ignore>
+        <h2 id="similar-title">{t(lang, 'detail.similar')}</h2>
+        <div class="related-grid">
+          {similar.map((other) => (
             <GameCard view={other} lang={lang} />
           ))}
         </div>

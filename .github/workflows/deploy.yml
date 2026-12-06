@@ -81,3 +81,6 @@ jobs:
           pnpm dlx wrangler@4 pages deploy dist \
             --project-name="$CF_PAGES_PROJECT" \
             --branch=main
+
+      - name: Notify IndexNow
+        run: node scripts/indexnow.mjs --best-effort

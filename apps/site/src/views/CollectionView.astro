@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GameCard from '../components/GameCard.astro';
+import {
+  SITE_URL,
+  formatCount,
+  gameTitle,
+  hasCoverArt,
+  hasGenerationReceipt,
+  qualifyingModels,
+  qualifyingTags,
+  type GameView,
+} from '../lib/data';
+import { localePath, modelPath, receiptsPath, t, tagLabel, tagPath, type Lang } from '../i18n';
+import { collectionJsonLd } from '../lib/seo';
+
+interface Props {
+  lang: Lang;
+  kind: 'model' | 'tag';
+  value: string;
+}
+
+const { lang, kind, value } = Astro.props;
+const bucket =
+  kind === 'model'
+    ? qualifyingModels().find((entry) => entry.model === value)
+    : qualifyingTags().find((entry) => entry.tag === value);
+
+if (!bucket) {
+  throw new Error(`unknown ${kind} collection: ${value}`);
+}
+
+const games: GameView[] = bucket.games;
+const label = kind === 'tag' ? tagLabel(lang, value) : value;
+const path = kind === 'model' ? modelPath(value) : tagPath(value);
+const canonicalUrl = `${SITE_URL}${localePath(lang, path)}`;
+const receiptCount = games.filter(hasGenerationReceipt).length;
+const mobileCount = games.filter((view) => view.game.mobile).length;
+
+const title =
+  kind === 'model'
+    ? t(lang, 'collection.modelTitle', { model: label })
+    : t(lang, 'collection.tagTitle', { tag: label });
+const description =
+  kind === 'model'
+    ? t(lang, 'collection.modelDescription', { model: label, count: games.length })
+    : t(lang, 'collection.tagDescription', { tag: label, count: games.length });
+const intro =
+  kind === 'model'
+    ? t(lang, 'collection.modelIntro', {
+        model: label,
+        count: formatCount(games.length, lang),
+        receiptCount: formatCount(receiptCount, lang),
+        mobileCount: formatCount(mobileCount, lang),
+      })
+    : t(lang, 'collection.tagIntro', {
+        tag: label,
+        count: formatCount(games.length, lang),
+        receiptCount: formatCount(receiptCount, lang),
+        mobileCount: formatCount(mobileCount, lang),
+      });
+
+const coverGame = games.find((view) => hasCoverArt(view) && view.coverUrl.startsWith('/media/'));
+const peerTags = qualifyingTags()
+  .filter((entry) => !(kind === 'tag' && entry.tag === value))
+  .slice(0, 8);
+const homeHref = localePath(lang, '/');
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  path={path}
+  ogImage={coverGame ? `/og/${coverGame.game.slug}.jpg` : undefined}
+  ogImageAlt={coverGame ? t(lang, 'common.coverAlt', { title: gameTitle(coverGame, lang) }) : undefined}
+  jsonLd={collectionJsonLd(lang, {
+    title,
+    description,
+    url: canonicalUrl,
+    breadcrumbName: label,
+    games,
+  })}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href={homeHref}>{t(lang, 'breadcrumb.home')}</a>
+    <span aria-hidden="true">/</span>
+    <span>{label}</span>
+  </nav>
+
+  <header class="collection-head">
+    <h1 class="page-title">{title}</h1>
+    <p class="lede">{intro}</p>
+    <div class="collection-links" aria-label={t(lang, 'collection.relatedTags')}>
+      {
+        peerTags.map((entry) => (
+          <a class="tag" href={localePath(lang, tagPath(entry.tag))}>
+            {tagLabel(lang, entry.tag)} ({entry.games.length})
+          </a>
+        ))
+      }
+      <a class="tag" href={localePath(lang, receiptsPath())}>
+        {t(lang, 'receipts.title')}
+      </a>
+    </div>
+  </header>
+
+  <div class="game-grid">
+    {games.map((view) => <GameCard view={view} lang={lang} />)}
+  </div>
+</BaseLayout>

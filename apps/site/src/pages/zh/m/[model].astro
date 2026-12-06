@@ -1,0 +1,12 @@
+---
+import CollectionView from '../../../views/CollectionView.astro';
+import { modelStaticPaths } from '../../../lib/paths';
+
+export function getStaticPaths() {
+  return modelStaticPaths();
+}
+
+const { kind, value } = Astro.props;
+---
+
+<CollectionView lang="zh" kind={kind} value={value} />

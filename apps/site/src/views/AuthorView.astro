@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import GameCard from '../components/GameCard.astro';
 import { gamesByAuthor, gameTitle, getSiteData, hasCoverArt } from '../lib/data';
 import { authorPath, t, type Lang } from '../i18n';
+import { authorJsonLd } from '../lib/seo';
 
 interface Props {
   lang: Lang;
@@ -24,6 +25,7 @@ const coverGame = games.find((view) => hasCoverArt(view) && view.coverUrl.starts
   path={authorPath(author.id)}
   ogImage={coverGame ? `/og/${coverGame.game.slug}.jpg` : undefined}
   ogImageAlt={coverGame ? t(lang, 'common.coverAlt', { title: gameTitle(coverGame, lang) }) : undefined}
+  jsonLd={authorJsonLd(lang, author, games)}
 >
   <header class="author-header">
     {

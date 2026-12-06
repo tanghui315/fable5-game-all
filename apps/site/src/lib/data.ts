@@ -312,3 +312,177 @@ export function gamesByAuthor(authorId: string): GameView[] {
     .filter((view) => view.game.author === authorId)
     .sort(byLatest);
 }
+
+export const MIN_COLLECTION_GAMES = 5;
+export const EXCLUDED_COLLECTION_TAGS = new Set(['fable', 'web']);
+export const SIMILARITY_IGNORED_TAGS = new Set(['fable', 'web']);
+
+export function similarGames(view: GameView, limit = 6): GameView[] {
+  const excluded = new Set([view.game.id, ...sameRepoGames(view).map((other) => other.game.id)]);
+  const viewTags = new Set(view.game.tags.filter((tag) => !SIMILARITY_IGNORED_TAGS.has(tag)));
+
+  const scored: { view: GameView; score: number }[] = [];
+  for (const candidate of listedGames()) {
+    if (excluded.has(candidate.game.id)) continue;
+    let score = 0;
+    if (candidate.game.genre === view.game.genre) score += 3;
+    for (const tag of candidate.game.tags) {
+      if (viewTags.has(tag)) score += 2;
+    }
+    if (candidate.game.kind === view.game.kind) score += 1;
+    if (score > 0) scored.push({ view: candidate, score });
+  }
+
+  scored.sort(
+    (a, b) =>
+      b.score - a.score ||
+      b.view.popularScore - a.view.popularScore ||
+      b.view.date.localeCompare(a.view.date) ||
+      a.view.game.title.en.localeCompare(b.view.game.title.en, 'en'),
+  );
+  return scored.slice(0, limit).map(({ view: candidate }) => candidate);
+}
+
+export function qualifyingModels(
+  min = MIN_COLLECTION_GAMES,
+): { model: string; games: GameView[] }[] {
+  const byModel = new Map<string, GameView[]>();
+  for (const view of listedGames()) {
+    const name = view.game.model.name;
+    const list = byModel.get(name) ?? [];
+    list.push(view);
+    byModel.set(name, list);
+  }
+  return [...byModel.entries()]
+    .filter(([, games]) => games.length >= min)
+    .map(([model, games]) => ({ model, games: games.sort(byLatest) }))
+    .sort((a, b) => b.games.length - a.games.length || a.model.localeCompare(b.model, 'en'));
+}
+
+export function qualifyingTags(min = MIN_COLLECTION_GAMES): { tag: string; games: GameView[] }[] {
+  const byTag = new Map<string, GameView[]>();
+  for (const view of listedGames()) {
+    for (const tag of new Set(view.game.tags)) {
+      if (EXCLUDED_COLLECTION_TAGS.has(tag)) continue;
+      const list = byTag.get(tag) ?? [];
+      list.push(view);
+      byTag.set(tag, list);
+    }
+  }
+  return [...byTag.entries()]
+    .filter(([, games]) => games.length >= min)
+    .map(([tag, games]) => ({ tag, games: games.sort(byLatest) }))
+    .sort((a, b) => b.games.length - a.games.length || a.tag.localeCompare(b.tag, 'en'));
+}
+
+export function qualifyingModelSet(min = MIN_COLLECTION_GAMES): Set<string> {
+  return new Set(qualifyingModels(min).map(({ model }) => model));
+}
+
+export function qualifyingTagSet(min = MIN_COLLECTION_GAMES): Set<string> {
+  return new Set(qualifyingTags(min).map(({ tag }) => tag));
+}
+
+export function hasGenerationReceipt(view: GameView): boolean {
+  const gen = view.game.generation;
+  if (!gen) return false;
+  return (
+    gen.turns !== undefined ||
+    gen.cost_usd !== undefined ||
+    gen.duration_min !== undefined ||
+    gen.prompt_url !== undefined ||
+    gen.tool !== undefined
+  );
+}
+
+const QUANT_RECEIPT_FIELDS = ['cost_usd', 'turns', 'duration_min', 'prompt_url'] as const;
+
+function quantReceiptScore(view: GameView): number {
+  const gen = view.game.generation;
+  if (!gen) return 0;
+  return QUANT_RECEIPT_FIELDS.filter((field) => gen[field] !== undefined).length;
+}
+
+export function receiptGames(): GameView[] {
+  return listedGames()
+    .filter(hasGenerationReceipt)
+    .sort(
+      (a, b) =>
+        quantReceiptScore(b) - quantReceiptScore(a) ||
+        b.date.localeCompare(a.date) ||
+        a.game.title.en.localeCompare(b.game.title.en, 'en'),
+    );
+}
+
+export function median(values: number[]): number | null {
+  if (values.length === 0) return null;
+  const sorted = [...values].sort((a, b) => a - b);
+  const mid = Math.floor(sorted.length / 2);
+  if (sorted.length % 2 === 1) return sorted[mid] ?? null;
+  const lo = sorted[mid - 1];
+  const hi = sorted[mid];
+  return lo !== undefined && hi !== undefined ? (lo + hi) / 2 : null;
+}
+
+export interface NumericDistribution {
+  count: number;
+  min: number;
+  median: number;
+  max: number;
+}
+
+function summarizeNumbers(values: number[]): NumericDistribution | null {
+  if (values.length === 0) return null;
+  const sorted = [...values].sort((a, b) => a - b);
+  const minVal = sorted[0];
+  const maxVal = sorted[sorted.length - 1];
+  const medVal = median(sorted);
+  if (minVal === undefined || maxVal === undefined || medVal === null) return null;
+  return { count: sorted.length, min: minVal, median: medVal, max: maxVal };
+}
+
+export interface ReceiptStatsSummary {
+  totalListed: number;
+  receiptCount: number;
+  l3Count: number;
+  promptCount: number;
+  cost: NumericDistribution | null;
+  turns: NumericDistribution | null;
+  duration: NumericDistribution | null;
+}
+
+export function receiptStats(): ReceiptStatsSummary {
+  const listed = listedGames();
+  const withReceipts = listed.filter(hasGenerationReceipt);
+  const costs: number[] = [];
+  const turns: number[] = [];
+  const durations: number[] = [];
+  let promptCount = 0;
+
+  for (const view of withReceipts) {
+    const gen = view.game.generation;
+    if (!gen) continue;
+    if (gen.cost_usd !== undefined) costs.push(gen.cost_usd);
+    if (gen.turns !== undefined) turns.push(gen.turns);
+    if (gen.duration_min !== undefined) durations.push(gen.duration_min);
+    if (gen.prompt_url !== undefined) promptCount += 1;
+  }
+
+  return {
+    totalListed: listed.length,
+    receiptCount: withReceipts.length,
+    l3Count: listed.filter((view) => view.game.model.evidence === 'L3').length,
+    promptCount,
+    cost: summarizeNumbers(costs),
+    turns: summarizeNumbers(turns),
+    duration: summarizeNumbers(durations),
+  };
+}
+
+export function latestPublishedDate(games: GameView[] = listedGames()): string | null {
+  let latest = '';
+  for (const view of games) {
+    if (view.date > latest) latest = view.date;
+  }
+  return latest || null;
+}

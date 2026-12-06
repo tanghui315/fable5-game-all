@@ -1,0 +1,188 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GameCard from '../components/GameCard.astro';
+import {
+  SITE_URL,
+  authorName,
+  formatCost,
+  formatCount,
+  formatDuration,
+  gameTitle,
+  qualifyingModelSet,
+  receiptGames,
+  receiptStats,
+} from '../lib/data';
+import { gamePath, localePath, modelPath, receiptsPath, t, type Lang } from '../i18n';
+import { receiptsJsonLd } from '../lib/seo';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const games = receiptGames();
+const stats = receiptStats();
+const modelPages = qualifyingModelSet();
+const canonicalUrl = `${SITE_URL}${localePath(lang, receiptsPath())}`;
+const description = t(lang, 'receipts.description', { count: stats.receiptCount });
+const homeHref = localePath(lang, '/');
+---
+
+<BaseLayout
+  title={t(lang, 'receipts.title')}
+  seoTitle={t(lang, 'receipts.seoTitle')}
+  description={description}
+  lang={lang}
+  path={receiptsPath()}
+  jsonLd={receiptsJsonLd(lang, canonicalUrl, description, games)}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href={homeHref}>{t(lang, 'breadcrumb.home')}</a>
+    <span aria-hidden="true">/</span>
+    <span>{t(lang, 'receipts.title')}</span>
+  </nav>
+
+  <header class="collection-head">
+    <h1 class="page-title">{t(lang, 'receipts.title')}</h1>
+    <p class="lede">
+      {
+        t(lang, 'receipts.lede', {
+          total: formatCount(stats.totalListed, lang),
+          count: formatCount(stats.receiptCount, lang),
+          l3Count: formatCount(stats.l3Count, lang),
+        })
+      }
+    </p>
+  </header>
+
+  <section class="receipt-stats-grid" aria-label={t(lang, 'receipts.title')}>
+    <div class="receipt-stat">
+      <p class="receipt-stat-label">{t(lang, 'receipts.statGames')}</p>
+      <p class="receipt-stat-value">
+        {formatCount(stats.receiptCount, lang)} / {formatCount(stats.totalListed, lang)}
+      </p>
+      <p class="receipt-stat-sub">L3: {formatCount(stats.l3Count, lang)}</p>
+    </div>
+
+    {
+      stats.cost && (
+        <div class="receipt-stat">
+          <p class="receipt-stat-label">{t(lang, 'receipts.statCost')}</p>
+          <p class="receipt-stat-value">{formatCost(stats.cost.median)}</p>
+          <p class="receipt-stat-sub">
+            {t(lang, 'receipts.statRange', {
+              min: formatCost(stats.cost.min),
+              max: formatCost(stats.cost.max),
+              count: stats.cost.count,
+            })}
+          </p>
+        </div>
+      )
+    }
+
+    {
+      stats.turns && (
+        <div class="receipt-stat">
+          <p class="receipt-stat-label">{t(lang, 'receipts.statTurns')}</p>
+          <p class="receipt-stat-value">
+            {formatCount(Math.round(stats.turns.median), lang)}
+          </p>
+          <p class="receipt-stat-sub">
+            {t(lang, 'receipts.statRange', {
+              min: stats.turns.min,
+              max: stats.turns.max,
+              count: stats.turns.count,
+            })}
+          </p>
+        </div>
+      )
+    }
+
+    {
+      stats.duration && (
+        <div class="receipt-stat">
+          <p class="receipt-stat-label">{t(lang, 'receipts.statDuration')}</p>
+          <p class="receipt-stat-value">{formatDuration(stats.duration.median, lang)}</p>
+          <p class="receipt-stat-sub">
+            {t(lang, 'receipts.statRange', {
+              min: formatDuration(stats.duration.min, lang),
+              max: formatDuration(stats.duration.max, lang),
+              count: stats.duration.count,
+            })}
+          </p>
+        </div>
+      )
+    }
+  </section>
+
+  <section class="receipt-table-section" aria-labelledby="receipts-table-title">
+    <h2 class="section-title" id="receipts-table-title">{t(lang, 'receipts.tableTitle')}</h2>
+    <div class="receipt-table-wrap">
+      <table class="receipt-table">
+        <thead>
+          <tr>
+            <th>{t(lang, 'receipts.colGame')}</th>
+            <th>{t(lang, 'receipts.colModel')}</th>
+            <th>{t(lang, 'receipts.colEvidence')}</th>
+            <th class="num">{t(lang, 'receipts.colTurns')}</th>
+            <th class="num">{t(lang, 'receipts.colDuration')}</th>
+            <th class="num">{t(lang, 'receipts.colCost')}</th>
+            <th>{t(lang, 'receipts.colPrompt')}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            games.map((view) => {
+              const { game } = view;
+              const gen = game.generation;
+              const hasModelPage = modelPages.has(game.model.name);
+              return (
+                <tr>
+                  <td>
+                    <a class="receipt-table-game" href={localePath(lang, gamePath(game.slug))}>
+                      {gameTitle(view, lang)}
+                    </a>
+                    <span class="receipt-table-author">{authorName(view)}</span>
+                  </td>
+                  <td>
+                    {hasModelPage ? (
+                      <a href={localePath(lang, modelPath(game.model.name))}>{game.model.name}</a>
+                    ) : (
+                      game.model.name
+                    )}
+                  </td>
+                  <td class="mono">{game.model.evidence}</td>
+                  <td class="num mono">{gen?.turns ?? '—'}</td>
+                  <td class="num mono">
+                    {gen?.duration_min !== undefined ? formatDuration(gen.duration_min, lang) : '—'}
+                  </td>
+                  <td class="num mono">
+                    {gen?.cost_usd !== undefined ? formatCost(gen.cost_usd) : '—'}
+                  </td>
+                  <td>
+                    {gen?.prompt_url ? (
+                      <a href={gen.prompt_url} target="_blank" rel="noopener noreferrer">
+                        {t(lang, 'receipts.viewPrompt')}
+                      </a>
+                    ) : (
+                      '—'
+                    )}
+                  </td>
+                </tr>
+              );
+            })
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="receipts-grid-title">
+    <div class="sec-head">
+      <h2 class="section-title" id="receipts-grid-title">{t(lang, 'receipts.browseGrid')}</h2>
+    </div>
+    <div class="game-grid">
+      {games.map((view) => <GameCard view={view} lang={lang} />)}
+    </div>
+  </section>
+</BaseLayout>

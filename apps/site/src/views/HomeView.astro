@@ -9,9 +9,11 @@ import {
   heroSlides,
   gameTitle,
   latestGames,
+  qualifyingModelSet,
   type GameView,
 } from '../lib/data';
-import { gamePath, kindLabel, localePath, t, tagLabel, type Lang } from '../i18n';
+import { gamePath, kindLabel, localePath, modelPath, receiptsPath, t, tagLabel, type Lang } from '../i18n';
+import { homeJsonLd } from '../lib/seo';
 
 interface Props {
   lang: Lang;
@@ -20,6 +22,9 @@ interface Props {
 const { lang } = Astro.props;
 
 const games = latestGames();
+const hasFable52Page = qualifyingModelSet().has('fable-5.2');
+const fable52Href = localePath(lang, modelPath('fable-5.2'));
+const receiptsHref = localePath(lang, receiptsPath());
 const slides = heroSlides().map((view) => ({
   view,
   href: localePath(lang, gamePath(view.game.slug)),
@@ -71,7 +76,14 @@ const filterStrings = {
 };
 ---
 
-<BaseLayout title={t(lang, 'site.name')} lang={lang} path="/" isHome>
+<BaseLayout
+  title={t(lang, 'site.name')}
+  seoTitle={t(lang, 'home.seoTitle')}
+  lang={lang}
+  path="/"
+  isHome
+  jsonLd={homeJsonLd(lang, games)}
+>
   {
     slides.length > 0 ? (
       <section class="hero" aria-labelledby="hero-title" data-hero>
@@ -110,9 +122,9 @@ const filterStrings = {
                   )}
                 </p>
                 {index === 0 ? (
-                  <h1 class="hero-title marquee" id="hero-title">
+                  <h2 class="hero-title marquee" id="hero-title">
                     <a href={slide.href}>{slide.title}</a>
-                  </h1>
+                  </h2>
                 ) : (
                   <p class="hero-title marquee">
                     <a href={slide.href}>{slide.title}</a>
@@ -180,11 +192,22 @@ const filterStrings = {
     games.length > 0 && (
       <section class="catalogue" aria-labelledby="catalogue-title">
         <div class="sec-head">
-          <h2 class="section-title" id="catalogue-title">
-            {t(lang, 'home.nowPlaying')}
-          </h2>
+          <h1 class="section-title" id="catalogue-title">
+            {t(lang, 'home.heading')}
+          </h1>
           <FilterBar client:load items={items} lang={lang} strings={filterStrings} />
         </div>
+        <p class="catalogue-lede">
+          {t(lang, 'home.ledeBefore')}
+          {hasFable52Page ? (
+            <a href={fable52Href}>{t(lang, 'home.ledeModel')}</a>
+          ) : (
+            t(lang, 'home.ledeModel')
+          )}
+          {t(lang, 'home.ledeMid')}
+          <a href={receiptsHref}>{t(lang, 'home.ledeReceipts')}</a>
+          {t(lang, 'home.ledeAfter')}
+        </p>
         <noscript>
           <p class="noscript-note">{t(lang, 'home.noscript')}</p>
         </noscript>

@@ -16,6 +16,7 @@ export const en = {
   'header.navLabel': 'Site navigation',
   'header.games': 'Games',
   'header.demos': 'Tech demos',
+  'header.receipts': 'Receipts',
   'header.submit': 'Submit a game',
   'header.about': 'About',
   'header.githubLabel': 'Source on GitHub',
@@ -30,9 +31,12 @@ export const en = {
     'Unofficial community collection, not affiliated with Anthropic. Fable, Claude and other names mentioned in the games belong to their respective owners.',
   'footer.navLabel': 'Footer navigation',
   'footer.about': 'About this site',
+  'footer.fable52': 'Fable 5.2 games',
+  'footer.receipts': 'Generation receipts',
   'footer.submit': 'Submit a game',
   'footer.takedown': 'Request removal',
   'footer.form': 'Submission form',
+  'footer.rss': 'RSS',
   'footer.repo': 'Source on GitHub',
 
   'action.play': 'Play',
@@ -91,6 +95,13 @@ export const en = {
   'home.allGames': 'All games',
   'home.featured': 'Featured',
   'home.nowPlaying': 'Now playing',
+  'home.seoTitle': 'Stub - Playable AI & Fable 5.2 browser games, with their receipts',
+  'home.heading': 'Playable AI browser games',
+  'home.ledeBefore': 'An unofficial archive of browser games made with AI models — mostly ',
+  'home.ledeModel': 'Fable 5.2',
+  'home.ledeMid': ' — playable in place with ',
+  'home.ledeReceipts': 'generation receipts, prompts, turns and cost',
+  'home.ledeAfter': '.',
   'home.noscript': 'Filtering and sorting need JavaScript. All games are listed below.',
   'home.emptyTitle': 'No games yet',
   'home.emptyBody':
@@ -137,6 +148,7 @@ export const en = {
   'units.minute': '{value} min',
 
   'detail.related': 'More from this repository',
+  'detail.similar': 'More like this',
 
   'author.description': 'Browser games made with AI models by {name}.',
   'author.games': 'Games',
@@ -199,6 +211,45 @@ export const en = {
   'about.disclaimerTitle': 'Unofficial',
   'about.disclaimer':
     "Stub is an unofficial community collection. It is not affiliated with Anthropic and does not represent Anthropic's views. Fable, Claude and other names mentioned in the games belong to their respective owners. Every game remains the copyright of its author; this site only links and embeds.",
+  'about.faqWhatQ': 'What is Stub (stubhall.com)?',
+
+  'breadcrumb.home': 'Home',
+  'breadcrumb.models': 'Models',
+  'breadcrumb.tags': 'Tags',
+
+  'collection.modelTitle': '{model} browser games',
+  'collection.modelDescription':
+    'Play {count} browser games and demos built with {model}, with source repositories and generation receipts.',
+  'collection.modelIntro':
+    '{count} playable entries built with {model}, including {receiptCount} with generation receipts and {mobileCount} mobile-friendly.',
+  'collection.tagTitle': '{tag} AI browser games',
+  'collection.tagDescription':
+    'Browse and play {count} AI-made {tag} browser games on Stub, with source links and generation receipts.',
+  'collection.tagIntro':
+    '{count} playable AI-made {tag} entries, including {receiptCount} with generation receipts and {mobileCount} mobile-friendly.',
+  'collection.relatedTags': 'Browse other tags',
+
+  'receipts.title': 'Generation receipts',
+  'receipts.seoTitle': 'AI game generation receipts: prompts, turns & API cost - Stub',
+  'receipts.description':
+    'Live benchmarks from {count} AI-made browser games that published their prompts, turns, build time or API-equivalent cost.',
+  'receipts.lede':
+    'Out of {total} listed entries, {count} publish how they were made ({l3Count} at L3 with public prompts or run logs). Numbers below are aggregated directly from author-published data.',
+  'receipts.statGames': 'Published receipts',
+  'receipts.statCost': 'Median API cost',
+  'receipts.statTurns': 'Median turns',
+  'receipts.statDuration': 'Median build time',
+  'receipts.statRange': 'Range {min} – {max} ({count} games)',
+  'receipts.tableTitle': 'All documented receipts',
+  'receipts.colGame': 'Game',
+  'receipts.colModel': 'Model',
+  'receipts.colEvidence': 'Evidence',
+  'receipts.colTurns': 'Turns',
+  'receipts.colDuration': 'Time',
+  'receipts.colCost': 'API cost',
+  'receipts.colPrompt': 'Prompt',
+  'receipts.viewPrompt': 'Prompt',
+  'receipts.browseGrid': 'Playable entries with receipts',
 
   'submit.title': 'Submit a game',
   'submit.description':
@@ -246,9 +297,11 @@ export const en = {
   'tag.materials': 'Materials',
   'tag.modeling': 'Modeling',
   'tag.mobile': 'Mobile',
+  'tag.model-duel': 'Model duel',
   'tag.mouse': 'Mouse',
   'tag.multiplayer': 'Multiplayer',
   'tag.music': 'Music',
+  'tag.one-prompt': 'One-prompt',
   'tag.open-world': 'Open world',
   'tag.physics': 'Physics',
   'tag.pixel-art': 'Pixel art',

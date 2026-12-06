@@ -21,13 +21,14 @@ function hash(value) {
   return `sha256-${createHash('sha256').update(value, 'utf8').digest('base64')}`;
 }
 
-function collectHashes(files) {
+export function collectHashes(files) {
   const scripts = new Set();
   const styles = new Set();
   for (const file of files) {
     const html = readFileSync(file, 'utf8');
     for (const match of html.matchAll(SCRIPT_RE)) {
       if (/\ssrc\s*=/i.test(match[1])) continue;
+      if (/\btype\s*=\s*(['"])application\/ld\+json\1/i.test(match[1])) continue;
       if (match[2].trim() === '') continue;
       scripts.add(hash(match[2]));
     }

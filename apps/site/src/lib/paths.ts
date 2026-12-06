@@ -1,4 +1,4 @@
-import { getSiteData } from './data';
+import { getSiteData, qualifyingModels, qualifyingTags } from './data';
 
 /** getStaticPaths helper shared by the English and Chinese detail wrappers. */
 export function gameStaticPaths() {
@@ -13,5 +13,21 @@ export function authorStaticPaths() {
   return getSiteData().authors.map((author) => ({
     params: { author: author.id },
     props: { id: author.id },
+  }));
+}
+
+/** getStaticPaths helper shared by English and Chinese model collection pages. */
+export function modelStaticPaths() {
+  return qualifyingModels().map(({ model }) => ({
+    params: { model },
+    props: { kind: 'model' as const, value: model },
+  }));
+}
+
+/** getStaticPaths helper shared by English and Chinese tag collection pages. */
+export function tagStaticPaths() {
+  return qualifyingTags().map(({ tag }) => ({
+    params: { tag },
+    props: { kind: 'tag' as const, value: tag },
   }));
 }

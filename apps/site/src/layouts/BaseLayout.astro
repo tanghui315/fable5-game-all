@@ -8,11 +8,14 @@ import '../styles/components.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE_URL } from '../lib/data';
+import { safeJsonLd, type JsonLdObject } from '../lib/seo';
 import { HTML_LANG, localePath, t, type Lang } from '../i18n';
 
 interface Props {
   /** Page title without the site suffix. */
   title: string;
+  /** Optional explicit `<title>` / `og:title` string overriding default formatting. */
+  seoTitle?: string;
   description?: string;
   lang: Lang;
   /** Locale-neutral path, used for canonical and hreflang links. */
@@ -21,30 +24,39 @@ interface Props {
   isHome?: boolean;
   /** Marks the page body as the Pagefind search scope (detail pages). */
   pagefindBody?: boolean;
+  /** Suppresses search indexing and canonical/hreflang links (e.g. search/404 pages). */
+  noindex?: boolean;
   /** Site-relative or absolute Open Graph image URL (1200x630 JPEG). */
   ogImage?: string;
   ogImageAlt?: string;
+  /** Structured data blocks serialized into `<script type="application/ld+json">`. */
+  jsonLd?: JsonLdObject | JsonLdObject[];
 }
 
 const {
   title,
+  seoTitle,
   description,
   lang,
   path,
   isHome = false,
   pagefindBody = false,
+  noindex = false,
   ogImage,
   ogImageAlt,
+  jsonLd,
 } = Astro.props;
 
 const metaDescription = description ?? t(lang, 'site.description');
 
 const siteName = t(lang, 'site.name');
-const fullTitle = isHome ? `${siteName} - ${t(lang, 'site.tagline')}` : `${title} - ${siteName}`;
+const fullTitle =
+  seoTitle ?? (isHome ? `${siteName} - ${t(lang, 'site.tagline')}` : `${title} - ${siteName}`);
 const canonical = `${SITE_URL}${localePath(lang, path)}`;
 const enHref = `${SITE_URL}${localePath('en', path)}`;
 const zhHref = `${SITE_URL}${localePath('zh', path)}`;
 const zhPath = localePath('zh', path);
+const rssHref = `${SITE_URL}${lang === 'zh' ? '/zh/rss.xml' : '/rss.xml'}`;
 const resolvedOgImage = ogImage ?? (lang === 'zh' ? '/og-default-zh.jpg' : '/og-default-en.jpg');
 const ogImageUrl = resolvedOgImage.startsWith('http')
   ? resolvedOgImage
@@ -52,6 +64,7 @@ const ogImageUrl = resolvedOgImage.startsWith('http')
 const resolvedOgImageAlt = ogImageAlt ?? `${siteName} - ${t(lang, 'site.tagline')}`;
 const ogLocale = lang === 'zh' ? 'zh_CN' : 'en_US';
 const ogLocaleAlt = lang === 'zh' ? 'en_US' : 'zh_CN';
+const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
 
 <!doctype html>
@@ -60,6 +73,7 @@ const ogLocaleAlt = lang === 'zh' ? 'en_US' : 'zh_CN';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={metaDescription} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <title>{fullTitle}</title>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={siteName} />
@@ -79,10 +93,18 @@ const ogLocaleAlt = lang === 'zh' ? 'en_US' : 'zh_CN';
     <meta name="twitter:image" content={ogImageUrl} />
     <meta name="twitter:image:alt" content={resolvedOgImageAlt} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="en" href={enHref} />
-    <link rel="alternate" hreflang="zh-CN" href={zhHref} />
-    <link rel="alternate" hreflang="x-default" href={enHref} />
+    <link rel="alternate" type="application/rss+xml" title={siteName} href={rssHref} />
+    {
+      !noindex && (
+        <>
+          <link rel="canonical" href={canonical} />
+          <link rel="alternate" hreflang="en" href={enHref} />
+          <link rel="alternate" hreflang="zh-CN" href={zhHref} />
+          <link rel="alternate" hreflang="x-default" href={enHref} />
+        </>
+      )
+    }
+    {jsonLdList.map((item) => <script type="application/ld+json" set:html={safeJsonLd(item)} />)}
     <script is:inline src="/lang.js" defer></script>
   </head>
   <body>

@@ -3,13 +3,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { t } from '../i18n';
 ---
 
-<BaseLayout title={t('en', 'notFound.title')} lang="en" path="/404">
+<BaseLayout title={t('en', 'notFound.title')} lang="en" path="/404/" noindex>
   <section class="empty-page" lang="en">
     <h1>{t('en', 'notFound.title')}</h1>
     <p>{t('en', 'notFound.body')}</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="/">{t('en', 'action.browseAll')}</a>
-      <a class="btn btn-ghost" href="/search">{t('en', 'notFound.search')}</a>
+      <a class="btn btn-ghost" href="/search/">{t('en', 'notFound.search')}</a>
     </div>
   </section>
 
@@ -18,7 +18,7 @@ import { t } from '../i18n';
     <p>{t('zh', 'notFound.body')}</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="/zh/">{t('zh', 'action.browseAll')}</a>
-      <a class="btn btn-ghost" href="/zh/search">{t('zh', 'notFound.search')}</a>
+      <a class="btn btn-ghost" href="/zh/search/">{t('zh', 'notFound.search')}</a>
     </div>
   </section>
 </BaseLayout>

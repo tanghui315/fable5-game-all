@@ -1,6 +1,6 @@
 ---
 import { GITHUB_REPO } from '../lib/data';
-import { localePath, t, type Lang } from '../i18n';
+import { localePath, receiptsPath, t, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -14,7 +14,8 @@ const tagline = t(lang, 'site.tagline');
 const enPath = localePath('en', path);
 const zhPath = localePath('zh', path);
 const homePath = localePath(lang, '/');
-const gamesActive = path === '/' || path.startsWith('/g/');
+const gamesActive = path === '/' || path.startsWith('/g/') || path.startsWith('/m/') || path.startsWith('/t/');
+const receiptsActive = path.startsWith('/receipts');
 ---
 
 <header class="site-header" data-pagefind-ignore>
@@ -51,6 +52,9 @@ const gamesActive = path === '/' || path.startsWith('/g/');
         {t(lang, 'header.games')}
       </a>
       <a href={`${homePath}?kind=demo`}>{t(lang, 'header.demos')}</a>
+      <a class:list={['nav-link', receiptsActive && 'on']} href={localePath(lang, receiptsPath())} aria-current={receiptsActive ? 'page' : undefined}>
+        {t(lang, 'header.receipts')}
+      </a>
       <a href={localePath(lang, '/submit')}>{t(lang, 'header.submit')}</a>
       <a href={localePath(lang, '/about')}>{t(lang, 'header.about')}</a>
     </nav>

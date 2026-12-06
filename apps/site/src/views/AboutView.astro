@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import EvidenceDots from '../components/EvidenceDots.astro';
 import { GITHUB_REPO, TAKEDOWN_URL } from '../lib/data';
 import { t, type Lang } from '../i18n';
+import { aboutJsonLd } from '../lib/seo';
 
 interface Props {
   lang: Lang;
@@ -16,6 +17,7 @@ const { lang } = Astro.props;
   description={t(lang, 'about.description')}
   lang={lang}
   path="/about"
+  jsonLd={aboutJsonLd(lang)}
 >
   <h1 class="page-title">{t(lang, 'about.title')}</h1>
 

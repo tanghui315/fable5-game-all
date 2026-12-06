@@ -1,14 +1,13 @@
-import { readdirSync, writeFileSync, existsSync, readFileSync } from 'node:fs';
+import { readdirSync, writeFileSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadData } from '@fable5/schema';
+import { resolveDataRoot } from '../lib/data-root.mjs';
 
-/**
- * Writes `sitemap-index.xml` + `sitemap-0.xml` and a `robots.txt` that points at
- * them. Cloudflare Pages has no auto-sitemap, and without one the English and
- * Chinese mirrors of every game page are only reachable by crawling.
- *
- * URLs come from the built HTML, so adding a page never needs a second list.
- */
+const SITE = 'https://stubhall.com';
+const EXCLUDED_COLLECTION_TAGS = new Set(['fable', 'web']);
+const MIN_COLLECTION_GAMES = 5;
+
 function walkHtml(dir, base = '') {
   const urls = [];
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
@@ -39,29 +38,114 @@ function readSitemapIndex(outDir) {
   return readFileSync(path.join(outDir, 'sitemap-index.xml'), 'utf8');
 }
 
+function maxDate(map, key, date) {
+  if (!date) return;
+  const prev = map.get(key);
+  if (!prev || date > prev) map.set(key, date);
+}
+
+function buildLastmodMap() {
+  const { games, generated } = loadData(resolveDataRoot());
+  const map = new Map();
+  const modelCounts = new Map();
+  const modelDates = new Map();
+  const tagCounts = new Map();
+  const tagDates = new Map();
+  let siteLatest = '';
+  let receiptsLatest = '';
+
+  for (const game of games) {
+    const isBroken = generated.health[game.play.url]?.status === 'broken';
+    const date = game.source.published_at ?? game.source.discovered_at;
+
+    // Detail URLs exist for all entries (including archived).
+    map.set(`/g/${game.slug}/`, date);
+    map.set(`/zh/g/${game.slug}/`, date);
+
+    if (game.status !== 'published' || isBroken) continue;
+
+    if (date > siteLatest) siteLatest = date;
+    maxDate(map, `/a/${game.author}/`, date);
+    maxDate(map, `/zh/a/${game.author}/`, date);
+
+    const model = game.model.name;
+    modelCounts.set(model, (modelCounts.get(model) ?? 0) + 1);
+    maxDate(modelDates, model, date);
+
+    for (const tag of new Set(game.tags)) {
+      if (EXCLUDED_COLLECTION_TAGS.has(tag)) continue;
+      tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
+      maxDate(tagDates, tag, date);
+    }
+
+    const gen = game.generation;
+    if (
+      gen &&
+      (gen.turns !== undefined ||
+        gen.cost_usd !== undefined ||
+        gen.duration_min !== undefined ||
+        gen.prompt_url !== undefined ||
+        gen.tool !== undefined)
+    ) {
+      if (date > receiptsLatest) receiptsLatest = date;
+    }
+  }
+
+  if (siteLatest) {
+    map.set('/', siteLatest);
+    map.set('/zh/', siteLatest);
+  }
+  if (receiptsLatest) {
+    map.set('/receipts/', receiptsLatest);
+    map.set('/zh/receipts/', receiptsLatest);
+  }
+  for (const [model, count] of modelCounts) {
+    if (count < MIN_COLLECTION_GAMES) continue;
+    const date = modelDates.get(model);
+    if (date) {
+      map.set(`/m/${model}/`, date);
+      map.set(`/zh/m/${model}/`, date);
+    }
+  }
+  for (const [tag, count] of tagCounts) {
+    if (count < MIN_COLLECTION_GAMES) continue;
+    const date = tagDates.get(tag);
+    if (date) {
+      map.set(`/t/${tag}/`, date);
+      map.set(`/zh/t/${tag}/`, date);
+    }
+  }
+  return map;
+}
+
 export default function sitemapIntegration() {
   return {
     name: 'fable5-sitemap',
     hooks: {
       'astro:build:done': ({ dir, logger }) => {
         const outDir = fileURLToPath(dir);
-        const site = 'https://stubhall.com';
+        const lastmodMap = buildLastmodMap();
         const urls = walkHtml(outDir)
-          .filter((url) => !url.startsWith('/pagefind'))
+          .filter(
+            (url) =>
+              !url.startsWith('/pagefind') && url !== '/search/' && url !== '/zh/search/',
+          )
           .sort();
 
         const entries = urls.map((url) => {
           const other = counterpart(url);
+          const lastmod = lastmodMap.get(url);
           const alternates = urls.includes(other)
             ? [
-                `    <xhtml:link rel="alternate" hreflang="${url.startsWith('/zh/') ? 'zh-CN' : 'en'}" href="${site}${url}"/>`,
-                `    <xhtml:link rel="alternate" hreflang="${other.startsWith('/zh/') ? 'zh-CN' : 'en'}" href="${site}${other}"/>`,
-                `    <xhtml:link rel="alternate" hreflang="x-default" href="${site}${url.startsWith('/zh/') ? other : url}"/>`,
+                `    <xhtml:link rel="alternate" hreflang="${url.startsWith('/zh/') ? 'zh-CN' : 'en'}" href="${SITE}${url}"/>`,
+                `    <xhtml:link rel="alternate" hreflang="${other.startsWith('/zh/') ? 'zh-CN' : 'en'}" href="${SITE}${other}"/>`,
+                `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${url.startsWith('/zh/') ? other : url}"/>`,
               ].join('\n')
             : '';
           return [
             '  <url>',
-            `    <loc>${escapeXml(site + url)}</loc>`,
+            `    <loc>${escapeXml(SITE + url)}</loc>`,
+            lastmod ? `    <lastmod>${lastmod}</lastmod>` : '',
             alternates,
             '  </url>',
           ]
@@ -85,7 +169,7 @@ export default function sitemapIntegration() {
             '<?xml version="1.0" encoding="UTF-8"?>',
             '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
             '  <sitemap>',
-            `    <loc>${site}/sitemap-0.xml</loc>`,
+            `    <loc>${SITE}/sitemap-0.xml</loc>`,
             '  </sitemap>',
             '</sitemapindex>',
             '',
@@ -96,13 +180,17 @@ export default function sitemapIntegration() {
         // same index, so write both rather than relying on the longer name.
         writeFileSync(path.join(outDir, 'sitemap.xml'), readSitemapIndex(outDir));
 
-        const robots = path.join(outDir, 'robots.txt');
-        if (!existsSync(robots)) {
-          writeFileSync(
-            robots,
-            ['User-agent: *', 'Allow: /', '', `Sitemap: ${site}/sitemap-index.xml`, ''].join('\n'),
-          );
-        }
+        writeFileSync(
+          path.join(outDir, 'robots.txt'),
+          [
+            'User-agent: *',
+            'Allow: /',
+            'Disallow: /api/',
+            '',
+            `Sitemap: ${SITE}/sitemap-index.xml`,
+            '',
+          ].join('\n'),
+        );
 
         logger.info(`sitemap: ${urls.length} url(s)`);
       },
