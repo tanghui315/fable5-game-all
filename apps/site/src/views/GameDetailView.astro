@@ -4,6 +4,7 @@ import GamePlayer from '../components/GamePlayer.tsx';
 import Receipt from '../components/Receipt.astro';
 import EvidenceDots from '../components/EvidenceDots.astro';
 import GameCard from '../components/GameCard.astro';
+import BadgeCard from '../components/BadgeCard.astro';
 import {
   MIN_DISPLAY_PLAYS,
   authorName,
@@ -269,6 +270,7 @@ const playsSummary =
       </section>
 
       <Receipt game={game} lang={lang} />
+      <BadgeCard lang={lang} slug={game.slug} />
     </aside>
   </div>
 

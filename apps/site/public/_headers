@@ -13,3 +13,6 @@
 
 /og/*
   Cache-Control: public, max-age=86400
+
+/badge/*
+  Cache-Control: public, max-age=86400

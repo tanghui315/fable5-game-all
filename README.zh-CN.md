@@ -19,6 +19,45 @@
 
 > **非官方声明**：本站与 Anthropic 没有任何关联，也不代表 Anthropic 的立场。作品版权归原作者所有，本站只做链接和嵌入。站名、Logo 不得让人误以为是官方产品。
 
+<!-- catalog:start -->
+## 精选入口与代表作品
+
+共收录 **122 款可玩网页游戏**（其中 **118 款**使用 **Fable 5.2**），来自 **84** 位作者——**23 款**公开了生成小票（提示词、轮数或 API 成本）。
+
+- **全部作品试玩**：[stubhall.com/zh/](https://stubhall.com/zh/)（[English](https://stubhall.com/)）
+- **模型合集**：[Fable 5.2 网页游戏与演示（118）](https://stubhall.com/zh/m/fable-5.2/)
+- **成本与轮数统计**：[生成小票汇总（23）](https://stubhall.com/zh/receipts/)
+- **热门标签专题**：[3D（33）](https://stubhall.com/zh/t/3d/) · [手机（21）](https://stubhall.com/zh/t/mobile/) · [Three.js（19）](https://stubhall.com/zh/t/threejs/) · [街机（12）](https://stubhall.com/zh/t/arcade/) · [驾驶（12）](https://stubhall.com/zh/t/driving/) · [程序化（12）](https://stubhall.com/zh/t/procedural/) · [单文件（12）](https://stubhall.com/zh/t/single-file/) · [WebGL（12）](https://stubhall.com/zh/t/webgl/) · [竞速（10）](https://stubhall.com/zh/t/racing/) · [开放世界（9）](https://stubhall.com/zh/t/open-world/) · [触屏（9）](https://stubhall.com/zh/t/touch/) · [第一人称（6）](https://stubhall.com/zh/t/first-person/)
+- **订阅与 AI/数据接口**：[RSS 订阅](https://stubhall.com/zh/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
+
+| 作品 | 模型 | 简介 | 小票 / 源码 |
+| --- | --- | --- | --- |
+| [黑神话：悟空 · 虎先锋（同人复刻）](https://stubhall.com/zh/g/tiger-vanguard/) | `fable-5.2` | 非官方同人复刻：《黑神话：悟空》第二回卧虎寺的虎先锋战，轻棍重棍、闪身识破、定身法、变身与精魄都在，首次加载约 82 MB。 | L1 |
+| [Red Clay Chase](https://stubhall.com/zh/g/red-clay-chase/) | `fable-5.2` | GTA 风格的警匪追逐：开着红色敞篷车在浏览器里冲出五级通缉，甩开会撞你、包夹你、刹车阴你的警车。Fable 5.2 用… | 28 轮 · $208.00 · [源码](https://github.com/noclipepe/red-clay-chase) |
+| [油画](https://stubhall.com/zh/g/oil-paint/) | `fable-5.2` | 手绘质感的游戏：每一帧约 150 万笔触，在浏览器标签页里跑 200 fps，开源。 | L1 |
+| [Vesper — The Drowned Cathedral](https://stubhall.com/zh/g/vesper-drowned-cathedral/) | `gpt-6` | 沉没大教堂里的实时场景研究：等距视角、湿地面反射与手绘羽毛笔光标，点地面走动、拖拽旋转、滚轮缩放。作者用… | 2,661★ · [提示词](https://github.com/achimala/dream-loop#example) · [源码](https://github.com/achimala/dream-loop) |
+| [雾锁山门](https://stubhall.com/zh/g/wumen-gate/) | `fable-5.2` | 雪夜山门前的一场仙侠遭遇战：三段连招、格挡弹反、御剑与大招万剑归宗，打完小怪再迎战二阶段 Boss，带剧情和配音。 | 554★ · [源码](https://github.com/op7418/guizang-game-skill) |
+| [Uno com Escada](https://stubhall.com/zh/g/uno-com-escada/) | `fable-5.2` | 1996 年的菲亚特 Uno Mille，车顶绑着一架铝梯，在 Serra da Mata… | 194★ · [源码](https://github.com/viktorkav/uno-com-escada) |
+| [硬表面建模台](https://stubhall.com/zh/g/harbor-model-viewer/) | `fable-5.2` | 纯代码拼出带装卸动画的岸桥、215 米货船和红点步枪，可在单文件查看器里切换、旋转、缩放。 | 19 轮 · $10.38 · 131★ · [提示词](https://github.com/wquguru/fable52-fps-repro/blob/main/prompts/03-models.md) · [源码](https://github.com/wquguru/fable52-fps-repro) |
+| [雪迹](https://stubhall.com/zh/g/cold-smoke/) | `fable-5.2` | 一个人、一座山，一路滑到山脚。没有贴图、模型或音频文件——雪山、极光、滑雪者和音乐全部由约 1.8 万行… | 94★ · [源码](https://github.com/huiskylabs/cold-smoke) |
+| [Graveyard Shift](https://stubhall.com/zh/g/graveyard-shift/) | `fable-5.2` | 回合制僵尸生存射击：守着一间公路尽头的餐馆和加油站熬过整夜，钉木板、赚分、开新区域、买墙上的枪、搜补给、恢复供电，每一回合来的… | 19★ · [源码](https://github.com/ethanplusai/zombies) |
+| [LANTERNFALL](https://stubhall.com/zh/g/lanternfall/) | `fable-5.2` | 一盏提灯守荒原的自动战斗：小队自行迎战从黑暗里涌出的怪物，你负责换人、花掉战利品，并在扛不住时放照明弹。 | 17★ · [源码](https://github.com/loktar00/lanternfall) |
+<!-- catalog:end -->
+
+## 「在票根试玩」作者徽章
+
+如果你的作品已经被票根收录，欢迎在仓库 README 或项目主页加上这枚轻量徽章，直达可试玩页面：
+
+[![在票根试玩 · Stub](apps/site/public/badge/play-on-stub-zh.svg)](https://stubhall.com/zh/)
+
+```markdown
+[![在票根试玩 · Stub](https://stubhall.com/badge/play-on-stub-zh.svg)](https://stubhall.com/zh/g/<your-slug>/)
+```
+
+英文版徽章见 [`play-on-stub.svg`](https://stubhall.com/badge/play-on-stub.svg)（在 `stubhall.com` 每个作品页的生成小票下方也可以一键复制对应代码）。
+
+想投稿新作品？[通过 GitHub Issue 投稿](https://github.com/tanghui315/fable5-game-all/issues/new?template=submit-game.yml) 或查看 [投稿说明](https://stubhall.com/zh/submit/)。
+
 ## 仓库结构
 
 ```
@@ -46,6 +85,7 @@ docs/admin.md         管理员审核手册
 pnpm install
 pnpm validate              # schema / 唯一性 / 作者 / 媒体大小
 pnpm validate --online     # 额外检查 play.url 可达
+pnpm readme:sync           # 刷新 README 精选列表与统计数字
 pnpm --filter site dev     # 本地站点
 pnpm --filter site build   # 构建 dist + Pagefind
 pnpm --filter crawler build
@@ -197,8 +237,8 @@ gh variable set CF_PAGES_PROJECT --body fable5-game-all
 3. 确认 **validate** 在该 PR 上自动运行并变绿（若没跑：Actions → validate → Run workflow，
    ref 填 `refs/pull/<PR 号>/merge`）。
 4. 在 PR 里改一处 YAML（例如标题或证据等级），确认 validate 重新通过；合并。
-5. 确认关联 Issue 自动关闭，**deploy** workflow 运行，`https://stubhall.com/g/<slug>` 可访问、能玩，
-   中文镜像 `https://stubhall.com/zh/g/<slug>` 同样可访问。
+5. 确认关联 Issue 自动关闭，**deploy** workflow 运行，`https://stubhall.com/g/<slug>/` 可访问、能玩，
+   中文镜像 `https://stubhall.com/zh/g/<slug>/` 同样可访问。
 6. 在 **Actions → healthcheck → Run workflow** 手动跑一次，确认 `data/_generated/` 有机器人提交，
    deploy 通过 `workflow_run` 再次成功。
 7. （可选）驳回链路：新开一个候选 PR，先加 `rejected` 和 `reason:no-evidence`，再关闭，

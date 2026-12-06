@@ -147,6 +147,13 @@ export const en = {
   'receipt.missing': "The author hasn't published how it was made.",
   'units.minute': '{value} min',
 
+  'badge.summary': 'Add a README badge',
+  'badge.intro':
+    'Are you the author? Add this badge to your repository README to link straight to this playable page.',
+  'badge.copyMd': 'Copy Markdown',
+  'badge.copyHtml': 'Copy HTML',
+  'badge.copied': 'Copied',
+
   'detail.related': 'More from this repository',
   'detail.similar': 'More like this',
 
@@ -199,6 +206,9 @@ export const en = {
   'about.receiptTitle': 'Generation receipt',
   'about.receiptBody':
     'The receipt on a game page shows only what the author published: model, tool, prompt link, turns, time and API-equivalent cost. Missing fields are left out. If an author has not published the process, the page says so.',
+  'about.badgeTitle': 'Author badge',
+  'about.badgeBody':
+    'Authors whose games are listed on Stub can add a lightweight “Play on Stub” badge to their repository README or project page. Replace <slug> with your game URL slug (every game page also has a ready-to-copy snippet below the receipt):',
   'about.takedownTitle': 'Removal',
   'about.takedownBefore':
     'If you are the author and do not want your game listed, file an issue with the ',

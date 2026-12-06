@@ -4,6 +4,7 @@ import EvidenceDots from '../components/EvidenceDots.astro';
 import { GITHUB_REPO, TAKEDOWN_URL } from '../lib/data';
 import { t, type Lang } from '../i18n';
 import { aboutJsonLd } from '../lib/seo';
+import { BADGE_DIMENSIONS, BADGE_PATH, badgeAlt, badgeMarkdown } from '../lib/badge';
 
 interface Props {
   lang: Lang;
@@ -58,6 +59,20 @@ const { lang } = Astro.props;
 
     <h2>{t(lang, 'about.receiptTitle')}</h2>
     <p>{t(lang, 'about.receiptBody')}</p>
+
+    <h2>{t(lang, 'about.badgeTitle')}</h2>
+    <p>{t(lang, 'about.badgeBody')}</p>
+    <p class="badge-demo">
+      <img
+        src={BADGE_PATH[lang]}
+        alt={badgeAlt(lang)}
+        width={BADGE_DIMENSIONS[lang].width}
+        height={BADGE_DIMENSIONS[lang].height}
+        loading="lazy"
+        decoding="async"
+      />
+    </p>
+    <pre class="badge-code badge-code-prose"><code>{badgeMarkdown(lang, '<slug>')}</code></pre>
 
     <h2>{t(lang, 'about.takedownTitle')}</h2>
     <p>

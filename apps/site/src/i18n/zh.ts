@@ -149,6 +149,12 @@ export const zh: Record<MessageKey, string> = {
   'receipt.missing': '作者没有公开生成过程',
   'units.minute': '{value} 分钟',
 
+  'badge.summary': '添加 README 徽章',
+  'badge.intro': '你是作者？把这枚徽章贴进仓库 README，即可直达这里的在线试玩页。',
+  'badge.copyMd': '复制 Markdown',
+  'badge.copyHtml': '复制 HTML',
+  'badge.copied': '已复制',
+
   'detail.related': '同仓库的其他作品',
   'detail.similar': '同类作品',
 
@@ -195,6 +201,9 @@ export const zh: Record<MessageKey, string> = {
   'about.receiptTitle': '生成小票',
   'about.receiptBody':
     '作品页的生成小票只展示作者公开的数据：模型、工具、提示词链接、轮数、耗时和按 API 折算的成本。缺哪项就不显示哪项。作者没有公开生成过程时，页面会直接写明。',
+  'about.badgeTitle': '作者徽章',
+  'about.badgeBody':
+    '作品已被票根收录的作者，可以在仓库 README 或项目主页贴一枚轻量的「在票根试玩」徽章。将下方 <slug> 替换为你的作品路径即可（每个作品页的生成小票下方也提供了一键复制代码）：',
   'about.takedownTitle': '下架方式',
   'about.takedownBefore': '如果你是作者，不希望作品被本站收录，可以通过',
   'about.takedownLink': '下架申请表单',

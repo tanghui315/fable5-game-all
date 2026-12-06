@@ -1228,6 +1228,135 @@ ol {
   text-decoration: underline;
 }
 
+.badge-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.badge-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  color: var(--muted);
+  font-size: var(--text-13);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  transition: color 140ms ease;
+}
+
+.badge-summary::-webkit-details-marker {
+  display: none;
+}
+
+.badge-summary:hover,
+.badge-card[open] .badge-summary {
+  color: var(--ink);
+}
+
+.badge-caret::before {
+  content: '+';
+  font-family: var(--font-mono);
+  font-size: var(--text-15);
+  line-height: 1;
+}
+
+.badge-card[open] .badge-caret::before {
+  content: '−';
+}
+
+.badge-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: 0 var(--space-5) var(--space-5);
+  border-top: 1px solid var(--line);
+}
+
+.badge-intro {
+  padding-top: var(--space-4);
+  color: var(--muted);
+  font-size: var(--text-13);
+  line-height: 1.5;
+}
+
+.badge-preview-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.badge-preview {
+  display: block;
+  width: auto;
+  height: 28px;
+}
+
+.badge-code {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.45;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.badge-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.badge-btn {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface-2);
+  color: var(--ink);
+  font-size: var(--text-13);
+  font-weight: 600;
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.badge-btn:hover {
+  border-color: var(--line-strong);
+}
+
+.badge-btn-primary {
+  border-color: var(--signal);
+  color: var(--signal);
+}
+
+.badge-btn-primary:hover {
+  background: rgba(140, 155, 255, 0.12);
+}
+
+.badge-btn.is-copied {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.prose .badge-demo {
+  margin-bottom: 12px;
+}
+
+.badge-code-prose {
+  margin-bottom: 18px;
+}
+
 .related {
   margin-top: var(--space-8);
   padding-top: var(--space-7);

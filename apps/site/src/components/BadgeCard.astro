@@ -1,0 +1,106 @@
+---
+import { t, type Lang } from '../i18n';
+import { BADGE_DIMENSIONS, BADGE_PATH, badgeAlt, badgeHtml, badgeMarkdown } from '../lib/badge';
+
+interface Props {
+  lang: Lang;
+  slug: string;
+}
+
+const { lang, slug } = Astro.props;
+const dim = BADGE_DIMENSIONS[lang];
+const markdown = badgeMarkdown(lang, slug);
+const html = badgeHtml(lang, slug);
+---
+
+<details class="badge-card" data-pagefind-ignore>
+  <summary class="badge-summary">
+    <span>{t(lang, 'badge.summary')}</span>
+    <span class="badge-caret" aria-hidden="true"></span>
+  </summary>
+  <div class="badge-body">
+    <p class="badge-intro">{t(lang, 'badge.intro')}</p>
+    <div class="badge-preview-wrap">
+      <img
+        class="badge-preview"
+        src={BADGE_PATH[lang]}
+        alt={badgeAlt(lang)}
+        width={dim.width}
+        height={dim.height}
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+    <pre class="badge-code"><code>{markdown}</code></pre>
+    <div class="badge-actions">
+      <button
+        type="button"
+        class="badge-btn badge-btn-primary"
+        data-copy-text={markdown}
+        data-copied-label={t(lang, 'badge.copied')}
+      >
+        {t(lang, 'badge.copyMd')}
+      </button>
+      <button
+        type="button"
+        class="badge-btn"
+        data-copy-text={html}
+        data-copied-label={t(lang, 'badge.copied')}
+      >
+        {t(lang, 'badge.copyHtml')}
+      </button>
+    </div>
+    <span class="visually-hidden" aria-live="polite" data-copy-status></span>
+  </div>
+</details>
+
+<script>
+  const timers = new WeakMap<HTMLButtonElement, number>();
+
+  async function copyText(text: string): Promise<boolean> {
+    if (navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch {
+        // Fall through to execCommand fallback.
+      }
+    }
+    const area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.top = '-9999px';
+    document.body.appendChild(area);
+    area.select();
+    let ok = false;
+    try {
+      ok = document.execCommand('copy');
+    } finally {
+      area.remove();
+    }
+    return ok;
+  }
+
+  document.querySelectorAll<HTMLButtonElement>('.badge-card [data-copy-text]').forEach((btn) => {
+    const original = btn.textContent?.trim() ?? '';
+    btn.addEventListener('click', async () => {
+      const text = btn.dataset.copyText;
+      if (!text) return;
+      const ok = await copyText(text);
+      if (!ok) return;
+      const copiedLabel = btn.dataset.copiedLabel ?? original;
+      const prevTimer = timers.get(btn);
+      if (prevTimer !== undefined) window.clearTimeout(prevTimer);
+      btn.textContent = copiedLabel;
+      btn.classList.add('is-copied');
+      const status = btn.closest('.badge-body')?.querySelector<HTMLElement>('[data-copy-status]');
+      if (status) status.textContent = copiedLabel;
+      const nextTimer = window.setTimeout(() => {
+        btn.textContent = original;
+        btn.classList.remove('is-copied');
+      }, 1800);
+      timers.set(btn, nextTimer);
+    });
+  });
+</script>

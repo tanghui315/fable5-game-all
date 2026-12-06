@@ -19,6 +19,45 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 
 > **Unofficial**: this site is not affiliated with Anthropic and does not represent Anthropic's views. Every game remains the copyright of its author; this site only links and embeds. The name and logo must not suggest an official product.
 
+<!-- catalog:start -->
+## Browse & Featured Games
+
+**122 playable browser games** (**118** built with **Fable 5.2**) by **84** authors — **23** with published generation receipts (prompts, turns, or API cost).
+
+- **Play all games**: [stubhall.com](https://stubhall.com/) ([中文版](https://stubhall.com/zh/))
+- **Model hub**: [Fable 5.2 browser games (118)](https://stubhall.com/m/fable-5.2/)
+- **Benchmarks & receipts**: [Generation receipts — prompts, turns & API cost (23)](https://stubhall.com/receipts/)
+- **Topic hubs**: [3D (33)](https://stubhall.com/t/3d/) · [Mobile (21)](https://stubhall.com/t/mobile/) · [Three.js (19)](https://stubhall.com/t/threejs/) · [Arcade (12)](https://stubhall.com/t/arcade/) · [Driving (12)](https://stubhall.com/t/driving/) · [Procedural (12)](https://stubhall.com/t/procedural/) · [Single file (12)](https://stubhall.com/t/single-file/) · [WebGL (12)](https://stubhall.com/t/webgl/) · [Racing (10)](https://stubhall.com/t/racing/) · [Open world (9)](https://stubhall.com/t/open-world/) · [Touch (9)](https://stubhall.com/t/touch/) · [First-person (6)](https://stubhall.com/t/first-person/)
+- **Feeds & AI/data endpoints**: [RSS](https://stubhall.com/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
+
+| Game | Model | Highlight | Receipt / Source |
+| --- | --- | --- | --- |
+| [Tiger Vanguard (a Wukong fan remake)](https://stubhall.com/g/tiger-vanguard/) | `fable-5.2` | An unofficial fan remake of Black Myth: Wukong's Tiger Vanguard fight at Crouching Tiger Temple — light and… | L1 |
+| [Red Clay Chase](https://stubhall.com/g/red-clay-chase/) | `fable-5.2` | A GTA-style police chase in the browser: drive a red convertible through five wanted levels while cruisers ram… | 28 turns · $208.00 · [Source](https://github.com/noclipepe/red-clay-chase) |
+| [Oil Paint](https://stubhall.com/g/oil-paint/) | `fable-5.2` | A hand-painted game: every frame is about 1.5 million brush strokes, running at 200 fps in a browser tab. Open… | L1 |
+| [Vesper — The Drowned Cathedral](https://stubhall.com/g/vesper-drowned-cathedral/) | `gpt-6` | A realtime study of a drowned cathedral — isometric camera, wet-floor reflections and an ink-quill cursor… | 2,661★ · [Prompt](https://github.com/achimala/dream-loop#example) · [Source](https://github.com/achimala/dream-loop) |
+| [Mist-Locked Mountain Gate](https://stubhall.com/g/wumen-gate/) | `fable-5.2` | A wuxia encounter at a snowbound mountain gate — three-hit combos, parries, sword flight and a "ten thousand… | 554★ · [Source](https://github.com/op7418/guizang-game-skill) |
+| [Uno com Escada](https://stubhall.com/g/uno-com-escada/) | `fable-5.2` | A 1996 Fiat Uno Mille with an aluminium ladder strapped to the roof, lapping the Serra da Mata forest circuit… | 194★ · [Source](https://github.com/viktorkav/uno-com-escada) |
+| [Hard-Surface Model Viewer](https://stubhall.com/g/harbor-model-viewer/) | `fable-5.2` | Procedural STS crane with loading animation, a 215 m cargo ship and a red-dot rifle in a switchable… | 19 turns · $10.38 · 131★ · [Prompt](https://github.com/wquguru/fable52-fps-repro/blob/main/prompts/03-models.md) · [Source](https://github.com/wquguru/fable52-fps-repro) |
+| [Cold Smoke](https://stubhall.com/g/cold-smoke/) | `fable-5.2` | One skier, one mountain, all the way down. No textures, models or audio files: the mountain, aurora, skier and… | 94★ · [Source](https://github.com/huiskylabs/cold-smoke) |
+| [Graveyard Shift](https://stubhall.com/g/graveyard-shift/) | `fable-5.2` | A round-based zombies shooter: hold out at a roadside diner and gas station through the night — board up… | 19★ · [Source](https://github.com/ethanplusai/zombies) |
+| [LANTERNFALL](https://stubhall.com/g/lanternfall/) | `fable-5.2` | An idle battler on a lantern-lit moor — the party fights the dark on its own while you swap heroes, spend the… | 17★ · [Source](https://github.com/loktar00/lanternfall) |
+<!-- catalog:end -->
+
+## Add a "Play on Stub" badge
+
+If your game is listed on Stub, you can add a self-hosted badge to your repository README or project page linking directly to its playable page:
+
+[![Play on Stub](apps/site/public/badge/play-on-stub.svg)](https://stubhall.com/)
+
+```markdown
+[![Play on Stub](https://stubhall.com/badge/play-on-stub.svg)](https://stubhall.com/g/<your-slug>/)
+```
+
+Chinese variant: [`play-on-stub-zh.svg`](https://stubhall.com/badge/play-on-stub-zh.svg) (each game page on `stubhall.com` also includes a one-click copy snippet below the receipt).
+
+Want to list a game? [Submit via GitHub Issue](https://github.com/tanghui315/fable5-game-all/issues/new?template=submit-game.yml) or read the [submission guide](https://stubhall.com/submit/).
+
 ## Repository layout
 
 ```
@@ -46,6 +85,7 @@ Requires pnpm 9.12.3 and Node 22+.
 pnpm install
 pnpm validate              # schema / uniqueness / authors / media size
 pnpm validate --online     # also check that play.url is reachable
+pnpm readme:sync           # refresh README featured catalog & stats
 pnpm --filter site dev     # local site
 pnpm --filter site build   # build dist + Pagefind
 pnpm --filter crawler build
@@ -196,7 +236,7 @@ gh variable set CF_PAGES_PROJECT --body fable5-game-all
 2. Confirm the issue gets the `submission` label, the **submission** workflow succeeds, and a PR titled `Candidate:` appears. Its body should contain the `review.md` content, screenshots, the evidence level, the external request domains and the `candidate` / `evidence:*` / `kind:*` labels.
 3. Confirm **validate** runs automatically on that PR and turns green. If it did not run: Actions → validate → Run workflow, set ref to `refs/pull/<PR number>/merge`.
 4. Edit a YAML field in the PR (for example the title or evidence level), confirm validate passes again, and merge.
-5. Confirm the linked issue closes automatically, the **deploy** workflow runs, and the game page at `https://stubhall.com/g/<slug>` is reachable and playable. The Chinese mirror is at `https://stubhall.com/zh/g/<slug>`.
+5. Confirm the linked issue closes automatically, the **deploy** workflow runs, and the game page at `https://stubhall.com/g/<slug>/` is reachable and playable. The Chinese mirror is at `https://stubhall.com/zh/g/<slug>/`.
 6. Run **Actions → healthcheck → Run workflow** once. Confirm a bot commit lands in `data/_generated/` and deploy succeeds again through `workflow_run`.
 7. (Optional) Test rejection: open a candidate PR, add `rejected` and `reason:no-evidence`, then close it. Confirm the repository appears in `data/rejected.yaml`.
 
