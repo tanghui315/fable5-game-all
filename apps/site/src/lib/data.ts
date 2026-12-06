@@ -6,6 +6,7 @@ import {
   type Control,
   type Game,
   type HealthRecord,
+  type PopularityRecord,
   type RepoRecord,
 } from '@fable5/schema';
 import { resolveDataRoot } from './data-root.mjs';
@@ -27,11 +28,29 @@ function mediaFileExists(url: string): boolean {
   return existsSync(path.join(DATA_ROOT, url.slice(1)));
 }
 
+/** Minimum 7-day plays before a game qualifies for the Rising sort. */
+export const MIN_RISING_PLAYS_7D = 3;
+/** Minimum lifetime plays before play counts are rendered in the UI. */
+export const MIN_DISPLAY_PLAYS = 5;
+
+export function computePopularScore(popularity: PopularityRecord | null): number {
+  if (!popularity) return 0;
+  return popularity.plays_7d * 2 + popularity.plays_30d;
+}
+
+export function computeRisingScore(popularity: PopularityRecord | null): number {
+  if (!popularity || popularity.plays_7d < MIN_RISING_PLAYS_7D) return 0;
+  return Number(((popularity.plays_7d + 1) / (popularity.plays_prev_7d + 5)).toFixed(4));
+}
+
 export interface GameView {
   game: Game;
   author: Author | null;
   health: HealthRecord | null;
   repoStats: RepoRecord | null;
+  popularity: PopularityRecord | null;
+  popularScore: number;
+  risingScore: number;
   /** Site-relative URL, e.g. `/media/<id>/cover.webp`, or an absolute URL. */
   coverUrl: string;
   previewUrl: string | null;
@@ -60,6 +79,7 @@ export function getSiteData(): SiteData {
   const views: GameView[] = games.map((game) => {
     const health = generated.health[game.play.url] ?? null;
     const repoStats = game.repo ? (generated.repos[game.repo.url] ?? null) : null;
+    const popularity = generated.popularity.games[game.id] ?? null;
     const cover = mediaUrl(game.media.cover);
     const preview = mediaUrl(game.media.preview);
     return {
@@ -67,6 +87,9 @@ export function getSiteData(): SiteData {
       author: authorById.get(game.author) ?? null,
       health,
       repoStats,
+      popularity,
+      popularScore: computePopularScore(popularity),
+      risingScore: computeRisingScore(popularity),
       coverUrl: cover && mediaFileExists(cover) ? cover : COVER_PLACEHOLDER,
       previewUrl: preview && mediaFileExists(preview) ? preview : null,
       isBroken: health?.status === 'broken',
@@ -244,6 +267,10 @@ export function formatDuration(value: number, lang: Lang): string {
     maximumFractionDigits: 1,
   }).format(value);
   return t(lang, 'units.minute', { value: amount });
+}
+
+export function formatCount(value: number, lang: Lang): string {
+  return new Intl.NumberFormat(lang === 'zh' ? 'zh-CN' : 'en-US').format(value);
 }
 
 /** One meta line for a cover: author plus turns/cost when published. */

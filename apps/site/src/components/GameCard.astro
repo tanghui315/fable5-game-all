@@ -1,6 +1,6 @@
 ---
 import type { GameView } from '../lib/data';
-import { cardMeta, gameTitle } from '../lib/data';
+import { MIN_DISPLAY_PLAYS, cardMeta, formatCount, gameTitle } from '../lib/data';
 import { gamePath, kindLabel, localePath, t, type Lang } from '../i18n';
 
 interface Props {
@@ -13,6 +13,13 @@ const { game } = view;
 const meta = cardMeta(view, lang);
 const dateValue = Date.parse(view.date);
 const title = gameTitle(view, lang);
+const playsTotal = view.popularity?.plays_total ?? 0;
+const showPlays = playsTotal >= MIN_DISPLAY_PLAYS;
+const playsLabel = showPlays
+  ? t(lang, playsTotal === 1 ? 'common.playsOne' : 'common.plays', {
+      count: formatCount(playsTotal, lang),
+    })
+  : null;
 ---
 
 <a
@@ -26,6 +33,10 @@ const title = gameTitle(view, lang);
   data-controls={game.controls.join(',')}
   data-mobile={String(game.mobile)}
   data-stars={view.repoStats?.stars ?? ''}
+  data-popular={view.popularScore}
+  data-rising={view.risingScore}
+  data-plays={playsTotal}
+  data-has-plays={showPlays ? 'true' : undefined}
   data-date={Number.isNaN(dateValue) ? 0 : dateValue}
 >
   <span class="card-media">
@@ -58,6 +69,7 @@ const title = gameTitle(view, lang);
       {game.kind === 'demo' && <span class="card-kind">{kindLabel(lang, game.kind)} ·</span>}
       <span class="card-author">{meta.author}</span>
     </span>
-    {meta.extra && <span class="card-extra">{meta.extra}</span>}
+    {meta.extra && <span class="card-extra card-extra-default">{meta.extra}</span>}
+    {playsLabel && <span class="card-extra card-extra-plays">{playsLabel}</span>}
   </span>
 </a>

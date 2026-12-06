@@ -177,6 +177,18 @@ describe('validateData', () => {
     });
   });
 
+  it('reports malformed popularity.json in _generated', async () => {
+    const root = copyFixture('valid');
+    mkdirSync(path.join(root, 'data', '_generated'), { recursive: true });
+    writeFileSync(
+      path.join(root, 'data', '_generated', 'popularity.json'),
+      JSON.stringify({ games: { 'a--b--c': { plays_7d: -1, plays_prev_7d: 0, plays_30d: 0, plays_total: 0 } } }),
+    );
+    const result = await validateData({ rootDir: root });
+    expect(result.ok).toBe(false);
+    expect(messages(result)).toContain('popularity.json');
+  });
+
   describe('--online', () => {
     const fetchOk: typeof fetch = async () => new Response('', { status: 200 });
 

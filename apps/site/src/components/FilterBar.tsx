@@ -9,6 +9,8 @@ export interface FilterItem {
   controls: string[];
   mobile: boolean;
   stars: number | null;
+  popular: number;
+  rising: number;
   date: number;
 }
 
@@ -25,6 +27,8 @@ export interface FilterStrings {
   mobile: string;
   sort: string;
   latest: string;
+  popular: string;
+  rising: string;
   stars: string;
   empty: string;
   clear: string;
@@ -33,12 +37,14 @@ export interface FilterStrings {
   tagLabels: Record<string, string>;
 }
 
+export type SortMode = 'latest' | 'popular' | 'rising' | 'stars';
+
 interface FilterState {
   kind: 'game' | 'demo' | 'all';
   tags: string[];
   controls: string[];
   mobileOnly: boolean;
-  sort: 'latest' | 'stars';
+  sort: SortMode;
 }
 
 const DEFAULT_STATE: FilterState = {
@@ -54,7 +60,7 @@ const CONTROL_VALUES = ['keyboard', 'mouse', 'touch', 'gamepad'];
 /** Chips shown before the "More tags" toggle; the rest stay in the DOM. */
 const TAG_LIMIT = 8;
 
-function readState(knownTags: string[]): FilterState {
+function readState(knownTags: string[], allowedSorts: Set<SortMode>): FilterState {
   if (typeof window === 'undefined') return DEFAULT_STATE;
   const params = new URLSearchParams(window.location.search);
   const kindParam = params.get('kind');
@@ -68,12 +74,14 @@ function readState(knownTags: string[]): FilterState {
     .split(',')
     .map((control) => control.trim())
     .filter((control) => CONTROL_VALUES.includes(control));
+  const sortParam = params.get('sort') as SortMode | null;
+  const sort = sortParam && allowedSorts.has(sortParam) ? sortParam : 'latest';
   return {
     kind,
     tags,
     controls,
     mobileOnly: params.get('mobile') === '1',
-    sort: params.get('sort') === 'stars' ? 'stars' : 'latest',
+    sort,
   };
 }
 
@@ -125,6 +133,15 @@ export default function FilterBar({
   const [visibleCount, setVisibleCount] = useState(items.length);
   const [tagsExpanded, setTagsExpanded] = useState(false);
 
+  const hasPopular = useMemo(() => items.some((item) => item.popular > 0), [items]);
+  const hasRising = useMemo(() => items.some((item) => item.rising > 0), [items]);
+  const allowedSorts = useMemo(() => {
+    const set = new Set<SortMode>(['latest', 'stars']);
+    if (hasPopular) set.add('popular');
+    if (hasRising) set.add('rising');
+    return set;
+  }, [hasPopular, hasRising]);
+
   // Top tags plus whatever the URL selected, so a rare active tag never hides
   // behind the "More tags" toggle.
   const pinnedTags = useMemo(() => {
@@ -137,8 +154,9 @@ export default function FilterBar({
   const showTagToggle = extraTags.length > 0;
 
   const apply = useCallback((next: FilterState) => {
-    const grid = document.querySelector('[data-game-grid]');
+    const grid = document.querySelector<HTMLElement>('[data-game-grid]');
     if (!grid) return;
+    grid.dataset.sort = next.sort;
     const cards = Array.from(grid.querySelectorAll<HTMLElement>('[data-game-card]'));
     const visible: HTMLElement[] = [];
 
@@ -157,7 +175,17 @@ export default function FilterBar({
     }
 
     visible.sort((a, b) => {
-      if (next.sort === 'stars') {
+      if (next.sort === 'popular') {
+        const byPopular = cardNumber(b, 'popular') - cardNumber(a, 'popular');
+        if (byPopular !== 0) return byPopular;
+        const byPlays = cardNumber(b, 'plays') - cardNumber(a, 'plays');
+        if (byPlays !== 0) return byPlays;
+      } else if (next.sort === 'rising') {
+        const byRising = cardNumber(b, 'rising') - cardNumber(a, 'rising');
+        if (byRising !== 0) return byRising;
+        const byPopular = cardNumber(b, 'popular') - cardNumber(a, 'popular');
+        if (byPopular !== 0) return byPopular;
+      } else if (next.sort === 'stars') {
         const byStars = cardNumber(b, 'stars') - cardNumber(a, 'stars');
         if (byStars !== 0) return byStars;
       }
@@ -171,10 +199,10 @@ export default function FilterBar({
   // Apply the URL state once the island hydrates (the server-rendered list
   // already contains every entry, so no-JS visitors still see everything).
   useEffect(() => {
-    const initial = readState(tags);
+    const initial = readState(tags, allowedSorts);
     setState(initial);
     apply(initial);
-  }, [apply, tags]);
+  }, [allowedSorts, apply, tags]);
 
   const update = (patch: Partial<FilterState>) => {
     const next = { ...state, ...patch };
@@ -237,9 +265,14 @@ export default function FilterBar({
           {strings.sort}
           <select
             value={state.sort}
-            onChange={(event) => update({ sort: event.target.value === 'stars' ? 'stars' : 'latest' })}
+            onChange={(event) => {
+              const value = event.target.value as SortMode;
+              update({ sort: allowedSorts.has(value) ? value : 'latest' });
+            }}
           >
             <option value="latest">{strings.latest}</option>
+            {hasPopular && <option value="popular">{strings.popular}</option>}
+            {hasRising && <option value="rising">{strings.rising}</option>}
             <option value="stars">{strings.stars}</option>
           </select>
         </label>

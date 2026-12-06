@@ -7,6 +7,7 @@ import {
   FeaturedFileSchema,
   GameSchema,
   HealthFileSchema,
+  PopularityFileSchema,
   RejectedFileSchema,
   ReposFileSchema,
   formatZodIssues,
@@ -14,6 +15,7 @@ import {
   type Featured,
   type Game,
   type HealthFile,
+  type PopularityFile,
   type Rejected,
   type ReposFile,
 } from './schema.js';
@@ -40,6 +42,7 @@ export interface LoadedData {
   generated: {
     repos: ReposFile;
     health: HealthFile;
+    popularity: PopularityFile;
   };
 }
 
@@ -136,6 +139,10 @@ export function loadHealthFile(file: string): HealthFile {
   return parseJsonFile(file, HealthFileSchema, {});
 }
 
+export function loadPopularityFile(file: string): PopularityFile {
+  return parseJsonFile(file, PopularityFileSchema, { games: {} });
+}
+
 /** Sorted `*.yaml` / `*.yml` files in `dir`; missing directories are empty. */
 export function listYamlFiles(dir: string): string[] {
   if (!existsSync(dir)) return [];
@@ -161,6 +168,7 @@ export function loadData(rootDir: string): LoadedData {
     generated: {
       repos: loadReposFile(path.join(dataDir, '_generated', 'repos.json')),
       health: loadHealthFile(path.join(dataDir, '_generated', 'health.json')),
+      popularity: loadPopularityFile(path.join(dataDir, '_generated', 'popularity.json')),
     },
   };
 }

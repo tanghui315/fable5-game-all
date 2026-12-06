@@ -38,6 +38,8 @@ const items = games.map((view: GameView) => ({
   controls: view.game.controls,
   mobile: view.game.mobile,
   stars: view.repoStats?.stars ?? null,
+  popular: view.popularScore,
+  rising: view.risingScore,
   date: Date.parse(view.date) || 0,
 }));
 
@@ -56,6 +58,8 @@ const filterStrings = {
   mobile: t(lang, 'filter.mobile'),
   sort: t(lang, 'filter.sort'),
   latest: t(lang, 'filter.latest'),
+  popular: t(lang, 'filter.popular'),
+  rising: t(lang, 'filter.rising'),
   stars: t(lang, 'filter.stars'),
   empty: t(lang, 'filter.empty'),
   clear: t(lang, 'filter.clear'),

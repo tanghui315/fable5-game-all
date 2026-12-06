@@ -1,0 +1,55 @@
+export type Lang = 'en' | 'zh';
+export type PlayEvent = 'play_start' | 'open_external';
+
+const MAX_SEARCH_CHARS = 64;
+
+function normalizeQuery(raw: string): string {
+  return raw.trim().toLowerCase().replace(/\s+/g, ' ').slice(0, MAX_SEARCH_CHARS);
+}
+
+function claimSessionOnce(key: string): boolean {
+  if (typeof window === 'undefined') return false;
+  try {
+    if (window.sessionStorage.getItem(key) === '1') return false;
+    window.sessionStorage.setItem(key, '1');
+    return true;
+  } catch {
+    return true;
+  }
+}
+
+function postEvent(payload: Record<string, unknown>): void {
+  if (typeof window === 'undefined') return;
+  const body = JSON.stringify(payload);
+
+  if (typeof navigator !== 'undefined' && typeof navigator.sendBeacon === 'function') {
+    try {
+      const blob = new Blob([body], { type: 'application/json' });
+      if (navigator.sendBeacon('/api/e', blob)) return;
+    } catch {
+      // Fall back to keepalive fetch if sendBeacon rejects.
+    }
+  }
+
+  if (typeof fetch === 'function') {
+    void fetch('/api/e', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body,
+      keepalive: true,
+    }).catch(() => {});
+  }
+}
+
+export function trackPlay(gameId: string, event: PlayEvent, lang: Lang): void {
+  if (!gameId) return;
+  if (!claimSessionOnce(`stub:ev:${event}:${gameId}`)) return;
+  postEvent({ event, game_id: gameId, lang });
+}
+
+export function trackSearch(query: string, hits: number, lang: Lang): void {
+  const normalized = normalizeQuery(query);
+  if (normalized.length < 2) return;
+  if (!claimSessionOnce(`stub:ev:search:${lang}:${normalized}`)) return;
+  postEvent({ event: 'search', query: normalized, hits: Math.max(0, Math.trunc(hits)), lang });
+}

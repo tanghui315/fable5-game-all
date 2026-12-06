@@ -3,7 +3,9 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import {
   GameSchema,
+  PopularityFileSchema,
   loadData,
+  loadPopularityFile,
   parseAuthorYaml,
   parseFeaturedYaml,
   parseGameYaml,
@@ -140,7 +142,21 @@ source: { discovered_by: manual, discovered_at: 2026-11-15 }
       games: [],
       featured: [],
       rejected: [],
-      generated: { repos: {}, health: {} },
+      generated: { repos: {}, health: {}, popularity: { games: {} } },
+    });
+  });
+
+  it('parses and defaults popularity files', () => {
+    expect(PopularityFileSchema.parse({})).toEqual({ games: {} });
+    const parsed = PopularityFileSchema.parse({
+      updated_at: '2026-12-06T00:00:00Z',
+      games: {
+        'a--b--c': { plays_7d: 5, plays_prev_7d: 2, plays_30d: 10, plays_total: 15 },
+      },
+    });
+    expect(parsed.games['a--b--c']?.plays_total).toBe(15);
+    expect(loadPopularityFile(path.join(here, 'fixtures', 'empty', 'missing.json'))).toEqual({
+      games: {},
     });
   });
 

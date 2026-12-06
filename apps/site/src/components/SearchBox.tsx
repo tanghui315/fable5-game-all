@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
+import { trackSearch } from '../lib/analytics';
 
 export type Lang = 'en' | 'zh';
 
@@ -58,37 +59,71 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
   const [status, setStatus] = useState<Status>('idle');
   const [searched, setSearched] = useState('');
   const debounceRef = useRef<number | null>(null);
+  const trackTimerRef = useRef<number | null>(null);
+  const pendingTrackRef = useRef<{ query: string; hits: number } | null>(null);
   const requestRef = useRef(0);
 
-  const runSearch = useCallback(async (value: string) => {
-    const trimmed = value.trim();
-    if (!trimmed) {
-      setResults(null);
-      setStatus('idle');
-      return;
+  const clearPendingTrack = useCallback(() => {
+    if (trackTimerRef.current !== null) {
+      window.clearTimeout(trackTimerRef.current);
+      trackTimerRef.current = null;
     }
-    const requestId = ++requestRef.current;
-    setStatus('loading');
-    try {
-      // Pagefind keeps one index per `<html lang>` and `init()` selects the
-      // index matching the current document, so this island only ever searches
-      // the language of the page it is rendered on.
-      const pagefind = await loadPagefind();
-      const search = await pagefind.search(trimmed);
-      const data = await Promise.all(search.results.slice(0, 20).map((result) => result.data()));
-      if (requestId !== requestRef.current) return;
-      setResults(data);
-      setSearched(trimmed);
-      setStatus('ready');
-      const params = new URLSearchParams(window.location.search);
-      params.set('q', trimmed);
-      window.history.replaceState(null, '', `${window.location.pathname}?${params.toString()}`);
-    } catch {
-      if (requestId !== requestRef.current) return;
-      setResults(null);
-      setStatus('error');
-    }
+    pendingTrackRef.current = null;
   }, []);
+
+  const flushTrack = useCallback(() => {
+    if (trackTimerRef.current !== null) {
+      window.clearTimeout(trackTimerRef.current);
+      trackTimerRef.current = null;
+    }
+    const pending = pendingTrackRef.current;
+    if (!pending) return;
+    pendingTrackRef.current = null;
+    trackSearch(pending.query, pending.hits, lang);
+  }, [lang]);
+
+  const runSearch = useCallback(
+    async (value: string, immediate = false) => {
+      const trimmed = value.trim();
+      clearPendingTrack();
+      if (!trimmed) {
+        setResults(null);
+        setStatus('idle');
+        return;
+      }
+      const requestId = ++requestRef.current;
+      setStatus('loading');
+      try {
+        // Pagefind keeps one index per `<html lang>` and `init()` selects the
+        // index matching the current document, so this island only ever searches
+        // the language of the page it is rendered on.
+        const pagefind = await loadPagefind();
+        const search = await pagefind.search(trimmed);
+        const totalHits = search.results.length;
+        const data = await Promise.all(search.results.slice(0, 20).map((result) => result.data()));
+        if (requestId !== requestRef.current) return;
+        setResults(data);
+        setSearched(trimmed);
+        setStatus('ready');
+        const params = new URLSearchParams(window.location.search);
+        params.set('q', trimmed);
+        window.history.replaceState(null, '', `${window.location.pathname}?${params.toString()}`);
+        if (immediate) {
+          trackSearch(trimmed, totalHits, lang);
+        } else {
+          pendingTrackRef.current = { query: trimmed, hits: totalHits };
+          trackTimerRef.current = window.setTimeout(() => {
+            flushTrack();
+          }, 1000);
+        }
+      } catch {
+        if (requestId !== requestRef.current) return;
+        setResults(null);
+        setStatus('error');
+      }
+    },
+    [clearPendingTrack, flushTrack, lang],
+  );
 
   useEffect(() => {
     const initial = new URLSearchParams(window.location.search).get('q')?.trim() ?? '';
@@ -98,12 +133,14 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
     }
     return () => {
       if (debounceRef.current !== null) window.clearTimeout(debounceRef.current);
+      if (trackTimerRef.current !== null) window.clearTimeout(trackTimerRef.current);
     };
   }, [runSearch]);
 
   const onChange = (value: string) => {
     setQuery(value);
     if (debounceRef.current !== null) window.clearTimeout(debounceRef.current);
+    clearPendingTrack();
     if (value.trim() === '') {
       requestRef.current += 1;
       setResults(null);
@@ -118,7 +155,7 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
   const onSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     if (debounceRef.current !== null) window.clearTimeout(debounceRef.current);
-    void runSearch(query);
+    void runSearch(query, true);
   };
 
   return (
@@ -155,7 +192,7 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
         <ul className="search-results">
           {results.map((result) => (
             <li key={result.url}>
-              <a href={result.url}>
+              <a href={result.url} onClick={flushTrack}>
                 <span className="search-result-title">{result.meta?.title ?? result.url}</span>
                 <span className="search-result-url">{result.url}</span>
                 <p

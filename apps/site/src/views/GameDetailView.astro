@@ -5,12 +5,15 @@ import Receipt from '../components/Receipt.astro';
 import EvidenceDots from '../components/EvidenceDots.astro';
 import GameCard from '../components/GameCard.astro';
 import {
+  MIN_DISPLAY_PLAYS,
   authorName,
   controlsLabel,
+  formatCount,
   formatMonthDay,
   gameSummary,
   gameTitle,
   getSiteData,
+  hasCoverArt,
   sameRepoGames,
   type GameView,
 } from '../lib/data';
@@ -51,6 +54,23 @@ const playerStrings = {
   needsDesktop: t(lang, 'player.needsDesktop'),
   openAnyway: t(lang, 'action.openAnyway'),
 };
+const ogImage =
+  hasCoverArt(view) && view.coverUrl.startsWith('/media/')
+    ? `/og/${game.slug}.jpg`
+    : undefined;
+const playsTotal = view.popularity?.plays_total ?? 0;
+const plays7d = view.popularity?.plays_7d ?? 0;
+const playsSummary =
+  playsTotal >= MIN_DISPLAY_PLAYS
+    ? plays7d > 0
+      ? t(lang, 'common.playsDetail', {
+          total: formatCount(playsTotal, lang),
+          weekly: formatCount(plays7d, lang),
+        })
+      : t(lang, 'common.playsDetailTotalOnly', {
+          total: formatCount(playsTotal, lang),
+        })
+    : null;
 ---
 
 <BaseLayout
@@ -59,6 +79,8 @@ const playerStrings = {
   lang={lang}
   path={gamePath(game.slug)}
   pagefindBody
+  ogImage={ogImage}
+  ogImageAlt={ogImage ? t(lang, 'common.coverAlt', { title }) : undefined}
 >
   <a class="detail-back" href={homeHref} data-pagefind-ignore>{t(lang, 'common.backToAll')}</a>
 
@@ -92,6 +114,7 @@ const playerStrings = {
       <GamePlayer
         client:load
         lang={lang}
+        gameId={game.id}
         strings={playerStrings}
         coverUrl={view.coverUrl}
         playUrl={game.play.url}
@@ -146,6 +169,14 @@ const playerStrings = {
                 ))}
               </span>
             </div>
+          )
+        }
+        {
+          playsSummary && (
+            <p class="fact">
+              <span class="fact-label">{t(lang, 'common.playsLabel')}</span>
+              <span class="fact-value">{playsSummary}</span>
+            </p>
           )
         }
       </div>

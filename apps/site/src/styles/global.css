@@ -1003,6 +1003,20 @@ ol {
   white-space: nowrap;
 }
 
+.card-extra-plays {
+  display: none;
+}
+
+[data-game-grid][data-sort='popular'] .game-card[data-has-plays='true'] .card-extra-default,
+[data-game-grid][data-sort='rising'] .game-card[data-has-plays='true'] .card-extra-default {
+  display: none;
+}
+
+[data-game-grid][data-sort='popular'] .game-card[data-has-plays='true'] .card-extra-plays,
+[data-game-grid][data-sort='rising'] .game-card[data-has-plays='true'] .card-extra-plays {
+  display: inline;
+}
+
 @media (max-width: 1024px) {
   .game-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));

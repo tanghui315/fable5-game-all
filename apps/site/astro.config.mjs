@@ -4,6 +4,7 @@ import mediaIntegration from './src/integrations/media.mjs';
 import headersIntegration from './src/integrations/headers.mjs';
 import cleanIntegration from './src/integrations/clean.mjs';
 import sitemapIntegration from './src/integrations/sitemap.mjs';
+import ogIntegration from './src/integrations/og.mjs';
 
 // https://astro.build/config
 export default defineConfig({
@@ -20,6 +21,7 @@ export default defineConfig({
     react(),
     cleanIntegration(),
     mediaIntegration(),
+    ogIntegration(),
     headersIntegration(),
     sitemapIntegration(),
   ],

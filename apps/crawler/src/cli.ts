@@ -7,6 +7,7 @@ import { backfillPreviews } from './backfill-preview.js';
 import { discover } from './discover.js';
 import { enrich, findRepoRoot } from './enrich.js';
 import { healthCheck } from './health.js';
+import { syncPopularity } from './popularity.js';
 import { DEFAULT_PREVIEW } from './preview.js';
 import { rejectFromPr } from './reject.js';
 import { processSubmission } from './submission.js';
@@ -193,6 +194,27 @@ program
     });
     console.log(
       `health: checked ${result.checked} URL(s), ${result.failures.length} failing twice`,
+    );
+  });
+
+program
+  .command('popularity')
+  .description('Sync play metrics from /api/popularity into data/_generated/popularity.json')
+  .option('--write', 'write data/_generated/popularity.json when metrics change', false)
+  .option('--url <url>', 'popularity endpoint URL')
+  .option('--root <dir>', 'repository root (default: discovered from cwd)')
+  .option('--best-effort', 'warn instead of failing when the endpoint is unreachable', false)
+  .action(async (options: Record<string, unknown>) => {
+    const root =
+      typeof options.root === 'string' ? path.resolve(options.root) : findRepoRoot(process.cwd());
+    const result = await syncPopularity({
+      rootDir: root,
+      url: typeof options.url === 'string' ? options.url : undefined,
+      write: options.write === true,
+      bestEffort: options.bestEffort === true,
+    });
+    console.log(
+      `popularity: ${result.gamesCount} game(s)${result.updated ? ' (updated)' : ' (unchanged)'}`,
     );
   });
 

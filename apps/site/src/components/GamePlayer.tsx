@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { trackPlay } from '../lib/analytics';
 
 export type Lang = 'en' | 'zh';
 
@@ -20,6 +21,7 @@ export interface GamePlayerStrings {
 
 export interface GamePlayerProps {
   lang: Lang;
+  gameId: string;
   strings: GamePlayerStrings;
   coverUrl: string;
   playUrl: string;
@@ -29,6 +31,7 @@ export interface GamePlayerProps {
 
 export default function GamePlayer({
   lang,
+  gameId,
   strings,
   coverUrl,
   playUrl,
@@ -62,6 +65,7 @@ export default function GamePlayer({
 
   const start = () => {
     if (unavailable || needsDesktop) return;
+    trackPlay(gameId, 'play_start', lang);
     setStarted(true);
     document.documentElement.dataset.theater = 'on';
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -116,11 +120,23 @@ export default function GamePlayer({
         </p>
         <div className="player-actions">
           {unavailable ? (
-            <a className="btn btn-primary" href={playUrl} target="_blank" rel="noopener noreferrer">
+            <a
+              className="btn btn-primary"
+              href={playUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackPlay(gameId, 'open_external', lang)}
+            >
               {strings.open}
             </a>
           ) : (
-            <a className="btn btn-ghost" href={playUrl} target="_blank" rel="noopener noreferrer">
+            <a
+              className="btn btn-ghost"
+              href={playUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackPlay(gameId, 'open_external', lang)}
+            >
               {strings.openAnyway}
             </a>
           )}
@@ -172,6 +188,7 @@ export default function GamePlayer({
             href={playUrl}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackPlay(gameId, 'open_external', lang)}
           >
             {strings.open}
           </a>

@@ -1,0 +1,8 @@
+name = "fable5-game-all"
+compatibility_date = "2025-11-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "stubhall-events"
+database_id = "b61d6407-631e-4242-89a2-9ff0b2dcdb04"

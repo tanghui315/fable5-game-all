@@ -2,8 +2,8 @@
 import { existsSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { DataFileError, listYamlFiles, loadAuthorFile, loadFeaturedFile, loadGameFile, loadHealthFile, loadRejectedFile, loadReposFile } from './load.js';
-import type { Author, Game, HealthFile, Rejected, ReposFile } from './schema.js';
+import { DataFileError, listYamlFiles, loadAuthorFile, loadFeaturedFile, loadGameFile, loadHealthFile, loadPopularityFile, loadRejectedFile, loadReposFile } from './load.js';
+import type { Author, Game, HealthFile, PopularityFile, Rejected, ReposFile } from './schema.js';
 
 /** Upper bound for `media/<id>/cover.webp` (150 KB). */
 export const COVER_MAX_BYTES = 150 * 1024;
@@ -225,9 +225,10 @@ export async function validateData(options: ValidateOptions = {}): Promise<Valid
     addLoadError(error, path.join(dataDir, 'rejected.yaml'));
   }
 
-  const generated: Array<[(file: string) => ReposFile | HealthFile, string]> = [
+  const generated: Array<[(file: string) => ReposFile | HealthFile | PopularityFile, string]> = [
     [loadReposFile, 'repos.json'],
     [loadHealthFile, 'health.json'],
+    [loadPopularityFile, 'popularity.json'],
   ];
   for (const [load, name] of generated) {
     const file = path.join(dataDir, '_generated', name);

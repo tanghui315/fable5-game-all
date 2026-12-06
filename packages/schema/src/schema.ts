@@ -179,6 +179,23 @@ export const HealthRecordSchema = z
 
 export const HealthFileSchema = z.record(z.string(), HealthRecordSchema);
 
+/** `data/_generated/popularity.json` — per-game play metrics rolled up from D1. */
+export const PopularityRecordSchema = z
+  .object({
+    plays_7d: z.number().int().nonnegative(),
+    plays_prev_7d: z.number().int().nonnegative(),
+    plays_30d: z.number().int().nonnegative(),
+    plays_total: z.number().int().nonnegative(),
+  })
+  .passthrough();
+
+export const PopularityFileSchema = z
+  .object({
+    updated_at: z.string().min(1).optional(),
+    games: z.record(z.string(), PopularityRecordSchema).default({}),
+  })
+  .passthrough();
+
 export type LocalizedText = z.infer<typeof LocalizedTextSchema>;
 export type Title = LocalizedText;
 export type Summary = LocalizedText;
@@ -205,6 +222,8 @@ export type RepoRecord = z.infer<typeof RepoRecordSchema>;
 export type ReposFile = z.infer<typeof ReposFileSchema>;
 export type HealthRecord = z.infer<typeof HealthRecordSchema>;
 export type HealthFile = z.infer<typeof HealthFileSchema>;
+export type PopularityRecord = z.infer<typeof PopularityRecordSchema>;
+export type PopularityFile = z.infer<typeof PopularityFileSchema>;
 
 /**
  * Turn a ZodError into stable, human readable strings such as
