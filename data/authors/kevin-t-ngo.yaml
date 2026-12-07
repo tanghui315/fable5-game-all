@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../packages/schema/json/author.schema.json
 id: kevin-t-ngo
-name: kevin_t_ngo
-github: null
+name: Kevin Ngo
+github: kevintngo
 x: kevin_t_ngo
-website: null
-avatar: https://unavatar.io/x/kevin_t_ngo
+website: https://www.kevintngo.com
+avatar: https://avatars.githubusercontent.com/u/345203353?v=4
 claimed: false

@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: starknightt--firefly-jar--web
+slug: firefly-jar
+kind: game
+status: published
+title:
+  zh: Firefly Jar · 萤火虫玻璃罐
+  en: Firefly Jar
+summary:
+  zh: 夏夜黄昏的第一人称小品：手持玻璃罐站在小镇边缘的草地上，趁着天黑前收集 20 只萤火虫再把它们放归夜空；基于 Three.js WebGPU（TSL 着色器）并兼容手机 WebGL2。
+  en: "A calm first-person summer-evening game: stand in a meadow with a glass jar as golden hour turns to blue night, catch twenty fireflies before dark and let them go — built on Three.js WebGPU with a WebGL2 phone fallback."
+author: starknightt
+repo:
+  url: https://github.com/StarKnightt/firefly-jar
+play:
+  url: https://starknightt.github.io/firefly-jar/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/starknightt--firefly-jar--web/cover.webp
+  preview: media/starknightt--firefly-jar--web/preview.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - webgpu
+  - first-person
+  - atmospheric
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "README 写明由 Claude Code (Fable 5.2) 生成并全文公开原始提示词，且提交记录含 Co-Authored-By: Claude Fable 5.2（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/StarKnightt/firefly-jar#the-prompt
+  notes: "Three.js WebGPU（TSL 着色器）+ WebGL2 手机回退，从黄昏到入夜捕捉 20 只萤火虫。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-07
+  published_at: 2026-11-26

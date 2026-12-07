@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: gradedprompts--cogspire--web
+slug: cogspire
+kind: game
+status: published
+title:
+  zh: Cogspire · 发条尖塔
+  en: Cogspire
+summary:
+  zh: 单提示词一次性生成、未经手改的单文件 HTML 钟楼 Boss 连战：手持发条钥匙剑攀登五层高塔，看准地面攻击预警极限翻滚攒满三格发条，打出四倍破防重击迎战双阶段发条守卫。
+  en: "A clocktower boss rush in one unedited single-file HTML generated from one Claude Code (Fable 5.2) prompt: dodge floor telegraphs to wind your key three times, unleash four-fold stagger strikes, and climb five two-phase guardians."
+author: gradedprompts
+repo:
+  url: https://github.com/gradedprompts/cogspire
+play:
+  url: https://games.gradedprompts.com/cogspire/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/gradedprompts--cogspire--web/cover.webp
+genre: arcade
+tags:
+  - boss-fight
+  - 3d
+  - threejs
+  - single-file
+  - one-prompt
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "README 说明为 Claude Code (Fable 5.2) 单提示词一次性生成的未手改单文件 HTML，并公布 index.html 的 SHA-256（L1）。"
+generation:
+  tool: Claude Code
+  turns: 1
+  notes: "单提示词一次生成且未人工修改，包含五层双阶段发条 Boss 连战与极限闪避蓄力机制。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-07
+  published_at: 2026-11-27

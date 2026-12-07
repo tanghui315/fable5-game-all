@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: noniv--atlantis--web
+slug: atlantis
+kind: demo
+status: published
+title:
+  zh: Atlantis · 金色黄昏亚特兰蒂斯
+  en: Atlantis
+summary:
+  zh: 96 KB 单文件 HTML、零图片模型与外部库、纯 WebGPU 实时生成的金色黄昏亚特兰蒂斯：环状运河倒映着白石花园城、六座水晶高塔与 105 米中心巨晶，支持键鼠与触屏飞行游览。
+  en: "A procedural Atlantis at golden hour packed into a 96 KB single-file WebGPU HTML with zero images, models or libraries: fly over white marble villas, crystal towers, mirror-water canals and limestone peaks."
+author: noniv
+repo:
+  url: https://github.com/Noniv/atlantis
+  license: MIT
+play:
+  url: https://noniv.github.io/atlantis/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/noniv--atlantis--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgpu
+  - single-file
+  - procedural
+  - water
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "README 明确说明全部代码由 Claude Code (Fable 5.2) 编写，并公开 prompt.txt、artstyle.md 与概念参考图（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/Noniv/atlantis/blob/main/prompt.txt
+  notes: "96 KB 单文件 HTML，零外部素材与库，纯 WebGPU 实时生成金色黄昏亚特兰蒂斯。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-07
+  published_at: 2026-11-21

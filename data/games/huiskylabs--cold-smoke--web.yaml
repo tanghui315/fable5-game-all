@@ -19,6 +19,7 @@ play:
   mirror_url: null
 media:
   cover: media/huiskylabs--cold-smoke--web/cover.webp
+  preview: media/huiskylabs--cold-smoke--web/preview.webp
 genre: sports
 tags:
   - skiing

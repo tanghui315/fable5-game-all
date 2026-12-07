@@ -22,26 +22,26 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 <!-- catalog:start -->
 ## Browse & Featured Games
 
-**122 playable browser games** (**118** built with **Fable 5.2**) by **84** authors — **23** with published generation receipts (prompts, turns, or API cost).
+**131 playable browser games** (**127** built with **Fable 5.2**) by **88** authors — **27** with published generation receipts (prompts, turns, or API cost).
 
 - **Play all games**: [stubhall.com](https://stubhall.com/) ([中文版](https://stubhall.com/zh/))
-- **Model hub**: [Fable 5.2 browser games (118)](https://stubhall.com/m/fable-5.2/)
-- **Benchmarks & receipts**: [Generation receipts — prompts, turns & API cost (23)](https://stubhall.com/receipts/)
-- **Topic hubs**: [3D (33)](https://stubhall.com/t/3d/) · [Mobile (21)](https://stubhall.com/t/mobile/) · [Three.js (19)](https://stubhall.com/t/threejs/) · [Arcade (12)](https://stubhall.com/t/arcade/) · [Driving (12)](https://stubhall.com/t/driving/) · [Procedural (12)](https://stubhall.com/t/procedural/) · [Single file (12)](https://stubhall.com/t/single-file/) · [WebGL (12)](https://stubhall.com/t/webgl/) · [Racing (10)](https://stubhall.com/t/racing/) · [Open world (9)](https://stubhall.com/t/open-world/) · [Touch (9)](https://stubhall.com/t/touch/) · [First-person (6)](https://stubhall.com/t/first-person/)
+- **Model hub**: [Fable 5.2 browser games (127)](https://stubhall.com/m/fable-5.2/)
+- **Benchmarks & receipts**: [Generation receipts — prompts, turns & API cost (27)](https://stubhall.com/receipts/)
+- **Topic hubs**: [3D (41)](https://stubhall.com/t/3d/) · [Mobile (27)](https://stubhall.com/t/mobile/) · [Three.js (23)](https://stubhall.com/t/threejs/) · [Procedural (18)](https://stubhall.com/t/procedural/) · [Single file (17)](https://stubhall.com/t/single-file/) · [Touch (15)](https://stubhall.com/t/touch/) · [WebGL (14)](https://stubhall.com/t/webgl/) · [Arcade (12)](https://stubhall.com/t/arcade/) · [Driving (12)](https://stubhall.com/t/driving/) · [Open world (11)](https://stubhall.com/t/open-world/) · [Racing (10)](https://stubhall.com/t/racing/) · [First-person (7)](https://stubhall.com/t/first-person/)
 - **Feeds & AI/data endpoints**: [RSS](https://stubhall.com/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | Game | Model | Highlight | Receipt / Source |
 | --- | --- | --- | --- |
-| [Tiger Vanguard (a Wukong fan remake)](https://stubhall.com/g/tiger-vanguard/) | `fable-5.2` | An unofficial fan remake of Black Myth: Wukong's Tiger Vanguard fight at Crouching Tiger Temple — light and… | L1 |
-| [Red Clay Chase](https://stubhall.com/g/red-clay-chase/) | `fable-5.2` | A GTA-style police chase in the browser: drive a red convertible through five wanted levels while cruisers ram… | 28 turns · $208.00 · [Source](https://github.com/noclipepe/red-clay-chase) |
-| [Oil Paint](https://stubhall.com/g/oil-paint/) | `fable-5.2` | A hand-painted game: every frame is about 1.5 million brush strokes, running at 200 fps in a browser tab. Open… | L1 |
-| [Vesper — The Drowned Cathedral](https://stubhall.com/g/vesper-drowned-cathedral/) | `gpt-6` | A realtime study of a drowned cathedral — isometric camera, wet-floor reflections and an ink-quill cursor… | 2,661★ · [Prompt](https://github.com/achimala/dream-loop#example) · [Source](https://github.com/achimala/dream-loop) |
-| [Mist-Locked Mountain Gate](https://stubhall.com/g/wumen-gate/) | `fable-5.2` | A wuxia encounter at a snowbound mountain gate — three-hit combos, parries, sword flight and a "ten thousand… | 554★ · [Source](https://github.com/op7418/guizang-game-skill) |
-| [Uno com Escada](https://stubhall.com/g/uno-com-escada/) | `fable-5.2` | A 1996 Fiat Uno Mille with an aluminium ladder strapped to the roof, lapping the Serra da Mata forest circuit… | 194★ · [Source](https://github.com/viktorkav/uno-com-escada) |
-| [Hard-Surface Model Viewer](https://stubhall.com/g/harbor-model-viewer/) | `fable-5.2` | Procedural STS crane with loading animation, a 215 m cargo ship and a red-dot rifle in a switchable… | 19 turns · $10.38 · 131★ · [Prompt](https://github.com/wquguru/fable52-fps-repro/blob/main/prompts/03-models.md) · [Source](https://github.com/wquguru/fable52-fps-repro) |
-| [Cold Smoke](https://stubhall.com/g/cold-smoke/) | `fable-5.2` | One skier, one mountain, all the way down. No textures, models or audio files: the mountain, aurora, skier and… | 94★ · [Source](https://github.com/huiskylabs/cold-smoke) |
-| [Graveyard Shift](https://stubhall.com/g/graveyard-shift/) | `fable-5.2` | A round-based zombies shooter: hold out at a roadside diner and gas station through the night — board up… | 19★ · [Source](https://github.com/ethanplusai/zombies) |
-| [LANTERNFALL](https://stubhall.com/g/lanternfall/) | `fable-5.2` | An idle battler on a lantern-lit moor — the party fights the dark on its own while you swap heroes, spend the… | 17★ · [Source](https://github.com/loktar00/lanternfall) |
+| [Cinderwatch](https://stubhall.com/g/cinderwatch/) | `fable-5.2` | A self-playing 3D isometric tower defense in a single HTML file: four upgradeable towers guard a ruined keep's… | 534★ · [Source](https://github.com/kevintngo/cinderwatch) |
+| [Red Clay Chase](https://stubhall.com/g/red-clay-chase/) | `fable-5.2` | A GTA-style police chase in the browser: drive a red convertible through five wanted levels while cruisers ram… | 28 turns · $208.00 · 4★ · [Source](https://github.com/noclipepe/red-clay-chase) |
+| [Firefly Jar](https://stubhall.com/g/firefly-jar/) | `fable-5.2` | A calm first-person summer-evening game: stand in a meadow with a glass jar as golden hour turns to blue… | 19★ · [Prompt](https://github.com/StarKnightt/firefly-jar#the-prompt) · [Source](https://github.com/StarKnightt/firefly-jar) |
+| [Vesper — The Drowned Cathedral](https://stubhall.com/g/vesper-drowned-cathedral/) | `gpt-6` | A realtime study of a drowned cathedral — isometric camera, wet-floor reflections and an ink-quill cursor… | 2,675★ · [Prompt](https://github.com/achimala/dream-loop#example) · [Source](https://github.com/achimala/dream-loop) |
+| [Mist-Locked Mountain Gate](https://stubhall.com/g/wumen-gate/) | `fable-5.2` | A wuxia encounter at a snowbound mountain gate — three-hit combos, parries, sword flight and a "ten thousand… | 562★ · [Source](https://github.com/op7418/guizang-game-skill) |
+| [Papertrails](https://stubhall.com/g/papertrails/) | `fable-5.2` | An endless papercraft world built with Three.js where trees, roads and village buildings pop up like a… | 348★ · [Source](https://github.com/xikhar/papertrails) |
+| [Uno com Escada](https://stubhall.com/g/uno-com-escada/) | `fable-5.2` | A 1996 Fiat Uno Mille with an aluminium ladder strapped to the roof, lapping the Serra da Mata forest circuit… | 196★ · [Source](https://github.com/viktorkav/uno-com-escada) |
+| [Atlantis](https://stubhall.com/g/atlantis/) | `fable-5.2` | A procedural Atlantis at golden hour packed into a 96 KB single-file WebGPU HTML with zero images, models or… | 162★ · [Prompt](https://github.com/Noniv/atlantis/blob/main/prompt.txt) · [Source](https://github.com/Noniv/atlantis) |
+| [Hard-Surface Model Viewer](https://stubhall.com/g/harbor-model-viewer/) | `fable-5.2` | Procedural STS crane with loading animation, a 215 m cargo ship and a red-dot rifle in a switchable… | 19 turns · $10.38 · 132★ · [Prompt](https://github.com/wquguru/fable52-fps-repro/blob/main/prompts/03-models.md) · [Source](https://github.com/wquguru/fable52-fps-repro) |
+| [Cold Smoke](https://stubhall.com/g/cold-smoke/) | `fable-5.2` | One skier, one mountain, all the way down. No textures, models or audio files: the mountain, aurora, skier and… | 96★ · [Source](https://github.com/huiskylabs/cold-smoke) |
 <!-- catalog:end -->
 
 ## Add a "Play on Stub" badge

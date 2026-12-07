@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevintngo--cinderwatch--web
+slug: cinderwatch
+kind: game
+status: published
+title:
+  zh: Cinderwatch · 烬守
+  en: Cinderwatch
+summary:
+  zh: 单文件 HTML 里的 3D 等距视角塔防：4 种三阶升级防御塔守卫五片战场的废墟烽火台，迎战 20 种怪物与每 5 波一次的首领战；开局 AI 会自动代打，随时可接管操作。
+  en: "A self-playing 3D isometric tower defense in a single HTML file: four upgradeable towers guard a ruined keep's beacon across five lands against 20 monster types and fifth-wave bosses, with an AI commander you can take over anytime."
+author: kevin-t-ngo
+repo:
+  url: https://github.com/kevintngo/cinderwatch
+  license: MIT
+play:
+  url: https://kevintngo.github.io/cinderwatch/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevintngo--cinderwatch--web/cover.webp
+  preview: media/kevintngo--cinderwatch--web/preview.webp
+genre: strategy
+tags:
+  - tower-defense
+  - strategy
+  - 3d
+  - single-file
+  - procedural
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/kevin_t_ngo/status/2125119969109418333）说明由 Fable 5.2 写成，单文件 HTML 开源（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-07
+  published_at: 2026-11-24

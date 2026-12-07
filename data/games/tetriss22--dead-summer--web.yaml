@@ -18,6 +18,7 @@ play:
   mirror_url: null
 media:
   cover: media/tetriss22--dead-summer--web/cover.webp
+  preview: media/tetriss22--dead-summer--web/preview.webp
 genre: survival
 tags:
   - open-world

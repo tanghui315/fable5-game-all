@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevintngo--last-lantern--web
+slug: last-lantern
+kind: game
+status: published
+title:
+  zh: The Last Lantern · 最后一盏灯
+  en: The Last Lantern
+summary:
+  zh: 90 年代手绘动画风格的塔防：在八片各具地形机关的地图上建造并升级四种防御塔，配合余烬雨和巡逻卫队守住唯一未熄的大灯笼；桌面和手机都能玩。
+  en: "A hand-drawn 90s-cartoon tower defense across eight lands, each with its own terrain power: build and upgrade four tower types and cast spells to keep one great lantern alight on desktop or mobile."
+author: kevin-t-ngo
+repo:
+  url: https://github.com/kevintngo/last-lantern
+  license: MIT
+play:
+  url: https://kevintngo.github.io/last-lantern/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevintngo--last-lantern--web/cover.webp
+  preview: media/kevintngo--last-lantern--web/preview.webp
+genre: strategy
+tags:
+  - tower-defense
+  - strategy
+  - 3d
+  - threejs
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "作者 X 发帖（https://x.com/kevin_t_ngo/status/2128480691809890782）说明使用 Fable 5.2 与 fal 制作，仓库公开完整 PROMPT.md；后续润色提交带有 Claude Opus 5.5 共同作者记录（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/kevintngo/last-lantern/blob/main/PROMPT.md
+  notes: "Three.js + Vite，仓库公开完整提示词与概念设定；90 年代手绘动画风格，8 片主题地图与地形技能。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-07
+  published_at: 2026-12-03

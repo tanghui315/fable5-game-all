@@ -19,6 +19,7 @@ play:
   mirror_url: null
 media:
   cover: media/noclipepe--red-clay-chase--web/cover.webp
+  preview: media/noclipepe--red-clay-chase--web/preview.webp
 genre: driving
 tags:
   - police-chase

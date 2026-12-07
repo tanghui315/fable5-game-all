@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevintngo--voidlight--web
+slug: voidlight-depths
+kind: game
+status: published
+title:
+  zh: VOIDLIGHT DEPTHS · 虚光深渊
+  en: VOIDLIGHT DEPTHS
+summary:
+  zh: 塞进 164 KB 单文件 HTML 的等距视角太空地牢爬行游戏：自写 WebGL2 引擎，所有贴图、模型、音效和配乐均由代码生成，开局可先观看 AI 自动下行探索。
+  en: "An isometric space-opera dungeon crawler packed into a single 164 KB HTML file with a hand-built WebGL2 engine: textures, models, sound effects and music are all synthesized in code, and it auto-plays on load."
+author: kevin-t-ngo
+repo:
+  url: https://github.com/kevintngo/voidlight
+play:
+  url: https://kevintngo.github.io/voidlight/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevintngo--voidlight--web/cover.webp
+  preview: media/kevintngo--voidlight--web/preview.webp
+genre: rpg
+tags:
+  - space
+  - roguelike
+  - 3d
+  - webgl
+  - single-file
+  - procedural
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/kevin_t_ngo/status/2125982976483975534）说明由 Fable 5.2 制作，164 KB 单文件 HTML 自包含 WebGL2 引擎与程序化贴图音效（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-07
+  published_at: 2026-11-26

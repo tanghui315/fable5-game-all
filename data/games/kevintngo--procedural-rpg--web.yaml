@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevintngo--procedural-rpg--web
+slug: brushwild
+kind: game
+status: published
+title:
+  zh: Brushwild · 彩铅荒野
+  en: Brushwild
+summary:
+  zh: 圆珠笔与彩铅手绘纸面质感的 3D 动作 RPG：整个世界、怪物与装备图鉴全部由 shader 实时绘制，可选四种职业点天赋树、刷五档稀有度战利品与地牢；支持键鼠、触屏与手柄。
+  en: "An action RPG drawn in ballpoint and colored pencil on cream paper: pick from four classes, grow a seven-branch skill tree, clear dungeons and chase five loot rarities through a procedural shader world with zero image assets."
+author: kevin-t-ngo
+repo:
+  url: https://github.com/kevintngo/procedural-rpg
+  license: MIT
+play:
+  url: https://kevintngo.github.io/procedural-rpg/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevintngo--procedural-rpg--web/cover.webp
+  preview: media/kevintngo--procedural-rpg--web/preview.webp
+genre: rpg
+tags:
+  - rpg
+  - open-world
+  - 3d
+  - shaders
+  - procedural
+  - mobile
+  - touch
+  - gamepad
+controls:
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/kevin_t_ngo/status/2125321244686029289）说明由 Fable 5.2 生成，纯 shader 绘制彩铅纸面风格开放世界（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-07
+  published_at: 2026-11-24

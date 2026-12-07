@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: gradedprompts
+name: Graded Prompts
+github: gradedprompts
+x: null
+website: https://www.gradedprompts.com
+avatar: https://avatars.githubusercontent.com/u/350304496?v=4
+claimed: false

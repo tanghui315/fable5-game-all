@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: xikhar--emberwick-demo--web
+slug: emberwick
+kind: game
+status: published
+title:
+  zh: Emberwick · 灰烬丛林
+  en: Emberwick
+summary:
+  zh: 一天内做成的像素风类银河战士恶魔城试玩：无引擎、无现成精灵表和第三方库，单文件 HTML 用 WebGL2 实时渲染像素画面与光照，在蔓生遗迹间奔跑、跳跃和挥砍。
+  en: "A pixel-art metroidvania demo built in a day: no game engine, libraries or sprite sheets — a single HTML file renders procedural pixel art and lighting natively in WebGL2 as you run, jump and slash through ruins."
+author: xikhar
+repo:
+  url: https://github.com/xikhar/emberwick-demo
+play:
+  url: https://xikhar.github.io/emberwick-demo/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/xikhar--emberwick-demo--web/cover.webp
+  preview: media/xikhar--emberwick-demo--web/preview.webp
+genre: platformer
+tags:
+  - platformer
+  - pixel-art
+  - webgl
+  - single-file
+  - procedural
+controls:
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/xikhar/status/2127443467651747840）说明用 Fable 5.2 与 fal MCP 一天内写成，零引擎零素材单文件 WebGL2 实时像素渲染（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-07
+  published_at: 2026-11-30

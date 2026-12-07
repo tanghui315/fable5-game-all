@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: xikhar--papertrails--web
+slug: papertrails
+kind: game
+status: published
+title:
+  zh: Papertrails · 纸境漫游
+  en: Papertrails
+summary:
+  zh: 随着脚步展开的无尽立体折纸世界：建筑物与山树会在你走近时像立体书一样弹出，昼夜交替之间在村庄与原野中漫步；Three.js 构建，MIT 开源。
+  en: "An endless papercraft world built with Three.js where trees, roads and village buildings pop up like a storybook as you walk around, drifting smoothly between sunlit day and lit lantern nights."
+author: xikhar
+repo:
+  url: https://github.com/xikhar/papertrails
+  license: MIT
+play:
+  url: https://xikhar.github.io/papertrails/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/xikhar--papertrails--web/cover.webp
+  preview: media/xikhar--papertrails--web/preview.webp
+genre: sandbox
+tags:
+  - open-world
+  - 3d
+  - threejs
+  - procedural
+  - atmospheric
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/xikhar/status/2122682962647122403）说明使用 Fable 5.2 与 Opus 5.5 协作基于 Three.js 构建（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-07
+  published_at: 2026-11-17
