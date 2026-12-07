@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tanghui315--fable5-game-all--fable5-game-all
+slug: stub-playable-ai-fable-5-2-browser-games-with-their-receipts
+kind: game
+status: published
+title:
+  zh: Stub - Playable AI & Fable 5.2 browser games, with their receipts
+  en: Stub - Playable AI & Fable 5.2 browser games, with their receipts
+summary:
+  zh: Stub (stubhall.com) — Unofficial community archive of playable AI & Fable 5.2 browser games, with source code and generation receipts (prompts, turns, API cost).
+  en: Stub (stubhall.com) — Unofficial community archive of playable AI & Fable 5.2 browser games, with source code and generation receipts (prompts, turns, API cost).
+author: tanghui315
+repo:
+  url: https://github.com/tanghui315/fable5-game-all
+play:
+  url: https://stubhall.com/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/tanghui315--fable5-game-all--fable5-game-all/cover.webp
+genre: audio-demo
+tags:
+  - ai-games
+  - astro
+  - browser-games
+  - claude
+  - fable-5
+  - fable-5-2
+  - game-directory
+  - html5-games
+  - threejs
+  - webgl
+controls:
+  - keyboard
+  - mouse
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "README/描述引用：Stub (stubhall.com) — Unofficial community archive of playable AI & Fable 5.2 browser games, with source code and generation receipts (prompts, turns, API cost). | Repository: `fable5-game-all` | 131 playable browser games** (**127** built with **Fable 5.2**) by **88** authors — **27** with published generation receipts (prompts, turns, or API cost)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-07
