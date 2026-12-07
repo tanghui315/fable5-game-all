@@ -1,0 +1,59 @@
+{
+  "updated_at": "2026-12-07T15:41:05.114Z",
+  "games": {
+    "0xchuckstock--hoppy-meadow--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "blendibyl--patchwork-quilt--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "finiyang--sanguo--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "huiskylabs--cold-smoke--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "nilni--great-wave--web": {
+      "plays_7d": 2,
+      "plays_prev_7d": 0,
+      "plays_30d": 2,
+      "plays_total": 2
+    },
+    "noclipepe--red-clay-chase--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "petergostev--rome-ad-320--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "robinduckett--boo-mas--boo-mas": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "zhgarylu--everyday-game--smash": {
+      "plays_7d": 2,
+      "plays_prev_7d": 0,
+      "plays_30d": 2,
+      "plays_total": 2
+    }
+  }
+}
