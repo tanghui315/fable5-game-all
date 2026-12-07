@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: djnron
+name: djnron
+github: djnron
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/198283951?v=4
+claimed: false

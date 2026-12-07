@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: djnron--susty--susty-2
+slug: susty-sustainability-advice-that-knows-what-it-costs
+kind: demo
+status: published
+title:
+  zh: "susty: sustainability advice that knows what it costs"
+  en: "susty: sustainability advice that knows what it costs"
+summary:
+  zh: "Fable 5.x 网页作品：susty: sustainability advice that knows what it costs"
+  en: "Fable 5.x 网页作品：susty: sustainability advice that knows what it costs"
+author: djnron
+repo:
+  url: https://github.com/djnron/susty
+play:
+  url: https://susty-tau.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/djnron--susty--susty-2/cover.webp
+genre: procedural-demo
+tags:
+  - susty
+  - demo
+controls:
+  - mouse
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-07
