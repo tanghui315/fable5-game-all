@@ -17,8 +17,8 @@
   },
   "adrianco/retort": {
     "repo": "adrianco/retort",
-    "last_seen": "2026-11-19T11:55:45.504Z",
-    "pushed_at": "2026-11-18T16:07:53Z"
+    "last_seen": "2026-12-07T13:31:43.362Z",
+    "pushed_at": "2026-12-07T12:42:53Z"
   },
   "aidanht/wormhole": {
     "repo": "aidanht/wormhole",
@@ -131,6 +131,12 @@
     "pushed_at": null,
     "last_pr": 44
   },
+  "djnron/susty": {
+    "repo": "djnron/susty",
+    "last_seen": "2026-12-07T13:33:03.580Z",
+    "pushed_at": null,
+    "last_pr": 83
+  },
   "dndnoob/emberdeep": {
     "repo": "dndnoob/emberdeep",
     "last_seen": "2026-11-13T04:12:35Z",
@@ -140,6 +146,16 @@
     "repo": "dr-jun/claude-statusline",
     "last_seen": "2026-12-03T02:19:59.736Z",
     "pushed_at": "2026-12-02T19:01:54Z"
+  },
+  "drhhtang-pixel/ai-news": {
+    "repo": "drhhtang-pixel/ai-news",
+    "last_seen": "2026-12-07T13:33:22.292Z",
+    "pushed_at": null
+  },
+  "durableprogramming/durable-llm-registry": {
+    "repo": "durableprogramming/durable-llm-registry",
+    "last_seen": "2026-12-07T13:33:40.813Z",
+    "pushed_at": null
   },
   "dwarkeshsp/clocktower": {
     "repo": "dwarkeshsp/clocktower",
@@ -350,6 +366,11 @@
     "repo": "lauramionel/cayley-flight-simulator",
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-11T20:15:30Z"
+  },
+  "lawrencezcl/fable-games": {
+    "repo": "lawrencezcl/fable-games",
+    "last_seen": "2026-12-07T13:32:32.437Z",
+    "pushed_at": "2026-12-07T06:19:38Z"
   },
   "leancoderkavy/premiere-pro-mcp": {
     "repo": "leancoderkavy/premiere-pro-mcp",
@@ -621,6 +642,12 @@
     "last_seen": "2026-11-14T10:34:07.249Z",
     "pushed_at": "2026-06-09T19:15:46Z",
     "last_pr": 17
+  },
+  "tanghui315/fable5-game-all": {
+    "repo": "tanghui315/fable5-game-all",
+    "last_seen": "2026-12-07T13:32:17.771Z",
+    "pushed_at": "2026-12-07T06:20:55Z",
+    "last_pr": 82
   },
   "tetriss22/dead-summer": {
     "repo": "tetriss22/dead-summer",
