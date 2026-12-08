@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:29:25.106Z",
+  "updated_at": "2026-12-08T15:40:57.132Z",
   "games": {
     "0xchuckstock--hoppy-meadow--web": {
       "plays_7d": 1,
@@ -43,6 +43,12 @@
       "plays_30d": 3,
       "plays_total": 3
     },
+    "kevintngo--hollowcore--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "nilni--great-wave--web": {
       "plays_7d": 2,
       "plays_prev_7d": 0,
@@ -74,10 +80,10 @@
       "plays_total": 1
     },
     "tetriss22--dead-summer--web": {
-      "plays_7d": 1,
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 1,
-      "plays_total": 1
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "wquguru--fable52-fps-repro--03-models": {
       "plays_7d": 1,
