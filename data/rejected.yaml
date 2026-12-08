@@ -320,3 +320,6 @@
   reason: not-a-game
   note: Erdős 问题的 Lean 形式化仓库，不是游戏。
   date: 2026-12-05
+- repo: https://github.com/tanghui315/fable5-game-all
+  reason: not-a-game
+  date: 2026-12-08
