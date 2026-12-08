@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: lovemage--ai-threejs-blind-test--codex
+slug: kiso-35
+kind: demo
+status: published
+title:
+  zh: KISO 35｜機械式底片相機
+  en: KISO 35｜機械式底片相機
+summary:
+  zh: 同一段 Prompt、6 款 AI 純程式碼 Three.js 盲測：復古相機與雨夜拉麵攤，線上試玩
+  en: 同一段 Prompt、6 款 AI 純程式碼 Three.js 盲測：復古相機與雨夜拉麵攤，線上試玩
+author: lovemage
+repo:
+  url: https://github.com/lovemage/ai-threejs-blind-test
+  path: 01_camera/codex
+play:
+  url: https://lovemage.github.io/ai-threejs-blind-test/01_camera/codex/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/lovemage--ai-threejs-blind-test--codex/cover.webp
+genre: tech-demo
+tags:
+  - codex
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-08

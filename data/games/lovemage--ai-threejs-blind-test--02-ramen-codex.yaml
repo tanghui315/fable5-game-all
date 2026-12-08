@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: lovemage--ai-threejs-blind-test--02-ramen-codex
+slug: 02-ramen-codex
+kind: demo
+status: published
+title:
+  zh: 雨夜拉麵攤
+  en: 02 Ramen Codex
+summary:
+  zh: 同一段 Prompt、6 款 AI 純程式碼 Three.js 盲測：復古相機與雨夜拉麵攤，線上試玩
+  en: 同一段 Prompt、6 款 AI 純程式碼 Three.js 盲測：復古相機與雨夜拉麵攤，線上試玩
+author: lovemage
+repo:
+  url: https://github.com/lovemage/ai-threejs-blind-test
+  path: 02_ramen/codex
+play:
+  url: https://lovemage.github.io/ai-threejs-blind-test/02_ramen/codex/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/lovemage--ai-threejs-blind-test--02-ramen-codex/cover.webp
+genre: tech-demo
+tags:
+  - "02"
+  - ramen
+  - codex
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-08

@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: lovemage--ai-threejs-blind-test--claude
+slug: aurelia-m35
+kind: demo
+status: published
+title:
+  zh: AURELIA M35 — 復古旁軸底片相機
+  en: AURELIA M35 — 復古旁軸底片相機
+summary:
+  zh: 同一段 Prompt、6 款 AI 純程式碼 Three.js 盲測：復古相機與雨夜拉麵攤，線上試玩
+  en: 同一段 Prompt、6 款 AI 純程式碼 Three.js 盲測：復古相機與雨夜拉麵攤，線上試玩
+author: lovemage
+repo:
+  url: https://github.com/lovemage/ai-threejs-blind-test
+  path: 01_camera/claude
+play:
+  url: https://lovemage.github.io/ai-threejs-blind-test/01_camera/claude/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/lovemage--ai-threejs-blind-test--claude/cover.webp
+genre: tech-demo
+tags:
+  - claude
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-08
