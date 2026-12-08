@@ -323,3 +323,6 @@
 - repo: https://github.com/tanghui315/fable5-game-all
   reason: not-a-game
   date: 2026-12-08
+- repo: https://github.com/djnron/susty
+  reason: not-a-game
+  date: 2026-12-08
