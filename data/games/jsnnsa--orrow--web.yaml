@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jsnnsa--orrow--web
+slug: orrow
+kind: game
+status: published
+title:
+  zh: Orrow · 沉城秘境
+  en: Orrow
+summary:
+  zh: 超过 1,600 个 Fable 5.2 agent 历时一周、302 条指令协同写出的巨型异星开放世界：约 16.9 万行代码全程序化生成，包含地底倒悬古城、数百处叙事场景与无传送探索路线。
+  en: "A sprawling alien open-world exploration game built in a week by over 1,600 Fable 5.2 agents across 18 workflows and 302 messages: ~169,000 lines of procedural code, an inverted sunken city and hundreds of story-telling places."
+author: jsnnsa
+play:
+  url: https://www.spawn.co/@j/orrow
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/jsnnsa--orrow--web/cover.webp
+genre: sandbox
+tags:
+  - open-world
+  - 3d
+  - procedural
+  - atmospheric
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "作者 X 长文（https://x.com/jsnnsa/status/2128957518655180985）详述历时一周由 1,600+ 个 Fable 5.2 agent、18 轮工作流、302 条指令生成约 169,000 行全程序化代码（L3）。"
+generation:
+  turns: 302
+  runs: 18
+  notes: "1,600+ 个 Fable 5.2 agent 历时一周完成 18 轮工作流（最大单轮 281 个 agent），全部资产由约 169,000 行代码程序化生成。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-08
+  published_at: 2026-12-04

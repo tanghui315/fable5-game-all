@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sebaustin--static-brine-key--web
+slug: static-brine-key
+kind: game
+status: published
+title:
+  zh: Static · 盐键电台夜案
+  en: Static
+summary:
+  zh: 墨西哥湾障壁岛上的 3D 开放世界犯罪惊险作：五个夜晚内筹钱还债，目击者会把你的车辆和衣着报告给警方，海盗电台还会实时播报你的行踪；Three.js + Rapier3D，MIT 开源。
+  en: "A 3D open-world crime caper on a Gulf Coast barrier island: repay your debt over five nights while witnesses report your car and clothes to police and pirate radio narrates your actual moves (Three.js + Rapier3D, MIT)."
+author: sebaustin
+repo:
+  url: https://github.com/SebAustin/static-brine-key
+  license: MIT
+play:
+  url: https://static-brine-key.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sebaustin--static-brine-key--web/cover.webp
+genre: sandbox
+tags:
+  - open-world
+  - driving
+  - 3d
+  - threejs
+  - physics
+  - gamepad
+controls:
+  - keyboard
+  - mouse
+  - gamepad
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "README 的 How AI is used 表格完整列出模型分工：Opus 5.5 负责模拟核心与美术流程，Fable 5.2 负责 PBR 光照阴影、氛围音效与 Diff 评审，Haiku 5.5 负责局内电台（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/SebAustin/static-brine-key#how-ai-is-used
+  notes: "Three.js + Rapier3D，完整公开 ADR、词汇表、模型分工与评审记录。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-08
+  published_at: 2026-12-05

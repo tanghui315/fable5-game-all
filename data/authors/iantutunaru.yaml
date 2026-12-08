@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: iantutunaru
+name: Ianis Tutunaru
+github: iantutunaru
+x: null
+website: https://iantutunaru.itch.io
+avatar: https://avatars.githubusercontent.com/u/129986472?v=4
+claimed: false

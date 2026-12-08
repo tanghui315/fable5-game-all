@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevintngo--hollowcore--web
+slug: hollowcore
+kind: game
+status: published
+title:
+  zh: HOLLOWCORE · 空心深核
+  en: HOLLOWCORE
+summary:
+  zh: 90 年代科幻动画质感的俯视角弹幕地牢射击：深入水下城市下方的六大区域、九层随机地牢关闭核心，翻滚穿弹配合电弧、照明弹与过载清场；支持键鼠、触屏与手柄。
+  en: "A 1990s anime sci-fi top-down bullet-hell dungeon shooter: descend nine procedural floors across six zones under a drowned city, dodge-roll through patterns and unleash ARC, FLARE and OVERDRIVE with keyboard, touch or gamepad."
+author: kevin-t-ngo
+repo:
+  url: https://github.com/kevintngo/hollowcore
+  license: MIT
+play:
+  url: https://kevintngo.github.io/hollowcore/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevintngo--hollowcore--web/cover.webp
+  preview: media/kevintngo--hollowcore--web/preview.webp
+genre: shooter
+tags:
+  - shooter
+  - roguelike
+  - top-down
+  - 3d
+  - threejs
+  - procedural
+  - mobile
+  - touch
+  - gamepad
+controls:
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/kevin_t_ngo/status/2129620714445844975）说明用 Fable 5.2 与 fal 制作，MIT 开源（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-08
+  published_at: 2026-12-06

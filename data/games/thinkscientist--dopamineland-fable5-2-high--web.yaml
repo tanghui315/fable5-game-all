@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: thinkscientist--dopamineland-fable5-2-high--web
+slug: dopamine-land
+kind: demo
+status: published
+title:
+  zh: Dopamine Land · 多巴胺乐园
+  en: Dopamine Land
+summary:
+  zh: 用 Three.js 打造的六幕互动感官游乐场：用鼠标捏响充气字母、扫倒 400 颗泡泡糖球连击、拨弄会呼噜的果冻块、穿梭霓虹隧道并点击夜空放烟花。
+  en: "An interactive Three.js sensory playground across six scroll-through zones: poke singing inflatable letters, chain 400 gumball pops, squish purring jelly, steer a neon tunnel and trigger fireworks."
+author: thinkscientist
+repo:
+  url: https://github.com/thinkscientist/dopamineland-fable5.2-high
+play:
+  url: https://thinkscientist.github.io/dopamineland-fable5.2-high/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/thinkscientist--dopamineland-fable5-2-high--web/cover.webp
+  preview: media/thinkscientist--dopamineland-fable5-2-high--web/preview.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - post-processing
+  - audio-visual
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "仓库名 `dopamineland-fable5.2-high` 与说明标明由 Claude Fable 5.2 生成（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-08
+  published_at: 2026-12-08

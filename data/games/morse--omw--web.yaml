@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: morse--omw--web
+slug: omw
+kind: game
+status: published
+title:
+  zh: omw · 油画山谷城堡
+  en: omw
+summary:
+  zh: 游走在油画笔触构成的中世纪城堡山谷里：整片世界由动态油彩笔触实时渲染，可以直接在浏览器中漫步探索。
+  en: "Wander through a painterly castle valley rendered in animated oil brush strokes directly in your browser."
+author: morse
+play:
+  url: https://omw-game.kimaki.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/morse--omw--web/cover.webp
+  preview: media/morse--omw--web/preview.webp
+genre: sandbox
+tags:
+  - 3d
+  - open-world
+  - atmospheric
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/__morse/status/2122013410309153042）说明由 Fable 5.2 制作并可直接浏览器试玩（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-08
+  published_at: 2026-11-15

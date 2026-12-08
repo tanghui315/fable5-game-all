@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sprezzyyy--little-city--web
+slug: little-city
+kind: game
+status: published
+title:
+  zh: Little City · 手绘小镇造城
+  en: Little City
+summary:
+  zh: 灵感来自《Townscaper》的手绘风浏览器 3D 沙盒造城小品：鼠标轻点即可长出高低错落的小屋、拱门与蜿蜒屋顶。
+  en: "A hand-drawn Townscaper-inspired sandbox city builder in the browser: click to raise cottages, arches and winding rooftops."
+author: sprezzyyy
+play:
+  url: https://littlecity.io/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sprezzyyy--little-city--web/cover.webp
+genre: simulation
+tags:
+  - sandbox
+  - simulation
+  - 3d
+  - procedural
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/sprezzyyy/status/2125321545665192054）说明让 Fable 5.2 生成类似 Townscaper 的浏览器沙盒造城游戏（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-08
+  published_at: 2026-11-24

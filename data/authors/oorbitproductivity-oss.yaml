@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: oorbitproductivity-oss
+name: oorbitproductivity-oss
+github: oorbitproductivity-oss
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/280406618?v=4
+claimed: false

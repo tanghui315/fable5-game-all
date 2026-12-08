@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T15:41:05.114Z",
+  "updated_at": "2026-12-08T10:29:25.106Z",
   "games": {
     "0xchuckstock--hoppy-meadow--web": {
       "plays_7d": 1,
@@ -7,7 +7,19 @@
       "plays_30d": 1,
       "plays_total": 1
     },
+    "achimala--dream-loop--vesper": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "blendibyl--patchwork-quilt--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "ethanplusai--zombies--zombies": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
@@ -25,6 +37,12 @@
       "plays_30d": 1,
       "plays_total": 1
     },
+    "kevintngo--cinderwatch--web": {
+      "plays_7d": 3,
+      "plays_prev_7d": 0,
+      "plays_30d": 3,
+      "plays_total": 3
+    },
     "nilni--great-wave--web": {
       "plays_7d": 2,
       "plays_prev_7d": 0,
@@ -32,22 +50,46 @@
       "plays_total": 2
     },
     "noclipepe--red-clay-chase--web": {
+      "plays_7d": 2,
+      "plays_prev_7d": 0,
+      "plays_30d": 2,
+      "plays_total": 2
+    },
+    "op7418--guizang-game-skill--guizang-game-skill": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
       "plays_total": 1
     },
     "petergostev--rome-ad-320--web": {
-      "plays_7d": 1,
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 1,
-      "plays_total": 1
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "robinduckett--boo-mas--boo-mas": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
       "plays_total": 1
+    },
+    "tetriss22--dead-summer--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "wquguru--fable52-fps-repro--03-models": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "xikhar--papertrails--web": {
+      "plays_7d": 2,
+      "plays_prev_7d": 0,
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "zhgarylu--everyday-game--smash": {
       "plays_7d": 2,

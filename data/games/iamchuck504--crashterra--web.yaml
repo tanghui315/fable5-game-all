@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: iamchuck504--crashterra--web
+slug: crashterra
+kind: game
+status: published
+title:
+  zh: CRASHTERRA · 坠星防线
+  en: CRASHTERRA
+summary:
+  zh: 单提示词约 2 小时 40 分钟生成的异星坠毁生存 FPS：在救援信标充能期间守住失事飞船抵御成波外星生物，地形、飞船、武器与配乐全部在加载时由代码实时合成（Three.js）。
+  en: "A stylized alien-planet survival FPS built from a single prompt in 2 hours 40 minutes: defend your crashed ship against waves of alien creatures while the rescue beacon charges, with terrain, weapons and music all generated in code."
+author: iamchuck504
+play:
+  url: https://crashterra.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/iamchuck504--crashterra--web/cover.webp
+  preview: media/iamchuck504--crashterra--web/preview.webp
+genre: shooter
+tags:
+  - fps
+  - shooter
+  - first-person
+  - 3d
+  - threejs
+  - one-prompt
+  - procedural
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "作者 X 发帖（https://x.com/iamchuck504/status/2128353925380080013）详述单提示词耗时 2 小时 40 分钟一次性生成，以 Claude Fable 5.2 为主协调 Opus 5.5 与 Astra 6.2 完成（L3）。"
+generation:
+  turns: 1
+  duration_min: 160
+  notes: "单提示词 2 小时 40 分钟一次性生成（Fable 5.2 主导并协同 Opus 5.5 与 Astra 6.2），零外部素材文件，TypeScript + Three.js。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-08
+  published_at: 2026-12-03

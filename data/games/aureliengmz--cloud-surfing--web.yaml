@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: aureliengmz--cloud-surfing--web
+slug: cloud-surfing
+kind: demo
+status: published
+title:
+  zh: Cloud Surfing · 穿云滑翔
+  en: Cloud Surfing
+summary:
+  zh: 单文件 HTML 里的实时体积云飞行演示：无第三方库与构建步骤，用 WebGL 2 光线步进渲染日出、积雨云塔、云海、日落与满月等九种天象，并自带生成式音频；桌面和手机都能玩。
+  en: "Fly through real-time raymarched volumetric clouds in a single HTML file with no libraries or build step: nine sky presets from golden hour to moonlit cloud seas with procedural Web Audio on desktop or mobile."
+author: aureliengmz
+repo:
+  url: https://github.com/aureliengmz/cloud-surfing
+  license: MIT
+play:
+  url: https://aureliengmz.github.io/cloud-surfing/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/aureliengmz--cloud-surfing--web/cover.webp
+  preview: media/aureliengmz--cloud-surfing--web/preview.webp
+genre: showcase
+tags:
+  - 3d
+  - webgl
+  - shaders
+  - single-file
+  - procedural
+  - atmospheric
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/Aurelien_Gz/status/2128890930107208027）说明使用 Fable 5.2 写成并开源，单文件 HTML 零外部库（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-08
+  published_at: 2026-12-04

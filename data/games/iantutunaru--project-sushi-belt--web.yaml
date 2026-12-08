@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: iantutunaru--project-sushi-belt--web
+slug: sushi-parade
+kind: game
+status: published
+title:
+  zh: Sushi Parade · 回转寿司大游行
+  en: Sushi Parade
+summary:
+  zh: 竖屏单指点按的回转寿司解谜：在传送带塞满前把对应寿司点送到客人桌上，含 20 个关卡与和风装饰收藏；4 天 70 次 Claude Code 对话写成（Opus 5.5 主力搭配 Fable 5.2），公开完整 $638.24 成本账本。
+  en: "A portrait one-tap sushi conveyor-belt puzzle for mobile and desktop browsers with 20 levels and decor unlocks, built in 4 days across 70 Claude Code chats ($638.24 API cost with full metrics logged)."
+author: iantutunaru
+repo:
+  url: https://github.com/iantutunaru/Project-Sushi-Belt
+play:
+  url: https://iantutunaru.itch.io/sushi-parade
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/iantutunaru--project-sushi-belt--web/cover.webp
+  preview: media/iantutunaru--project-sushi-belt--web/preview.webp
+genre: puzzle
+tags:
+  - puzzle
+  - arcade
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "仓库 metrics.md 逐条记录 70 次 Claude Code 对话明细（主力 Opus 5.5，多个工单搭配 Fable 5.2）、总成本 $638.24 与耗时（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/iantutunaru/Project-Sushi-Belt/blob/main/metrics.md
+  turns: 70
+  duration_min: 1128
+  cost_usd: 638.24
+  notes: "4 天 22 个工单、70 次 Claude Code 对话（Opus 5.5 为主 + Fable 5.2 参与视觉与关卡），活跃工时 18.8 小时，总 API 折算成本 $638.24。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-08
+  published_at: 2026-12-03

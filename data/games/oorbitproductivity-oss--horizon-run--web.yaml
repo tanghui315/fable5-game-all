@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: oorbitproductivity-oss--horizon-run--web
+slug: horizon-run
+kind: game
+status: published
+title:
+  zh: Horizon Run · 日落疾驰
+  en: Horizon Run
+summary:
+  zh: 三维夕阳公路无尽驾驶游戏：Claude Fable 5.2 与 GPT-6.2 Astra 在一小时内协作打磨的 Three.js 第二版，包含氮气加速、漂移连击、金币车库与四片动态路段；公开完整协作契约。
+  en: "An endless sunset highway driving game in Three.js with nitro boosts, drift combos, coins, missions and four streaming districts — built by Claude Fable 5.2 and GPT-6.2 Astra in a timed one-hour collaboration."
+author: oorbitproductivity-oss
+repo:
+  url: https://github.com/oorbitproductivity-oss/horizon-run
+play:
+  url: https://oorbitproductivity-oss.github.io/horizon-run/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/oorbitproductivity-oss--horizon-run--web/cover.webp
+  preview: media/oorbitproductivity-oss--horizon-run--web/preview.webp
+genre: racing
+tags:
+  - driving
+  - racing
+  - 3d
+  - threejs
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "README 逐项记录 Version 2 由 Claude Fable 5.2 与 GPT-6.2 Astra 限时 1 小时协作完成，并公开 CONTRACT.md 与各模型日志（L3）。"
+generation:
+  prompt_url: https://github.com/oorbitproductivity-oss/horizon-run/blob/main/CONTRACT.md
+  duration_min: 60
+  notes: "Version 2 由 Claude Fable 5.2（玩法/连击/氮气/任务/车库/音效/镜头）与 GPT-6.2 Astra（驾驶物理与四片街区道路流式生成）协作 1 小时完成。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-08
+  published_at: 2026-12-03
