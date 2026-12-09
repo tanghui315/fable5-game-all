@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:40:57.132Z",
+  "updated_at": "2026-12-09T18:01:36.547Z",
   "games": {
     "0xchuckstock--hoppy-meadow--web": {
       "plays_7d": 1,
@@ -8,6 +8,12 @@
       "plays_total": 1
     },
     "achimala--dream-loop--vesper": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "blendibyl--oil-paint--web": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
@@ -32,18 +38,30 @@
       "plays_total": 1
     },
     "huiskylabs--cold-smoke--web": {
+      "plays_7d": 2,
+      "plays_prev_7d": 0,
+      "plays_30d": 2,
+      "plays_total": 2
+    },
+    "kevintngo--cinderwatch--web": {
+      "plays_7d": 5,
+      "plays_prev_7d": 0,
+      "plays_30d": 5,
+      "plays_total": 5
+    },
+    "kevintngo--hollowcore--web": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
       "plays_total": 1
     },
-    "kevintngo--cinderwatch--web": {
-      "plays_7d": 3,
+    "lextoumbourou--aidens-revenge--web": {
+      "plays_7d": 1,
       "plays_prev_7d": 0,
-      "plays_30d": 3,
-      "plays_total": 3
+      "plays_30d": 1,
+      "plays_total": 1
     },
-    "kevintngo--hollowcore--web": {
+    "mattshumer--mirror-earth--web": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
@@ -56,16 +74,22 @@
       "plays_total": 2
     },
     "noclipepe--red-clay-chase--web": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 2,
-      "plays_total": 2
+      "plays_30d": 3,
+      "plays_total": 3
     },
-    "op7418--guizang-game-skill--guizang-game-skill": {
+    "noniv--atlantis--web": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
       "plays_total": 1
+    },
+    "op7418--guizang-game-skill--guizang-game-skill": {
+      "plays_7d": 2,
+      "plays_prev_7d": 0,
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "petergostev--rome-ad-320--web": {
       "plays_7d": 2,
@@ -74,6 +98,12 @@
       "plays_total": 2
     },
     "robinduckett--boo-mas--boo-mas": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "sprezzyyy--little-city--web": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
@@ -92,10 +122,10 @@
       "plays_total": 1
     },
     "xikhar--papertrails--web": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 2,
-      "plays_total": 2
+      "plays_30d": 3,
+      "plays_total": 3
     },
     "zhgarylu--everyday-game--smash": {
       "plays_7d": 2,
