@@ -179,6 +179,11 @@
     "pushed_at": "2026-11-28T13:14:52Z",
     "last_pr": 74
   },
+  "eiaserinnys/seosoyoung-blog": {
+    "repo": "eiaserinnys/seosoyoung-blog",
+    "last_seen": "2026-12-09T16:54:29.905Z",
+    "pushed_at": "2026-12-09T12:48:31Z"
+  },
   "emollick/fable-refinery": {
     "repo": "emollick/fable-refinery",
     "last_seen": "2026-11-13T04:12:35Z",
@@ -273,8 +278,8 @@
   },
   "harleycoops/math-to-manim": {
     "repo": "harleycoops/math-to-manim",
-    "last_seen": "2026-12-08T14:31:48.313Z",
-    "pushed_at": "2026-12-08T14:06:14Z"
+    "last_seen": "2026-12-09T16:53:52.463Z",
+    "pushed_at": "2026-12-09T16:45:21Z"
   },
   "hero88go/melee-unlocked": {
     "repo": "hero88go/melee-unlocked",
@@ -357,6 +362,11 @@
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-03T18:50:05Z"
   },
+  "ksenxx/kiss_ai": {
+    "repo": "ksenxx/kiss_ai",
+    "last_seen": "2026-12-09T16:53:56.706Z",
+    "pushed_at": "2026-12-07T22:52:12Z"
+  },
   "lappemic/awesome-ai-built-games": {
     "repo": "lappemic/awesome-ai-built-games",
     "last_seen": "2026-11-13T04:12:35Z",
@@ -391,8 +401,8 @@
   },
   "lovemage/ai-threejs-blind-test": {
     "repo": "lovemage/ai-threejs-blind-test",
-    "last_seen": "2026-12-08T14:37:51.858Z",
-    "pushed_at": null,
+    "last_seen": "2026-12-09T16:53:47.054Z",
+    "pushed_at": "2026-12-08T10:44:08Z",
     "last_pr": 84
   },
   "lowenbjer/claude-terse": {
@@ -744,6 +754,12 @@
     "last_seen": "2026-11-20T11:45:14.540Z",
     "pushed_at": "2026-11-20T07:03:34Z",
     "last_pr": 54
+  },
+  "zot24/simon": {
+    "repo": "zot24/simon",
+    "last_seen": "2026-12-09T16:54:21.007Z",
+    "pushed_at": "2026-12-06T19:22:39Z",
+    "last_pr": 85
   },
   "ztaer/ai-game-analysis__saltline": {
     "repo": "ztaer/ai-game-analysis__saltline",
