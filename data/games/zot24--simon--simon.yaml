@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zot24--simon--simon
+slug: simon-a-system-monitor-that-speaks-in-apps-not-processes
+kind: demo
+status: published
+title:
+  zh: simon — a system monitor that speaks in apps, not processes
+  en: simon — a system monitor that speaks in apps, not processes
+summary:
+  zh: simple system monitor for humans — groups processes into apps you recognize, in plain language
+  en: simple system monitor for humans — groups processes into apps you recognize, in plain language
+author: zot24
+repo:
+  url: https://github.com/zot24/simon
+  path: simon
+play:
+  url: https://zot24.github.io/simon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zot24--simon--simon/cover.webp
+genre: procedural-demo
+tags:
+  - simon
+  - demo
+controls:
+  - mouse
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/zot24/simon/blob/main/crates/simon-daemon/README.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-09
