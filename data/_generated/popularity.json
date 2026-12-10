@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T18:01:36.547Z",
+  "updated_at": "2026-12-10T19:52:33.044Z",
   "games": {
     "0xchuckstock--hoppy-meadow--web": {
       "plays_7d": 1,
@@ -8,10 +8,16 @@
       "plays_total": 1
     },
     "achimala--dream-loop--vesper": {
-      "plays_7d": 1,
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 1,
-      "plays_total": 1
+      "plays_30d": 2,
+      "plays_total": 2
+    },
+    "aureliengmz--cloud-surfing--web": {
+      "plays_7d": 2,
+      "plays_prev_7d": 0,
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "blendibyl--oil-paint--web": {
       "plays_7d": 1,
@@ -38,16 +44,22 @@
       "plays_total": 1
     },
     "huiskylabs--cold-smoke--web": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 2,
-      "plays_total": 2
+      "plays_30d": 3,
+      "plays_total": 3
+    },
+    "jsnnsa--orrow--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
     },
     "kevintngo--cinderwatch--web": {
-      "plays_7d": 5,
+      "plays_7d": 9,
       "plays_prev_7d": 0,
-      "plays_30d": 5,
-      "plays_total": 5
+      "plays_30d": 9,
+      "plays_total": 9
     },
     "kevintngo--hollowcore--web": {
       "plays_7d": 1,
@@ -55,11 +67,23 @@
       "plays_30d": 1,
       "plays_total": 1
     },
-    "lextoumbourou--aidens-revenge--web": {
+    "kevintngo--procedural-rpg--web": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
       "plays_total": 1
+    },
+    "kevintngo--voidlight--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "lextoumbourou--aidens-revenge--web": {
+      "plays_7d": 2,
+      "plays_prev_7d": 0,
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "mattshumer--mirror-earth--web": {
       "plays_7d": 1,
@@ -85,6 +109,12 @@
       "plays_30d": 1,
       "plays_total": 1
     },
+    "oorbitproductivity-oss--horizon-run--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "op7418--guizang-game-skill--guizang-game-skill": {
       "plays_7d": 2,
       "plays_prev_7d": 0,
@@ -92,10 +122,10 @@
       "plays_total": 2
     },
     "petergostev--rome-ad-320--web": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 2,
-      "plays_total": 2
+      "plays_30d": 3,
+      "plays_total": 3
     },
     "robinduckett--boo-mas--boo-mas": {
       "plays_7d": 1,
@@ -109,7 +139,19 @@
       "plays_30d": 1,
       "plays_total": 1
     },
+    "starknightt--firefly-jar--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "tetriss22--dead-summer--web": {
+      "plays_7d": 2,
+      "plays_prev_7d": 0,
+      "plays_30d": 2,
+      "plays_total": 2
+    },
+    "thinkscientist--dopamineland-fable5-2-high--web": {
       "plays_7d": 2,
       "plays_prev_7d": 0,
       "plays_30d": 2,
@@ -121,11 +163,23 @@
       "plays_30d": 1,
       "plays_total": 1
     },
-    "xikhar--papertrails--web": {
-      "plays_7d": 3,
+    "xikhar--emberwick-demo--web": {
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 3,
-      "plays_total": 3
+      "plays_30d": 2,
+      "plays_total": 2
+    },
+    "xikhar--papertrails--web": {
+      "plays_7d": 5,
+      "plays_prev_7d": 0,
+      "plays_30d": 5,
+      "plays_total": 5
+    },
+    "yc-e--flight-of-the-fenghuang--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
     },
     "zhgarylu--everyday-game--smash": {
       "plays_7d": 2,
