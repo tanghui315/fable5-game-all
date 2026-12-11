@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:20:38.141Z",
+  "updated_at": "2026-12-11T21:03:16.412Z",
   "games": {
     "0xchuckstock--hoppy-meadow--web": {
       "plays_7d": 1,
@@ -50,10 +50,10 @@
       "plays_total": 3
     },
     "jsnnsa--orrow--web": {
-      "plays_7d": 1,
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 1,
-      "plays_total": 1
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "kevintngo--cinderwatch--web": {
       "plays_7d": 10,
