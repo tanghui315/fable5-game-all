@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:01:20.065Z",
+  "updated_at": "2026-12-11T13:20:38.141Z",
   "games": {
     "0xchuckstock--hoppy-meadow--web": {
       "plays_7d": 1,
@@ -164,10 +164,10 @@
       "plays_total": 1
     },
     "xikhar--emberwick-demo--web": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 2,
-      "plays_total": 2
+      "plays_30d": 3,
+      "plays_total": 3
     },
     "xikhar--papertrails--web": {
       "plays_7d": 5,

@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: killian01--claude-of-legends--web
+slug: claude-of-legends
+kind: game
+status: published
+title:
+  zh: Claude of Legends · 5v5 网页 MOBA
+  en: Claude of Legends
+summary:
+  zh: 48 小时 vibe coding 冲刺诞生的 5v5 浏览器 MOBA：三条兵线、11 位技能机制完整的英雄、野区中立首领、战争迷雾与天梯排位，打开网页即可开战（MIT 开源）。
+  en: "A 5v5 browser MOBA born in a 48-hour vibe coding sprint: three lanes, eleven champions with full kits, jungle camps, neutral objectives, fog of war, items, and a ladder built on Three.js (MIT)."
+author: killian01
+repo:
+  url: https://github.com/killian01/claude-of-legends
+  license: MIT
+play:
+  url: https://claudeoflegends.com/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/killian01--claude-of-legends--web/cover.webp
+genre: strategy
+tags:
+  - moba
+  - arena
+  - 3d
+  - threejs
+  - strategy
+  - ai
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: "仓库近期提交包含 Co-Authored-By: Claude Fable 5.2（另有早期 Opus 5.5 协同提交）及 Claude Code 会话链接（L2）。"
+generation:
+  tool: Claude Code
+  notes: 48 小时 vibe coding 起步后持续迭代超 200 个 PR；TypeScript 严格模式 + Three.js + Vite + Vitest。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-11

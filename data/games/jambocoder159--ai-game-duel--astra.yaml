@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jambocoder159--ai-game-duel--astra
+slug: sunset-air-post
+kind: game
+status: published
+title:
+  zh: 夕陽郵航（GPT-6.2 Astra）
+  en: Sunset Air Post (GPT-6.2 Astra)
+summary:
+  zh: AI 制作游戏双回合对决第一回合作品：GPT-6.2 Astra 在 13 分 44 秒内自行绘制游戏素材并编写 262 行 game.js 完成的猫咪空中邮航小游戏。
+  en: "Round 1 of the two-round AI game duel: GPT-6.2 Astra generated its own artwork and wrote a 262-line playable air-mail cat game in 13m44s."
+author: jambocoder159
+repo:
+  url: https://github.com/jambocoder159/ai-game-duel
+  path: versions/astra
+play:
+  url: https://jambocoder159.github.io/ai-game-duel/versions/astra/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jambocoder159--ai-game-duel--astra/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - canvas
+  - model-duel
+  - simulation
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.2
+  evidence: L2
+  evidence_notes: README 记录第一回合《夕陽郵航》由 GPT-6.2 Astra 自主生图并在 13 分 44 秒内写出 262 行 game.js（L2）。
+generation:
+  tool: Codex
+  duration_min: 13.7
+  notes: 第一回合：模型自主生成图片素材，game.js 约 262 行。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-11-18

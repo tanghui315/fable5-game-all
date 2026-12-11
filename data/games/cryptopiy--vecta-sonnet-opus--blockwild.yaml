@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: cryptopiy--vecta-sonnet-opus--blockwild
+slug: blockwild
+kind: game
+status: published
+title:
+  zh: Blockwild 体素沙盒（Opus 5.5 版）
+  en: Blockwild (Opus 5.5)
+summary:
+  zh: Vecta 同题体素沙盒对决作品（Claude Opus 5.5 构建）：支持随机种子地形生成、环境光遮蔽（AO）、飞行模式、昼夜循环与存档读取（Three.js，MIT 开源）。
+  en: "From the Vecta Sonnet vs Opus voxel duel: a seeded 3D voxel sandbox built by Claude Opus 5.5 with ambient occlusion, fly mode, day/night cycle, and world saves (Three.js, MIT)."
+author: cryptopiy
+repo:
+  url: https://github.com/Cryptopiy/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games
+  path: games/opus-5-5-blockwild
+  license: MIT
+play:
+  url: https://cryptopiy.github.io/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games/games/opus-5-5-blockwild/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/cryptopiy--vecta-sonnet-opus--blockwild/cover.webp
+genre: sandbox
+tags:
+  - voxel
+  - sandbox
+  - 3d
+  - threejs
+  - terrain
+  - model-duel
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: 仓库 README 与 prompts/02_voxel_sandbox.md 明确记录由 Claude Opus 5.5 基于同一份体素沙盒提示词在 Vecta 中生成（L3）。
+generation:
+  tool: Vecta
+  prompt_url: https://github.com/Cryptopiy/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games/blob/main/prompts/02_voxel_sandbox.md
+  notes: "Vecta 3 同题体素对比实验，对手为 Sonnet 5.5《Cubescape》。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-11-18

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: cryptopiy--deepseek-vs-gemini--mini-open-world-ds
+slug: mini-open-world-deepseek
+kind: game
+status: published
+title:
+  zh: 迷你开放世界（DeepSeek V4.1 Flash 版）
+  en: Mini Open World (DeepSeek V4.1 Flash)
+summary:
+  zh: DeepSeek V4.1 Flash vs Gemini 3.8 Flash 同题对决作品：程序化 3D 城市沙盒，支持步行与驾车切换、交通车流、警匪通缉度及三阶段快递任务（Three.js，MIT 开源）。
+  en: "DeepSeek V4.1 Flash's entry in the same-prompt mini open-world benchmark: a procedural 3D city with on-foot and driving modes, traffic, police wanted levels, and a three-step delivery mission (Three.js, MIT)."
+author: cryptopiy
+repo:
+  url: https://github.com/Cryptopiy/DeepSeek-V4.1-Flash-vs-Gemini-3.8-Flash-AI-Games
+  path: games/deepseek-01-mini-open-world
+  license: MIT
+play:
+  url: https://cryptopiy.github.io/DeepSeek-V4.1-Flash-vs-Gemini-3.8-Flash-AI-Games/games/deepseek-01-mini-open-world/dist/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/cryptopiy--deepseek-vs-gemini--mini-open-world-ds/cover.webp
+genre: sandbox
+tags:
+  - open-world
+  - driving
+  - 3d
+  - threejs
+  - sandbox
+  - model-duel
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: deepseek-4.1
+  evidence: L3
+  evidence_notes: 仓库 README 与 prompts/01_mini_open_world.md 明确由 DeepSeek V4.1 Flash 在相同提示词下生成（L3）。
+generation:
+  tool: Vecta
+  prompt_url: https://github.com/Cryptopiy/DeepSeek-V4.1-Flash-vs-Gemini-3.8-Flash-AI-Games/blob/main/prompts/01_mini_open_world.md
+  notes: "DeepSeek V4.1 Flash 同题对比构建，对手为 Gemini 3.8 Flash《Mini Open World 3D》。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-11-19

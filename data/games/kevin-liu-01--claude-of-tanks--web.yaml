@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevin-liu-01--claude-of-tanks--web
+slug: claude-of-tanks
+kind: game
+status: published
+title:
+  zh: Claude of Tanks · 3D 装甲坦克战
+  en: Claude of Tanks
+summary:
+  zh: Three.js 与 Vite 打造的坦克世界风格 3D 装甲战斗模拟器：收录 316 辆载具、33 张可破坏战场与 16 种模式，具备分板块装甲、弹道学、模块损毁与视野点亮机制，桌面与手机端均可畅玩（MIT 开源）。
+  en: "A World of Tanks-style 3D armored combat simulator built with Three.js and Vite: 316 vehicles, 33 destructible battlefields, and 16 modes with plate-level armor, ballistics, modules, spotting, and desktop/mobile play (MIT)."
+author: kevin-liu-01
+repo:
+  url: https://github.com/Kevin-Liu-01/Claude-of-Tanks
+  license: MIT
+play:
+  url: https://cot.kevinliu.studio/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/kevin-liu-01--claude-of-tanks--web/cover.webp
+genre: shooter
+tags:
+  - tank
+  - arena
+  - 3d
+  - threejs
+  - physics
+  - simulation
+  - multiplayer
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "README 说明由多智能体 Claude/Codex 管线端到端构建，提交历史包含 Co-Authored-By: Claude Opus 5.5（L2）。"
+generation:
+  tool: Claude Code
+  notes: 多智能体 Claude + Codex 协作迭代超 280 个版本（v282.0.0），Three.js + Vite。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-10

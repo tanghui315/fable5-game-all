@@ -127,6 +127,7 @@ function buildSection(
     authorCount: number;
     receiptCount: number;
     duelCount: number;
+    topModels: { model: string; count: number }[];
     topTags: { tag: string; count: number }[];
     curated: ListedEntry[];
   },
@@ -156,7 +157,7 @@ function buildSection(
       '',
       `- **全部作品试玩**：[stubhall.com/zh/](${SITE}/zh/)（[English](${SITE}/)）`,
       `- **同题多模型擂台**：[模型对比试玩与投票（${stats.duelCount} 组）](${SITE}/zh/duels/)`,
-      `- **模型合集**：[Fable 5.2 网页游戏与演示（${stats.fable52Count}）](${SITE}/zh/m/fable-5.2/)`,
+      `- **模型合集**：${stats.topModels.map(({ model, count }) => `[${model}（${count}）](${SITE}/zh/m/${model}/)`).join(' · ')}`,
       `- **成本与小票工坊**：[生成小票汇总与卡片生成器（${stats.receiptCount}）](${SITE}/zh/receipts/#maker)`,
       `- **热门标签专题**：${tagLinks.join(' · ')}`,
       `- **订阅与 AI/数据接口**：[RSS 订阅](${SITE}/zh/rss.xml) · [Catalog JSON](${SITE}/catalog.json) · [llms.txt](${SITE}/llms.txt) · [llms-full.txt](${SITE}/llms-full.txt)`,
@@ -176,7 +177,7 @@ function buildSection(
     '',
     `- **Play all games**: [stubhall.com](${SITE}/) ([中文版](${SITE}/zh/))`,
     `- **Model duels**: [Same-prompt AI game benchmarks & voting (${stats.duelCount} duels)](${SITE}/duels/)`,
-    `- **Model hub**: [Fable 5.2 browser games (${stats.fable52Count})](${SITE}/m/fable-5.2/)`,
+    `- **Model hubs**: ${stats.topModels.map(({ model, count }) => `[${model} (${count})](${SITE}/m/${model}/)`).join(' · ')}`,
     `- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (${stats.receiptCount})](${SITE}/receipts/#maker)`,
     `- **Topic hubs**: ${tagLinks.join(' · ')}`,
     `- **Feeds & AI/data endpoints**: [RSS](${SITE}/rss.xml) · [Catalog JSON](${SITE}/catalog.json) · [llms.txt](${SITE}/llms.txt) · [llms-full.txt](${SITE}/llms-full.txt)`,
@@ -212,7 +213,15 @@ function main(): void {
       hasQuantReceipt: hasQuantReceipt(game),
     }));
 
-  const fable52Count = listed.filter((entry) => entry.game.model.name === 'fable-5.2').length;
+  const modelCounts = new Map<string, number>();
+  for (const entry of listed) {
+    modelCounts.set(entry.game.model.name, (modelCounts.get(entry.game.model.name) ?? 0) + 1);
+  }
+  const fable52Count = modelCounts.get('fable-5.2') ?? 0;
+  const topModels = [...modelCounts.entries()]
+    .filter(([, count]) => count >= MIN_COLLECTION_GAMES)
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en'))
+    .map(([model, count]) => ({ model, count }));
   const receiptCount = listed.filter((entry) => entry.hasReceipt).length;
 
   const tagCounts = new Map<string, number>();
@@ -236,6 +245,7 @@ function main(): void {
     authorCount: data.authors.length,
     receiptCount,
     duelCount: data.duels.length,
+    topModels,
     topTags,
     curated,
   };

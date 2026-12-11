@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: kevin-liu-01
+name: Kevin Liu
+github: Kevin-Liu-01
+x: kevskgs
+website: https://kevinliu.studio/
+avatar: https://avatars.githubusercontent.com/u/66856750?v=4
+claimed: false

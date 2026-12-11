@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: cryptopiy--vecta-sonnet-opus--courier-run
+slug: courier-run
+kind: game
+status: published
+title:
+  zh: Courier Run（Opus 5.5 版）
+  en: Courier Run (Opus 5.5)
+summary:
+  zh: Vecta 同题对决作品（Claude Opus 5.5 构建）：3D 开放世界城市沙盒，驾驶金色跑车完成快递送货任务，含车流、行人、警察追捕与小地图系统（Three.js，MIT 开源）。
+  en: "From the Vecta Sonnet vs Opus duel: a 3D open-world city sandbox built by Claude Opus 5.5 featuring a courier mission in a gold car, traffic, pedestrians, police busts, and a minimap (Three.js, MIT)."
+author: cryptopiy
+repo:
+  url: https://github.com/Cryptopiy/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games
+  path: games/opus-5-5-open-world
+  license: MIT
+play:
+  url: https://cryptopiy.github.io/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games/games/opus-5-5-open-world/dist/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/cryptopiy--vecta-sonnet-opus--courier-run/cover.webp
+genre: sandbox
+tags:
+  - open-world
+  - driving
+  - 3d
+  - threejs
+  - sandbox
+  - model-duel
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: 仓库 README 与 prompts/01_mini_open_world.md 明确记录在 Vecta Agent 中使用同一开放世界提示词由 Claude Opus 5.5 生成（L3）。
+generation:
+  tool: Vecta
+  prompt_url: https://github.com/Cryptopiy/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games/blob/main/prompts/01_mini_open_world.md
+  notes: "Vecta 3 同题对比实验作品，与 Sonnet 5.5《Harbor Delivery》同题竞技。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-11-18

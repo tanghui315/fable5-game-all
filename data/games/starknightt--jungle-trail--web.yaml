@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: starknightt--jungle-trail--web
+slug: jungle-trail
+kind: game
+status: published
+title:
+  zh: 丛林小径 · Jungle Trail
+  en: Jungle Trail
+summary:
+  zh: Three.js 零外部资源打造的第一人称雨林漫步体验：从林冠小径走向藤蔓缠绕的古代石砌遗迹与瀑布深潭，叶片、树皮、岩石纹理与 60 段环境音全部在加载时由代码程序化生成，构建过程中每完成一个系统都由独立盲测批评 Agent 按真实纪录片摄影标准循环评审打磨（MIT 开源）。
+  en: "A first-person walk down a winding jungle trail to overgrown stone ruins and a waterfall in Three.js with zero external assets — every texture, mesh, and all 60 ambient audio buffers are computed procedurally at load time, refined system-by-system through a blind critic loop (MIT)."
+author: starknightt
+repo:
+  url: https://github.com/StarKnightt/jungle-trail
+  license: MIT
+play:
+  url: https://starknightt.github.io/jungle-trail/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/starknightt--jungle-trail--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - first-person
+  - procedural
+  - atmospheric
+  - sound-design
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "仓库 PROMPT.md 完整保存原始构建指令与系统级盲测批评循环设计，提交记录包含 Co-Authored-By: Claude Opus 5.5（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/StarKnightt/jungle-trail/blob/main/PROMPT.md
+  notes: "按顺序逐系统构建并调用独立视觉评审 Agent 循环迭代（无外部图片/模型/音频文件，纯 Three.js + importmap）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-06

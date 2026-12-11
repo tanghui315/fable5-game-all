@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: modelbehavioryt--claude-vs-chatgpt-dash-game--chatgpt
+slug: pulse-relay
+kind: game
+status: published
+title:
+  zh: Pulse Relay（GPT-6 Astra 版）
+  en: Pulse Relay (GPT-6 Astra)
+summary:
+  zh: 与《Beatbound》同用三段提示词生成的单键节奏跑酷平台游戏（GPT-6 Astra 生成）：空格、鼠标或触屏随节拍跃过障碍，全代码由模型直接编写（MIT 开源）。
+  en: "A one-button rhythm platformer created by GPT-6 Astra (ChatGPT) using the exact same three prompts as Beatbound: press Space, click, or tap to jump obstacles on the beat (MIT)."
+author: modelbehavioryt
+repo:
+  url: https://github.com/modelbehavioryt/claude-vs-chatgpt-dash-game
+  path: chatgpt
+  license: MIT
+play:
+  url: https://modelbehavioryt.github.io/claude-vs-chatgpt-dash-game/chatgpt/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/modelbehavioryt--claude-vs-chatgpt-dash-game--chatgpt/cover.webp
+genre: platformer
+tags:
+  - platformer
+  - music
+  - arcade
+  - model-duel
+  - audio-visual
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6
+  evidence: L3
+  evidence_notes: README 明确标注 GPT-6 Astra (ChatGPT) 与 Claude Fable 5.2 基于同一份 prompts/prompts.md 三段提示词独立生成各自目录全部代码（L3）。
+generation:
+  tool: Codex
+  prompt_url: https://github.com/modelbehavioryt/claude-vs-chatgpt-dash-game/blob/main/prompts/prompts.md
+  notes: 三段提示词同题对决，《Beatbound》的 GPT-6 Astra 对手构建。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-11-22

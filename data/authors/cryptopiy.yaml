@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: cryptopiy
+name: Cryptopiy
+github: Cryptopiy
+avatar: https://avatars.githubusercontent.com/u/358316103?v=4
+claimed: false

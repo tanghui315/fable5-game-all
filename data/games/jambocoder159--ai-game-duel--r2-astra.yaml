@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jambocoder159--ai-game-duel--r2-astra
+slug: lantern-drift-astra
+kind: game
+status: published
+title:
+  zh: 天燈漂流 · 木刻版（GPT-6.2 Astra）
+  en: Lantern Drift · Woodblock (GPT-6.2 Astra)
+summary:
+  zh: 双回合对决第二回合同题作品：GPT-6.2 Astra 按 GG-skills v4.0 规范在 42 分 11 秒零人工介入完成，采用自绘木刻套色画风、React 19 + TypeScript 与四语支持。
+  en: "Round 2 Lantern Drift build made with GG-skills v4.0: GPT-6.2 Astra completed the React 19 + TypeScript four-language build in 42m11s with zero human intervention and a self-generated woodblock print aesthetic."
+author: jambocoder159
+repo:
+  url: https://github.com/jambocoder159/ai-game-duel
+  path: versions/r2-astra
+play:
+  url: https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jambocoder159--ai-game-duel--r2-astra/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - canvas
+  - model-duel
+  - atmospheric
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.2
+  evidence: L2
+  evidence_notes: README 记录第二回合基于 GG-skills v4.0 构建，GPT-6.2 Astra 自主生图并耗时 42 分 11 秒、介入 0 次完成（L2）。
+generation:
+  tool: Codex
+  duration_min: 42.2
+  notes: GG-skills v4.0，木刻套色画风，0 次人工介入，支持四语界面。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-11-18

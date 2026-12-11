@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: modelbehavioryt--claude-vs-chatgpt-ai-games--chatgpt
+slug: sundown-syndicate
+kind: game
+status: published
+title:
+  zh: "Sundown Syndicate: Port Azure（GPT-6.2 Astra）"
+  en: "Sundown Syndicate: Port Azure (GPT-6.2 Astra)"
+summary:
+  zh: 与《Palmera Heat》同用一份一小时提示词生成的 GTA 风格 3D 开放世界犯罪游戏（GPT-6.2 Astra 生成）：在港口都市驾车穿行、探索街区，全部代码由模型直接生成未经手工修改（MIT 开源）。
+  en: "A GTA-style 3D open-world crime game in Port Azure built in one hour by GPT-6.2 Astra under the same prompt as Palmera Heat — untouched AI-written browser code (MIT)."
+author: modelbehavioryt
+repo:
+  url: https://github.com/modelbehavioryt/claude-vs-chatgpt-ai-games
+  path: browser/chatgpt
+  license: MIT
+play:
+  url: https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/modelbehavioryt--claude-vs-chatgpt-ai-games--chatgpt/cover.webp
+genre: sandbox
+tags:
+  - open-world
+  - driving
+  - 3d
+  - threejs
+  - model-duel
+  - sandbox
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.2
+  evidence: L3
+  evidence_notes: README 表格明确 GPT-6.2 Astra (ChatGPT) 与 Claude Fable 5.2 各用一小时按同一 prompts/browser-1-hour.txt 生成代码，未经人工修复（L3）。
+generation:
+  tool: Codex
+  prompt_url: https://github.com/modelbehavioryt/claude-vs-chatgpt-ai-games/blob/main/prompts/browser-1-hour.txt
+  duration_min: 60
+  notes: 1 小时浏览器回合原始输出，与《Palmera Heat》同题对比。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-11-22

@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: iammonzurul--kinetic-wave--opus
+slug: kinetic-wave-opus
+kind: demo
+status: published
+title:
+  zh: 悬丝动能波雕塑（Opus 5.5 版）
+  en: Kinetic Wave Sculpture (Opus 5.5)
+summary:
+  zh: 与 Fable 5.2、GPT-6.2、Qwen 4 同题打造的悬丝动能波雕塑（Claude Opus 5.5 自主构建）：基于相同需求简报与六项视觉改进提示，在多轮渲染自检中还主动对照了 Three.js 源码实现细节（MIT 开源）。
+  en: "An interactive suspended kinetic-wave sculpture built autonomously by Claude Opus 5.5 from the exact same brief and six refinement notes as the Fable 5.2, GPT-6.2, and Qwen 4 builds, reading Three.js internals during self-review (MIT)."
+author: iammonzurul
+repo:
+  url: https://github.com/iammonzurul/kinetic-wave
+  path: opus
+  license: MIT
+play:
+  url: https://iammonzurul.github.io/kinetic-wave/opus/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/iammonzurul--kinetic-wave--opus/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - animation
+  - model-duel
+  - shaders
+  - lighting
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: 仓库 README 与 brief.md 明确记录 Experiment 2 中由 Claude Opus 5.5 基于同一 brief.md 与六条批注独立编写 opus/ 目录（L3）。
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/iammonzurul/kinetic-wave/blob/main/brief.md
+  notes: Experiment 2 同题四模型对比，Claude Opus 5.5 自主运行渲染测试与源码检索完成。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-09

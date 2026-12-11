@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: modelbehavioryt--fable-vs-opus-block-game--opus
+slug: blockhaven
+kind: game
+status: published
+title:
+  zh: Blockhaven（Opus 5.5 版）
+  en: Blockhaven (Opus 5.5)
+summary:
+  zh: 与《Loamlands》使用完全相同提示词与时限开发的 3D 体素方块生存沙盒（Claude Opus 5.5 生成）：包含采集挖掘、工作台合成、多生态群落与村民交易系统，并支持触屏操作。
+  en: "A 3D voxel block-building survival sandbox written by Claude Opus 5.5 under the exact same prompt and timer as Loamlands — featuring mining, crafting, biomes, mobs, villager trading, and mobile touch controls (MIT)."
+author: modelbehavioryt
+repo:
+  url: https://github.com/modelbehavioryt/fable-vs-opus-block-game
+  path: opus
+  license: MIT
+play:
+  url: https://modelbehavioryt.github.io/fable-vs-opus-block-game/opus/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/modelbehavioryt--fable-vs-opus-block-game--opus/cover.webp
+genre: sandbox
+tags:
+  - voxel
+  - sandbox
+  - 3d
+  - threejs
+  - model-duel
+  - first-person
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: README 明确标注 Claude Opus 5.5 与 Fable 5.2 使用同一份 prompts/prompt.txt 在相同限时内生成 opus/ 目录全部代码（L3）。
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/modelbehavioryt/fable-vs-opus-block-game/blob/main/prompts/prompt.txt
+  notes: 同题限时对决《Loamlands》的 Claude Opus 5.5 对手版本；外加触屏适配层 touch.js。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-11-23

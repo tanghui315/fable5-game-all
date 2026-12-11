@@ -28,6 +28,7 @@
         en: Built in 3 turns as a single-file Three.js scene with polished gallery lighting and ripple physics.
     - id: opus-5-5
       model: Claude Opus 5.5
+      game_id: iammonzurul--kinetic-wave--opus
       title:
         zh: Kinetic Wave (Opus 5.5)
         en: Kinetic Wave (Opus 5.5)
@@ -36,6 +37,7 @@
       repo_path: opus
     - id: gpt-6-2-astra
       model: GPT-6.2 Astra
+      game_id: iammonzurul--kinetic-wave--astra
       title:
         zh: Kinetic Wave Sculpture (Astra)
         en: Kinetic Wave Sculpture (Astra)
@@ -79,6 +81,7 @@
       repo_path: 02_ramen/claude_fable_5_2
     - id: gpt-6-2-astra
       model: GPT-6.2 Astra
+      game_id: lovemage--ai-threejs-blind-test--02-ramen-astra
       title:
         zh: 雨夜拉麵攤 (Astra 6.2)
         en: Rainy Ramen Stall (Astra 6.2)
@@ -128,6 +131,7 @@
       repo_path: fable
     - id: opus-5-5
       model: Claude Opus 5.5
+      game_id: modelbehavioryt--fable-vs-opus-block-game--opus
       title:
         zh: Blockhaven
         en: Blockhaven
@@ -161,6 +165,7 @@
       repo_path: claude
     - id: gpt-6-astra
       model: GPT-6 Astra
+      game_id: modelbehavioryt--claude-vs-chatgpt-dash-game--chatgpt
       title:
         zh: Pulse Relay
         en: Pulse Relay
@@ -193,6 +198,7 @@
       repo_path: browser/claude
     - id: gpt-6-2-astra
       model: GPT-6.2 Astra
+      game_id: modelbehavioryt--claude-vs-chatgpt-ai-games--chatgpt
       title:
         zh: Sundown Syndicate
         en: Sundown Syndicate
@@ -229,6 +235,7 @@
         en: Built in 6m 35s (665 lines of game.js) using 5 shared sprite assets.
     - id: gpt-6-2-astra
       model: GPT-6.2 Astra
+      game_id: jambocoder159--ai-game-duel--astra
       title:
         zh: 夕陽郵航 · 貓掌遊戲室
         en: Sunset Air Post
@@ -269,6 +276,7 @@
         en: Layered paper-cut art direction; hit 47-min cap with 1 human finishing nudge.
     - id: gpt-6-2-astra
       model: GPT-6.2 Astra
+      game_id: jambocoder159--ai-game-duel--r2-astra
       title:
         zh: 天燈漂流 (木刻版)
         en: Lantern Drift (Woodblock)
@@ -279,3 +287,159 @@
       note:
         zh: 木刻套色画风，模型自主生图并在 42 分 11 秒零介入完成。
         en: Woodblock print aesthetic with model-generated art, finished in 42m 11s with 0 nudges.
+
+- id: vecta-open-world
+  title:
+    zh: Vecta 3D 开放世界：Opus 5.5 vs Sonnet 5.5
+    en: Vecta Open World (Opus 5.5 vs Sonnet 5.5)
+  summary:
+    zh: 在 Vecta Agent 中用相同开放世界提示词生成的两版 Three.js 城市快递沙盒，直接对比 Claude Opus 5.5 与 Sonnet 5.5 的成品质感与警察追捕逻辑。
+    en: Same open-world city prompt given to Claude Opus 5.5 and Sonnet 5.5 inside the Vecta agent — compare Courier Run against Harbor Delivery with A* police pursuit.
+  prompt_summary:
+    zh: 构建 Three.js 3D 开放世界都市，支持车辆驾驶、车流与行人、警方追捕系统以及多步快递送货任务。
+    en: Build a Three.js 3D open-world city sandbox featuring drivable vehicles, traffic, pedestrians, police pursuit mechanics, and multi-step courier delivery missions.
+  prompt_url: https://github.com/Cryptopiy/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games/blob/main/prompts/01_mini_open_world.md
+  repo_url: https://github.com/Cryptopiy/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games
+  author: cryptopiy
+  date: "2026-11-18"
+  contenders:
+    - id: opus-5-5
+      model: Claude Opus 5.5
+      game_id: cryptopiy--vecta-sonnet-opus--courier-run
+      title:
+        zh: Courier Run (Opus 5.5)
+        en: Courier Run (Opus 5.5)
+      play_url: https://cryptopiy.github.io/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games/games/opus-5-5-open-world/dist/
+      embeddable: true
+      repo_path: games/opus-5-5-open-world
+      note:
+        zh: 金色跑车快递任务、车流、行人、逮捕系统与小地图。
+        en: Gold car courier mission with traffic, pedestrians, police busts, and minimap.
+    - id: sonnet-5-5
+      model: Claude Sonnet 5.5
+      title:
+        zh: Harbor Delivery (Sonnet 5.5)
+        en: Harbor Delivery (Sonnet 5.5)
+      play_url: https://cryptopiy.github.io/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games/games/sonnet-5-5-open-world/dist/
+      embeddable: true
+      repo_path: games/sonnet-5-5-open-world
+      note:
+        zh: 从车库送车到港口，带 A* 寻路警车与步巡警员。
+        en: Garage-to-harbor car delivery featuring A* police pathfinding and foot officers.
+
+- id: vecta-voxel
+  title:
+    zh: Vecta 体素沙盒：Opus 5.5 vs Sonnet 5.5
+    en: Vecta Voxel Sandbox (Opus 5.5 vs Sonnet 5.5)
+  summary:
+    zh: 同一份 Three.js 体素沙盒提示词对比 Claude Opus 5.5（Blockwild）与 Sonnet 5.5（Cubescape），体验种子地形、AO 光影、昼夜与存档功能。
+    en: Same-prompt voxel sandbox benchmark between Claude Opus 5.5 (Blockwild) and Sonnet 5.5 (Cubescape), comparing seeded terrain, ambient occlusion, fly mode, and saves.
+  prompt_summary:
+    zh: 用 Three.js 实现可基于种子生成地形的 3D 体素沙盒，支持破坏/放置方块、昼夜交替、飞行视角与本地存档。
+    en: Build a Three.js seeded-terrain voxel sandbox supporting block breaking and placing, day/night cycles, flight mode, and world save/load persistence.
+  prompt_url: https://github.com/Cryptopiy/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games/blob/main/prompts/02_voxel_sandbox.md
+  repo_url: https://github.com/Cryptopiy/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games
+  author: cryptopiy
+  date: "2026-11-18"
+  contenders:
+    - id: opus-5-5
+      model: Claude Opus 5.5
+      game_id: cryptopiy--vecta-sonnet-opus--blockwild
+      title:
+        zh: Blockwild (Opus 5.5)
+        en: Blockwild (Opus 5.5)
+      play_url: https://cryptopiy.github.io/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games/games/opus-5-5-blockwild/
+      embeddable: true
+      repo_path: games/opus-5-5-blockwild
+      note:
+        zh: 支持环境光遮蔽（AO）、飞行模式、昼夜循环与世界存档。
+        en: Seeded terrain with ambient occlusion, fly mode, day/night cycle, and saves.
+    - id: sonnet-5-5
+      model: Claude Sonnet 5.5
+      title:
+        zh: Cubescape (Sonnet 5.5)
+        en: Cubescape (Sonnet 5.5)
+      play_url: https://cryptopiy.github.io/Vecta-Sonnet-5.5-vs-Opus-5.5-AI-Games/games/sonnet-5-5-cubescape/
+      embeddable: true
+      repo_path: games/sonnet-5-5-cubescape
+      note:
+        zh: 轻量体素沙盒，包含种子世界、建造拆毁与昼夜保存。
+        en: Lightweight voxel sandbox with seeded worlds, building/breaking, day/night, and saves.
+
+- id: deepseek-vs-gemini-city
+  title:
+    zh: 开放城市对决：DeepSeek V4.1 vs Gemini 3.8
+    en: Mini Open World (DeepSeek V4.1 vs Gemini 3.8)
+  summary:
+    zh: DeepSeek V4.1 Flash 与 Gemini 3.8 Flash 基于完全相同的迷你开放世界提示词生成的 Two-round Three.js 都市驾驶与警匪任务对比。
+    en: Side-by-side comparison of DeepSeek V4.1 Flash and Gemini 3.8 Flash on the same mini open-world city prompt, contrasting vehicle handling, radar HUD, and police chases.
+  prompt_summary:
+    zh: 构建程序化 3D 迷你开放世界城市：支持徒步与驾车、车流与警车追缉以及多步城市运送任务。
+    en: Create a procedural 3D mini open-world city with on-foot and driving controls, traffic, police chases with wanted level, and a multi-step delivery mission.
+  prompt_url: https://github.com/Cryptopiy/DeepSeek-V4.1-Flash-vs-Gemini-3.8-Flash-AI-Games/blob/main/prompts/01_mini_open_world.md
+  repo_url: https://github.com/Cryptopiy/DeepSeek-V4.1-Flash-vs-Gemini-3.8-Flash-AI-Games
+  author: cryptopiy
+  date: "2026-11-19"
+  contenders:
+    - id: deepseek-4-1
+      model: DeepSeek V4.1 Flash
+      game_id: cryptopiy--deepseek-vs-gemini--mini-open-world-ds
+      title:
+        zh: Mini Open World (DeepSeek V4.1)
+        en: Mini Open World (DeepSeek V4.1)
+      play_url: https://cryptopiy.github.io/DeepSeek-V4.1-Flash-vs-Gemini-3.8-Flash-AI-Games/games/deepseek-01-mini-open-world/dist/
+      embeddable: true
+      repo_path: games/deepseek-01-mini-open-world
+      note:
+        zh: 支持步行与驾车切换、城市车流、警察通缉度与三步快递任务。
+        en: On-foot and driving modes, traffic, wanted level police, and 3-step delivery.
+    - id: gemini-3-8
+      model: Gemini 3.8 Flash
+      game_id: cryptopiy--deepseek-vs-gemini--mini-open-world-gem
+      title:
+        zh: Mini Open World (Gemini 3.8)
+        en: Mini Open World (Gemini 3.8)
+      play_url: https://cryptopiy.github.io/DeepSeek-V4.1-Flash-vs-Gemini-3.8-Flash-AI-Games/games/gemini-01-mini-open-world/dist/
+      embeddable: true
+      repo_path: games/gemini-01-mini-open-world
+      note:
+        zh: 含 6 种载具、鸣笛警车、Syndicate Courier 任务与雷达三视角。
+        en: Six vehicle types, siren police, Syndicate Courier mission, radar, and 3 cameras.
+
+- id: deepseek-vs-gemini-crash
+  title:
+    zh: 车辆碰撞物理实验室：DeepSeek V4.1 vs Gemini 3.8
+    en: Car Crash Lab (DeepSeek V4.1 vs Gemini 3.8)
+  summary:
+    zh: 同题汽车碰撞物理实验室对决：直接体验 DeepSeek V4.1 Flash 与 Gemini 3.8 Flash 在动量/恢复系数、撞击损伤区与遥测界面上的差异。
+    en: Same-prompt physics sandbox comparing DeepSeek V4.1 Flash and Gemini 3.8 Flash on vehicle collision momentum, damage zones, flying debris, and telemetry UI.
+  prompt_summary:
+    zh: 构建 3D 汽车碰撞实验沙盒，模拟撞击角度、动量传递、车身损毁分区、碎片飞溅与多次测试数据表。
+    en: Build a 3D car crash physics laboratory simulating impact angle, momentum/restitution, structural damage zones, debris physics, and run-by-run telemetry.
+  prompt_url: https://github.com/Cryptopiy/DeepSeek-V4.1-Flash-vs-Gemini-3.8-Flash-AI-Games/blob/main/prompts/02_car_crash_lab.md
+  repo_url: https://github.com/Cryptopiy/DeepSeek-V4.1-Flash-vs-Gemini-3.8-Flash-AI-Games
+  author: cryptopiy
+  date: "2026-11-19"
+  contenders:
+    - id: deepseek-4-1
+      model: DeepSeek V4.1 Flash
+      title:
+        zh: Car Crash Lab (DeepSeek V4.1)
+        en: Car Crash Lab (DeepSeek V4.1)
+      play_url: https://cryptopiy.github.io/DeepSeek-V4.1-Flash-vs-Gemini-3.8-Flash-AI-Games/games/deepseek-02-car-crash-lab/dist/
+      embeddable: true
+      repo_path: games/deepseek-02-car-crash-lab
+      note:
+        zh: React Three Fiber 实现，包含动量/恢复系数模型、撞击角与历史测试表。
+        en: React Three Fiber simulation with momentum/restitution model, debris, and runs table.
+    - id: gemini-3-8
+      model: Gemini 3.8 Flash
+      title:
+        zh: Car Crash Lab (Gemini 3.8)
+        en: Car Crash Lab (Gemini 3.8)
+      play_url: https://cryptopiy.github.io/DeepSeek-V4.1-Flash-vs-Gemini-3.8-Flash-AI-Games/games/gemini-02-car-crash-lab/dist/
+      embeddable: true
+      repo_path: games/gemini-02-car-crash-lab
+      note:
+        zh: Three.js 实现，带实时遥测、轮胎刹车痕、音效及物理解析面板。
+        en: Three.js build with telemetry, debris, skid marks, sound effects, and physics explainer.
