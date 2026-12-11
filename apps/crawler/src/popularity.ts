@@ -67,7 +67,8 @@ function sameGames(
       recA.plays_7d !== recB.plays_7d ||
       recA.plays_prev_7d !== recB.plays_prev_7d ||
       recA.plays_30d !== recB.plays_30d ||
-      recA.plays_total !== recB.plays_total
+      recA.plays_total !== recB.plays_total ||
+      (recA.upvotes_total ?? 0) !== (recB.upvotes_total ?? 0)
     ) {
       return false;
     }

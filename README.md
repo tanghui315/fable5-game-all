@@ -25,8 +25,9 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 **153 playable browser games** (**146** built with **Fable 5.2**) by **104** authors — **40** with published generation receipts (prompts, turns, or API cost).
 
 - **Play all games**: [stubhall.com](https://stubhall.com/) ([中文版](https://stubhall.com/zh/))
+- **Model duels**: [Same-prompt AI game benchmarks & voting (7 duels)](https://stubhall.com/duels/)
 - **Model hub**: [Fable 5.2 browser games (146)](https://stubhall.com/m/fable-5.2/)
-- **Benchmarks & receipts**: [Generation receipts — prompts, turns & API cost (40)](https://stubhall.com/receipts/)
+- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (40)](https://stubhall.com/receipts/#maker)
 - **Topic hubs**: [3D (59)](https://stubhall.com/t/3d/) · [Mobile (41)](https://stubhall.com/t/mobile/) · [Three.js (36)](https://stubhall.com/t/threejs/) · [Touch (28)](https://stubhall.com/t/touch/) · [Procedural (26)](https://stubhall.com/t/procedural/) · [Single file (21)](https://stubhall.com/t/single-file/) · [Arcade (17)](https://stubhall.com/t/arcade/) · [WebGL (17)](https://stubhall.com/t/webgl/) · [Open world (15)](https://stubhall.com/t/open-world/) · [Driving (14)](https://stubhall.com/t/driving/) · [Racing (10)](https://stubhall.com/t/racing/) · [First-person (9)](https://stubhall.com/t/first-person/)
 - **Feeds & AI/data endpoints**: [RSS](https://stubhall.com/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 

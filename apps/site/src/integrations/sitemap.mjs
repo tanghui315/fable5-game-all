@@ -45,7 +45,7 @@ function maxDate(map, key, date) {
 }
 
 function buildLastmodMap() {
-  const { games, generated } = loadData(resolveDataRoot());
+  const { games, duels, generated } = loadData(resolveDataRoot());
   const map = new Map();
   const modelCounts = new Map();
   const modelDates = new Map();
@@ -53,6 +53,7 @@ function buildLastmodMap() {
   const tagDates = new Map();
   let siteLatest = '';
   let receiptsLatest = '';
+  let duelsLatest = '';
 
   for (const game of games) {
     const isBroken = generated.health[game.play.url]?.status === 'broken';
@@ -98,6 +99,13 @@ function buildLastmodMap() {
   if (receiptsLatest) {
     map.set('/receipts/', receiptsLatest);
     map.set('/zh/receipts/', receiptsLatest);
+  }
+  for (const duel of duels) {
+    if (duel.date > duelsLatest) duelsLatest = duel.date;
+  }
+  if (duelsLatest) {
+    map.set('/duels/', duelsLatest);
+    map.set('/zh/duels/', duelsLatest);
   }
   for (const [model, count] of modelCounts) {
     if (count < MIN_COLLECTION_GAMES) continue;

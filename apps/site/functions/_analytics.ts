@@ -5,8 +5,8 @@ export const GAME_ID_RE = /^[a-z0-9][a-z0-9-]*--[a-z0-9][a-z0-9-]*--[a-z0-9][a-z
 export const BOT_UA_RE =
   /bot|crawler|spider|headless|lighthouse|pingdom|uptime|curl|wget|python-requests|httpclient|scrapy|go-http-client|slurp|facebookexternalhit|twitterbot|discordbot|telegrambot|whatsapp/i;
 
-const MAX_BODY_CHARS = 1024;
-const MAX_GAME_ID_CHARS = 140;
+export const MAX_BODY_CHARS = 1024;
+export const MAX_GAME_ID_CHARS = 140;
 const MAX_SEARCH_CHARS = 64;
 
 export function utcDay(now: Date = new Date()): string {
@@ -35,7 +35,7 @@ function parseOrigin(value: string | null): string | null {
   }
 }
 
-function isAllowedOrigin(request: Request): boolean {
+export function isAllowedOrigin(request: Request): boolean {
   const secFetchSite = request.headers.get('sec-fetch-site');
   if (secFetchSite !== null && secFetchSite !== 'same-origin') {
     return false;
@@ -55,18 +55,26 @@ function isAllowedOrigin(request: Request): boolean {
   }
 }
 
-async function sha256Hex(input: string): Promise<string> {
+export async function sha256Hex(input: string): Promise<string> {
   const bytes = new TextEncoder().encode(input);
   const digest = await crypto.subtle.digest('SHA-256', bytes);
   return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, '0')).join('');
 }
 
-function resolveDefaultCache(): DedupCache | null {
+export function resolveDefaultCache(): DedupCache | null {
   const candidate = (globalThis as unknown as { caches?: { default?: DedupCache } }).caches?.default;
   return candidate ?? null;
 }
 
-function noStore(status: number, body?: string): Response {
+export function clientIp(request: Request): string {
+  return (
+    request.headers.get('cf-connecting-ip') ??
+    request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ??
+    'unknown'
+  );
+}
+
+export function noStore(status: number, body?: string): Response {
   return new Response(body ?? null, {
     status,
     headers: { 'Cache-Control': 'no-store' },
@@ -160,10 +168,7 @@ export async function handleEventPost(
 
   const now = options.now ?? new Date();
   const day = utcDay(now);
-  const ip =
-    request.headers.get('cf-connecting-ip') ??
-    request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ??
-    'unknown';
+  const ip = clientIp(request);
   const cache = 'cache' in options ? (options.cache ?? null) : resolveDefaultCache();
   const dedupKey = `https://dedup.stubhall.internal/${await sha256Hex(`${day}|${ip}|${event}|${target}`)}`;
 
@@ -213,6 +218,7 @@ interface PopularityRow {
   plays_prev_7d: number | null;
   plays_30d: number | null;
   plays_total: number | null;
+  upvotes_total?: number | null;
 }
 
 export async function handlePopularityGet(
@@ -238,14 +244,15 @@ export async function handlePopularityGet(
   const { results } = await env.DB.prepare(
     `SELECT
        game_id,
-       SUM(CASE WHEN day >= ?1 THEN count ELSE 0 END) AS plays_7d,
-       SUM(CASE WHEN day >= ?2 AND day < ?1 THEN count ELSE 0 END) AS plays_prev_7d,
-       SUM(CASE WHEN day >= ?3 THEN count ELSE 0 END) AS plays_30d,
-       SUM(count) AS plays_total
+       SUM(CASE WHEN event IN ('play_start', 'open_external') AND day >= ?1 THEN count ELSE 0 END) AS plays_7d,
+       SUM(CASE WHEN event IN ('play_start', 'open_external') AND day >= ?2 AND day < ?1 THEN count ELSE 0 END) AS plays_prev_7d,
+       SUM(CASE WHEN event IN ('play_start', 'open_external') AND day >= ?3 THEN count ELSE 0 END) AS plays_30d,
+       SUM(CASE WHEN event IN ('play_start', 'open_external') THEN count ELSE 0 END) AS plays_total,
+       SUM(CASE WHEN event = 'upvote' THEN count ELSE 0 END) AS upvotes_total
      FROM game_daily
-     WHERE event IN ('play_start', 'open_external')
+     WHERE event IN ('play_start', 'open_external', 'upvote')
      GROUP BY game_id
-     HAVING plays_total > 0
+     HAVING plays_total > 0 OR upvotes_total > 0
      ORDER BY game_id ASC`,
   )
     .bind(d7, d14, d30)
@@ -253,15 +260,23 @@ export async function handlePopularityGet(
 
   const games: Record<
     string,
-    { plays_7d: number; plays_prev_7d: number; plays_30d: number; plays_total: number }
+    {
+      plays_7d: number;
+      plays_prev_7d: number;
+      plays_30d: number;
+      plays_total: number;
+      upvotes_total?: number;
+    }
   > = {};
 
   for (const row of results) {
+    const upvotes = Number(row.upvotes_total ?? 0);
     games[row.game_id] = {
       plays_7d: Number(row.plays_7d ?? 0),
       plays_prev_7d: Number(row.plays_prev_7d ?? 0),
       plays_30d: Number(row.plays_30d ?? 0),
       plays_total: Number(row.plays_total ?? 0),
+      ...(upvotes > 0 ? { upvotes_total: upvotes } : {}),
     };
   }
 

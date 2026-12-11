@@ -20,3 +20,14 @@ CREATE TABLE IF NOT EXISTS search_daily (
 );
 
 CREATE INDEX IF NOT EXISTS idx_search_daily_day ON search_daily(day);
+
+CREATE TABLE IF NOT EXISTS duel_votes (
+  day TEXT NOT NULL,
+  duel_id TEXT NOT NULL,
+  contender_id TEXT NOT NULL,
+  lang TEXT NOT NULL,
+  count INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, duel_id, contender_id, lang)
+);
+
+CREATE INDEX IF NOT EXISTS idx_duel_votes_duel ON duel_votes(duel_id);

@@ -126,6 +126,7 @@ function buildSection(
     fable52Count: number;
     authorCount: number;
     receiptCount: number;
+    duelCount: number;
     topTags: { tag: string; count: number }[];
     curated: ListedEntry[];
   },
@@ -154,8 +155,9 @@ function buildSection(
       `共收录 **${stats.listedCount} 款可玩网页游戏**（其中 **${stats.fable52Count} 款**使用 **Fable 5.2**），来自 **${stats.authorCount}** 位作者——**${stats.receiptCount} 款**公开了生成小票（提示词、轮数或 API 成本）。`,
       '',
       `- **全部作品试玩**：[stubhall.com/zh/](${SITE}/zh/)（[English](${SITE}/)）`,
+      `- **同题多模型擂台**：[模型对比试玩与投票（${stats.duelCount} 组）](${SITE}/zh/duels/)`,
       `- **模型合集**：[Fable 5.2 网页游戏与演示（${stats.fable52Count}）](${SITE}/zh/m/fable-5.2/)`,
-      `- **成本与轮数统计**：[生成小票汇总（${stats.receiptCount}）](${SITE}/zh/receipts/)`,
+      `- **成本与小票工坊**：[生成小票汇总与卡片生成器（${stats.receiptCount}）](${SITE}/zh/receipts/#maker)`,
       `- **热门标签专题**：${tagLinks.join(' · ')}`,
       `- **订阅与 AI/数据接口**：[RSS 订阅](${SITE}/zh/rss.xml) · [Catalog JSON](${SITE}/catalog.json) · [llms.txt](${SITE}/llms.txt) · [llms-full.txt](${SITE}/llms-full.txt)`,
       '',
@@ -173,8 +175,9 @@ function buildSection(
     `**${stats.listedCount} playable browser games** (**${stats.fable52Count}** built with **Fable 5.2**) by **${stats.authorCount}** authors — **${stats.receiptCount}** with published generation receipts (prompts, turns, or API cost).`,
     '',
     `- **Play all games**: [stubhall.com](${SITE}/) ([中文版](${SITE}/zh/))`,
+    `- **Model duels**: [Same-prompt AI game benchmarks & voting (${stats.duelCount} duels)](${SITE}/duels/)`,
     `- **Model hub**: [Fable 5.2 browser games (${stats.fable52Count})](${SITE}/m/fable-5.2/)`,
-    `- **Benchmarks & receipts**: [Generation receipts — prompts, turns & API cost (${stats.receiptCount})](${SITE}/receipts/)`,
+    `- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (${stats.receiptCount})](${SITE}/receipts/#maker)`,
     `- **Topic hubs**: ${tagLinks.join(' · ')}`,
     `- **Feeds & AI/data endpoints**: [RSS](${SITE}/rss.xml) · [Catalog JSON](${SITE}/catalog.json) · [llms.txt](${SITE}/llms.txt) · [llms-full.txt](${SITE}/llms-full.txt)`,
     '',
@@ -232,6 +235,7 @@ function main(): void {
     fable52Count,
     authorCount: data.authors.length,
     receiptCount,
+    duelCount: data.duels.length,
     topTags,
     curated,
   };

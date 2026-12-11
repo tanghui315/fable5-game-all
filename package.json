@@ -11,6 +11,7 @@
     "build": "pnpm -r build",
     "validate": "tsx packages/schema/src/validate.ts",
     "readme:sync": "tsx scripts/update-readme.ts",
+    "analytics:report": "node scripts/analytics-report.mjs",
     "test": "pnpm -r test",
     "format": "prettier --write .",
     "format:check": "prettier --check ."

@@ -4,20 +4,24 @@ import { parse as parseYaml } from 'yaml';
 import type { ZodType, ZodTypeDef } from 'zod';
 import {
   AuthorSchema,
+  DuelsFileSchema,
   FeaturedFileSchema,
   GameSchema,
   HealthFileSchema,
   PopularityFileSchema,
   RejectedFileSchema,
   ReposFileSchema,
+  SponsorsFileSchema,
   formatZodIssues,
   type Author,
+  type Duel,
   type Featured,
   type Game,
   type HealthFile,
   type PopularityFile,
   type Rejected,
   type ReposFile,
+  type Sponsor,
 } from './schema.js';
 
 /** Error raised when a single data file cannot be parsed or validated. */
@@ -39,6 +43,8 @@ export interface LoadedData {
   rejected: Rejected[];
   /** Ordered game ids for the home hero; empty means "pick automatically". */
   featured: Featured;
+  duels: Duel[];
+  sponsors: Sponsor[];
   generated: {
     repos: ReposFile;
     health: HealthFile;
@@ -120,6 +126,32 @@ export function loadFeaturedFile(file: string): Featured {
   return parseFeaturedYaml(readText(file), file);
 }
 
+export function parseDuels(value: unknown, file = '<duels>'): Duel[] {
+  return parseWith(DuelsFileSchema, value, file, []);
+}
+
+export function parseDuelsYaml(text: string, file = '<duels>'): Duel[] {
+  return parseDuels(parseYamlText(text, file), file);
+}
+
+export function loadDuelsFile(file: string): Duel[] {
+  if (!existsSync(file)) return [];
+  return parseDuelsYaml(readText(file), file);
+}
+
+export function parseSponsors(value: unknown, file = '<sponsors>'): Sponsor[] {
+  return parseWith(SponsorsFileSchema, value, file, []);
+}
+
+export function parseSponsorsYaml(text: string, file = '<sponsors>'): Sponsor[] {
+  return parseSponsors(parseYamlText(text, file), file);
+}
+
+export function loadSponsorsFile(file: string): Sponsor[] {
+  if (!existsSync(file)) return [];
+  return parseSponsorsYaml(readText(file), file);
+}
+
 function parseJsonFile<T>(file: string, schema: ZodType<T, ZodTypeDef, unknown>, fallback: T): T {
   if (!existsSync(file)) return fallback;
   let value: unknown;
@@ -165,6 +197,8 @@ export function loadData(rootDir: string): LoadedData {
     games: listYamlFiles(path.join(dataDir, 'games')).map(loadGameFile),
     rejected: loadRejectedFile(path.join(dataDir, 'rejected.yaml')),
     featured: loadFeaturedFile(path.join(dataDir, 'featured.yaml')),
+    duels: loadDuelsFile(path.join(dataDir, 'duels.yaml')),
+    sponsors: loadSponsorsFile(path.join(dataDir, 'sponsors.yaml')),
     generated: {
       repos: loadReposFile(path.join(dataDir, '_generated', 'repos.json')),
       health: loadHealthFile(path.join(dataDir, '_generated', 'health.json')),

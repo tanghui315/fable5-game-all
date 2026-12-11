@@ -107,7 +107,7 @@ export default function feedsIntegration() {
     hooks: {
       'astro:build:done': ({ dir, logger }) => {
         const outDir = fileURLToPath(dir);
-        const { authors, games, generated } = loadData(resolveDataRoot());
+        const { authors, games, duels, generated } = loadData(resolveDataRoot());
         const authorMap = new Map(authors.map((a) => [a.id, a]));
 
         const listed = games
@@ -181,8 +181,9 @@ export default function feedsIntegration() {
           '## Primary Pages',
           `- [Home (EN)](${SITE}/): Browse, filter, and sort all listed AI browser games`,
           `- [首页 (中文)](${SITE}/zh/): 中文版 AI 网页游戏收录首页`,
-          `- [Generation Receipts & Cost Benchmarks](${SITE}/receipts/): Aggregate cost, turns, duration stats and prompt links`,
-          `- [About, Criteria & Evidence Levels](${SITE}/about/): Inclusion criteria and L1/L2/L3 verification tiers`,
+          `- [Model Duels](${SITE}/duels/): ${duels.length} same-prompt multi-model browser game benchmarks with live voting`,
+          `- [Generation Receipts & Cost Benchmarks](${SITE}/receipts/): Aggregate cost, turns, duration stats, receipt maker and prompt links`,
+          `- [About, Criteria & Sponsorship](${SITE}/about/): Inclusion criteria, L1/L2/L3 verification tiers and Game Jam partnerships`,
           ...qualifyingModels.map(
             ([model, count]) => `- [${model} Browser Games](${SITE}/m/${model}/): ${count} entries`,
           ),
@@ -240,6 +241,7 @@ export default function feedsIntegration() {
           site: `${SITE}/`,
           stats: {
             listed: listed.length,
+            duels: duels.length,
             receipts: receiptCount,
             l3: l3Count,
             cost: costStats,
@@ -247,6 +249,19 @@ export default function feedsIntegration() {
             duration: durStats,
             models: Object.fromEntries(modelCounts),
           },
+          duels: duels.map((duel) => ({
+            id: duel.id,
+            url: `${SITE}/duels/#${duel.id}`,
+            url_zh: `${SITE}/zh/duels/#${duel.id}`,
+            title: duel.title,
+            summary: duel.summary,
+            prompt_summary: duel.prompt_summary,
+            prompt_url: duel.prompt_url ?? null,
+            repo_url: duel.repo_url,
+            author: duel.author,
+            date: duel.date,
+            contenders: duel.contenders,
+          })),
           games: listed.map((game) => ({
             id: game.id,
             slug: game.slug,

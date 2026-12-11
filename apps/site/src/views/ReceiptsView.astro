@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GameCard from '../components/GameCard.astro';
+import ReceiptMaker from '../components/ReceiptMaker.tsx';
+import SponsorSlot from '../components/SponsorSlot.astro';
 import {
   SITE_URL,
   authorName,
@@ -11,9 +13,11 @@ import {
   qualifyingModelSet,
   receiptGames,
   receiptStats,
+  toolStackSummary,
 } from '../lib/data';
 import { gamePath, localePath, modelPath, receiptsPath, t, type Lang } from '../i18n';
 import { receiptsJsonLd } from '../lib/seo';
+import { lookupToolEntry } from '../lib/tools';
 
 interface Props {
   lang: Lang;
@@ -22,10 +26,46 @@ interface Props {
 const { lang } = Astro.props;
 const games = receiptGames();
 const stats = receiptStats();
+const tools = toolStackSummary();
 const modelPages = qualifyingModelSet();
 const canonicalUrl = `${SITE_URL}${localePath(lang, receiptsPath())}`;
 const description = t(lang, 'receipts.description', { count: stats.receiptCount });
 const homeHref = localePath(lang, '/');
+
+const makerStrings = {
+  heading: t(lang, 'receiptMaker.heading'),
+  lede: t(lang, 'receiptMaker.lede'),
+  previewAlt: t(lang, 'receiptMaker.previewAlt'),
+  titleLabel: t(lang, 'receiptMaker.titleLabel'),
+  titleHint: t(lang, 'receiptMaker.titleHint'),
+  titleError: t(lang, 'receiptMaker.titleError'),
+  modelLabel: t(lang, 'receiptMaker.modelLabel'),
+  modelHint: t(lang, 'receiptMaker.modelHint'),
+  modelError: t(lang, 'receiptMaker.modelError'),
+  authorLabel: t(lang, 'receiptMaker.authorLabel'),
+  authorHint: t(lang, 'receiptMaker.authorHint'),
+  toolLabel: t(lang, 'receiptMaker.toolLabel'),
+  toolHint: t(lang, 'receiptMaker.toolHint'),
+  turnsLabel: t(lang, 'receiptMaker.turnsLabel'),
+  turnsHint: t(lang, 'receiptMaker.turnsHint'),
+  turnsError: t(lang, 'receiptMaker.turnsError'),
+  durationLabel: t(lang, 'receiptMaker.durationLabel'),
+  durationHint: t(lang, 'receiptMaker.durationHint'),
+  durationError: t(lang, 'receiptMaker.durationError'),
+  costLabel: t(lang, 'receiptMaker.costLabel'),
+  costHint: t(lang, 'receiptMaker.costHint'),
+  costError: t(lang, 'receiptMaker.costError'),
+  evidenceLegend: t(lang, 'receiptMaker.evidenceLegend'),
+  evidenceL1: `L1 — ${t(lang, 'evidence.L1')}`,
+  evidenceL2: `L2 — ${t(lang, 'evidence.L2')}`,
+  evidenceL3: `L3 — ${t(lang, 'evidence.L3')}`,
+  downloadPng: t(lang, 'receiptMaker.downloadPng'),
+  downloaded: t(lang, 'receiptShare.downloaded'),
+  copyMd: t(lang, 'receiptMaker.copyMd'),
+  copied: t(lang, 'receiptShare.copied'),
+  submitGame: t(lang, 'receiptMaker.submitGame'),
+  errorPrefix: t(lang, 'receiptMaker.errorPrefix'),
+};
 ---
 
 <BaseLayout
@@ -52,6 +92,9 @@ const homeHref = localePath(lang, '/');
           l3Count: formatCount(stats.l3Count, lang),
         })
       }
+    </p>
+    <p class="receipts-jump">
+      <a href="#maker">{t(lang, 'receipts.makerLink')}</a>
     </p>
   </header>
 
@@ -115,19 +158,64 @@ const homeHref = localePath(lang, '/');
     }
   </section>
 
+  <SponsorSlot lang={lang} placement="receipts" />
+
+  {
+    tools.length > 0 && (
+      <section class="receipt-tools-section" aria-labelledby="receipts-tools-title">
+        <div class="receipt-tools-head">
+          <h2 class="section-title" id="receipts-tools-title">
+            {t(lang, 'receipts.toolsTitle')}
+          </h2>
+          <p class="receipt-tools-note">{t(lang, 'receipts.toolsNote')}</p>
+        </div>
+        <ul class="tool-stack-list">
+          {tools.map((item) => {
+            const meta = lookupToolEntry(item.name);
+            const href = meta ? (meta.affiliateUrl ?? meta.officialUrl) : null;
+            const rel = meta?.affiliateUrl ? 'sponsored noopener noreferrer' : 'noopener noreferrer';
+            return (
+              <li class="tool-stack-item">
+                {href ? (
+                  <a class="tool-stack-name" href={href} target="_blank" rel={rel}>
+                    {item.name}
+                  </a>
+                ) : (
+                  <span class="tool-stack-name">{item.name}</span>
+                )}
+                {meta && <span class="tool-stack-cat">{meta.category[lang]}</span>}
+                <span class="tool-stack-count mono">
+                  {t(lang, 'receipts.toolsGames', { count: item.count })}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    )
+  }
+
+  <ReceiptMaker client:load lang={lang} strings={makerStrings} />
+
   <section class="receipt-table-section" aria-labelledby="receipts-table-title">
     <h2 class="section-title" id="receipts-table-title">{t(lang, 'receipts.tableTitle')}</h2>
-    <div class="receipt-table-wrap">
+    <div
+      class="receipt-table-wrap"
+      tabindex="0"
+      role="region"
+      aria-labelledby="receipts-table-title"
+    >
       <table class="receipt-table">
+        <caption class="visually-hidden">{t(lang, 'receipts.tableTitle')}</caption>
         <thead>
           <tr>
-            <th>{t(lang, 'receipts.colGame')}</th>
-            <th>{t(lang, 'receipts.colModel')}</th>
-            <th>{t(lang, 'receipts.colEvidence')}</th>
-            <th class="num">{t(lang, 'receipts.colTurns')}</th>
-            <th class="num">{t(lang, 'receipts.colDuration')}</th>
-            <th class="num">{t(lang, 'receipts.colCost')}</th>
-            <th>{t(lang, 'receipts.colPrompt')}</th>
+            <th scope="col">{t(lang, 'receipts.colGame')}</th>
+            <th scope="col">{t(lang, 'receipts.colModel')}</th>
+            <th scope="col">{t(lang, 'receipts.colEvidence')}</th>
+            <th scope="col" class="num">{t(lang, 'receipts.colTurns')}</th>
+            <th scope="col" class="num">{t(lang, 'receipts.colDuration')}</th>
+            <th scope="col" class="num">{t(lang, 'receipts.colCost')}</th>
+            <th scope="col">{t(lang, 'receipts.colPrompt')}</th>
           </tr>
         </thead>
         <tbody>
@@ -138,12 +226,12 @@ const homeHref = localePath(lang, '/');
               const hasModelPage = modelPages.has(game.model.name);
               return (
                 <tr>
-                  <td>
+                  <th scope="row">
                     <a class="receipt-table-game" href={localePath(lang, gamePath(game.slug))}>
                       {gameTitle(view, lang)}
                     </a>
                     <span class="receipt-table-author">{authorName(view)}</span>
-                  </td>
+                  </th>
                   <td>
                     {hasModelPage ? (
                       <a href={localePath(lang, modelPath(game.model.name))}>{game.model.name}</a>

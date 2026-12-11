@@ -88,5 +88,22 @@ const { lang } = Astro.props;
 
     <h2>{t(lang, 'about.disclaimerTitle')}</h2>
     <p>{t(lang, 'about.disclaimer')}</p>
+
+    <h2 id="sponsor">{t(lang, 'about.partnerTitle')}</h2>
+    <p>{t(lang, 'about.partnerIntro')}</p>
+    <ul>
+      <li>{t(lang, 'about.partnerSlot')}</li>
+      <li>{t(lang, 'about.partnerJam')}</li>
+      <li>{t(lang, 'about.partnerEditorial')}</li>
+    </ul>
+    <p>
+      <a
+        href={`${GITHUB_REPO}/issues/new?title=%5BSponsor%20%2F%20Game%20Jam%5D%20`}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {t(lang, 'about.partnerCta')}
+      </a>
+    </p>
   </div>
 </BaseLayout>

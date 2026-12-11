@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GameCard from '../components/GameCard.astro';
 import Receipt from '../components/Receipt.astro';
+import SponsorSlot from '../components/SponsorSlot.astro';
 import FilterBar from '../components/FilterBar';
 import {
   cardMeta,
@@ -12,7 +13,7 @@ import {
   qualifyingModelSet,
   type GameView,
 } from '../lib/data';
-import { gamePath, kindLabel, localePath, modelPath, receiptsPath, t, tagLabel, type Lang } from '../i18n';
+import { duelsPath, gamePath, kindLabel, localePath, modelPath, receiptsPath, t, tagLabel, type Lang } from '../i18n';
 import { homeJsonLd } from '../lib/seo';
 
 interface Props {
@@ -25,6 +26,7 @@ const games = latestGames();
 const hasFable52Page = qualifyingModelSet().has('fable-5.2');
 const fable52Href = localePath(lang, modelPath('fable-5.2'));
 const receiptsHref = localePath(lang, receiptsPath());
+const duelsHref = localePath(lang, duelsPath());
 const slides = heroSlides().map((view) => ({
   view,
   href: localePath(lang, gamePath(view.game.slug)),
@@ -206,8 +208,11 @@ const filterStrings = {
           )}
           {t(lang, 'home.ledeMid')}
           <a href={receiptsHref}>{t(lang, 'home.ledeReceipts')}</a>
+          {t(lang, 'home.ledeJoin')}
+          <a href={duelsHref}>{t(lang, 'home.ledeDuels')}</a>
           {t(lang, 'home.ledeAfter')}
         </p>
+        <SponsorSlot lang={lang} placement="home" />
         <noscript>
           <p class="noscript-note">{t(lang, 'home.noscript')}</p>
         </noscript>

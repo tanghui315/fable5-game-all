@@ -73,6 +73,11 @@ export function receiptsPath(): string {
   return '/receipts/';
 }
 
+/** Locale-neutral path for the Model Duels comparison page. */
+export function duelsPath(): string {
+  return '/duels/';
+}
+
 function lookup(lang: Lang, key: string, fallback: string): string {
   const dictionary = DICTIONARIES[lang] as Record<string, string | undefined>;
   return dictionary[key] ?? fallback;

@@ -2,8 +2,20 @@
 import { existsSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { DataFileError, listYamlFiles, loadAuthorFile, loadFeaturedFile, loadGameFile, loadHealthFile, loadPopularityFile, loadRejectedFile, loadReposFile } from './load.js';
-import type { Author, Game, HealthFile, PopularityFile, Rejected, ReposFile } from './schema.js';
+import {
+  DataFileError,
+  listYamlFiles,
+  loadAuthorFile,
+  loadDuelsFile,
+  loadFeaturedFile,
+  loadGameFile,
+  loadHealthFile,
+  loadPopularityFile,
+  loadRejectedFile,
+  loadReposFile,
+  loadSponsorsFile,
+} from './load.js';
+import type { Author, Duel, Game, HealthFile, PopularityFile, Rejected, ReposFile, Sponsor } from './schema.js';
 
 /** Upper bound for `media/<id>/cover.webp` (150 KB). */
 export const COVER_MAX_BYTES = 150 * 1024;
@@ -223,6 +235,61 @@ export async function validateData(options: ValidateOptions = {}): Promise<Valid
     rejected = loadRejectedFile(path.join(dataDir, 'rejected.yaml'));
   } catch (error) {
     addLoadError(error, path.join(dataDir, 'rejected.yaml'));
+  }
+
+  const duelsFile = path.join(dataDir, 'duels.yaml');
+  if (existsSync(duelsFile)) {
+    let duels: Duel[] = [];
+    try {
+      duels = loadDuelsFile(duelsFile);
+    } catch (error) {
+      addLoadError(error, duelsFile);
+    }
+    const seenDuels = new Set<string>();
+    const gamesById = new Map(games.map((game) => [game.id, game]));
+    for (const duel of duels) {
+      if (seenDuels.has(duel.id)) addIssue(duelsFile, `duplicate duel id "${duel.id}"`);
+      seenDuels.add(duel.id);
+
+      if (!authorFiles.has(duel.author)) {
+        addIssue(duelsFile, `duel "${duel.id}" author "${duel.author}" not found in data/authors/${duel.author}.yaml`);
+      }
+
+      const seenContenders = new Set<string>();
+      for (const contender of duel.contenders) {
+        if (seenContenders.has(contender.id)) {
+          addIssue(duelsFile, `duel "${duel.id}" has duplicate contender id "${contender.id}"`);
+        }
+        seenContenders.add(contender.id);
+
+        if (contender.game_id !== undefined) {
+          const linked = gamesById.get(contender.game_id);
+          if (linked === undefined) {
+            addIssue(duelsFile, `duel "${duel.id}" contender "${contender.id}" game_id "${contender.game_id}" not found in data/games`);
+          } else if (linked.status !== 'published') {
+            addIssue(duelsFile, `duel "${duel.id}" contender "${contender.id}" game_id "${contender.game_id}" is ${linked.status}, must be published`);
+          }
+        }
+      }
+    }
+  }
+
+  const sponsorsFile = path.join(dataDir, 'sponsors.yaml');
+  if (existsSync(sponsorsFile)) {
+    let sponsors: Sponsor[] = [];
+    try {
+      sponsors = loadSponsorsFile(sponsorsFile);
+    } catch (error) {
+      addLoadError(error, sponsorsFile);
+    }
+    const seenSponsors = new Set<string>();
+    for (const sponsor of sponsors) {
+      if (seenSponsors.has(sponsor.id)) addIssue(sponsorsFile, `duplicate sponsor id "${sponsor.id}"`);
+      seenSponsors.add(sponsor.id);
+      if (!sponsor.url.startsWith('https://')) {
+        addIssue(sponsorsFile, `sponsor "${sponsor.id}" url must use https://`);
+      }
+    }
   }
 
   const generated: Array<[(file: string) => ReposFile | HealthFile | PopularityFile, string]> = [

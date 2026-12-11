@@ -1,4 +1,4 @@
-import type { Author } from '@fable5/schema';
+import type { Author, Duel } from '@fable5/schema';
 import {
   GITHUB_REPO,
   SITE_URL,
@@ -11,6 +11,7 @@ import {
 import {
   HTML_LANG,
   authorPath,
+  duelsPath,
   gamePath,
   genreLabel,
   localePath,
@@ -334,6 +335,39 @@ export function receiptsJsonLd(
     breadcrumbJsonLd([
       { name: t(lang, 'breadcrumb.home'), url: `${SITE_URL}${localePath(lang, '/')}` },
       { name: t(lang, 'receipts.title'), url },
+    ]),
+  ];
+}
+
+export function duelsJsonLd(
+  lang: Lang,
+  url: string,
+  description: string,
+  duels: Duel[],
+): JsonLdObject[] {
+  const baseUrl = `${SITE_URL}${localePath(lang, duelsPath())}`;
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      url,
+      name: t(lang, 'duels.title'),
+      description,
+      inLanguage: HTML_LANG[lang],
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: duels.length,
+        itemListElement: duels.map((duel, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          url: `${baseUrl}#${duel.id}`,
+          name: duel.title[lang] || duel.title.en,
+        })),
+      },
+    },
+    breadcrumbJsonLd([
+      { name: t(lang, 'breadcrumb.home'), url: `${SITE_URL}${localePath(lang, '/')}` },
+      { name: t(lang, 'duels.title'), url },
     ]),
   ];
 }

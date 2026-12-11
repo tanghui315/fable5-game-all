@@ -1,0 +1,20 @@
+# Optional single-slot sponsorship entries.
+# Entries with `active: false` are validated but never rendered, so no empty ad boxes appear.
+#
+# Example:
+# - id: acme-hosting
+#   active: true
+#   placement: [home, receipts, duels]
+#   name: Acme Edge Host
+#   tagline:
+#     zh: 一键部署你的 Three.js / WebGL 游戏，零冷启动。
+#     en: Zero-cold-start edge hosting for Three.js and WebGL browser games.
+#   cta:
+#     zh: 免费试用
+#     en: Try free
+#   url: https://example.com/?ref=stubhall
+#   disclosure:
+#     zh: 赞助合作伙伴 · 编辑独立收录，不影响排行与评测
+#     en: Sponsor · Curatorial decisions remain independent
+
+[]

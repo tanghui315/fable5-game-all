@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { afterAll, describe, expect, it } from 'vitest';
 import {
   authorPath,
+  duelsPath,
   gamePath,
   localePath,
   modelPath,
@@ -11,6 +12,7 @@ import {
   tagPath,
 } from '../src/i18n';
 import {
+  allDuels,
   getSiteData,
   median,
   qualifyingModels,
@@ -20,6 +22,7 @@ import {
 } from '../src/lib/data';
 import {
   aboutJsonLd,
+  duelsJsonLd,
   gameJsonLd,
   homeJsonLd,
   receiptsJsonLd,
@@ -46,6 +49,8 @@ describe('SEO helpers & JSON-LD', () => {
     expect(localePath('zh', modelPath('fable-5.2'))).toBe('/zh/m/fable-5.2/');
     expect(localePath('en', tagPath('3d'))).toBe('/t/3d/');
     expect(localePath('zh', receiptsPath())).toBe('/zh/receipts/');
+    expect(localePath('en', duelsPath())).toBe('/duels/');
+    expect(localePath('zh', duelsPath())).toBe('/zh/duels/');
     expect(localePath('en', '/rss.xml')).toBe('/rss.xml');
     expect(localePath('zh', '/rss.xml')).toBe('/zh/rss.xml');
   });
@@ -116,6 +121,9 @@ describe('SEO helpers & JSON-LD', () => {
       'Dataset',
       'BreadcrumbList',
     ]);
+
+    const duelsLd = duelsJsonLd('zh', 'https://stubhall.com/zh/duels/', 'desc', allDuels());
+    expect(duelsLd.map((item) => item['@type'])).toEqual(['CollectionPage', 'BreadcrumbList']);
   });
 
   it('skips application/ld+json script blocks when collecting CSP hashes', () => {

@@ -1,6 +1,6 @@
 ---
 import { GITHUB_REPO } from '../lib/data';
-import { localePath, receiptsPath, t, type Lang } from '../i18n';
+import { duelsPath, localePath, receiptsPath, t, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -15,6 +15,7 @@ const enPath = localePath('en', path);
 const zhPath = localePath('zh', path);
 const homePath = localePath(lang, '/');
 const gamesActive = path === '/' || path.startsWith('/g/') || path.startsWith('/m/') || path.startsWith('/t/');
+const duelsActive = path.startsWith('/duels');
 const receiptsActive = path.startsWith('/receipts');
 ---
 
@@ -52,6 +53,9 @@ const receiptsActive = path.startsWith('/receipts');
         {t(lang, 'header.games')}
       </a>
       <a href={`${homePath}?kind=demo`}>{t(lang, 'header.demos')}</a>
+      <a class:list={['nav-link', duelsActive && 'on']} href={localePath(lang, duelsPath())} aria-current={duelsActive ? 'page' : undefined}>
+        {t(lang, 'header.duels')}
+      </a>
       <a class:list={['nav-link', receiptsActive && 'on']} href={localePath(lang, receiptsPath())} aria-current={receiptsActive ? 'page' : undefined}>
         {t(lang, 'header.receipts')}
       </a>

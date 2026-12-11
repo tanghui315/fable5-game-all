@@ -153,6 +153,58 @@ export const FeaturedFileSchema = z
   .array(z.string().regex(GAME_ID_PATTERN, 'must be a game id (owner--repo--entry)'))
   .max(12, 'the hero shows at most 12 slides');
 
+export const DuelContenderSchema = z
+  .object({
+    id: z.string().regex(SLUG_PATTERN, 'must be kebab-case (a-z0-9 and single dashes)'),
+    model: z.string().min(1),
+    title: LocalizedTextSchema,
+    play_url: z.string().url(),
+    embeddable: z.boolean().default(true),
+    game_id: z
+      .string()
+      .regex(GAME_ID_PATTERN, 'must be owner--repo--entry (lowercase a-z0-9-)')
+      .optional(),
+    repo_path: z.string().min(1).optional(),
+    turns: z.number().int().nonnegative().optional(),
+    duration_min: z.number().nonnegative().optional(),
+    cost_usd: z.number().nonnegative().optional(),
+    note: LocalizedTextSchema.optional(),
+  })
+  .strict();
+
+export const DuelSchema = z
+  .object({
+    id: z.string().regex(SLUG_PATTERN, 'must be kebab-case (a-z0-9 and single dashes)'),
+    title: LocalizedTextSchema,
+    summary: LocalizedTextSchema,
+    prompt_summary: LocalizedTextSchema,
+    prompt_url: z.string().url().optional(),
+    repo_url: z.string().url(),
+    author: z.string().regex(AUTHOR_ID_PATTERN, 'must be an author id (lowercase a-z0-9-)'),
+    date: isoDate,
+    contenders: z.array(DuelContenderSchema).min(2).max(6),
+  })
+  .strict();
+
+export const DuelsFileSchema = z.array(DuelSchema);
+
+export const SponsorPlacementSchema = z.enum(['home', 'receipts', 'duels']);
+
+export const SponsorSchema = z
+  .object({
+    id: z.string().regex(SLUG_PATTERN, 'must be kebab-case (a-z0-9 and single dashes)'),
+    active: z.boolean().default(false),
+    placement: z.array(SponsorPlacementSchema).min(1),
+    name: z.string().min(1),
+    tagline: LocalizedTextSchema,
+    cta: LocalizedTextSchema,
+    url: z.string().url(),
+    disclosure: LocalizedTextSchema.optional(),
+  })
+  .strict();
+
+export const SponsorsFileSchema = z.array(SponsorSchema);
+
 /** `data/_generated/repos.json` — keyed by repository URL. */
 export const RepoRecordSchema = z
   .object({
@@ -186,6 +238,7 @@ export const PopularityRecordSchema = z
     plays_prev_7d: z.number().int().nonnegative(),
     plays_30d: z.number().int().nonnegative(),
     plays_total: z.number().int().nonnegative(),
+    upvotes_total: z.number().int().nonnegative().optional(),
   })
   .passthrough();
 
@@ -218,6 +271,12 @@ export type Author = z.infer<typeof AuthorSchema>;
 export type AuthorInput = z.input<typeof AuthorSchema>;
 export type Rejected = z.infer<typeof RejectedSchema>;
 export type Featured = z.infer<typeof FeaturedFileSchema>;
+export type DuelContender = z.infer<typeof DuelContenderSchema>;
+export type Duel = z.infer<typeof DuelSchema>;
+export type DuelsFile = z.infer<typeof DuelsFileSchema>;
+export type SponsorPlacement = z.infer<typeof SponsorPlacementSchema>;
+export type Sponsor = z.infer<typeof SponsorSchema>;
+export type SponsorsFile = z.infer<typeof SponsorsFileSchema>;
 export type RepoRecord = z.infer<typeof RepoRecordSchema>;
 export type ReposFile = z.infer<typeof ReposFileSchema>;
 export type HealthRecord = z.infer<typeof HealthRecordSchema>;

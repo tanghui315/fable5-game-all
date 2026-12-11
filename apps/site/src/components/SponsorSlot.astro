@@ -1,0 +1,36 @@
+---
+import type { SponsorPlacement } from '@fable5/schema';
+import { t, type Lang } from '../i18n';
+import { activeSponsors } from '../lib/data';
+
+interface Props {
+  lang: Lang;
+  placement: SponsorPlacement;
+}
+
+const { lang, placement } = Astro.props;
+const sponsor = activeSponsors(placement)[0] ?? null;
+---
+
+{
+  sponsor && (
+    <aside class="sponsor-slot" aria-label={t(lang, 'sponsor.label')} data-pagefind-ignore>
+      <div class="sponsor-copy">
+        <span class="sponsor-pill">{t(lang, 'sponsor.label')}</span>
+        <strong class="sponsor-name">{sponsor.name}</strong>
+        <span class="sponsor-tagline">{sponsor.tagline[lang]}</span>
+        {sponsor.disclosure?.[lang] && (
+          <span class="sponsor-disclosure">{sponsor.disclosure[lang]}</span>
+        )}
+      </div>
+      <a
+        class="btn btn-ghost sponsor-cta"
+        href={sponsor.url}
+        target="_blank"
+        rel="sponsored noopener noreferrer"
+      >
+        {sponsor.cta[lang]}
+      </a>
+    </aside>
+  )
+}

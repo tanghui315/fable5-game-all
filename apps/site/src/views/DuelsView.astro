@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import DuelArena, { type DuelItem } from '../components/DuelArena.tsx';
+import SponsorSlot from '../components/SponsorSlot.astro';
+import {
+  SITE_URL,
+  SUBMIT_URL,
+  allDuels,
+  formatCount,
+  formatDuration,
+  getSiteData,
+} from '../lib/data';
+import { authorPath, duelsPath, gamePath, localePath, t, type Lang } from '../i18n';
+import { duelsJsonLd } from '../lib/seo';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const duels = allDuels();
+const siteData = getSiteData();
+const canonicalUrl = `${SITE_URL}${localePath(lang, duelsPath())}`;
+const homeHref = localePath(lang, '/');
+
+const buildsCount = duels.reduce((sum, duel) => sum + duel.contenders.length, 0);
+const duelItems: DuelItem[] = duels.map((duel) => {
+  const author = siteData.authorById.get(duel.author);
+  return {
+    id: duel.id,
+    title: duel.title[lang] || duel.title.en,
+    summary: duel.summary[lang] || duel.summary.en,
+    promptSummary: duel.prompt_summary[lang] || duel.prompt_summary.en,
+    promptUrl: duel.prompt_url,
+    repoUrl: duel.repo_url,
+    authorName: author?.name ?? duel.author,
+    authorHref: localePath(lang, authorPath(duel.author)),
+    date: duel.date,
+    contenders: duel.contenders.map((contender) => {
+      const linked = contender.game_id ? siteData.byId.get(contender.game_id) : undefined;
+      return {
+        id: contender.id,
+        model: contender.model,
+        title: contender.title[lang] || contender.title.en,
+        playUrl: contender.play_url,
+        embeddable: contender.embeddable,
+        gameId: contender.game_id,
+        detailHref: linked ? localePath(lang, gamePath(linked.game.slug)) : undefined,
+        coverUrl: linked?.coverUrl,
+        repoPath: contender.repo_path,
+        turnsLabel:
+          contender.turns !== undefined ? t(lang, 'common.turns', { turns: contender.turns }) : undefined,
+        durationLabel:
+          contender.duration_min !== undefined
+            ? formatDuration(contender.duration_min, lang)
+            : undefined,
+        note: contender.note ? contender.note[lang] || contender.note.en : undefined,
+      };
+    }),
+  };
+});
+
+const arenaStrings = {
+  promptLabel: t(lang, 'duels.promptLabel'),
+  byAuthor: t(lang, 'common.byAuthor'),
+  viewPrompt: t(lang, 'action.viewPrompt'),
+  viewSource: t(lang, 'action.viewSource'),
+  viewOnStub: t(lang, 'duels.viewOnStub'),
+  playModel: t(lang, 'duels.playModel'),
+  openNewTab: t(lang, 'action.openNewTab'),
+  fullscreen: t(lang, 'action.fullscreen'),
+  exit: t(lang, 'action.exitGame'),
+  notEmbeddable: t(lang, 'player.notEmbeddable'),
+  iframeTitle: t(lang, 'duels.iframeTitle'),
+  voteHeading: t(lang, 'duels.voteHeading'),
+  voteAction: t(lang, 'duels.voteAction'),
+  votedAction: t(lang, 'duels.votedAction'),
+  votesUnit: t(lang, 'duels.votesUnit'),
+  totalVotes: t(lang, 'duels.totalVotes'),
+  voteRecorded: t(lang, 'duels.voteRecorded'),
+  voteAlready: t(lang, 'duels.voteAlready'),
+  stageEmptyHint: t(lang, 'duels.stageEmptyHint'),
+};
+
+const description = t(lang, 'duels.description');
+---
+
+<BaseLayout
+  title={t(lang, 'duels.title')}
+  seoTitle={t(lang, 'duels.seoTitle')}
+  description={description}
+  lang={lang}
+  path={duelsPath()}
+  jsonLd={duelsJsonLd(lang, canonicalUrl, description, duels)}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href={homeHref}>{t(lang, 'breadcrumb.home')}</a>
+    <span aria-hidden="true">/</span>
+    <span>{t(lang, 'duels.title')}</span>
+  </nav>
+
+  <header class="collection-head">
+    <h1 class="page-title">{t(lang, 'duels.title')}</h1>
+    <p class="lede">
+      {
+        t(lang, 'duels.lede', {
+          count: formatCount(duels.length, lang),
+          builds: formatCount(buildsCount, lang),
+        })
+      }
+    </p>
+  </header>
+
+  <SponsorSlot lang={lang} placement="duels" />
+
+  <DuelArena client:load lang={lang} duels={duelItems} strings={arenaStrings} />
+
+  <section class="duel-submit-cta" aria-labelledby="duel-submit-title" data-pagefind-ignore>
+    <h2 id="duel-submit-title">{t(lang, 'duels.submitTitle')}</h2>
+    <p>{t(lang, 'duels.submitBody')}</p>
+    <a class="btn btn-ghost" href={SUBMIT_URL} target="_blank" rel="noopener noreferrer">
+      {t(lang, 'action.submitGame')}
+    </a>
+  </section>
+</BaseLayout>

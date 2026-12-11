@@ -4,13 +4,17 @@ import {
   loadData,
   type Author,
   type Control,
+  type Duel,
   type Game,
   type HealthRecord,
   type PopularityRecord,
   type RepoRecord,
+  type Sponsor,
+  type SponsorPlacement,
 } from '@fable5/schema';
 import { resolveDataRoot } from './data-root.mjs';
 import { t, tagLabel, type Lang } from '../i18n';
+import { normalizeToolName } from './tools';
 
 export const DATA_ROOT = resolveDataRoot();
 
@@ -35,7 +39,7 @@ export const MIN_DISPLAY_PLAYS = 5;
 
 export function computePopularScore(popularity: PopularityRecord | null): number {
   if (!popularity) return 0;
-  return popularity.plays_7d * 2 + popularity.plays_30d;
+  return popularity.plays_7d * 2 + popularity.plays_30d + (popularity.upvotes_total ?? 0) * 3;
 }
 
 export function computeRisingScore(popularity: PopularityRecord | null): number {
@@ -65,6 +69,9 @@ export interface SiteData {
   games: GameView[];
   /** `data/featured.yaml`: ordered game ids for the home hero. */
   featured: string[];
+  duels: Duel[];
+  sponsors: Sponsor[];
+  duelsByGameId: Map<string, Duel[]>;
   bySlug: Map<string, GameView>;
   byId: Map<string, GameView>;
   authorById: Map<string, Author>;
@@ -74,7 +81,7 @@ let cached: SiteData | undefined;
 
 export function getSiteData(): SiteData {
   if (cached) return cached;
-  const { authors, games, generated, featured } = loadData(DATA_ROOT);
+  const { authors, games, generated, featured, duels, sponsors } = loadData(DATA_ROOT);
   const authorById = new Map(authors.map((author) => [author.id, author]));
   const views: GameView[] = games.map((game) => {
     const health = generated.health[game.play.url] ?? null;
@@ -101,10 +108,25 @@ export function getSiteData(): SiteData {
     (a, b) =>
       b.date.localeCompare(a.date) || a.game.title.en.localeCompare(b.game.title.en, 'en'),
   );
+  const sortedDuels = [...duels].sort(
+    (a, b) => b.date.localeCompare(a.date) || a.title.en.localeCompare(b.title.en, 'en'),
+  );
+  const duelsByGameId = new Map<string, Duel[]>();
+  for (const duel of sortedDuels) {
+    for (const contender of duel.contenders) {
+      if (!contender.game_id) continue;
+      const list = duelsByGameId.get(contender.game_id) ?? [];
+      if (!list.includes(duel)) list.push(duel);
+      duelsByGameId.set(contender.game_id, list);
+    }
+  }
   cached = {
     authors,
     games: views,
     featured,
+    duels: sortedDuels,
+    sponsors,
+    duelsByGameId,
     bySlug: new Map(views.map((view) => [view.game.slug, view])),
     byId: new Map(views.map((view) => [view.game.id, view])),
     authorById,
@@ -485,4 +507,36 @@ export function latestPublishedDate(games: GameView[] = listedGames()): string |
     if (view.date > latest) latest = view.date;
   }
   return latest || null;
+}
+
+export function allDuels(): Duel[] {
+  return getSiteData().duels;
+}
+
+export function duelsForGame(gameId: string): Duel[] {
+  return getSiteData().duelsByGameId.get(gameId) ?? [];
+}
+
+export function activeSponsors(placement: SponsorPlacement): Sponsor[] {
+  return getSiteData().sponsors.filter(
+    (sponsor) => sponsor.active && sponsor.placement.includes(placement),
+  );
+}
+
+export interface ToolCount {
+  name: string;
+  count: number;
+}
+
+export function toolStackSummary(): ToolCount[] {
+  const counts = new Map<string, number>();
+  for (const view of listedGames()) {
+    const raw = view.game.generation?.tool?.trim();
+    if (!raw) continue;
+    const normalized = normalizeToolName(raw);
+    counts.set(normalized, (counts.get(normalized) ?? 0) + 1);
+  }
+  return [...counts.entries()]
+    .map(([name, count]) => ({ name, count }))
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'en'));
 }

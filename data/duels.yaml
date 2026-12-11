@@ -1,0 +1,281 @@
+- id: kinetic-wave
+  title:
+    zh: Kinetic Wave · 动力波雕塑四模型对比
+    en: Kinetic Wave 3D Sculpture (4-Model Benchmark)
+  summary:
+    zh: 同一份 Three.js 交互雕塑简报交给四款模型独立完成，可直接在暗室画廊中切换材质、灯光与波纹对比手感。
+    en: Four AI models implemented the exact same Three.js interactive kinetic sculpture brief from scratch. Switch builds to compare physics, shaders, and lighting controls.
+  prompt_summary:
+    zh: 构建暗室画廊中的百丝悬吊 3D 动力波雕塑，支持鼠标点击激起涟漪、多种波形与材质切换及电影景深镜头。
+    en: Build a 3D gallery kinetic wave sculpture of suspended elements with click-to-ripple physics, customizable wave patterns, materials, lighting, and a cinematic camera mode.
+  prompt_url: https://github.com/iamMonzurul/kinetic-wave/blob/main/brief.md
+  repo_url: https://github.com/iamMonzurul/kinetic-wave
+  author: iammonzurul
+  date: "2026-12-10"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: Kinetic Wave (Fable 5.2)
+        en: Kinetic Wave (Fable 5.2)
+      play_url: https://iammonzurul.github.io/kinetic-wave/fable/
+      embeddable: true
+      game_id: iammonzurul--kinetic-wave--fable
+      repo_path: fable
+      turns: 3
+      note:
+        zh: 独立会话 3 轮完成单文件 Three.js 雕塑，质感、涟漪交互与镜头表现最完整。
+        en: Built in 3 turns as a single-file Three.js scene with polished gallery lighting and ripple physics.
+    - id: opus-5-5
+      model: Claude Opus 5.5
+      title:
+        zh: Kinetic Wave (Opus 5.5)
+        en: Kinetic Wave (Opus 5.5)
+      play_url: https://iammonzurul.github.io/kinetic-wave/opus/
+      embeddable: true
+      repo_path: opus
+    - id: gpt-6-2-astra
+      model: GPT-6.2 Astra
+      title:
+        zh: Kinetic Wave Sculpture (Astra)
+        en: Kinetic Wave Sculpture (Astra)
+      play_url: https://iammonzurul.github.io/kinetic-wave/astra/
+      embeddable: true
+      repo_path: astra
+    - id: qwen-4
+      model: Qwen 4-35B
+      title:
+        zh: Kinetic Wave Sculpture (Qwen 4)
+        en: Kinetic Wave Sculpture (Qwen 4)
+      play_url: https://iammonzurul.github.io/kinetic-wave/qwen-vision/04/
+      embeddable: true
+      repo_path: qwen-vision/04
+      note:
+        zh: 本地 Qwen4-35B 经四轮视觉迭代版本。
+        en: Local Qwen4-35B vision-iterated build (round 4).
+
+- id: rainy-ramen-stall
+  title:
+    zh: 雨夜拉麵攤 · 多模型 Three.js 盲测
+    en: Rainy Ramen Stall (4-Model Three.js Blind Test)
+  summary:
+    zh: 同一段 Prompt 要求各模型写出单文件 Three.js 雨夜拉面小游戏：端着拉面碗在雨夜街头躲水洼接配料冲 60 秒连击。
+    en: One pure-code Three.js prompt given blind to four models — move your giant ramen bowl in a rainy neon alley, dodge puddles, catch toppings, and beat the 60-second timer.
+  prompt_summary:
+    zh: 单一 index.html 的 Three.js 3D 霓虹雨夜街头接物挑战游戏，60 秒计时、配料连击计分、支持桌面与触屏。
+    en: Single-file index.html Three.js 3D neon rainy alley arcade catcher with 60-second clock, topping combos, puddle hazards, and touch support.
+  repo_url: https://github.com/lovemage/ai-threejs-blind-test
+  author: lovemage
+  date: "2026-12-08"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: 雨夜拉麵攤 (Fable 5.2)
+        en: Rainy Ramen Stall (Fable 5.2)
+      play_url: https://lovemage.github.io/ai-threejs-blind-test/02_ramen/claude_fable_5_2/
+      embeddable: true
+      game_id: lovemage--ai-threejs-blind-test--02-ramen-fable
+      repo_path: 02_ramen/claude_fable_5_2
+    - id: gpt-6-2-astra
+      model: GPT-6.2 Astra
+      title:
+        zh: 雨夜拉麵攤 (Astra 6.2)
+        en: Rainy Ramen Stall (Astra 6.2)
+      play_url: https://lovemage.github.io/ai-threejs-blind-test/02_ramen/codex_astra_6_2/
+      embeddable: true
+      repo_path: 02_ramen/codex_astra_6_2
+    - id: gemini
+      model: Gemini
+      title:
+        zh: 雨夜拉麵攤 (Gemini)
+        en: Rainy Ramen Stall (Gemini)
+      play_url: https://lovemage.github.io/ai-threejs-blind-test/02_ramen/gemini/
+      embeddable: true
+      repo_path: 02_ramen/gemini
+    - id: deepseek
+      model: DeepSeek
+      title:
+        zh: 雨夜拉麵攤 (DeepSeek)
+        en: Rainy Ramen Stall (DeepSeek)
+      play_url: https://lovemage.github.io/ai-threejs-blind-test/02_ramen/deepseek_flash_max/
+      embeddable: true
+      repo_path: 02_ramen/deepseek_flash_max
+
+- id: block-survival
+  title:
+    zh: Loamlands vs Blockhaven · 体素沙盒生存对决
+    en: Loamlands vs Blockhaven (Voxel Survival Duel)
+  summary:
+    zh: 同一份纯浏览器体素生存游戏提示词，Fable 5.2 与 Opus 5.5 从零生成完整世界、矿洞与程序化音效，一试便知高下。
+    en: Both models received the exact same prompt to build a complete browser voxel survival game from scratch — procedural biomes, caves, crafting, and synthesized audio.
+  prompt_summary:
+    zh: 用种子随机生成平原、森林、雪山、海洋与地下矿洞，第一人称挖掘建造并撑过夜晚的完整体素生存游戏。
+    en: Create a complete browser voxel survival game with seeded biomes, underground caves and ores, first-person building/mining, and day-night survival.
+  prompt_url: https://github.com/modelbehavioryt/fable-vs-opus-block-game/blob/main/prompts/prompt.txt
+  repo_url: https://github.com/modelbehavioryt/fable-vs-opus-block-game
+  author: modelbehavioryt
+  date: "2026-11-23"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: Loamlands
+        en: Loamlands
+      play_url: https://modelbehavioryt.github.io/fable-vs-opus-block-game/fable/
+      embeddable: true
+      game_id: modelbehavioryt--fable-vs-opus-block-game--fable
+      repo_path: fable
+    - id: opus-5-5
+      model: Claude Opus 5.5
+      title:
+        zh: Blockhaven
+        en: Blockhaven
+      play_url: https://modelbehavioryt.github.io/fable-vs-opus-block-game/opus/
+      embeddable: true
+      repo_path: opus
+
+- id: rhythm-dash
+  title:
+    zh: Beatbound vs Pulse Relay · 单键节奏跑酷对决
+    en: Beatbound vs Pulse Relay (Rhythm Runner Duel)
+  summary:
+    zh: 三条完全相同的提示词，零人工改代码：看 Claude Fable 5.2 与 GPT-6 Astra 谁写的音乐同步手感与关卡节奏更好玩。
+    en: Same three prompts in identical order with zero human edits — compare Claude Fable 5.2 and GPT-6 Astra on rhythm sync, level pacing, and synthesized music.
+  prompt_summary:
+    zh: 三关卡单键节奏跑酷游戏：点击/空格跳跃，长按滑翔，穿过发光环翻转重力，全音画均由代码实时生成。
+    en: Build a three-level one-button rhythm platformer where tapping jumps, holding glides, and glowing rings flip gravity — with procedural music and visuals.
+  prompt_url: https://github.com/modelbehavioryt/claude-vs-chatgpt-dash-game/tree/main/prompts
+  repo_url: https://github.com/modelbehavioryt/claude-vs-chatgpt-dash-game
+  author: modelbehavioryt
+  date: "2026-11-23"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: Beatbound
+        en: Beatbound
+      play_url: https://modelbehavioryt.github.io/claude-vs-chatgpt-dash-game/claude/
+      embeddable: true
+      game_id: modelbehavioryt--claude-vs-chatgpt-dash-game--claude
+      repo_path: claude
+    - id: gpt-6-astra
+      model: GPT-6 Astra
+      title:
+        zh: Pulse Relay
+        en: Pulse Relay
+      play_url: https://modelbehavioryt.github.io/claude-vs-chatgpt-dash-game/chatgpt/
+      embeddable: true
+      repo_path: chatgpt
+
+- id: open-world-crime
+  title:
+    zh: Palmera Heat vs Sundown Syndicate · 一小时开放世界对决
+    en: Palmera Heat vs Sundown Syndicate (1-Hour Open World)
+  summary:
+    zh: 同题一小时限时挑战：两位模型各自搭建海滨城市、载具驾驶、通缉等级与任务系统，直接在浏览器中对照试玩。
+    en: Two AI models given one hour and the same prompt to build a GTA-style open-world driving and mission game in the browser with no hand edits.
+  prompt_summary:
+    zh: 限时一小时打造霓虹海滨开放世界驾驶与犯罪动作游戏，含街头车辆、地图导航与任务系统。
+    en: Build a browser-playable open-world driving and mission action game in one hour with vehicles, city streets, wanted heat, and missions.
+  repo_url: https://github.com/modelbehavioryt/claude-vs-chatgpt-ai-games
+  author: modelbehavioryt
+  date: "2026-12-05"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: Palmera Heat
+        en: Palmera Heat
+      play_url: https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/claude/
+      embeddable: true
+      game_id: modelbehavioryt--claude-vs-chatgpt-ai-games--claude
+      repo_path: browser/claude
+    - id: gpt-6-2-astra
+      model: GPT-6.2 Astra
+      title:
+        zh: Sundown Syndicate
+        en: Sundown Syndicate
+      play_url: https://modelbehavioryt.github.io/claude-vs-chatgpt-ai-games/browser/chatgpt/
+      embeddable: true
+      repo_path: browser/chatgpt
+
+- id: sunset-air-mail
+  title:
+    zh: 柑仔的晚霞航空信 vs 夕陽郵航 · 港町纸飞机邮差对决
+    en: Sunset Air Mail Duel (Fable 5.2 vs GPT-6.2 Astra)
+  summary:
+    zh: 第一回合限定命题对比：GPT-6.2 Astra 自绘素材耗时 13.7 分钟完成 262 行代码；Fable 5.2 沿用 5 张素材耗时 6.6 分钟写出 665 行玩法。
+    en: Round 1 head-to-head over the same dusk harbour theme — compare GPT-6.2 Astra's 13.7-min self-illustrated build against Fable 5.2's 6.6-min 665-line implementation.
+  prompt_summary:
+    zh: 纸飞机邮差猫在港町黄昏收集晚霞邮票，每 5 张寄出一封信，躲避或用无敌翻滚吹散雷云。
+    en: Fly a paper-plane postcat at dusk over a harbour town, gather sunset stamps to dispatch letters, and dodge or roll through storm clouds.
+  repo_url: https://github.com/jambocoder159/ai-game-duel
+  author: jambocoder159
+  date: "2026-11-23"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: 柑仔的晚霞航空信
+        en: Ganzi's Sunset Air Mail
+      play_url: https://jambocoder159.github.io/ai-game-duel/versions/fable/
+      embeddable: true
+      game_id: jambocoder159--ai-game-duel--fable
+      repo_path: versions/fable
+      duration_min: 6.6
+      note:
+        zh: 6 分 35 秒完成 665 行 game.js，无敌翻滚吹散雷云机制流畅。
+        en: Built in 6m 35s (665 lines of game.js) using 5 shared sprite assets.
+    - id: gpt-6-2-astra
+      model: GPT-6.2 Astra
+      title:
+        zh: 夕陽郵航 · 貓掌遊戲室
+        en: Sunset Air Post
+      play_url: https://jambocoder159.github.io/ai-game-duel/versions/astra/
+      embeddable: true
+      repo_path: versions/astra
+      duration_min: 13.7
+      note:
+        zh: 模型自行生图并用 13 分 44 秒写出 262 行 game.js。
+        en: Generated its own sprites and built 262 lines of game.js in 13m 44s.
+
+- id: lantern-drift
+  title:
+    zh: 天燈漂流 · GG-skills v4.0 双模型对决
+    en: Lantern Drift Duel (Fable 5.2 vs GPT-6.2 Astra)
+  summary:
+    zh: 第二回合两款模型按同一套 GG-skills v4.0 流程从零搭建 React 19 + TypeScript 四语游戏，分别呈现剪纸风与木刻套色画风。
+    en: Round 2 benchmark following the same GG-skills v4.0 pipeline from scratch with React 19 + TypeScript and 4 languages — paper-cut vs woodblock aesthetics.
+  prompt_summary:
+    zh: 用 GG-skills v4.0 打造夜色山谷护送天灯漂流游戏，避开风雨障碍，支持四语切换与触控操作。
+    en: Build a multi-language React 19 + TypeScript lantern-drifting night valley game using GG-skills v4.0, with paper-cut or woodblock art direction.
+  repo_url: https://github.com/jambocoder159/ai-game-duel
+  author: jambocoder159
+  date: "2026-11-23"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: 天燈漂流 (剪纸版)
+        en: Lantern Drift (Paper-cut)
+      play_url: https://jambocoder159.github.io/ai-game-duel/versions/r2-fable/
+      embeddable: true
+      game_id: jambocoder159--ai-game-duel--r2-fable
+      repo_path: versions/r2-fable
+      duration_min: 47
+      note:
+        zh: 分层剪纸画风，跑到 47 分钟上限后人工介入 1 次收尾。
+        en: Layered paper-cut art direction; hit 47-min cap with 1 human finishing nudge.
+    - id: gpt-6-2-astra
+      model: GPT-6.2 Astra
+      title:
+        zh: 天燈漂流 (木刻版)
+        en: Lantern Drift (Woodblock)
+      play_url: https://jambocoder159.github.io/ai-game-duel/versions/r2-astra/
+      embeddable: true
+      repo_path: versions/r2-astra
+      duration_min: 42.2
+      note:
+        zh: 木刻套色画风，模型自主生图并在 42 分 11 秒零介入完成。
+        en: Woodblock print aesthetic with model-generated art, finished in 42m 11s with 0 nudges.

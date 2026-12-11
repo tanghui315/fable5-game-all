@@ -5,10 +5,13 @@ import Receipt from '../components/Receipt.astro';
 import EvidenceDots from '../components/EvidenceDots.astro';
 import GameCard from '../components/GameCard.astro';
 import BadgeCard from '../components/BadgeCard.astro';
+import UpvoteButton from '../components/UpvoteButton.tsx';
+import ReceiptShareButton from '../components/ReceiptShareButton.tsx';
 import {
   MIN_DISPLAY_PLAYS,
   authorName,
   controlsLabel,
+  duelsForGame,
   formatCount,
   formatMonthDay,
   gameSummary,
@@ -21,7 +24,7 @@ import {
   similarGames,
   type GameView,
 } from '../lib/data';
-import { gamePath, kindLabel, localePath, modelPath, t, tagLabel, tagPath, type Lang } from '../i18n';
+import { duelsPath, gamePath, kindLabel, localePath, modelPath, t, tagLabel, tagPath, type Lang } from '../i18n';
 import { gameJsonLd } from '../lib/seo';
 
 interface Props {
@@ -40,6 +43,8 @@ const summary = gameSummary(view, lang);
 const author = view.author;
 const related: GameView[] = sameRepoGames(view);
 const similar: GameView[] = similarGames(view, 6);
+const gameDuels = duelsForGame(game.id);
+const primaryDuel = gameDuels[0] ?? null;
 const hasModelPage = qualifyingModelSet().has(game.model.name);
 const tagPages = qualifyingTagSet();
 const checkedAt = formatMonthDay(view.health?.checked_at, lang);
@@ -144,6 +149,32 @@ const playsSummary =
     <div class="detail-main">
       <h1 class="detail-title marquee" data-pagefind-meta="title">{title}</h1>
       <p class="detail-summary">{summary}</p>
+
+      <div class="detail-actions" data-pagefind-ignore>
+        <UpvoteButton
+          client:load
+          gameId={game.id}
+          lang={lang}
+          initialCount={view.popularity?.upvotes_total ?? 0}
+          strings={{
+            label: t(lang, 'upvote.label'),
+            votedLabel: t(lang, 'upvote.voted'),
+            ariaLabel: t(lang, 'upvote.aria'),
+            statusAdded: t(lang, 'upvote.recorded'),
+            statusAlready: t(lang, 'upvote.already'),
+          }}
+        />
+        {
+          primaryDuel && (
+            <div class="detail-duel-banner">
+              <span>{t(lang, 'detail.duelBanner')}</span>
+              <a href={`${localePath(lang, duelsPath())}#${primaryDuel.id}`}>
+                {t(lang, 'detail.duelCta')}
+              </a>
+            </div>
+          )
+        }
+      </div>
 
       <div class="detail-facts">
         <p class="fact">
@@ -270,6 +301,32 @@ const playsSummary =
       </section>
 
       <Receipt game={game} lang={lang} />
+      {
+        game.generation && (
+          <ReceiptShareButton
+            client:load
+            input={{
+              title,
+              author: author?.name ?? authorName(view),
+              model: game.model.name,
+              tool: game.generation.tool,
+              turns: game.generation.turns,
+              durationMin: game.generation.duration_min,
+              costUsd: game.generation.cost_usd,
+              evidence: game.model.evidence,
+              slug: game.slug,
+              lang,
+            }}
+            strings={{
+              downloadPng: t(lang, 'receiptShare.downloadPng'),
+              downloading: t(lang, 'receiptShare.downloading'),
+              downloaded: t(lang, 'receiptShare.downloaded'),
+              copyMd: t(lang, 'receiptShare.copyMd'),
+              copied: t(lang, 'receiptShare.copied'),
+            }}
+          />
+        )
+      }
       <BadgeCard lang={lang} slug={game.slug} />
     </aside>
   </div>

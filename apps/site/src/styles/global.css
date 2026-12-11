@@ -121,15 +121,16 @@ ol {
   outline-offset: var(--focus-offset);
 }
 
-.visually-hidden {
+.visually-hidden:where(:not(:focus-within, :active)) {
   position: absolute !important;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
 }
 
 .skip-link {
@@ -287,7 +288,7 @@ ol {
   display: flex;
   flex: 0 0 auto;
   align-items: center;
-  gap: var(--space-5);
+  gap: 18px;
   color: var(--muted);
   font-size: var(--text-15);
 }
@@ -391,7 +392,7 @@ ol {
   color: var(--ink);
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 1260px) {
   .brand-tagline {
     display: none;
   }
@@ -466,6 +467,54 @@ ol {
 
 .footer-links a:hover {
   color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-follow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+
+.footer-follow-label {
+  color: var(--muted);
+}
+
+.footer-copy-rss {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.footer-copy-rss:hover {
+  border-color: var(--line-strong);
+}
+
+.footer-copy-rss.is-copied {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.footer-follow a {
+  color: var(--signal);
+  text-decoration: none;
+}
+
+.footer-follow a:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -1982,7 +2031,9 @@ html[lang^="zh"] .prose {
 }
 
 .receipt-table-wrap {
-  overflow-x: auto;
+  overflow: auto;
+  max-inline-size: 100%;
+  scrollbar-gutter: stable;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
@@ -1990,9 +2041,17 @@ html[lang^="zh"] .prose {
 
 .receipt-table {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   font-size: var(--text-13);
   text-align: left;
+}
+
+.receipt-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  background: var(--surface);
 }
 
 .receipt-table th,
@@ -2000,6 +2059,10 @@ html[lang^="zh"] .prose {
   padding: 12px 14px;
   border-bottom: 1px solid var(--line);
   vertical-align: top;
+}
+
+.receipt-table tbody th {
+  font-weight: 600;
 }
 
 .receipt-table th {
@@ -2046,6 +2109,124 @@ html[lang^="zh"] .prose {
   .receipt-stats-grid {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+.receipts-jump {
+  margin-top: var(--space-3);
+  font-size: var(--text-15);
+}
+
+.receipt-tools-section {
+  margin-bottom: var(--space-7);
+}
+
+.receipt-tools-head {
+  margin-bottom: var(--space-4);
+}
+
+.receipt-tools-note {
+  margin-top: var(--space-2);
+  color: var(--muted);
+  font-size: var(--text-13);
+}
+
+.tool-stack-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tool-stack-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.tool-stack-name {
+  font-weight: 700;
+  font-size: var(--text-15);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+a.tool-stack-name:hover {
+  color: var(--signal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tool-stack-cat {
+  color: var(--muted);
+  font-size: var(--text-13);
+}
+
+.tool-stack-count {
+  margin-top: auto;
+  padding-top: 4px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* ---------- single-slot native sponsor banner ---------- */
+
+.sponsor-slot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.sponsor-copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px var(--space-3);
+  min-width: 0;
+}
+
+.sponsor-pill {
+  padding: 2px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.sponsor-name {
+  color: var(--ink);
+  font-size: var(--text-15);
+}
+
+.sponsor-tagline {
+  color: var(--muted);
+  font-size: var(--text-13);
+}
+
+.sponsor-disclosure {
+  flex-basis: 100%;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sponsor-cta {
+  padding: 9px 18px;
+  font-size: var(--text-13);
 }
 
 /* ---------- reduced motion ---------- */

@@ -7,9 +7,11 @@ import {
   loadData,
   loadPopularityFile,
   parseAuthorYaml,
+  parseDuelsYaml,
   parseFeaturedYaml,
   parseGameYaml,
   parseRejectedYaml,
+  parseSponsorsYaml,
 } from '../src/index';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -141,6 +143,8 @@ source: { discovered_by: manual, discovered_at: 2026-11-15 }
       authors: [],
       games: [],
       featured: [],
+      duels: [],
+      sponsors: [],
       rejected: [],
       generated: { repos: {}, health: {}, popularity: { games: {} } },
     });
@@ -177,5 +181,60 @@ source: { discovered_by: manual, discovered_at: 2026-11-15 }
   it('caps the featured list at 12 slides', () => {
     const ids = Array.from({ length: 13 }, (_, index) => `o--r--e${index}`);
     expect(() => parseFeaturedYaml(ids.map((id) => `- ${id}`).join('\n'))).toThrow(/12/);
+  });
+
+  it('parses duels and sponsors YAML with strict schema validation', () => {
+    const duels = parseDuelsYaml(`
+- id: block-duel
+  title: { zh: 方块生存对比, en: Block Survival Duel }
+  summary: { zh: 同题双模型对照, en: Same-prompt duel }
+  prompt_summary: { zh: 做一款 3D 方块生存游戏, en: Make a 3D block survival game }
+  prompt_url: https://example.com/prompt.txt
+  repo_url: https://github.com/example/duel
+  author: wquguru
+  date: 2026-12-01
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title: { zh: Loamlands, en: Loamlands }
+      play_url: https://example.com/fable/
+      game_id: wquguru--fable52-fps-repro--04-fps
+      turns: 4
+    - id: opus-5-5
+      model: Opus 5.5
+      title: { zh: Blockhaven, en: Blockhaven }
+      play_url: https://example.com/opus/
+`);
+    expect(duels).toHaveLength(1);
+    expect(duels[0]?.contenders[1]?.embeddable).toBe(true);
+
+    expect(() =>
+      parseDuelsYaml(`
+- id: bad-duel
+  title: { zh: 只有一个, en: Only one }
+  summary: { zh: 不够两人, en: Too few contenders }
+  prompt_summary: { zh: 提示词, en: Prompt }
+  repo_url: https://github.com/example/duel
+  author: wquguru
+  date: 2026-12-01
+  contenders:
+    - id: solo
+      model: Fable 5.2
+      title: { zh: Solo, en: Solo }
+      play_url: https://example.com/solo/
+`),
+    ).toThrow(/at least 2/i);
+
+    const sponsors = parseSponsorsYaml(`
+- id: sample-sponsor
+  active: true
+  placement: [home, duels]
+  name: Example Tools
+  tagline: { zh: 示例赞助语, en: Example sponsor tagline }
+  cta: { zh: 立即试用, en: Try now }
+  url: https://example.com/
+`);
+    expect(sponsors[0]?.active).toBe(true);
+    expect(sponsors[0]?.placement).toEqual(['home', 'duels']);
   });
 });

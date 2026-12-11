@@ -1,0 +1,138 @@
+#!/usr/bin/env node
+import { execFileSync } from 'node:child_process';
+import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+const DB_NAME = process.env.STUB_D1_DB || 'stubhall-events';
+const CACHED_WRANGLER =
+  '/Users/tanghui/Library/Caches/pnpm/dlx/twpvtwopl3cdnv5zus74n4rr5m/1a24ac94660-a391/node_modules/.bin/wrangler';
+
+function printHelp() {
+  console.log(`Usage: pnpm analytics:report [--help]
+
+Summarize live D1 traffic, upvotes, Model Duel votes, and zero-hit searches from ${DB_NAME}.
+
+Environment variables:
+  WRANGLER_BIN   Path to wrangler binary (defaults to cached dlx or PATH 'wrangler')
+  STUB_D1_DB     D1 database name (defaults to 'stubhall-events')`);
+}
+
+function resolveWranglerBin() {
+  if (process.env.WRANGLER_BIN) return process.env.WRANGLER_BIN;
+  if (existsSync(CACHED_WRANGLER)) return CACHED_WRANGLER;
+  return 'wrangler';
+}
+
+function queryD1(wranglerBin, sql) {
+  const out = execFileSync(
+    wranglerBin,
+    ['d1', 'execute', DB_NAME, '--remote', '--yes', '--json', '--command', sql],
+    {
+      encoding: 'utf8',
+      cwd: fileURLToPath(new URL('../apps/site', import.meta.url)),
+      stdio: ['ignore', 'pipe', 'pipe'],
+    },
+  );
+  const parsed = JSON.parse(out);
+  const first = Array.isArray(parsed) ? parsed[0] : parsed;
+  if (!first || first.success === false) {
+    throw new Error(`D1 query failed: ${out}`);
+  }
+  return first.results || [];
+}
+
+function printSection(title, headers, rows) {
+  console.log(`\n### ${title}`);
+  if (rows.length === 0) {
+    console.log('(no rows yet)');
+    return;
+  }
+  console.log(`| ${headers.join(' | ')} |`);
+  console.log(`| ${headers.map(() => '---').join(' | ')} |`);
+  for (const row of rows) {
+    console.log(`| ${row.map((cell) => String(cell ?? '').replace(/\|/g, '\\|')).join(' | ')} |`);
+  }
+}
+
+function main() {
+  if (process.argv.includes('--help') || process.argv.includes('-h')) {
+    printHelp();
+    return;
+  }
+
+  const wranglerBin = resolveWranglerBin();
+  const topPlays = queryD1(
+    wranglerBin,
+    `SELECT game_id,
+            SUM(CASE WHEN day >= date('now', '-6 days') THEN count ELSE 0 END) AS plays_7d,
+            SUM(CASE WHEN day >= date('now', '-29 days') THEN count ELSE 0 END) AS plays_30d,
+            SUM(count) AS plays_total
+     FROM game_daily
+     WHERE event IN ('play_start', 'open_external')
+     GROUP BY game_id
+     ORDER BY plays_total DESC, game_id ASC
+     LIMIT 15;`,
+  );
+
+  const topUpvotes = queryD1(
+    wranglerBin,
+    `SELECT game_id, SUM(count) AS upvotes
+     FROM game_daily
+     WHERE event = 'upvote'
+     GROUP BY game_id
+     ORDER BY upvotes DESC, game_id ASC
+     LIMIT 15;`,
+  );
+
+  const duelVotes = queryD1(
+    wranglerBin,
+    `SELECT duel_id, contender_id, SUM(count) AS votes
+     FROM duel_votes
+     GROUP BY duel_id, contender_id
+     ORDER BY duel_id ASC, votes DESC;`,
+  );
+
+  const zeroHits = queryD1(
+    wranglerBin,
+    `SELECT query, lang, SUM(zero_hits) AS misses, SUM(count) AS searches, MAX(day) AS last_seen
+     FROM search_daily
+     WHERE zero_hits > 0 AND day >= date('now', '-29 days')
+     GROUP BY query, lang
+     ORDER BY misses DESC, last_seen DESC
+     LIMIT 20;`,
+  );
+
+  console.log(`# Stub D1 Analytics Report (${new Date().toISOString()})`);
+  printSection(
+    'Top Played Games',
+    ['game_id', 'plays_7d', 'plays_30d', 'plays_total'],
+    topPlays.map((r) => [r.game_id, r.plays_7d, r.plays_30d, r.plays_total]),
+  );
+  printSection(
+    'Top Upvoted Games',
+    ['game_id', 'upvotes'],
+    topUpvotes.map((r) => [r.game_id, r.upvotes]),
+  );
+  printSection(
+    'Model Duel Votes',
+    ['duel_id', 'contender_id', 'votes'],
+    duelVotes.map((r) => [r.duel_id, r.contender_id, r.votes]),
+  );
+  printSection(
+    'Top Zero-Hit Searches (Last 30d)',
+    ['query', 'lang', 'misses', 'searches', 'last_seen'],
+    zeroHits.map((r) => [r.query, r.lang, r.misses, r.searches, r.last_seen]),
+  );
+}
+
+try {
+  main();
+} catch (error) {
+  console.error(
+    `analytics:report failed: ${error instanceof Error ? error.message : String(error)}`,
+  );
+  console.error(
+    'Ensure wrangler is authenticated (`wrangler login` or CLOUDFLARE_API_TOKEN) and WRANGLER_BIN points to wrangler.',
+  );
+  process.exitCode = 1;
+}

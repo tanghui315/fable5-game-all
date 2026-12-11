@@ -1,6 +1,6 @@
 ---
-import { GITHUB_REPO, SUBMIT_URL, TAKEDOWN_URL } from '../lib/data';
-import { localePath, modelPath, receiptsPath, t, type Lang } from '../i18n';
+import { GITHUB_REPO, SITE_URL, SUBMIT_URL, TAKEDOWN_URL } from '../lib/data';
+import { duelsPath, localePath, modelPath, receiptsPath, t, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -8,6 +8,7 @@ interface Props {
 
 const { lang } = Astro.props;
 const rssPath = lang === 'zh' ? '/zh/rss.xml' : '/rss.xml';
+const rssAbsoluteUrl = `${SITE_URL}${rssPath}`;
 ---
 
 <footer class="site-footer" data-pagefind-ignore>
@@ -15,8 +16,10 @@ const rssPath = lang === 'zh' ? '/zh/rss.xml' : '/rss.xml';
     <p>{t(lang, 'footer.disclaimer')}</p>
     <nav class="footer-links" aria-label={t(lang, 'footer.navLabel')}>
       <a href={localePath(lang, modelPath('fable-5.2'))}>{t(lang, 'footer.fable52')}</a>
+      <a href={localePath(lang, duelsPath())}>{t(lang, 'footer.duels')}</a>
       <a href={localePath(lang, receiptsPath())}>{t(lang, 'footer.receipts')}</a>
       <a href={localePath(lang, '/about')}>{t(lang, 'footer.about')}</a>
+      <a href={`${localePath(lang, '/about')}#sponsor`}>{t(lang, 'footer.sponsor')}</a>
       <a href={localePath(lang, '/submit')}>{t(lang, 'footer.submit')}</a>
       <a href={TAKEDOWN_URL} rel="noopener noreferrer">{t(lang, 'footer.takedown')}</a>
       <a href={SUBMIT_URL} rel="noopener noreferrer">{t(lang, 'footer.form')}</a>
@@ -25,5 +28,75 @@ const rssPath = lang === 'zh' ? '/zh/rss.xml' : '/rss.xml';
         >{t(lang, 'footer.repo')}<span aria-hidden="true"> ↗</span></a
       >
     </nav>
+    <div class="footer-follow">
+      <span class="footer-follow-label">{t(lang, 'footer.followTitle')}</span>
+      <button
+        type="button"
+        class="footer-copy-rss"
+        data-copy-rss={rssAbsoluteUrl}
+        data-copied-label={t(lang, 'footer.rssCopied')}
+      >
+        {t(lang, 'footer.copyRss')}
+      </button>
+      <a
+        href={`${GITHUB_REPO}/subscription`}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {t(lang, 'footer.watchGithub')}
+      </a>
+      <span class="visually-hidden" aria-live="polite" data-footer-rss-status></span>
+    </div>
   </div>
 </footer>
+
+<script>
+  const timers = new WeakMap<HTMLButtonElement, number>();
+
+  async function copyRssUrl(text: string): Promise<boolean> {
+    if (navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch {
+        // Fallback below.
+      }
+    }
+    const area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.top = '-9999px';
+    document.body.appendChild(area);
+    area.select();
+    let ok = false;
+    try {
+      ok = document.execCommand('copy');
+    } finally {
+      area.remove();
+    }
+    return ok;
+  }
+
+  document.querySelectorAll<HTMLButtonElement>('[data-copy-rss]').forEach((btn) => {
+    const original = btn.textContent?.trim() ?? '';
+    btn.addEventListener('click', async () => {
+      const text = btn.dataset.copyRss;
+      if (!text) return;
+      const ok = await copyRssUrl(text);
+      if (!ok) return;
+      const copiedLabel = btn.dataset.copiedLabel ?? original;
+      const prevTimer = timers.get(btn);
+      if (prevTimer !== undefined) window.clearTimeout(prevTimer);
+      btn.textContent = copiedLabel;
+      btn.classList.add('is-copied');
+      const status = btn.closest('.footer-follow')?.querySelector<HTMLElement>('[data-footer-rss-status]');
+      if (status) status.textContent = copiedLabel;
+      const nextTimer = window.setTimeout(() => {
+        btn.textContent = original;
+        btn.classList.remove('is-copied');
+      }, 1800);
+      timers.set(btn, nextTimer);
+    });
+  });
+</script>

@@ -189,6 +189,81 @@ describe('validateData', () => {
     expect(messages(result)).toContain('popularity.json');
   });
 
+  describe('data/duels.yaml & data/sponsors.yaml', () => {
+    const validDuelYaml = `
+- id: sample-duel
+  title: { zh: 测试对决, en: Sample Duel }
+  summary: { zh: 对决说明, en: Duel summary }
+  prompt_summary: { zh: 做个游戏, en: Make a game }
+  repo_url: https://github.com/example/duel
+  author: wquguru
+  date: "2026-12-01"
+  contenders:
+    - id: fable
+      model: Fable 5.2
+      title: { zh: Fable, en: Fable }
+      play_url: https://example.com/fable/
+      game_id: wquguru--fable52-fps-repro--04-fps
+    - id: opus
+      model: Opus 5.5
+      title: { zh: Opus, en: Opus }
+      play_url: https://example.com/opus/
+`;
+
+    it('passes when duel references valid author and published game_id', async () => {
+      const root = copyFixture('valid');
+      writeFileSync(path.join(root, 'data', 'duels.yaml'), validDuelYaml);
+      const result = await validateData({ rootDir: root });
+      expect(messages(result)).toBe('');
+      expect(result.ok).toBe(true);
+    });
+
+    it('reports duplicate duel ids, missing authors, and missing game_id', async () => {
+      const root = copyFixture('valid');
+      writeFileSync(
+        path.join(root, 'data', 'duels.yaml'),
+        validDuelYaml
+          .replace('author: wquguru', 'author: ghost-author')
+          .replace('wquguru--fable52-fps-repro--04-fps', 'ghost--repo--entry') +
+          validDuelYaml,
+      );
+      const result = await validateData({ rootDir: root });
+      const text = messages(result);
+      expect(result.ok).toBe(false);
+      expect(text).toContain('author "ghost-author" not found');
+      expect(text).toContain('game_id "ghost--repo--entry" not found');
+      expect(text).toContain('duplicate duel id "sample-duel"');
+    });
+
+    it('enforces unique sponsor ids and https URLs', async () => {
+      const root = copyFixture('valid');
+      writeFileSync(
+        path.join(root, 'data', 'sponsors.yaml'),
+        `
+- id: my-sponsor
+  active: true
+  placement: [home]
+  name: Sponsor One
+  tagline: { zh: 描述, en: Tagline }
+  cta: { zh: 访问, en: Visit }
+  url: http://insecure.example.com/
+- id: my-sponsor
+  active: false
+  placement: [duels]
+  name: Sponsor Two
+  tagline: { zh: 描述, en: Tagline }
+  cta: { zh: 访问, en: Visit }
+  url: https://secure.example.com/
+`,
+      );
+      const result = await validateData({ rootDir: root });
+      const text = messages(result);
+      expect(result.ok).toBe(false);
+      expect(text).toContain('duplicate sponsor id "my-sponsor"');
+      expect(text).toContain('must use https://');
+    });
+  });
+
   describe('--online', () => {
     const fetchOk: typeof fetch = async () => new Response('', { status: 200 });
 

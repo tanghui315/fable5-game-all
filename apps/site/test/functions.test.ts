@@ -4,6 +4,7 @@ import {
   handlePopularityGet,
   normalizeSearchQuery,
 } from '../functions/_analytics';
+import { handleVotesGet, handleVotesPost } from '../functions/_votes';
 import type { D1Database, D1PreparedStatement, D1Result, DedupCache } from '../functions/_types';
 
 interface RecordedCall {
@@ -206,6 +207,133 @@ describe('Pages Functions analytics', () => {
           plays_prev_7d: 2,
           plays_30d: 12,
           plays_total: 18,
+        },
+      },
+    });
+  });
+
+  it('includes upvotes_total in handlePopularityGet when positive', async () => {
+    const { db } = createMockDb([
+      {
+        game_id: 'a--b--c',
+        plays_7d: 4,
+        plays_prev_7d: 1,
+        plays_30d: 9,
+        plays_total: 10,
+        upvotes_total: 6,
+      },
+    ]);
+    const now = new Date('2026-12-06T10:00:00Z');
+    const res = await handlePopularityGet({ DB: db }, now);
+    const json = (await res.json()) as { games: Record<string, { upvotes_total?: number }> };
+    expect(json.games['a--b--c']?.upvotes_total).toBe(6);
+  });
+
+  it('validates and deduplicates game upvotes and duel votes in handleVotesPost', async () => {
+    const now = new Date('2026-12-11T10:00:00Z');
+    const cache = createMemoryCache();
+
+    // Foreign origin rejected
+    const { db: dbForeign } = createMockDb();
+    const foreign = await handleVotesPost(
+      postReq({ kind: 'game', game_id: 'a--b--c', lang: 'en' }, { Origin: 'https://evil.test' }, 'https://stubhall.com/api/votes'),
+      { DB: dbForeign },
+      { cache, now },
+    );
+    expect(foreign.status).toBe(403);
+
+    // Bot UA ignored silently without DB write
+    const { db: dbBot, calls: botCalls } = createMockDb();
+    const botRes = await handleVotesPost(
+      postReq({ kind: 'duel', duel_id: 'kinetic-wave', contender_id: 'fable-5-2', lang: 'en' }, { 'User-Agent': 'Googlebot/2.1' }, 'https://stubhall.com/api/votes'),
+      { DB: dbBot },
+      { cache, now },
+    );
+    expect(botRes.status).toBe(200);
+    expect(botCalls).toHaveLength(0);
+
+    // Invalid slugs rejected
+    const badDuel = await handleVotesPost(
+      postReq({ kind: 'duel', duel_id: 'BAD SLUG', contender_id: 'fable', lang: 'en' }, {}, 'https://stubhall.com/api/votes'),
+      { DB: dbForeign },
+      { cache, now },
+    );
+    expect(badDuel.status).toBe(400);
+
+    // Game upvote writes + deduplicates repeat vote on same IP/day
+    const { db: dbGame, calls: gameCalls } = createMockDb([{ upvotes: 3 }]);
+    const firstGame = await handleVotesPost(
+      postReq({ kind: 'game', game_id: 'a--b--c', lang: 'zh' }, {}, 'https://stubhall.com/api/votes'),
+      { DB: dbGame },
+      { cache, now },
+    );
+    expect(firstGame.status).toBe(200);
+    expect(await firstGame.json()).toEqual({ ok: true, deduped: false, count: 3 });
+
+    const secondGame = await handleVotesPost(
+      postReq({ kind: 'game', game_id: 'a--b--c', lang: 'zh' }, {}, 'https://stubhall.com/api/votes'),
+      { DB: dbGame },
+      { cache, now },
+    );
+    expect(secondGame.status).toBe(200);
+    expect(await secondGame.json()).toEqual({ ok: true, deduped: true, count: 3 });
+    expect(gameCalls.filter((c) => c.sql.includes('INSERT INTO game_daily'))).toHaveLength(1);
+
+    // Duel vote writes once per duel per IP/day even if another contender is clicked
+    const { db: dbDuel, calls: duelCalls } = createMockDb([{ contender_id: 'fable-5-2', votes: 5 }]);
+    const firstDuel = await handleVotesPost(
+      postReq({ kind: 'duel', duel_id: 'kinetic-wave', contender_id: 'fable-5-2', lang: 'en' }, {}, 'https://stubhall.com/api/votes'),
+      { DB: dbDuel },
+      { cache, now },
+    );
+    expect(firstDuel.status).toBe(200);
+    expect(await firstDuel.json()).toEqual({
+      ok: true,
+      deduped: false,
+      counts: { 'fable-5-2': 5 },
+    });
+
+    const repeatDuel = await handleVotesPost(
+      postReq({ kind: 'duel', duel_id: 'kinetic-wave', contender_id: 'opus-5-5', lang: 'en' }, {}, 'https://stubhall.com/api/votes'),
+      { DB: dbDuel },
+      { cache, now },
+    );
+    expect(await repeatDuel.json()).toEqual({
+      ok: true,
+      deduped: true,
+      counts: { 'fable-5-2': 5 },
+    });
+    expect(duelCalls.filter((c) => c.sql.includes('INSERT INTO duel_votes'))).toHaveLength(1);
+  });
+
+  it('serves handleVotesGet for game_id, scope=duels, and full aggregates without touching search_daily', async () => {
+    const now = new Date('2026-12-11T10:00:00Z');
+    const { db: singleDb, calls: singleCalls } = createMockDb([{ upvotes: 11 }]);
+    const singleRes = await handleVotesGet(
+      new Request('https://stubhall.com/api/votes?game_id=a--b--c'),
+      { DB: singleDb },
+      now,
+    );
+    expect(singleRes.status).toBe(200);
+    expect(await singleRes.json()).toEqual({ game_id: 'a--b--c', upvotes: 11 });
+    expect(singleCalls[0]?.sql).not.toContain('search_daily');
+
+    const { db: duelDb } = createMockDb([
+      { duel_id: 'kinetic-wave', contender_id: 'fable-5-2', votes: 9 },
+      { duel_id: 'kinetic-wave', contender_id: 'opus-5-5', votes: 4 },
+    ]);
+    const duelRes = await handleVotesGet(
+      new Request('https://stubhall.com/api/votes?scope=duels'),
+      { DB: duelDb },
+      now,
+    );
+    expect(duelRes.status).toBe(200);
+    expect(await duelRes.json()).toEqual({
+      updated_at: '2026-12-11T10:00:00.000Z',
+      duels: {
+        'kinetic-wave': {
+          'fable-5-2': 9,
+          'opus-5-5': 4,
         },
       },
     });

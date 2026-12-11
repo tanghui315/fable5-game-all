@@ -25,8 +25,9 @@
 共收录 **153 款可玩网页游戏**（其中 **146 款**使用 **Fable 5.2**），来自 **104** 位作者——**40 款**公开了生成小票（提示词、轮数或 API 成本）。
 
 - **全部作品试玩**：[stubhall.com/zh/](https://stubhall.com/zh/)（[English](https://stubhall.com/)）
+- **同题多模型擂台**：[模型对比试玩与投票（7 组）](https://stubhall.com/zh/duels/)
 - **模型合集**：[Fable 5.2 网页游戏与演示（146）](https://stubhall.com/zh/m/fable-5.2/)
-- **成本与轮数统计**：[生成小票汇总（40）](https://stubhall.com/zh/receipts/)
+- **成本与小票工坊**：[生成小票汇总与卡片生成器（40）](https://stubhall.com/zh/receipts/#maker)
 - **热门标签专题**：[3D（59）](https://stubhall.com/zh/t/3d/) · [手机（41）](https://stubhall.com/zh/t/mobile/) · [Three.js（36）](https://stubhall.com/zh/t/threejs/) · [触屏（28）](https://stubhall.com/zh/t/touch/) · [程序化（26）](https://stubhall.com/zh/t/procedural/) · [单文件（21）](https://stubhall.com/zh/t/single-file/) · [街机（17）](https://stubhall.com/zh/t/arcade/) · [WebGL（17）](https://stubhall.com/zh/t/webgl/) · [开放世界（15）](https://stubhall.com/zh/t/open-world/) · [驾驶（14）](https://stubhall.com/zh/t/driving/) · [竞速（10）](https://stubhall.com/zh/t/racing/) · [第一人称（9）](https://stubhall.com/zh/t/first-person/)
 - **订阅与 AI/数据接口**：[RSS 订阅](https://stubhall.com/zh/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
