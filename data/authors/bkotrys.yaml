@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: bkotrys
+name: Bartosz Kotrys
+github: bkotrys
+x: bartkotrys
+website: https://kotrys.dev
+avatar: https://avatars.githubusercontent.com/u/10002717?v=4
+claimed: false

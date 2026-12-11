@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevintngo--pocketling--web
+slug: pocketling
+kind: game
+status: published
+title:
+  zh: Pocketling · 掌心怪兽
+  en: Pocketling
+summary:
+  zh: 拟真注塑塑料挂饰质感的 3D 电子宠物玩具：无任何文字与菜单，用三枚图标胶键喂浆果、抛沙滩球、关灯睡觉，还可旋转机身或戳屏逗弄卡通渲染小怪兽 Tumblenub；仓库公开完整 PROMPT.md。
+  en: "A photorealistic 3D plastic keychain virtual pet in Three.js with zero text or menus: hatch and care for a cel-shaded Tumblenub using three icon buttons, tap/rub the screen, or spin the toy in your hand."
+author: kevin-t-ngo
+repo:
+  url: https://github.com/kevintngo/pocketling
+  license: MIT
+play:
+  url: https://kevintngo.github.io/pocketling/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevintngo--pocketling--web/cover.webp
+  preview: media/kevintngo--pocketling--web/preview.webp
+genre: simulation
+tags:
+  - simulation
+  - 3d
+  - threejs
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "作者 X 发帖（https://x.com/kevin_t_ngo/status/2130233460816248933）说明用 Fable 5.2 与 Three.js 制作，并在仓库公开完整提示词 PROMPT.md（L3）。"
+generation:
+  prompt_url: https://github.com/kevintngo/pocketling/blob/main/PROMPT.md
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-08

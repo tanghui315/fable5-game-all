@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevintngo--starglade--web
+slug: starglade
+kind: game
+status: published
+title:
+  zh: Starglade · 星林竞技场
+  en: Starglade
+summary:
+  zh: 暮光荧光外星丛林背景的科幻像素风 1v1 俯视角 MOBA：在三路地图中任选光枪手 Sola 或重装战士 Vesk，带兵线拆塔推掉敌方核心，含完整技能瞄准、小地图、商店与装备系统。
+  en: "A sci-fi pixel-art 1v1 top-down MOBA set in a bioluminescent twilight jungle: pick lancer Sola or heavy bruiser Vesk across a three-lane map with minion waves, skill telegraphs, shop, minimap and enemy pylons."
+author: kevin-t-ngo
+repo:
+  url: https://github.com/kevintngo/starglade
+play:
+  url: https://kevintngo.github.io/starglade/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevintngo--starglade--web/cover.webp
+genre: strategy
+tags:
+  - strategy
+  - pixel-art
+  - top-down
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "仓库公开完整构建简报 BRIEF.md（注明由 Fable 规划，并配合 fal 模型与自研像素化管线生成美术资源，L3）。"
+generation:
+  prompt_url: https://github.com/kevintngo/starglade/blob/main/BRIEF.md
+  notes: "仓库公开完整构建简报 BRIEF.md（由 Fable 负责规划，fal 多模型生成并管线像素化）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-10

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jjguai166--black-tide-planet--game
+slug: black-tide-planet
+kind: game
+status: published
+title:
+  zh: Black Tide Planet · 黑潮微星
+  en: Black Tide Planet
+summary:
+  zh: 像素风外星微缩世界单文件生存游戏：扮演圆滚滚的八足外星人，在不断吞噬地表的黑潮蔓延前吐丝阻挡、集齐五件飞船部件并守住残骸 45 秒修船逃离。
+  en: "A single-file pixel-art alien survival microworld: play as a round eight-legged alien spinning silk against a creeping black tide, collect five ship parts and defend the wreck for 45 seconds to escape."
+author: jjguai166
+repo:
+  url: https://github.com/jjguai166/black-tide-planet
+  path: game
+play:
+  url: https://jjguai166.github.io/black-tide-planet/game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jjguai166--black-tide-planet--game/cover.webp
+genre: survival
+tags:
+  - pixel-art
+  - single-file
+  - canvas
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "README 明确标注 Made with Claude Fable 5.2 (Anthropic)，仓库同时保留 process/ 渲染器迭代过程与 docs/ 项目文档（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-09

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: xikhar--blight--web
+slug: blight
+kind: game
+status: published
+title:
+  zh: BLIGHT · 枯疫关隘
+  en: BLIGHT
+summary:
+  zh: 浏览器里直接运行的 Three.js 3D 魂系动作演示：操控铠甲骑士闯过围城关隘，用轻重攻击、蓄力、格挡、翻滚与血瓶迎战大厅首领，支持键鼠与标准手柄。
+  en: "A browser-playable Three.js 3D soulslike demo: guide an armoured knight through a siege gatehouse into a boss hall with light/charged attacks, guard, dodge roll, healing flask and full gamepad support."
+author: xikhar
+repo:
+  url: https://github.com/xikhar/blight
+play:
+  url: https://xikhar.github.io/blight/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/xikhar--blight--web/cover.webp
+genre: action
+tags:
+  - 3d
+  - threejs
+  - third-person
+  - boss-fight
+  - webgl
+  - gamepad
+controls:
+  - keyboard
+  - mouse
+  - gamepad
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/xikhar/status/2130128573747036616）说明由 Fable 5.2 在 Blender 完成角色绑定与动画、Three.js 运行，搭配 fal / Tripo H3.5 资产（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-08

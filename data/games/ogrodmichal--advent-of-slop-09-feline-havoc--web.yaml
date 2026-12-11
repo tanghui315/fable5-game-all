@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ogrodmichal--advent-of-slop-09-feline-havoc--web
+slug: feline-havoc
+kind: game
+status: published
+title:
+  zh: Feline Havoc · 圣诞树拆家猫
+  en: Feline Havoc
+summary:
+  zh: Three.js + Rapier 3D 物理猫咪攀爬平台游戏：趁主人回家前在圣诞树枝间二段跳抓边、剪绳砸球刷连击，打翻水杯还会引发树底起火与消防车鸣笛，共 8 种爆笑结局；全代码无外部素材。
+  en: "A 3D Three.js + Rapier physics cat platformer inside a Christmas tree: double-jump, ledge-grab and swat ornaments for combos while dodging icy or snapping boughs—and triggering tree fires across 8 endings."
+author: ogrodmichal
+repo:
+  url: https://github.com/OgrodMichal/advent-of-slop-09-feline-havoc
+play:
+  url: https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ogrodmichal--advent-of-slop-09-feline-havoc--web/cover.webp
+  preview: media/ogrodmichal--advent-of-slop-09-feline-havoc--web/preview.webp
+genre: platformer
+tags:
+  - platformer
+  - 3d
+  - threejs
+  - physics
+  - webaudio
+  - procedural
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: "README 明确记录使用 Claude Code 与模型 ID claude-fable-5-2，单次会话约 30 轮反馈并由机器人自测路线完成，零外部模型与音频文件（L2）。"
+generation:
+  tool: Claude Code
+  turns: 30
+  notes: "从四句话简报出发，在单次 Claude Code 会话中经约 30 轮反馈与脚本化机器人跑图完成。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-09

@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: bkotrys--advent-of-slop-09-feline-havoc--web
+slug: seven-lives
+kind: game
+status: published
+title:
+  zh: Seven lives · 七命落地猫
+  en: Seven lives
+summary:
+  zh: 围绕「猫有七条命」与「四脚着地」打造的 3D Rapier 物理猫咪游戏：瞄准弧线在客厅书架与圣诞树间飞跃撞碎 87 件摆设，并在空中慢动作旋转时精准锁停四爪平稳落地赚取倍率。
+  en: "A 3D Three.js + Rapier physics cat game built around 'seven lives' and landing on all fours: arc-jump across a flat to knock down 87 breakables and time slow-motion midair spins to land upright."
+author: bkotrys
+repo:
+  url: https://github.com/bkotrys/advent-of-slop-09-feline-havoc
+play:
+  url: https://bkotrys.github.io/advent-of-slop-09-feline-havoc/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/bkotrys--advent-of-slop-09-feline-havoc--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - 3d
+  - threejs
+  - physics
+  - procedural
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "README 说明由 Claude Code 使用 Claude Fable 5.2 编写，客厅、87 件可碎物品与程序化骨骼猫咪均零外部资源纯代码生成（L1）。"
+generation:
+  tool: Claude Code
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-09

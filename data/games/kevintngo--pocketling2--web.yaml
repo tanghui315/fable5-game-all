@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevintngo--pocketling2--web
+slug: pocketling-2
+kind: game
+status: published
+title:
+  zh: Pocketling 2 · 掌心怪兽 2
+  en: Pocketling 2
+summary:
+  zh: 全面升级的 12 键宽屏 3D 电子宠物机：在照料、互动与装扮三组按键间喂食、洗泡泡澡、吹泡泡、跳舞表演，支持自定义怪兽外形配色、背景场景、挂链吊饰并一键拍立得留念。
+  en: "An expanded 12-key widescreen 3D pocket pet toy: feed, wash, blow bubbles, teach dances and tricks, customize your monster's colors, backdrop and keychain charms, and snap instant photo prints."
+author: kevin-t-ngo
+repo:
+  url: https://github.com/kevintngo/pocketling2
+  license: MIT
+play:
+  url: https://kevintngo.github.io/pocketling2/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevintngo--pocketling2--web/cover.webp
+genre: simulation
+tags:
+  - simulation
+  - 3d
+  - threejs
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/kevin_t_ngo/status/2130424840687636499）说明用 fal、Fable 5.2 与 Three.js 制作，MIT 开源（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-08

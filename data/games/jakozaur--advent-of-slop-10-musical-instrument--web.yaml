@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jakozaur--advent-of-slop-10-musical-instrument--web
+slug: token-funk
+kind: game
+status: published
+title:
+  zh: Token Funk · 机器人四轨人声节奏
+  en: Token Funk
+summary:
+  zh: 四键机器人人声合唱节奏游戏与合成乐器：无任何音频采样，全部人声（prompt、token、model、data 等词库）和浩室鼓点均由 Web Audio 共振峰实时合成，含闯关谱面、自由即兴与自动演示三种模式。
+  en: "A four-pad robot-choir rhythm game and formant-synth instrument: zero audio samples—every sung AI word and house beat is synthesized live with Web Audio across song mode, 7-bank free jam and auto-play."
+author: jakozaur
+repo:
+  url: https://github.com/jakozaur/advent-of-slop-10-musical-instrument
+play:
+  url: https://jakozaur.github.io/advent-of-slop-10-musical-instrument/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jakozaur--advent-of-slop-10-musical-instrument--web/cover.webp
+  preview: media/jakozaur--advent-of-slop-10-musical-instrument--web/preview.webp
+genre: arcade
+tags:
+  - arcade
+  - music
+  - audio
+  - webaudio
+  - canvas
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "README 写明在单次 Claude Code 会话中由 Claude Fable 5.2 构建（复审 16 个子代理耗用 753,871 tokens），全 Web Audio 实时合成（L1）。"
+generation:
+  tool: Claude Code
+  notes: "单次会话由 Claude Fable 5.2 构建，复审 16 个子代理耗用 753,871 tokens；零外部采样。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-10

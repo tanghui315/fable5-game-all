@@ -22,26 +22,26 @@
 <!-- catalog:start -->
 ## 精选入口与代表作品
 
-共收录 **141 款可玩网页游戏**（其中 **135 款**使用 **Fable 5.2**），来自 **97** 位作者——**32 款**公开了生成小票（提示词、轮数或 API 成本）。
+共收录 **153 款可玩网页游戏**（其中 **146 款**使用 **Fable 5.2**），来自 **104** 位作者——**40 款**公开了生成小票（提示词、轮数或 API 成本）。
 
 - **全部作品试玩**：[stubhall.com/zh/](https://stubhall.com/zh/)（[English](https://stubhall.com/)）
-- **模型合集**：[Fable 5.2 网页游戏与演示（135）](https://stubhall.com/zh/m/fable-5.2/)
-- **成本与轮数统计**：[生成小票汇总（32）](https://stubhall.com/zh/receipts/)
-- **热门标签专题**：[3D（50）](https://stubhall.com/zh/t/3d/) · [手机（31）](https://stubhall.com/zh/t/mobile/) · [Three.js（28）](https://stubhall.com/zh/t/threejs/) · [程序化（23）](https://stubhall.com/zh/t/procedural/) · [触屏（19）](https://stubhall.com/zh/t/touch/) · [单文件（18）](https://stubhall.com/zh/t/single-file/) · [WebGL（15）](https://stubhall.com/zh/t/webgl/) · [驾驶（14）](https://stubhall.com/zh/t/driving/) · [开放世界（14）](https://stubhall.com/zh/t/open-world/) · [街机（13）](https://stubhall.com/zh/t/arcade/) · [竞速（11）](https://stubhall.com/zh/t/racing/) · [第一人称（8）](https://stubhall.com/zh/t/first-person/)
+- **模型合集**：[Fable 5.2 网页游戏与演示（146）](https://stubhall.com/zh/m/fable-5.2/)
+- **成本与轮数统计**：[生成小票汇总（40）](https://stubhall.com/zh/receipts/)
+- **热门标签专题**：[3D（59）](https://stubhall.com/zh/t/3d/) · [手机（41）](https://stubhall.com/zh/t/mobile/) · [Three.js（36）](https://stubhall.com/zh/t/threejs/) · [触屏（28）](https://stubhall.com/zh/t/touch/) · [程序化（26）](https://stubhall.com/zh/t/procedural/) · [单文件（21）](https://stubhall.com/zh/t/single-file/) · [街机（17）](https://stubhall.com/zh/t/arcade/) · [WebGL（17）](https://stubhall.com/zh/t/webgl/) · [开放世界（15）](https://stubhall.com/zh/t/open-world/) · [驾驶（14）](https://stubhall.com/zh/t/driving/) · [竞速（10）](https://stubhall.com/zh/t/racing/) · [第一人称（9）](https://stubhall.com/zh/t/first-person/)
 - **订阅与 AI/数据接口**：[RSS 订阅](https://stubhall.com/zh/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | 作品 | 模型 | 简介 | 小票 / 源码 |
 | --- | --- | --- | --- |
-| [Cinderwatch · 烬守](https://stubhall.com/zh/g/cinderwatch/) | `fable-5.2` | 单文件 HTML 里的 3D 等距视角塔防：4 种三阶升级防御塔守卫五片战场的废墟烽火台，迎战 20 种怪物与每 5… | 547★ · [源码](https://github.com/kevintngo/cinderwatch) |
+| [Cinderwatch · 烬守](https://stubhall.com/zh/g/cinderwatch/) | `fable-5.2` | 单文件 HTML 里的 3D 等距视角塔防：4 种三阶升级防御塔守卫五片战场的废墟烽火台，迎战 20 种怪物与每 5… | 567★ · [源码](https://github.com/kevintngo/cinderwatch) |
 | [Red Clay Chase](https://stubhall.com/zh/g/red-clay-chase/) | `fable-5.2` | GTA 风格的警匪追逐：开着红色敞篷车在浏览器里冲出五级通缉，甩开会撞你、包夹你、刹车阴你的警车。Fable 5.2 用… | 28 轮 · $208.00 · 5★ · [源码](https://github.com/noclipepe/red-clay-chase) |
 | [Firefly Jar · 萤火虫玻璃罐](https://stubhall.com/zh/g/firefly-jar/) | `fable-5.2` | 夏夜黄昏的第一人称小品：手持玻璃罐站在小镇边缘的草地上，趁着天黑前收集 20 只萤火虫再把它们放归夜空；基于… | 20★ · [提示词](https://github.com/StarKnightt/firefly-jar#the-prompt) · [源码](https://github.com/StarKnightt/firefly-jar) |
-| [Vesper — The Drowned Cathedral](https://stubhall.com/zh/g/vesper-drowned-cathedral/) | `gpt-6` | 沉没大教堂里的实时场景研究：等距视角、湿地面反射与手绘羽毛笔光标，点地面走动、拖拽旋转、滚轮缩放。作者用… | 2,685★ · [提示词](https://github.com/achimala/dream-loop#example) · [源码](https://github.com/achimala/dream-loop) |
-| [雾锁山门](https://stubhall.com/zh/g/wumen-gate/) | `fable-5.2` | 雪夜山门前的一场仙侠遭遇战：三段连招、格挡弹反、御剑与大招万剑归宗，打完小怪再迎战二阶段 Boss，带剧情和配音。 | 566★ · [源码](https://github.com/op7418/guizang-game-skill) |
-| [Papertrails · 纸境漫游](https://stubhall.com/zh/g/papertrails/) | `fable-5.2` | 随着脚步展开的无尽立体折纸世界：建筑物与山树会在你走近时像立体书一样弹出，昼夜交替之间在村庄与原野中漫步；Three.js… | 359★ · [源码](https://github.com/xikhar/papertrails) |
+| [Vesper — The Drowned Cathedral](https://stubhall.com/zh/g/vesper-drowned-cathedral/) | `gpt-6` | 沉没大教堂里的实时场景研究：等距视角、湿地面反射与手绘羽毛笔光标，点地面走动、拖拽旋转、滚轮缩放。作者用… | 2,757★ · [提示词](https://github.com/achimala/dream-loop#example) · [源码](https://github.com/achimala/dream-loop) |
+| [雾锁山门](https://stubhall.com/zh/g/wumen-gate/) | `fable-5.2` | 雪夜山门前的一场仙侠遭遇战：三段连招、格挡弹反、御剑与大招万剑归宗，打完小怪再迎战二阶段 Boss，带剧情和配音。 | 578★ · [源码](https://github.com/op7418/guizang-game-skill) |
+| [Papertrails · 纸境漫游](https://stubhall.com/zh/g/papertrails/) | `fable-5.2` | 随着脚步展开的无尽立体折纸世界：建筑物与山树会在你走近时像立体书一样弹出，昼夜交替之间在村庄与原野中漫步；Three.js… | 386★ · [源码](https://github.com/xikhar/papertrails) |
 | [Uno com Escada](https://stubhall.com/zh/g/uno-com-escada/) | `fable-5.2` | 1996 年的菲亚特 Uno Mille，车顶绑着一架铝梯，在 Serra da Mata… | 200★ · [源码](https://github.com/viktorkav/uno-com-escada) |
-| [Atlantis · 金色黄昏亚特兰蒂斯](https://stubhall.com/zh/g/atlantis/) | `fable-5.2` | 96 KB 单文件 HTML、零图片模型与外部库、纯 WebGPU 实时生成的金色黄昏亚特兰蒂斯：环状运河倒映着白石花园城、六… | 164★ · [提示词](https://github.com/Noniv/atlantis/blob/main/prompt.txt) · [源码](https://github.com/Noniv/atlantis) |
-| [硬表面建模台](https://stubhall.com/zh/g/harbor-model-viewer/) | `fable-5.2` | 纯代码拼出带装卸动画的岸桥、215 米货船和红点步枪，可在单文件查看器里切换、旋转、缩放。 | 19 轮 · $10.38 · 135★ · [提示词](https://github.com/wquguru/fable52-fps-repro/blob/main/prompts/03-models.md) · [源码](https://github.com/wquguru/fable52-fps-repro) |
-| [雪迹](https://stubhall.com/zh/g/cold-smoke/) | `fable-5.2` | 一个人、一座山，一路滑到山脚。没有贴图、模型或音频文件——雪山、极光、滑雪者和音乐全部由约 1.8 万行… | 100★ · [源码](https://github.com/huiskylabs/cold-smoke) |
+| [Atlantis · 金色黄昏亚特兰蒂斯](https://stubhall.com/zh/g/atlantis/) | `fable-5.2` | 96 KB 单文件 HTML、零图片模型与外部库、纯 WebGPU 实时生成的金色黄昏亚特兰蒂斯：环状运河倒映着白石花园城、六… | 167★ · [提示词](https://github.com/Noniv/atlantis/blob/main/prompt.txt) · [源码](https://github.com/Noniv/atlantis) |
+| [硬表面建模台](https://stubhall.com/zh/g/harbor-model-viewer/) | `fable-5.2` | 纯代码拼出带装卸动画的岸桥、215 米货船和红点步枪，可在单文件查看器里切换、旋转、缩放。 | 19 轮 · $10.38 · 138★ · [提示词](https://github.com/wquguru/fable52-fps-repro/blob/main/prompts/03-models.md) · [源码](https://github.com/wquguru/fable52-fps-repro) |
+| [雪迹](https://stubhall.com/zh/g/cold-smoke/) | `fable-5.2` | 一个人、一座山，一路滑到山脚。没有贴图、模型或音频文件——雪山、极光、滑雪者和音乐全部由约 1.8 万行… | 110★ · [源码](https://github.com/huiskylabs/cold-smoke) |
 <!-- catalog:end -->
 
 ## 「在票根试玩」作者徽章

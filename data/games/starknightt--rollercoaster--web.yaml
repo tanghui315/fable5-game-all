@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: starknightt--rollercoaster--web
+slug: crimson-comet
+kind: demo
+status: published
+title:
+  zh: Crimson Comet · 绯红彗星过山车
+  en: Crimson Comet
+summary:
+  zh: 纯代码生成的 WebGPU/WebGL2 钢轨过山车第一视角体验：65 米链条爬升、86 度俯冲、大回环、螺旋翻滚、隧道与湖面低飞，含 1500 名游园人群与纯 Web Audio 合成音效；仓库公开未修改完整 PROMPT.md。
+  en: "A zero-asset procedural Three.js (WebGPU with WebGL2 fallback) front-seat steel rollercoaster: climb 65 m, plunge 86 degrees through loops, corkscrews, a tunnel and lakeside turns with synthesized audio and full PROMPT.md."
+author: starknightt
+repo:
+  url: https://github.com/StarKnightt/rollercoaster
+  license: MIT
+play:
+  url: https://starknightt.github.io/rollercoaster/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/starknightt--rollercoaster--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgpu
+  - first-person
+  - procedural
+  - single-file
+  - webaudio
+  - mobile
+  - touch
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: sonnet-5.5
+  evidence: L3
+  evidence_notes: "README 说明由 Claude Code 调用 Claude Sonnet 5.5 基于未修改的 PROMPT.md 纯代码零外部素材构建，MIT 开源（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/StarKnightt/rollercoaster/blob/main/PROMPT.md
+  notes: "由 Claude Sonnet 5.5 配合 world-taste 技能零外部资源纯代码生成单文件 1 MB 体验，含完整未编辑 PROMPT.md。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-08

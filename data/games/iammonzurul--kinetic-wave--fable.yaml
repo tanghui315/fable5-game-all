@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: iammonzurul--kinetic-wave--fable
+slug: kinetic-wave-fable
+kind: demo
+status: published
+title:
+  zh: Kinetic Wave · 动力波雕塑（Fable 5.2）
+  en: Kinetic Wave Sculpture (Fable 5.2)
+summary:
+  zh: 同题四模型对照实验的 Fable 5.2 交互 3D 雕塑：暗室画廊中数百件细丝悬吊几何体随波起伏，可点击激起涟漪、切换波纹/材质/灯光与电影景深模式；仓库完整公开简报与多模型对比。
+  en: "The Claude Fable 5.2 entry in a four-model same-brief Three.js benchmark: hundreds of suspended elements ripple across a dark gallery with customizable patterns, materials, lighting, film mode and full published brief."
+author: iammonzurul
+repo:
+  url: https://github.com/iamMonzurul/kinetic-wave
+  path: fable
+  license: MIT
+play:
+  url: https://iammonzurul.github.io/kinetic-wave/fable/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/iammonzurul--kinetic-wave--fable/cover.webp
+  preview: media/iammonzurul--kinetic-wave--fable/preview.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - model-duel
+  - single-file
+  - atmospheric
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "仓库完整公开原始简报 brief.md、同题四模型对照过程与评测记录，Fable 5.2 版本经 3 轮完成（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/iamMonzurul/kinetic-wave/blob/main/brief.md
+  turns: 3
+  notes: "与 Opus 5.5、GPT-6.2、本地 Qwen4-35B 同简报对照实验，Fable 5.2 独立会话 3 轮产出单文件 Three.js 作品。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-11
+  published_at: 2026-12-10

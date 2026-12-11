@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ogrodmichal--advent-of-slop-10-musical-instrument--web
+slug: pluck-the-halls
+kind: game
+status: published
+title:
+  zh: Pluck the Halls · 金属圣诞吉他
+  en: Pluck the Halls
+summary:
+  zh: 零前端依赖的纯 Canvas 金属摇滚圣诞吉他音游：6 首金属改编圣诞颂歌、3 档难度与五弦双音和弦，顺着吉他指板精准拨响飞来的玻璃挂饰让乐队全速轰鸣。
+  en: "A zero-dependency Canvas + Web Audio metal Christmas rhythm game: shred lead guitar across six heavy-metal carols, three difficulties and five strings with double-note chords as glass baubles fly down the neck."
+author: ogrodmichal
+repo:
+  url: https://github.com/OgrodMichal/advent-of-slop-10-musical-instrument
+play:
+  url: https://ogrodmichal.github.io/advent-of-slop-10-musical-instrument/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ogrodmichal--advent-of-slop-10-musical-instrument--web/cover.webp
+  preview: media/ogrodmichal--advent-of-slop-10-musical-instrument--web/preview.webp
+genre: arcade
+tags:
+  - arcade
+  - music
+  - audio
+  - canvas
+  - webaudio
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "README 写明由 Claude Code 运行 Claude Fable 5.2 构建，零前端库纯 Canvas 与 Web Audio 实现，并记录了提示词迭代要点（L1）。"
+generation:
+  tool: Claude Code
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-10

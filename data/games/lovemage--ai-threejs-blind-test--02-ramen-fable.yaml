@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: lovemage--ai-threejs-blind-test--02-ramen-fable
+slug: rainy-ramen-fable
+kind: game
+status: published
+title:
+  zh: 雨夜拉麵攤 · Rainy Ramen Stall (Fable 5.2)
+  en: Rainy Ramen Stall (Fable 5.2)
+summary:
+  zh: 六款 AI 同 Prompt 纯代码 Three.js 盲测中的 Fable 5.2 参赛作品：在霓虹雨夜街头顶着拉面大碗左右移动，避开水洼接住葱花、海苔、叉烧与溏心蛋连击冲高分，单 HTML 文件即开即玩且支持触控。
+  en: "The Claude Fable 5.2 entry from a 6-model pure-code Three.js blind test: balance a giant bowl in a neon rainy alley to catch falling ramen toppings, chain combos, dodge puddles and beat the 60-second clock."
+author: lovemage
+repo:
+  url: https://github.com/lovemage/ai-threejs-blind-test
+  path: 02_ramen/claude_fable_5_2
+play:
+  url: https://lovemage.github.io/ai-threejs-blind-test/02_ramen/claude_fable_5_2/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/lovemage--ai-threejs-blind-test--02-ramen-fable/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - 3d
+  - threejs
+  - model-duel
+  - single-file
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "仓库为 6 款 AI 同 Prompt 纯代码 Three.js 盲测合集（PR #84），本条目收录 02_ramen/claude_fable_5_2/ 单文件雨夜拉面摊游戏（L1）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-11
+  published_at: 2026-12-08

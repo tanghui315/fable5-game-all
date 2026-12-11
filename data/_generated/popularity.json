@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:52:33.044Z",
+  "updated_at": "2026-12-11T10:01:20.065Z",
   "games": {
     "0xchuckstock--hoppy-meadow--web": {
       "plays_7d": 1,
@@ -14,10 +14,10 @@
       "plays_total": 2
     },
     "aureliengmz--cloud-surfing--web": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 2,
-      "plays_total": 2
+      "plays_30d": 3,
+      "plays_total": 3
     },
     "blendibyl--oil-paint--web": {
       "plays_7d": 1,
@@ -56,10 +56,10 @@
       "plays_total": 1
     },
     "kevintngo--cinderwatch--web": {
-      "plays_7d": 9,
+      "plays_7d": 10,
       "plays_prev_7d": 0,
-      "plays_30d": 9,
-      "plays_total": 9
+      "plays_30d": 10,
+      "plays_total": 10
     },
     "kevintngo--hollowcore--web": {
       "plays_7d": 1,

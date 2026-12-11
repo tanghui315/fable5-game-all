@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: github30--fable52-drive--web
+slug: kansai-drive
+kind: game
+status: published
+title:
+  zh: 関西人に運転を教える · 教关西妹子开车
+  en: Teach a Kansai Local to Drive
+summary:
+  zh: 原生 WebGPU + Rust WASM 构建的大阪梅田实景开放世界驾驶游戏：坐在副驾通过语音或键盘/文字指挥大阪新手司机「明里」穿行由 PLATEAU 与 OSM 真实数据还原的街区，挑战 9 个练车任务（支持五国语言，含简中）。
+  en: "A pure WebGPU + Rust WASM open-world driving game set in real PLATEAU/OSM Osaka-Umeda streets: sit in the passenger seat and coach rookie Kansai driver Akari by live voice or keyboard across 9 driving missions."
+author: github30
+repo:
+  url: https://github.com/GitHub30/fable52-drive
+play:
+  url: https://github30.github.io/fable52-drive/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/github30--fable52-drive--web/cover.webp
+genre: driving
+tags:
+  - driving
+  - open-world
+  - 3d
+  - webgpu
+  - wasm
+  - simulation
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "仓库名明确标注 fable52-drive，整合纯 WebGPU/WGSL、Rust WASM、大阪实景地图与 Gemini Live 语音交互（L1）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-11
+  published_at: 2026-12-10

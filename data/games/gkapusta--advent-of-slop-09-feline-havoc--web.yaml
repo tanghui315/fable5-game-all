@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: gkapusta--advent-of-slop-09-feline-havoc--web
+slug: o-tannenbonk
+kind: game
+status: published
+title:
+  zh: O Tannenbonk · 字符猫拆圣诞树
+  en: O Tannenbonk
+summary:
+  zh: 纯等宽字符绘制的 2D 物理猫咪恶作剧：房间、晃动的圣诞树和能无限拉长的猫咪全由 ASCII 符号构成，60 秒内挥爪把挂饰拍碎成满地标点，甚至能把整棵树推倒；零运行时依赖且发布前零人工试玩。
+  en: "A zero-dependency monospace ASCII physics game: stretch a text cat across a swaying text Christmas tree to swat glyph ornaments into shattering punctuation before the humans return at 18:00."
+author: gkapusta
+repo:
+  url: https://github.com/gkapusta/advent-of-slop-09-feline-havoc
+play:
+  url: https://gkapusta.github.io/advent-of-slop-09-feline-havoc/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/gkapusta--advent-of-slop-09-feline-havoc--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - physics
+  - canvas
+  - webaudio
+  - retro
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "README 明确注明 Model: Claude Fable 5.2 / Agent: Claude Code，单次会话无外部依赖编写并在无头 Chrome 中脚本调优（L1）。"
+generation:
+  tool: Claude Code
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-09

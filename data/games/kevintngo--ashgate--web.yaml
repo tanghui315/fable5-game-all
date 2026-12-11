@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevintngo--ashgate--web
+slug: ashgate
+kind: game
+status: published
+title:
+  zh: Ashgate · 灰门反应堆
+  en: Ashgate
+summary:
+  zh: 夜色绘本风反应堆场景中的 3D 回合制科幻 RPG：实时渲染 3D 角色探索关卡并迎战三种敌人与首领，完整适配桌面端与手机竖屏/横屏触控。
+  en: "A sci-fi turn-based RPG for the browser featuring real-time 3D characters inside a painted reactor at night, with three enemy types, a boss fight, and portrait/landscape mobile support."
+author: kevin-t-ngo
+repo:
+  url: https://github.com/kevintngo/ashgate
+play:
+  url: https://kevintngo.github.io/ashgate/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevintngo--ashgate--web/cover.webp
+  preview: media/kevintngo--ashgate--web/preview.webp
+genre: rpg
+tags:
+  - rpg
+  - 3d
+  - threejs
+  - webgl
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "作者 X 发帖（https://x.com/kevin_t_ngo/status/2130441103069634673）说明用 fal 与 Fable 5.2 制作，仓库内另含 docs/PIPELINE.md 与战斗设计契约（L1）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-11
+  published_at: 2026-12-08
