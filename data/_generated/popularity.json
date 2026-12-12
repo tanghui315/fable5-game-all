@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:16:44.253Z",
+  "updated_at": "2026-12-12T19:49:25.279Z",
   "games": {
     "0xchuckstock--hoppy-meadow--web": {
       "plays_7d": 1,
@@ -61,6 +61,12 @@
       "plays_30d": 1,
       "plays_total": 1
     },
+    "joji228--skyglide--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "jsnnsa--orrow--web": {
       "plays_7d": 2,
       "plays_prev_7d": 0,
@@ -104,6 +110,12 @@
       "plays_total": 1
     },
     "modelbehavioryt--claude-vs-chatgpt-ai-games--chatgpt": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "moggeth--helicoptea--web": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
@@ -164,6 +176,18 @@
       "plays_total": 1
     },
     "starknightt--rollercoaster--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "techkwon--gpt63-oneshot-bench--colosseum": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "techkwon--gpt63-oneshot-bench--pinball": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
