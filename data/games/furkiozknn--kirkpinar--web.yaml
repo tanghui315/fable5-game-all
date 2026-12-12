@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: furkiozknn--kirkpinar--web
+slug: kirkpinar
+kind: game
+status: published
+title:
+  zh: 克尔克珀纳尔油脂摔跤 · Kırkpınar
+  en: Kırkpınar · Oil Wrestling
+summary:
+  zh: 土耳其埃迪尔内草坪上的 3D 物理传统油脂摔跤游戏（Claude Sonnet 5.5 构建）：施展抓握、拉扯、绊摔与过背摔，支持单人金腰带生涯挑战及同键盘双人对战与移动端触控（MIT 开源）。
+  en: "A 3D physics oil-wrestling game near Edirne built by Claude Sonnet 5.5: grip, pull, trip, and throw through a golden belt career or 2-player local matches, with touch support (MIT)."
+author: furkiozknn
+repo:
+  url: https://github.com/Furkiozknn/kirkpinar
+  license: MIT
+play:
+  url: https://furkiozknn.github.io/kirkpinar/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/furkiozknn--kirkpinar--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - physics
+  - arcade
+  - multiplayer
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: sonnet-5.5
+  evidence: L3
+  evidence_notes: "仓库 README 徽章注明 Built by Claude Sonnet 5.5，并保存 prompts/kirkpinar.md 与 prompts/kirkpinar-v2.md（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/Furkiozknn/kirkpinar/blob/main/prompts/kirkpinar.md
+  notes: "含同键盘双人本地对战、物理抓摔系统与移动端触控。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-09

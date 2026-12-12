@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sirmmo--opendorf--web
+slug: opendorf
+kind: game
+status: published
+title:
+  zh: OpenDorf · 3D 六边形中世纪村落
+  en: OpenDorf
+summary:
+  zh: 一块六边形地块一格格子生长的中世纪田园沙盒游戏：拼接森林、麦田、村庄、道路与海岸线，看着居民自动把周边地貌变成运转中的村落，支持离线 PWA（GPL-3.0）。
+  en: "A tranquil 3D hex-tile medieval realm builder powered by Three.js: fit together forests, fields, villages, rivers, and coastlines while villagers animate your growing settlement offline (GPL-3.0)."
+author: sirmmo
+repo:
+  url: https://github.com/sirmmo/opendorf
+  license: GPL-3.0
+play:
+  url: https://sirmmo.github.io/opendorf/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sirmmo--opendorf--web/cover.webp
+genre: strategy
+tags:
+  - 3d
+  - threejs
+  - strategy
+  - sandbox
+  - procedural
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库近期提交包含 Co-Authored-By: Claude Opus 5.5（L2）。"
+generation:
+  tool: Claude Code
+  notes: "Three.js + KayKit 六边形套件，确定性种子引擎并支持同机与离线探索。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-12

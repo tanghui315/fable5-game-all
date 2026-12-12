@@ -182,7 +182,7 @@ export const DuelSchema = z
     repo_url: z.string().url(),
     author: z.string().regex(AUTHOR_ID_PATTERN, 'must be an author id (lowercase a-z0-9-)'),
     date: isoDate,
-    contenders: z.array(DuelContenderSchema).min(2).max(6),
+    contenders: z.array(DuelContenderSchema).min(2).max(12),
   })
   .strict();
 

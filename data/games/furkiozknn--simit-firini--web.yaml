@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: furkiozknn--simit-firini--web
+slug: simit-firini
+kind: game
+status: published
+title:
+  zh: 芝麻面包工坊 · Simit Fırını
+  en: Simit Fırını · Bakery Tycoon
+summary:
+  zh: 老伊斯坦布尔街头的 3D 芝麻面包坊大亨模拟（Claude Sonnet 5.5 构建）：揉面、浸蜜、烘焙并在码头与街角间拖拽调度小工叫卖，配合 1x–4x 变速与实时销量分析图（MIT 开源）。
+  en: "A hands-on 3D simit bakery tycoon on an old Istanbul street built by Claude Sonnet 5.5: knead, bake, drag workers across street stalls, and inspect live sales charts at up to 4x speed (MIT)."
+author: furkiozknn
+repo:
+  url: https://github.com/Furkiozknn/simit-firini
+  license: MIT
+play:
+  url: https://furkiozknn.github.io/simit-firini/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/furkiozknn--simit-firini--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - management
+  - simulation
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: sonnet-5.5
+  evidence: L3
+  evidence_notes: "仓库 README 徽章明确 Built by Claude Sonnet 5.5，prompts/simit-firini.md 完整留存构建提示（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/Furkiozknn/simit-firini/blob/main/prompts/simit-firini.md
+  notes: "含 20 天冲刺 5000 里拉商业经营目标、移动端卡片排版与触控拖拽调度。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-09

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: techkwon
+name: Kwon Park
+github: techkwon
+x: TechKwon9
+website: https://techkwon.kr/
+avatar: https://avatars.githubusercontent.com/u/175172264?v=4
+claimed: false

@@ -443,3 +443,241 @@
       note:
         zh: Three.js 实现，带实时遥测、轮胎刹车痕、音效及物理解析面板。
         en: Three.js build with telemetry, debris, skid marks, sound effects, and physics explainer.
+
+- id: pelican-ride-8models
+  title:
+    zh: 鹈鹕骑车换汽车 · 八大 AI 模型 3D 擂台
+    en: Pelican Ride 3D (8-Model Same-Prompt Benchmark)
+  summary:
+    zh: 同一句「鹈鹕骑自行车再下车开汽车」Three.js 提示词，直接横评 GPT-6.3 Astra、Grok 4.7、Kimi K3.1、MiniMax M4 / M3.1、GLM-5.4 / 5.3 与 DeepSeek V4.1 八个实时可玩构建，附耗时、请求数与 API 成本对比。
+    en: "Eight frontier models (GPT-6.3 Astra, Grok 4.7, Kimi K3.1, MiniMax M4/M3.1, GLM-5.4/5.3, DeepSeek V4.1) tackled the exact same Three.js prompt: a pelican riding a bicycle then hopping into a car with interior/exterior cameras and autopilot."
+  prompt_summary:
+    zh: 制作好莱坞大片质感的 Three.js 3D 鹈鹕骑车展示页，支持自由运镜与自行车动作选项，点击按键让鹈鹕下车坐进汽车驾驶位并支持车内外视角切换及自动驾驶。
+    en: Build a cinematic Three.js 3D scene of a pelican riding a bicycle with free camera orbit, bike actions, a button to dismount into a car driver's seat, interior/exterior camera views, and autopilot.
+  prompt_url: "https://github.com/AvaterXXX/pelican-ride-3d-hub#%E5%85%B1%E7%94%A8%E7%9A%84%E6%8F%90%E7%A4%BA%E8%AF%8D"
+  repo_url: https://github.com/AvaterXXX/pelican-ride-3d-hub
+  author: avaterxxx
+  date: "2026-12-12"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: avaterxxx--pelican-ride-3d-hub--gpt-6-3-astra
+      title:
+        zh: GPT-6.3 Astra 版
+        en: GPT-6.3 Astra Build
+      play_url: https://avaterxxx.github.io/pelican-ride-3d-hub/gpt-6.3-astra/
+      embeddable: true
+      repo_path: gpt-6.3-astra
+      turns: 35
+      duration_min: 16.7
+      note:
+        zh: Codex Desktop 构建，约 1.69M Token、API 成本约 $2.25。
+        en: Built in Codex Desktop (~1.69M tokens, ~$2.25 USD).
+    - id: grok-4-7
+      model: Grok 4.7 Fast Xhigh
+      title:
+        zh: Grok 4.7 Fast 版
+        en: Grok 4.7 Fast Build
+      play_url: https://avaterxxx.github.io/pelican-ride-3d-hub/grok-4.7-fast-xhigh/
+      embeddable: true
+      repo_path: grok-4.7-fast-xhigh
+      turns: 164
+      duration_min: 46.2
+      note:
+        zh: Grok Build 构建，约 23.05M Token、成本 >= $4.82。
+        en: Built with Grok Build (~23.05M tokens, >= $4.82 USD).
+    - id: kimi-k3-1
+      model: Kimi K3.1 Pro
+      title:
+        zh: Kimi K3.1 Pro 版
+        en: Kimi K3.1 Pro Build
+      play_url: https://avaterxxx.github.io/pelican-ride-3d-hub/kimi-k3.1-pro/
+      embeddable: true
+      repo_path: kimi-k3.1-pro
+      turns: 210
+      duration_min: 172
+      note:
+        zh: Kimi Code Desktop 构建，约 37.07M Token、成本约 $9.81。
+        en: Built in Kimi Code Desktop (~37.07M tokens, ~$9.81 USD).
+    - id: minimax-m4
+      model: MiniMax-M4
+      title:
+        zh: MiniMax-M4 版
+        en: MiniMax-M4 Build
+      play_url: https://avaterxxx.github.io/pelican-ride-3d-hub/minimax-m4/
+      embeddable: true
+      repo_path: minimax-m4
+      turns: 317
+      duration_min: 131
+      note:
+        zh: MiniMax Code 构建，约 51.10M Token。
+        en: Built with MiniMax Code (~51.10M tokens).
+    - id: glm-5-4
+      model: GLM-5.4
+      title:
+        zh: GLM-5.4 版
+        en: GLM-5.4 Build
+      play_url: https://avaterxxx.github.io/pelican-ride-3d-hub/glm-5.4/
+      embeddable: true
+      repo_path: glm-5.4
+      turns: 48
+      duration_min: 54.6
+      note:
+        zh: ZCode 构建，约 5.78M Token。
+        en: Built with ZCode (~5.78M tokens).
+    - id: deepseek-4-1
+      model: DeepSeek V4.1 Flash
+      title:
+        zh: DeepSeek V4.1 版
+        en: DeepSeek V4.1 Build
+      play_url: https://avaterxxx.github.io/pelican-ride-3d-hub/deepseek-v4.1-flash-1017/
+      embeddable: true
+      repo_path: deepseek-v4.1-flash-1017
+      turns: 277
+      duration_min: 120
+      note:
+        zh: dsh 构建，约 80.73M Token、成本约 $2.44。
+        en: Built with dsh (~80.73M tokens, ~$2.44 USD).
+    - id: glm-5-3
+      model: GLM-5.3 Flash
+      title:
+        zh: GLM-5.3 Flash 版
+        en: GLM-5.3 Flash Build
+      play_url: https://avaterxxx.github.io/pelican-ride-3d-hub/glm-5.3-flash/
+      embeddable: true
+      repo_path: glm-5.3-flash
+      turns: 62
+      duration_min: 65.9
+      note:
+        zh: ZCode 构建，约 11.06M Token。
+        en: Built with ZCode (~11.06M tokens).
+    - id: minimax-m3-1
+      model: MiniMax M3.1 Flash
+      title:
+        zh: MiniMax M3.1 版
+        en: MiniMax M3.1 Build
+      play_url: https://avaterxxx.github.io/pelican-ride-3d-hub/minimax-m3.1-flash/
+      embeddable: true
+      repo_path: minimax-m3.1-flash
+      turns: 375
+      duration_min: 180
+      note:
+        zh: MiniMax Code 构建，约 101.15M Token。
+        en: Built with MiniMax Code (~101.15M tokens).
+
+- id: oneshot-neon-racing
+  title:
+    zh: 霓虹未来都市竞速：GPT-6.3 vs GPT-6.2 vs Fable 5.2
+    en: Neon Futuristic Racer (GPT-6.3 vs 6.2 vs Fable 5.2 One-Shot)
+  summary:
+    zh: GPT-6.3 Astra 发布次日单次提示词实测之一：三款旗舰模型各凭一次提示词生成夜间霓虹赛道 3D 竞速游戏，无需刷新即可切换手感。
+    en: One-shot browser game test run the day after GPT-6.3 Astra's launch — compare GPT-6.3 Astra, GPT-6.2 Astra, and Claude Fable 5.2 on the exact same futuristic night-city racer prompt.
+  prompt_summary:
+    zh: 单次提示词生成可玩 3D 未来竞速网页游戏：流线型赛车疾驰于穿过霓虹夜城的发光赛道，包含开始菜单与键盘速度控制。
+    en: Build a playable futuristic 3D browser racer with a sleek craft speeding on an illuminated track winding through a neon night city, complete with start screen and keyboard controls.
+  prompt_url: https://github.com/techkwon/gpt63-oneshot-bench/blob/main/prompts/racing.txt
+  repo_url: https://github.com/techkwon/gpt63-oneshot-bench
+  author: techkwon
+  date: "2026-12-12"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: techkwon--gpt63-oneshot-bench--racing
+      title:
+        zh: Neon Racer (GPT-6.3 Astra)
+        en: Neon Racer (GPT-6.3 Astra)
+      play_url: https://techkwon.github.io/gpt63-oneshot-bench/results/racing/index.html
+      embeddable: true
+      repo_path: results/racing
+    - id: gpt-6-2-astra
+      model: GPT-6.2 Astra
+      title:
+        zh: Neon Racer (GPT-6.2 Astra)
+        en: Neon Racer (GPT-6.2 Astra)
+      play_url: https://techkwon.github.io/gpt62-oneshot-bench/results/equal/racing/astra-fair/index.html
+      embeddable: true
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: Neon Racer (Fable 5.2)
+        en: Neon Racer (Fable 5.2)
+      play_url: https://techkwon.github.io/gpt62-oneshot-bench/results/equal/racing/fable-r3/index.html
+      embeddable: true
+
+- id: oneshot-3d-pinball
+  title:
+    zh: 3D 物理弹珠台：GPT-6.3 vs GPT-6.2 vs Fable 5.2
+    en: 3D Pinball Table (GPT-6.3 vs 6.2 vs Fable 5.2 One-Shot)
+  summary:
+    zh: 三款前沿模型同用一段单次提示词生成的 3D 物理弹珠台对比，重点检视球体物理弹性、挡板手感与霓虹机台灯光。
+    en: Compare single-prompt 3D browser pinball builds from GPT-6.3 Astra, GPT-6.2 Astra, and Claude Fable 5.2 — testing plunger physics, keyboard flippers, bumpers, and lighting.
+  prompt_summary:
+    zh: 单次提示词生成 3D 浏览器弹珠台：支持拉杆发球、左右键盘挡板击球、发光碰触得分器及多条斜坡轨道。
+    en: Build a playable 3D browser pinball table featuring plunger launch, left/right keyboard flippers, lit score-boosting bumpers, and elevated ramps/lanes.
+  prompt_url: https://github.com/techkwon/gpt63-oneshot-bench/blob/main/prompts/pinball.txt
+  repo_url: https://github.com/techkwon/gpt63-oneshot-bench
+  author: techkwon
+  date: "2026-12-12"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: techkwon--gpt63-oneshot-bench--pinball
+      title:
+        zh: 3D Pinball (GPT-6.3 Astra)
+        en: 3D Pinball (GPT-6.3 Astra)
+      play_url: https://techkwon.github.io/gpt63-oneshot-bench/results/pinball/index.html
+      embeddable: true
+      repo_path: results/pinball
+    - id: gpt-6-2-astra
+      model: GPT-6.2 Astra
+      title:
+        zh: 3D Pinball (GPT-6.2 Astra)
+        en: 3D Pinball (GPT-6.2 Astra)
+      play_url: https://techkwon.github.io/gpt62-oneshot-bench/results/equal/pinball/astra-fair/index.html
+      embeddable: true
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: 3D Pinball (Fable 5.2)
+        en: 3D Pinball (Fable 5.2)
+      play_url: https://techkwon.github.io/gpt62-oneshot-bench/results/equal/pinball/fable-r3/index.html
+      embeddable: true
+
+- id: oneshot-roman-colosseum
+  title:
+    zh: 罗马斗兽场 3D 建筑建模：GPT-6.3 vs GPT-6.2 vs Fable 5.2
+    en: Roman Colosseum 3D (GPT-6.3 vs 6.2 vs Fable 5.2 One-Shot)
+  summary:
+    zh: 同一段 3D 古罗马斗兽场建筑重建提示词交给三款模型单次完成，对比多层券拱精度、地下结构细节与光影表现。
+    en: Side-by-side comparison of single-prompt 3D Roman Colosseum reconstructions from GPT-6.3 Astra, GPT-6.2 Astra, and Claude Fable 5.2 across arch fidelity, hypogeum detail, and lighting.
+  prompt_summary:
+    zh: 在浏览器构建可多角度自由探索的 3D 罗马斗兽场，精细还原多层券拱看台、竞技场沙面、地下通道（Hypogeum）及昼夜光影变化。
+    en: Build an interactive 3D Roman Colosseum recreation in the browser with tiered arches, arena floor, underground hypogeum chambers, and daylight/lighting views.
+  prompt_url: https://github.com/techkwon/gpt63-oneshot-bench/blob/main/prompts/colosseum.txt
+  repo_url: https://github.com/techkwon/gpt63-oneshot-bench
+  author: techkwon
+  date: "2026-12-12"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: techkwon--gpt63-oneshot-bench--colosseum
+      title:
+        zh: Roman Colosseum (GPT-6.3 Astra)
+        en: Roman Colosseum (GPT-6.3 Astra)
+      play_url: https://techkwon.github.io/gpt63-oneshot-bench/results/colosseum/index.html
+      embeddable: true
+      repo_path: results/colosseum
+    - id: gpt-6-2-astra
+      model: GPT-6.2 Astra
+      title:
+        zh: Roman Colosseum (GPT-6.2 Astra)
+        en: Roman Colosseum (GPT-6.2 Astra)
+      play_url: https://techkwon.github.io/gpt62-oneshot-bench/results/equal/colosseum/astra-fair/index.html
+      embeddable: true
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: Roman Colosseum (Fable 5.2)
+        en: Roman Colosseum (Fable 5.2)
+      play_url: https://techkwon.github.io/gpt62-oneshot-bench/results/equal/colosseum/fable-r3/index.html
+      embeddable: true

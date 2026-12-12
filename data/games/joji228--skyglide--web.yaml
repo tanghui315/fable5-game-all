@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: joji228--skyglide--web
+slug: skyglide
+kind: game
+status: published
+title:
+  zh: SkyGlide · 奥林匹斯翼装飞行
+  en: SkyGlide
+summary:
+  zh: 基于 Three.js 打造的 3D 翼装飞行挑战游戏：从 2,918 米奥林匹斯山或 3,340 米 Kestrel Pass 跃下，穿过峡谷与风场贴地滑翔赚取奖金并升级翼装装备。
+  en: "A 3D browser wingsuit flying game built with Three.js: leap from Mount Olympus (2,918 m) or Kestrel Pass (3,340 m), skim ridgelines for proximity bonuses, and upgrade your flight gear."
+author: joji228
+repo:
+  url: https://github.com/Joji228/SkyGlide
+play:
+  url: https://joji228.github.io/SkyGlide/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/joji228--skyglide--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - flight
+  - physics
+  - terrain
+  - simulation
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库 README 明确标注 SkyGlide 为 GPT 6.3 Astra 基准实战项目，附双地图与翼装风物理实现（L2）。"
+generation:
+  tool: Codex
+  notes: "GPT-6.3 Astra 基准实战项目，含奥林匹斯山（2,918 m）与 Kestrel Pass（3,340 m）两条航线及翼装装备升级系统。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-12

@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: avaterxxx--pelican-ride-3d-hub--gpt-6-3-astra
+slug: pelican-ride-gpt-6-3
+kind: demo
+status: published
+title:
+  zh: 鹈鹕骑车换汽车（GPT-6.3 Astra 版）
+  en: Pelican Ride 3D (GPT-6.3 Astra)
+summary:
+  zh: 八大 AI 模型同题 3D 对比实验作品（GPT-6.3 Astra 版）：好莱坞大片运镜风格，展示一只鹈鹕在 3D 场景中骑自行车、随时下车切换驾驶汽车，支持车内外多视角与自动驾驶。
+  en: "An 8-model same-prompt 3D benchmark entry built by GPT-6.3 Astra: a pelican riding a bicycle and hopping into a car in cinematic Three.js scenes with interior/exterior cameras and autopilot."
+author: avaterxxx
+repo:
+  url: https://github.com/AvaterXXX/pelican-ride-3d-hub
+  path: gpt-6.3-astra
+play:
+  url: https://avaterxxx.github.io/pelican-ride-3d-hub/gpt-6.3-astra/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/avaterxxx--pelican-ride-3d-hub--gpt-6-3-astra/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - driving
+  - animation
+  - model-duel
+  - single-file
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库 README 表格与独立目录 gpt-6.3-astra/ 完整公开共同提示词、Codex Desktop 构建时长（16 分 40 秒）、Token 消耗与 API 成本（L3）。"
+generation:
+  tool: Codex Desktop
+  prompt_url: "https://github.com/AvaterXXX/pelican-ride-3d-hub#%E5%85%B1%E7%94%A8%E7%9A%84%E6%8F%90%E7%A4%BA%E8%AF%8D"
+  turns: 35
+  cost_usd: 2.25
+  duration_min: 16.7
+  notes: "8 模型同题 3D 鹈鹕骑车换汽车对比，约 1.69M Token。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-12

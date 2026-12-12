@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: sirmmo
+name: Marco Montanari
+github: sirmmo
+x: ingmmo
+website: https://www.ingmmo.com/
+avatar: https://avatars.githubusercontent.com/u/319800?v=4
+claimed: false

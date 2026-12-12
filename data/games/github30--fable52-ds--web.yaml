@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: github30--fable52-ds--web
+slug: wakaba-drive
+kind: game
+status: published
+title:
+  zh: わかばドライブ · 若叶驾校 3D
+  en: Wakaba Drive · 3D Driving School
+summary:
+  zh: 零外部 Rust 依赖引擎 + 纯手写 WebGPU 渲染器打造的 3D 日本汽车驾校模拟器：收录 S 弯、直角转弯、坡道起步、侧方停车与毕业考共 10 项课题及自由驾校探索，支持 5 种车型、5 种语言与触屏/手柄/键盘。
+  en: "A 3D driving school simulator built with a zero-dependency Rust/WASM engine and custom WebGPU renderer: 10 curriculum tests from S-curves to parallel parking across 5 vehicle types in 5 languages."
+author: github30
+repo:
+  url: https://github.com/github30/fable52-ds
+play:
+  url: https://github30.github.io/fable52-ds/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/github30--fable52-ds--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - webgpu
+  - wasm
+  - driving
+  - simulation
+  - mobile
+  - touch
+  - gamepad
+controls:
+  - keyboard
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: "仓库近期提交记录包含 Co-Authored-By: Claude Fable 5.2 及 Claude Code 会话追踪（L2）。"
+generation:
+  tool: Claude Code
+  notes: "零依赖 Rust（wasm32-unknown-unknown）物理与教习评分引擎 + 原生 WebGPU 渲染 + 离线全屏 PWA。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-12

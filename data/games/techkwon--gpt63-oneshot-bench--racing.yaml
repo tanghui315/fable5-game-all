@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: techkwon--gpt63-oneshot-bench--racing
+slug: neon-racer-gpt-6-3
+kind: game
+status: published
+title:
+  zh: 霓虹未来竞速（GPT-6.3 Astra 单次生成）
+  en: Neon Futuristic Racer (GPT-6.3 One-Shot)
+summary:
+  zh: GPT-6.3 Astra 发布次日与 GPT-6.2 Astra、Claude Fable 5.2 同题单次提示词实测作品：驾驶未来悬浮赛车高速穿梭夜间霓虹都市发光赛道，支持方向键/WASD 与加速控制。
+  en: "One-shot benchmark build created with GPT-6.3 Astra against GPT-6.2 Astra and Claude Fable 5.2: pilot a sleek futuristic racer along an illuminated track winding through a neon night city."
+author: techkwon
+repo:
+  url: https://github.com/techkwon/gpt63-oneshot-bench
+  path: results/racing
+play:
+  url: https://techkwon.github.io/gpt63-oneshot-bench/results/racing/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/techkwon--gpt63-oneshot-bench--racing/cover.webp
+genre: racing
+tags:
+  - racing
+  - 3d
+  - threejs
+  - one-prompt
+  - model-duel
+  - single-file
+controls:
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库 README 与 prompts/racing.txt 完整保存同一单次提示词与 GPT-6.3 Astra、GPT-6.2 Astra、Fable 5.2 三版在线结果（L3）。"
+generation:
+  tool: Codex
+  prompt_url: https://github.com/techkwon/gpt63-oneshot-bench/blob/main/prompts/racing.txt
+  runs: 1
+  notes: "GPT-6.3 Astra 发布次日同题单次提示词实测，与 GPT-6.2 Astra、Fable 5.2 同台盲评。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-12

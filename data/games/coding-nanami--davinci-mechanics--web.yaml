@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: coding-nanami--davinci-mechanics--web
+slug: davinci-living-codex
+kind: demo
+status: published
+title:
+  zh: 达芬奇手稿活现 · Da Vinci's Living Codex
+  en: Da Vinci's Living Codex
+summary:
+  zh: 零外部图片、模型或音频资源的 3D 手稿力学互动体验：扑翼机、自动推进车与螺旋飞行器三台达芬奇机械直接在笔记本墨线手稿与实时木构 3D 模型之间扫描切换，连纸张、皮革封面与羽毛笔音效全由代码生成（MIT 开源）。
+  en: "Three of Leonardo da Vinci's machines — ornithopter, self-propelled cart, and aerial screw — rendered between ink notebook sketches and live timber 3D models with zero external image, mesh, or audio assets (MIT)."
+author: coding-nanami
+repo:
+  url: https://github.com/coding-nanami/davinci-mechanics
+  license: MIT
+play:
+  url: https://davinci-mechanics.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/coding-nanami--davinci-mechanics--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - procedural
+  - sound-design
+  - animation
+  - modeling
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库近期提交包含 Co-Authored-By: Claude Opus 5.5（另有早期 Opus 4.8 提交）（L2）。"
+generation:
+  tool: Claude Code
+  notes: "零外部贴图/音频/模型文件的全程序化 Three.js 机械手稿交互演示。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-11-19

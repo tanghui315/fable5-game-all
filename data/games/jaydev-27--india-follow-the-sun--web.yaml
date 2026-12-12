@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jaydev-27--india-follow-the-sun--web
+slug: india-follow-the-sun
+kind: demo
+status: published
+title:
+  zh: 追光印度 · India — Follow the Sun
+  en: India — Follow the Sun
+summary:
+  zh: 用指尖轻触与光影漫游六处印度实景插画风光：在喀拉拉回水河畔滑动调节日光冷暖、点击水面荡开金色曼陀罗涟漪，支持桌面鼠标与移动端触控。
+  en: "An interactive Three.js journey through six illustrated Indian landscapes powered by GPT-6.3 Astra: pan to shift daylight warmth, tap the water to blossom golden mandalas on desktop or mobile."
+author: jaydev-27
+repo:
+  url: https://github.com/JayDev-27/india-follow-the-sun
+play:
+  url: https://jaydev-27.github.io/india-follow-the-sun/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jaydev-27--india-follow-the-sun--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - atmospheric
+  - touch
+  - mobile
+  - lighting
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 明确标注 Built using GPT-6.3 Astra（L1）。"
+generation:
+  tool: Codex
+  notes: "点击水面扩散金色曼陀罗、滑动切换冷暖光影，穿梭六处印度风光。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-11

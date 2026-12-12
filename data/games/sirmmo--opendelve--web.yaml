@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sirmmo--opendelve--web
+slug: opendelve
+kind: game
+status: published
+title:
+  zh: OpenDelve · 3D 地下城拼图挖掘
+  en: OpenDelve
+summary:
+  zh: 一格一步铺设廊道与密室的 3D 地牢建造挖掘游戏：从向下台阶出发严丝合缝对齐门框与石墙，向地下深处探索冒险，支持 Three.js + Kenney 套件与 PWA 离线游玩（GPL-3.0）。
+  en: "A calm 3D dungeon-digging puzzle game built with Three.js and Kenney kits: lay corridors and rooms door-to-door from the descent stairs, delve deeper, and play offline as a PWA (GPL-3.0)."
+author: sirmmo
+repo:
+  url: https://github.com/sirmmo/opendelve
+  license: GPL-3.0
+play:
+  url: https://sirmmo.github.io/opendelve/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sirmmo--opendelve--web/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - threejs
+  - puzzle
+  - strategy
+  - procedural
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库近期提交包含 Co-Authored-By: Claude Opus 5.5（L2）。"
+generation:
+  tool: Claude Code
+  notes: "与 OpenDorf 共用确定性种子规则核心与 Three.js 视图，支持桌面及移动端离线 PWA 安装。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-12

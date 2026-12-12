@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: furkiozknn--cay-ocagi--web
+slug: cay-ocagi
+kind: game
+status: published
+title:
+  zh: 伊斯坦布尔码头茶馆 · Çay Ocağı
+  en: Çay Ocağı · Tea House Rush
+summary:
+  zh: 伊斯坦布尔海滨码头上的 3D 快节奏茶馆经营游戏（Claude Sonnet 5.5 构建）：煮红茶、烤芝麻面包圈、点单送餐、清理回收并应对高峰客流，全面适配手机触控与双指缩放（MIT 开源）。
+  en: "A fast-paced 3D Turkish tea house game on an Istanbul quay built by Claude Sonnet 5.5: brew tea, warm simit, serve tables, and juggle rush hours with full mobile touch controls (MIT)."
+author: furkiozknn
+repo:
+  url: https://github.com/Furkiozknn/cay-ocagi
+  license: MIT
+play:
+  url: https://furkiozknn.github.io/cay-ocagi/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/furkiozknn--cay-ocagi--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - management
+  - simulation
+  - mobile
+  - touch
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: sonnet-5.5
+  evidence: L3
+  evidence_notes: "仓库 README 徽章标注 Built by Claude Sonnet 5.5，并公开 prompts/cay-ocagi.md 与 v2 迭代提示词（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/Furkiozknn/cay-ocagi/blob/main/prompts/cay-ocagi.md
+  notes: "支持点击拖拽、双指缩放与土耳其语/英语移动界面。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-09

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: techkwon--gpt63-oneshot-bench--colosseum
+slug: roman-colosseum-gpt-6-3
+kind: demo
+status: published
+title:
+  zh: 罗马斗兽场 3D 复原（GPT-6.3 Astra 单次生成）
+  en: Roman Colosseum 3D (GPT-6.3 One-Shot)
+summary:
+  zh: 同题单次提示词 3D 建筑复原作品（GPT-6.3 Astra）：可在浏览器中自由环绕视角探索罗马斗兽场多层拱门看台、中央沙地与地下通道（Hypogeum）及昼夜光影。
+  en: "One-shot benchmark build by GPT-6.3 Astra: an interactive Three.js recreation of the Roman Colosseum with tiered archways, arena floor, underground hypogeum, and lighting controls."
+author: techkwon
+repo:
+  url: https://github.com/techkwon/gpt63-oneshot-bench
+  path: results/colosseum
+play:
+  url: https://techkwon.github.io/gpt63-oneshot-bench/results/colosseum/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/techkwon--gpt63-oneshot-bench--colosseum/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - lighting
+  - one-prompt
+  - model-duel
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库 README 与 prompts/colosseum.txt 完整保存同一单次提示词与三模型结果（L3）。"
+generation:
+  tool: Codex
+  prompt_url: https://github.com/techkwon/gpt63-oneshot-bench/blob/main/prompts/colosseum.txt
+  runs: 1
+  notes: "单次提示词生成多层拱廊、竞技场与地下通道（hypogeum）交互 3D 模型。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-12

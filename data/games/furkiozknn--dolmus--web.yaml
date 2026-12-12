@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: furkiozknn--dolmus--web
+slug: dolmus
+kind: game
+status: published
+title:
+  zh: 伊斯坦布尔小巴专线 · Dolmuş
+  en: Dolmuş · Istanbul Minibus
+summary:
+  zh: 穿梭于低多边形伊斯坦布尔雨夜石板街头的 3D 共享小巴驾驶模拟（Claude Sonnet 5.5 构建）：遵守红绿灯、按站停靠接送乘客并积累车费口碑，支持触屏控制与自动演示模式（MIT 开源）。
+  en: "A 3D shared minibus driving game across a low-poly Istanbul neighbourhood built by Claude Sonnet 5.5: pick up passengers, obey traffic lights, earn fares, and toggle touch controls (MIT)."
+author: furkiozknn
+repo:
+  url: https://github.com/Furkiozknn/dolmus
+  license: MIT
+play:
+  url: https://furkiozknn.github.io/dolmus/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/furkiozknn--dolmus--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - driving
+  - low-poly
+  - simulation
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: sonnet-5.5
+  evidence: L3
+  evidence_notes: "仓库 README 徽章注明 Built by Claude Sonnet 5.5，并提供 prompts/dolmus.md 与 v2 提示词（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/Furkiozknn/dolmus/blob/main/prompts/dolmus.md
+  notes: "支持 ?auto 自动驾驶通关回放与 ?touch 移动触控面板。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-09

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: techkwon--gpt63-oneshot-bench--pinball
+slug: pinball-3d-gpt-6-3
+kind: game
+status: published
+title:
+  zh: 3D 霓虹弹珠台（GPT-6.3 Astra 单次生成）
+  en: 3D Pinball Table (GPT-6.3 One-Shot)
+summary:
+  zh: 同题单次提示词实验的 GPT-6.3 Astra 作品：在浏览器内还原带蓄力拉杆、左右挡板、发光得分缓冲器与斜坡轨道的 3D 物理弹珠台。
+  en: "One-shot benchmark build by GPT-6.3 Astra: an interactive Three.js 3D pinball table with plunger launch, keyboard flippers, lit bumpers, ramps, and scoring lanes."
+author: techkwon
+repo:
+  url: https://github.com/techkwon/gpt63-oneshot-bench
+  path: results/pinball
+play:
+  url: https://techkwon.github.io/gpt63-oneshot-bench/results/pinball/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/techkwon--gpt63-oneshot-bench--pinball/cover.webp
+genre: arcade
+tags:
+  - pinball
+  - arcade
+  - 3d
+  - threejs
+  - physics
+  - one-prompt
+  - model-duel
+controls:
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库 README 与 prompts/pinball.txt 完整记录由 GPT-6.3 Astra 单次提示词独立生成 results/pinball/index.html（L3）。"
+generation:
+  tool: Codex
+  prompt_url: https://github.com/techkwon/gpt63-oneshot-bench/blob/main/prompts/pinball.txt
+  runs: 1
+  notes: "单次提示词生成带拉杆、挡板、发光缓冲器与坡道的 3D 弹珠台。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-12
+  published_at: 2026-12-12
