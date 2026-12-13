@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: channel0114240-del--javis-revenue-blog--clips
+slug: top-24
+kind: demo
+status: published
+title:
+  zh: 🎮 오늘의 게임 클립 TOP 24 | 게임 하이라이트 실시간 랭킹
+  en: 🎮 오늘의 게임 클립 TOP 24 | 게임 하이라이트 실시간 랭킹
+summary:
+  zh: JAVIS Revenue Engine - Public Blog & Affiliate Content
+  en: JAVIS Revenue Engine - Public Blog & Affiliate Content
+author: channel0114240-del
+repo:
+  url: https://github.com/channel0114240-del/javis-revenue-blog
+  path: clips
+play:
+  url: https://channel0114240-del.github.io/javis-revenue-blog/clips/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/channel0114240-del--javis-revenue-blog--clips/cover.webp
+genre: tech-demo
+tags:
+  - clips
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-13
