@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:49:25.279Z",
+  "updated_at": "2026-12-13T19:16:49.929Z",
   "games": {
     "0xchuckstock--hoppy-meadow--web": {
       "plays_7d": 1,
@@ -61,6 +61,12 @@
       "plays_30d": 1,
       "plays_total": 1
     },
+    "iantutunaru--project-sushi-belt--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "joji228--skyglide--web": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
@@ -104,10 +110,10 @@
       "plays_total": 2
     },
     "mattshumer--mirror-earth--web": {
-      "plays_7d": 1,
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 1,
-      "plays_total": 1
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "modelbehavioryt--claude-vs-chatgpt-ai-games--chatgpt": {
       "plays_7d": 1,
@@ -163,6 +169,12 @@
       "plays_30d": 1,
       "plays_total": 1
     },
+    "s-shigel--ignition--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "sprezzyyy--little-city--web": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
@@ -193,6 +205,12 @@
       "plays_30d": 1,
       "plays_total": 1
     },
+    "techkwon--gpt63-oneshot-bench--racing": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "tetriss22--dead-summer--web": {
       "plays_7d": 2,
       "plays_prev_7d": 0,
@@ -204,6 +222,18 @@
       "plays_prev_7d": 0,
       "plays_30d": 2,
       "plays_total": 2
+    },
+    "timothy192001--elemental-bastions--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "vishalsharai--clockwork-realm--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
     },
     "wquguru--fable52-fps-repro--03-models": {
       "plays_7d": 1,
