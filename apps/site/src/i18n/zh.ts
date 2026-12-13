@@ -8,7 +8,7 @@ export const zh: Record<MessageKey, string> = {
   'site.name': '票根',
   'site.tagline': 'AI 网页游戏收录',
   'site.description':
-    '非官方社区收录：用 AI 模型（以 Fable 5.x 为主）生成的网页游戏，可以直接在浏览器里试玩，并查看提示词、轮数和成本。',
+    '非官方社区收录：用 AI 模型（Claude Fable 5.2、Opus 5.5、Sonnet 5.5、GPT-6.3 Astra 等）生成的网页游戏，打开即玩并附带提示词、轮数、成本小票与同题对比。',
   'site.skip': '跳到主要内容',
   'site.url': 'https://stubhall.com',
 
@@ -37,6 +37,8 @@ export const zh: Record<MessageKey, string> = {
   'footer.fable52': 'Fable 5.2 作品',
   'footer.duels': '模型擂台',
   'footer.receipts': '生成小票统计',
+  'footer.comparisons': '模型横评对比',
+  'footer.llms': 'llms.txt',
   'footer.sponsor': '赞助与合作',
   'footer.submit': '提交游戏',
   'footer.takedown': '申请下架',
@@ -104,8 +106,11 @@ export const zh: Record<MessageKey, string> = {
   'home.allGames': '全部作品',
   'home.featured': '精选',
   'home.nowPlaying': '正在放映',
-  'home.seoTitle': '票根 Stub - AI 与 Fable 5.2 网页游戏收录，打开即玩并查看生成小票',
+  'home.seoTitle': '票根 Stub - AI 网页游戏收录（Fable 5.2 / Opus 5.5 / GPT-6.3 Astra），打开即玩与生成小票',
   'home.heading': '可在线试玩的 AI 网页游戏',
+  'home.browseModels': '按模型浏览',
+  'home.browseTags': '热门标签',
+  'home.browseComparisons': '模型横评',
   'home.ledeBefore': '非官方 AI 网页游戏收录（以 ',
   'home.ledeModel': 'Fable 5.2',
   'home.ledeMid': ' 为主）——打开即玩，附带',
@@ -249,10 +254,32 @@ export const zh: Record<MessageKey, string> = {
   'breadcrumb.tags': '标签',
 
   'collection.modelTitle': '{model} 网页游戏与演示',
+  'collection.modelSeoTitle': '{model} 网页游戏合集（{count} 款在线可玩）- 票根 Stub',
   'collection.modelDescription':
-    '收录 {count} 款使用 {model} 生成的网页游戏与技术演示，可在线试玩并查看源码和生成小票。',
+    '收录 {count} 款使用 {model} 生成并实测可玩的网页游戏与技术演示，附带 GitHub 源码、生成小票与同题擂台链接。',
   'collection.modelIntro':
     '共收录 {count} 款 {model} 可玩作品，其中 {receiptCount} 款公开了生成小票，{mobileCount} 款支持手机游玩。',
+  'collection.statGames': '收录作品',
+  'collection.statReceipts': '带生成小票',
+  'collection.statMobile': '手机可玩',
+  'collection.statDuels': '同题模型擂台',
+  'collection.statCost': 'API 成本中位数',
+  'collection.answerSummary':
+    '截至 {date}，票根（stubhall.com）共收录 {count} 款使用 {model} 生成且可直接游玩的浏览器作品（游戏 {gameCount} 款、技术演示 {demoCount} 款），其中 {receiptCount} 款附带制作过程数据（{l3Count} 款 L3 公开提示词或日志），{mobileCount} 款适配手机端。',
+  'collection.compareHeading': '{model} 同题横向对比',
+  'collection.otherModels': '浏览其他模型合集',
+  'collection.faqTitle': '常见问题（FAQ）',
+  'collection.faqCountQ': '目前共收录多少款 {model} 生成的网页游戏？',
+  'collection.faqCountA':
+    '当前共有 {count} 款通过在线可用性验证的 {model} 作品（包含 {gameCount} 款完整游戏和 {demoCount} 款技术演示），全部无需下载安装即可直接在浏览器内试玩。',
+  'collection.faqCompareQ': '有 {model} 与其他大模型同题对比的基准测试吗？',
+  'collection.faqCompareAWithDuels':
+    '有的。{model} 已参与站内 {duelCount} 组同题多模型擂台对决，可直接切换不同模型版本试玩对比手感与完成度。',
+  'collection.faqCompareANone':
+    '本站为 {model} 作品标注了 L1–L3 证据分级、开源地址及作者公开的轮数与成本小票，便于直观横向比较各模型实际表现。',
+  'collection.faqFreeQ': '这些 {model} 网页游戏都免费且开源吗？',
+  'collection.faqFreeA':
+    '全部 {count} 款收录作品均免费在线试玩；开源作品直接挂出仓库源代码，未开源作品则会清晰注明。',
   'collection.tagTitle': '{tag} 类 AI 网页游戏',
   'collection.tagDescription':
     '浏览并试玩 {count} 款 {tag} 主题 AI 网页游戏，附带开源地址与生成过程记录。',
@@ -285,6 +312,15 @@ export const zh: Record<MessageKey, string> = {
   'receipts.toolsTitle': '小票里的制作工具栈',
   'receipts.toolsNote': '统计自站内公开生成小票；以下为官方直达链接（如有合作返佣链接会明确标注）。',
   'receipts.toolsGames': '{count} 款作品',
+  'receipts.byModelTitle': '分模型小票与基准统计表',
+  'receipts.byModelNote': '汇总各主力收录模型（5 款以上）的作品数量、L3 公开比例、移动端适配与成本中位数，点击模型可查看完整合集或横向对比。',
+  'receipts.colGames': '收录数',
+  'receipts.colReceipts': '公开小票',
+  'receipts.colL3': 'L3 提示词',
+  'receipts.colMobile': '手机适配',
+  'receipts.colDuels': '参与擂台',
+  'receipts.colMedianTurns': '轮数中位数',
+  'receipts.colMedianCost': '成本中位数',
 
   'receiptShare.downloadPng': '下载小票图',
   'receiptShare.downloading': '生成中…',
@@ -341,6 +377,50 @@ export const zh: Record<MessageKey, string> = {
   'duels.stageEmptyHint': '在沙盒 iframe 内直接加载原作者托管试玩页。',
   'duels.submitTitle': '还知道其他同题多模型游戏对比仓库？',
   'duels.submitBody': '欢迎通过 GitHub Issue 补充共同提示词与各模型在线试玩地址。',
+  'duels.openDetail': '查看独立擂台评测页 →',
+  'duels.backToDuels': '← 全部模型擂台',
+  'duels.detailSeoTitle': '{title} — 同题多模型 AI 游戏对决 | 票根 Stub',
+  'duels.detailAnswer':
+    '《{title}》同题擂台汇集了 {models} 共 {count} 个模型围绕同一段提示词独立生成的可玩网页版本（收录于 {date}），可在下方切换模型直接试玩对比与投票。',
+  'duels.tableHeading': '各模型构建与生成数据对照表',
+  'duels.colModel': '模型',
+  'duels.colBuild': '作品名称',
+  'duels.colProcess': '轮数 / 耗时',
+  'duels.colNotes': '对比说明',
+  'duels.colLinks': '入口',
+  'duels.moreDuels': '更多同题模型擂台',
+  'duels.comparisonsHeading': '模型跨组横向数据对比',
+
+  'compare.seoTitle': '{modelA} vs {modelB} 网页游戏能力对比（{count} 组同题擂台与实测成品）- 票根 Stub',
+  'compare.heading': '{modelA} vs {modelB}：AI 网页游戏实测对比',
+  'compare.description':
+    '基于站内真实可玩库对比 {modelA}（{countA} 款）与 {modelB}（{countB} 款）网页游戏表现，涵盖 {duels} 组同题对决、API 成本小票与手机适配统计。',
+  'compare.answerLead':
+    '截至 {date}，票根（stubhall.com）共收录 {modelA} 可玩作品 {countA} 款、{modelB} 可玩作品 {countB} 款，并包含 {duels} 组同一提示词下的直接同题擂台对决。',
+  'compare.tableTitle': '全库指标横向对照表',
+  'compare.metric': '对比维度',
+  'compare.metricGames': '站内可玩收录量',
+  'compare.metricKinds': '游戏 / 技术演示构成',
+  'compare.metricMobile': '手机触屏适配率',
+  'compare.metricReceipts': '带生成小票（L3 公开过程）',
+  'compare.metricDuels': '参与同题模型擂台数',
+  'compare.metricCost': '公开 API 成本中位数（范围）',
+  'compare.metricTurns': '公开对话轮数中位数（范围）',
+  'compare.metricTopTags': '高频技术与题材标签',
+  'compare.duelsTitle': '共同参与的同题模型擂台（{count} 组）',
+  'compare.gamesByModel': '{model} 代表作品（共 {count} 款）',
+  'compare.viewAllModel': '查看全部 {count} 款 {model} 作品 →',
+  'compare.moreComparisons': '更多模型横向对比',
+  'compare.faqTitle': '模型对比常见问题（FAQ）',
+  'compare.faqDiffQ': '{modelA} 和 {modelB} 在生成网页游戏方面数据表现如何？',
+  'compare.faqDiffA':
+    '目前站内收录了 {modelA} 实测作品 {countA} 款（{mobileA} 款适配手机、{receiptA} 份生成小票）与 {modelB} 作品 {countB} 款（{mobileB} 款适配手机、{receiptB} 份小票），覆盖 3D/Three.js、WebGPU、物理仿真与街机等品类。',
+  'compare.faqDuelsQ': '哪里可以直接同题试玩 {modelA} 和 {modelB} 的成品？',
+  'compare.faqDuelsA':
+    '两者在票根共有 {duels} 组完全相同提示词的同题擂台（{duelNames}），在下方可一键打开独立对决页切换模型原地试玩。',
+  'compare.faqTryQ': '本站如何保证这些模型对比与归因真实可信？',
+  'compare.faqTryA':
+    '每款入库作品均经过链接可用性校验，并标注 L1（作者自述）、L2（仓库代码/提交模型签名）或 L3（公开完整 Prompt、轮数与费用日志）证据等级。',
 
   'sponsor.label': '赞助伙伴',
 

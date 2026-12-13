@@ -3,16 +3,31 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import GameCard from '../components/GameCard.astro';
 import {
   SITE_URL,
+  formatCost,
   formatCount,
   gameTitle,
   hasCoverArt,
   hasGenerationReceipt,
+  latestPublishedDate,
+  modelBenchmarkSummary,
+  modelComparisonPairs,
   qualifyingModels,
   qualifyingTags,
   type GameView,
 } from '../lib/data';
-import { localePath, modelPath, receiptsPath, t, tagLabel, tagPath, type Lang } from '../i18n';
-import { collectionJsonLd } from '../lib/seo';
+import { modelDisplayName, modelShortName } from '../lib/models.mjs';
+import {
+  comparePath,
+  duelsPath,
+  localePath,
+  modelPath,
+  receiptsPath,
+  t,
+  tagLabel,
+  tagPath,
+  type Lang,
+} from '../i18n';
+import { collectionJsonLd, type FaqEntry } from '../lib/seo';
 
 interface Props {
   lang: Lang;
@@ -31,34 +46,91 @@ if (!bucket) {
 }
 
 const games: GameView[] = bucket.games;
-const label = kind === 'tag' ? tagLabel(lang, value) : value;
+const label = kind === 'tag' ? tagLabel(lang, value) : modelDisplayName(value);
 const path = kind === 'model' ? modelPath(value) : tagPath(value);
 const canonicalUrl = `${SITE_URL}${localePath(lang, path)}`;
 const receiptCount = games.filter(hasGenerationReceipt).length;
 const mobileCount = games.filter((view) => view.game.mobile).length;
 
+const modelBench =
+  kind === 'model' ? (modelBenchmarkSummary().find((row) => row.model === value) ?? null) : null;
+const modelComparisons =
+  kind === 'model'
+    ? modelComparisonPairs().filter((pair) => pair.modelA === value || pair.modelB === value)
+    : [];
+const peerModels =
+  kind === 'model' ? qualifyingModels().filter((entry) => entry.model !== value) : [];
+const asOfDate = latestPublishedDate(games) ?? new Date().toISOString().slice(0, 10);
+
 const title =
   kind === 'model'
     ? t(lang, 'collection.modelTitle', { model: label })
     : t(lang, 'collection.tagTitle', { tag: label });
+const seoTitle =
+  kind === 'model'
+    ? t(lang, 'collection.modelSeoTitle', { model: label, count: games.length })
+    : undefined;
 const description =
   kind === 'model'
     ? t(lang, 'collection.modelDescription', { model: label, count: games.length })
     : t(lang, 'collection.tagDescription', { tag: label, count: games.length });
 const intro =
-  kind === 'model'
-    ? t(lang, 'collection.modelIntro', {
+  kind === 'model' && modelBench
+    ? t(lang, 'collection.answerSummary', {
+        date: asOfDate,
         model: label,
         count: formatCount(games.length, lang),
-        receiptCount: formatCount(receiptCount, lang),
-        mobileCount: formatCount(mobileCount, lang),
+        gameCount: formatCount(modelBench.gameKindCount, lang),
+        demoCount: formatCount(modelBench.demoKindCount, lang),
+        receiptCount: formatCount(modelBench.receiptCount, lang),
+        l3Count: formatCount(modelBench.l3Count, lang),
+        mobileCount: formatCount(modelBench.mobileCount, lang),
       })
-    : t(lang, 'collection.tagIntro', {
-        tag: label,
-        count: formatCount(games.length, lang),
-        receiptCount: formatCount(receiptCount, lang),
-        mobileCount: formatCount(mobileCount, lang),
-      });
+    : kind === 'model'
+      ? t(lang, 'collection.modelIntro', {
+          model: label,
+          count: formatCount(games.length, lang),
+          receiptCount: formatCount(receiptCount, lang),
+          mobileCount: formatCount(mobileCount, lang),
+        })
+      : t(lang, 'collection.tagIntro', {
+          tag: label,
+          count: formatCount(games.length, lang),
+          receiptCount: formatCount(receiptCount, lang),
+          mobileCount: formatCount(mobileCount, lang),
+        });
+
+const modelFaqs: FaqEntry[] =
+  kind === 'model' && modelBench
+    ? [
+        {
+          question: t(lang, 'collection.faqCountQ', { model: label }),
+          answer: t(lang, 'collection.faqCountA', {
+            model: label,
+            count: formatCount(games.length, lang),
+            gameCount: formatCount(modelBench.gameKindCount, lang),
+            demoCount: formatCount(modelBench.demoKindCount, lang),
+          }),
+        },
+        {
+          question: t(lang, 'collection.faqCompareQ', { model: label }),
+          answer:
+            modelBench.duelCount > 0
+              ? t(lang, 'collection.faqCompareAWithDuels', {
+                  model: label,
+                  duelCount: formatCount(modelBench.duelCount, lang),
+                })
+              : t(lang, 'collection.faqCompareANone', { model: label }),
+        },
+        {
+          question: t(lang, 'collection.faqFreeQ', { model: label }),
+          answer: t(lang, 'collection.faqFreeA', {
+            model: label,
+            count: formatCount(games.length, lang),
+          }),
+        },
+      ]
+    : [];
 
 const coverGame = games.find((view) => hasCoverArt(view) && view.coverUrl.startsWith('/media/'));
 const peerTags = qualifyingTags()
@@ -69,6 +141,7 @@ const homeHref = localePath(lang, '/');
 
 <BaseLayout
   title={title}
+  seoTitle={seoTitle}
   description={description}
   lang={lang}
   path={path}
@@ -80,6 +153,7 @@ const homeHref = localePath(lang, '/');
     url: canonicalUrl,
     breadcrumbName: label,
     games,
+    faqs: modelFaqs,
   })}
 >
   <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -91,7 +165,25 @@ const homeHref = localePath(lang, '/');
   <header class="collection-head">
     <h1 class="page-title">{title}</h1>
     <p class="lede">{intro}</p>
+    {
+      modelComparisons.length > 0 && (
+        <div class="collection-links" aria-label={t(lang, 'collection.compareHeading', { model: label })}>
+          {modelComparisons.map((pair) => (
+            <a class="tag" href={localePath(lang, comparePath(pair.slug))}>
+              {modelShortName(pair.modelA)} vs {modelShortName(pair.modelB)} ({pair.duels.length})
+            </a>
+          ))}
+        </div>
+      )
+    }
     <div class="collection-links" aria-label={t(lang, 'collection.relatedTags')}>
+      {
+        peerModels.map((entry) => (
+          <a class="tag" href={localePath(lang, modelPath(entry.model))}>
+            {modelDisplayName(entry.model)} ({entry.games.length})
+          </a>
+        ))
+      }
       {
         peerTags.map((entry) => (
           <a class="tag" href={localePath(lang, tagPath(entry.tag))}>
@@ -105,7 +197,66 @@ const homeHref = localePath(lang, '/');
     </div>
   </header>
 
+  {
+    modelBench && (
+      <section class="receipt-stats-grid" aria-label={label}>
+        <div class="receipt-stat">
+          <p class="receipt-stat-label">{t(lang, 'collection.statGames')}</p>
+          <p class="receipt-stat-value">{formatCount(modelBench.count, lang)}</p>
+          <p class="receipt-stat-sub">
+            {t(lang, 'kind.game')}: {modelBench.gameKindCount} · {t(lang, 'kind.demo')}: {modelBench.demoKindCount}
+          </p>
+        </div>
+        <div class="receipt-stat">
+          <p class="receipt-stat-label">{t(lang, 'collection.statReceipts')}</p>
+          <p class="receipt-stat-value">{formatCount(modelBench.receiptCount, lang)}</p>
+          <p class="receipt-stat-sub">L3: {formatCount(modelBench.l3Count, lang)}</p>
+        </div>
+        <div class="receipt-stat">
+          <p class="receipt-stat-label">{t(lang, 'collection.statMobile')}</p>
+          <p class="receipt-stat-value">
+            {formatCount(modelBench.mobileCount, lang)} ({Math.round((modelBench.mobileCount / modelBench.count) * 100)}%)
+          </p>
+          <p class="receipt-stat-sub">Three.js: {modelBench.threejsCount}</p>
+        </div>
+        {
+          modelBench.cost ? (
+            <div class="receipt-stat">
+              <p class="receipt-stat-label">{t(lang, 'collection.statCost')}</p>
+              <p class="receipt-stat-value">{formatCost(modelBench.cost.median)}</p>
+              <p class="receipt-stat-sub">n={modelBench.cost.count}</p>
+            </div>
+          ) : (
+            <div class="receipt-stat">
+              <p class="receipt-stat-label">{t(lang, 'collection.statDuels')}</p>
+              <p class="receipt-stat-value">{formatCount(modelBench.duelCount, lang)}</p>
+              <p class="receipt-stat-sub">
+                <a href={localePath(lang, duelsPath())}>{t(lang, 'duels.title')}</a>
+              </p>
+            </div>
+          )
+        }
+      </section>
+    )
+  }
+
   <div class="game-grid">
     {games.map((view) => <GameCard view={view} lang={lang} />)}
   </div>
+
+  {
+    modelFaqs.length > 0 && (
+      <section class="geo-faq" aria-labelledby="model-faq-title">
+        <h2 class="section-title" id="model-faq-title">{t(lang, 'collection.faqTitle')}</h2>
+        <div class="geo-faq-list">
+          {modelFaqs.map((faq) => (
+            <article class="geo-faq-item">
+              <h3>{faq.question}</h3>
+              <p>{faq.answer}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+    )
+  }
 </BaseLayout>

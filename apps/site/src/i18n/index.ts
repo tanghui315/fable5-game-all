@@ -78,6 +78,16 @@ export function duelsPath(): string {
   return '/duels/';
 }
 
+/** Locale-neutral path for a dedicated same-prompt Model Duel detail page. */
+export function duelDetailPath(id: string): string {
+  return `/duels/${id}/`;
+}
+
+/** Locale-neutral path for a head-to-head model comparison page. */
+export function comparePath(slug: string): string {
+  return `/compare/${slug}/`;
+}
+
 function lookup(lang: Lang, key: string, fallback: string): string {
   const dictionary = DICTIONARIES[lang] as Record<string, string | undefined>;
   return dictionary[key] ?? fallback;

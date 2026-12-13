@@ -10,10 +10,26 @@ import {
   heroSlides,
   gameTitle,
   latestGames,
+  modelComparisonPairs,
+  qualifyingModels,
   qualifyingModelSet,
+  qualifyingTags,
   type GameView,
 } from '../lib/data';
-import { duelsPath, gamePath, kindLabel, localePath, modelPath, receiptsPath, t, tagLabel, type Lang } from '../i18n';
+import { modelDisplayName, modelShortName } from '../lib/models.mjs';
+import {
+  comparePath,
+  duelsPath,
+  gamePath,
+  kindLabel,
+  localePath,
+  modelPath,
+  receiptsPath,
+  t,
+  tagLabel,
+  tagPath,
+  type Lang,
+} from '../i18n';
 import { homeJsonLd } from '../lib/seo';
 
 interface Props {
@@ -23,6 +39,9 @@ interface Props {
 const { lang } = Astro.props;
 
 const games = latestGames();
+const allModelHubs = qualifyingModels();
+const topTagHubs = qualifyingTags().slice(0, 8);
+const topComparisons = modelComparisonPairs();
 const hasFable52Page = qualifyingModelSet().has('fable-5.2');
 const fable52Href = localePath(lang, modelPath('fable-5.2'));
 const receiptsHref = localePath(lang, receiptsPath());
@@ -212,6 +231,48 @@ const filterStrings = {
           <a href={duelsHref}>{t(lang, 'home.ledeDuels')}</a>
           {t(lang, 'home.ledeAfter')}
         </p>
+        {
+          (allModelHubs.length > 0 || topTagHubs.length > 0 || topComparisons.length > 0) && (
+            <nav class="home-hubs" aria-label={t(lang, 'home.browseModels')}>
+              {allModelHubs.length > 0 && (
+                <div class="home-hub-row">
+                  <span class="home-hub-label">{t(lang, 'home.browseModels')}</span>
+                  <div class="home-hub-links">
+                    {allModelHubs.map((entry) => (
+                      <a class="tag" href={localePath(lang, modelPath(entry.model))}>
+                        {modelDisplayName(entry.model)} ({entry.games.length})
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {topComparisons.length > 0 && (
+                <div class="home-hub-row">
+                  <span class="home-hub-label">{t(lang, 'home.browseComparisons')}</span>
+                  <div class="home-hub-links">
+                    {topComparisons.map((pair) => (
+                      <a class="tag" href={localePath(lang, comparePath(pair.slug))}>
+                        {modelShortName(pair.modelA)} vs {modelShortName(pair.modelB)}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {topTagHubs.length > 0 && (
+                <div class="home-hub-row">
+                  <span class="home-hub-label">{t(lang, 'home.browseTags')}</span>
+                  <div class="home-hub-links">
+                    {topTagHubs.map((entry) => (
+                      <a class="tag" href={localePath(lang, tagPath(entry.tag))}>
+                        {tagLabel(lang, entry.tag)} ({entry.games.length})
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </nav>
+          )
+        }
         <SponsorSlot lang={lang} placement="home" />
         <noscript>
           <p class="noscript-note">{t(lang, 'home.noscript')}</p>

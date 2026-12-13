@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadData } from '@fable5/schema';
 import { resolveDataRoot } from '../lib/data-root.mjs';
+import { compareSlug, contenderMatchesModel, orderComparisonPair } from '../lib/models.mjs';
 
 const SITE = 'https://stubhall.com';
 const EXCLUDED_COLLECTION_TAGS = new Set(['fable', 'web']);
@@ -102,17 +103,44 @@ function buildLastmodMap() {
   }
   for (const duel of duels) {
     if (duel.date > duelsLatest) duelsLatest = duel.date;
+    map.set(`/duels/${duel.id}/`, duel.date);
+    map.set(`/zh/duels/${duel.id}/`, duel.date);
   }
   if (duelsLatest) {
     map.set('/duels/', duelsLatest);
     map.set('/zh/duels/', duelsLatest);
   }
-  for (const [model, count] of modelCounts) {
+  const qualModels = [...modelCounts.entries()]
+    .filter(([, count]) => count >= MIN_COLLECTION_GAMES)
+    .map(([model, count]) => ({ model, count }));
+  for (const { model, count } of qualModels) {
     if (count < MIN_COLLECTION_GAMES) continue;
     const date = modelDates.get(model);
     if (date) {
       map.set(`/m/${model}/`, date);
       map.set(`/zh/m/${model}/`, date);
+    }
+  }
+  for (let i = 0; i < qualModels.length; i += 1) {
+    for (let j = i + 1; j < qualModels.length; j += 1) {
+      const [first, second] = orderComparisonPair(qualModels[i], qualModels[j]);
+      const shared = duels.filter(
+        (d) =>
+          d.contenders.some((c) => contenderMatchesModel(c.model, first.model)) &&
+          d.contenders.some((c) => contenderMatchesModel(c.model, second.model)),
+      );
+      if (shared.length === 0) continue;
+      const slug = compareSlug(first.model, second.model);
+      const dates = [
+        modelDates.get(first.model),
+        modelDates.get(second.model),
+        ...shared.map((d) => d.date),
+      ].filter(Boolean);
+      const latest = dates.sort().pop();
+      if (latest) {
+        map.set(`/compare/${slug}/`, latest);
+        map.set(`/zh/compare/${slug}/`, latest);
+      }
     }
   }
   for (const [tag, count] of tagCounts) {
@@ -195,7 +223,30 @@ export default function sitemapIntegration() {
             'Allow: /',
             'Disallow: /api/',
             '',
+            'User-agent: OAI-SearchBot',
+            'Allow: /',
+            '',
+            'User-agent: ChatGPT-User',
+            'Allow: /',
+            '',
+            'User-agent: PerplexityBot',
+            'Allow: /',
+            '',
+            'User-agent: Claude-SearchBot',
+            'Allow: /',
+            '',
+            'User-agent: ClaudeBot',
+            'Allow: /',
+            '',
+            'User-agent: Googlebot',
+            'Allow: /',
+            '',
+            'User-agent: Bingbot',
+            'Allow: /',
+            '',
+            `# Machine-readable catalog: ${SITE}/llms.txt | ${SITE}/llms-full.txt | ${SITE}/catalog.json`,
             `Sitemap: ${SITE}/sitemap-index.xml`,
+            `Sitemap: ${SITE}/sitemap.xml`,
             '',
           ].join('\n'),
         );

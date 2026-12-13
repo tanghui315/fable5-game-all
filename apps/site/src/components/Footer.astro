@@ -1,6 +1,15 @@
 ---
-import { GITHUB_REPO, SITE_URL, SUBMIT_URL, TAKEDOWN_URL } from '../lib/data';
-import { duelsPath, localePath, modelPath, receiptsPath, t, type Lang } from '../i18n';
+import {
+  GITHUB_REPO,
+  SITE_URL,
+  SUBMIT_URL,
+  TAKEDOWN_URL,
+  X_URL,
+  modelComparisonPairs,
+  qualifyingModels,
+} from '../lib/data';
+import { modelDisplayName } from '../lib/models.mjs';
+import { comparePath, duelsPath, localePath, modelPath, receiptsPath, t, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -9,14 +18,21 @@ interface Props {
 const { lang } = Astro.props;
 const rssPath = lang === 'zh' ? '/zh/rss.xml' : '/rss.xml';
 const rssAbsoluteUrl = `${SITE_URL}${rssPath}`;
+const models = qualifyingModels();
+const topCompare = modelComparisonPairs()[0] ?? null;
 ---
 
 <footer class="site-footer" data-pagefind-ignore>
   <div class="container">
     <p>{t(lang, 'footer.disclaimer')}</p>
     <nav class="footer-links" aria-label={t(lang, 'footer.navLabel')}>
-      <a href={localePath(lang, modelPath('fable-5.2'))}>{t(lang, 'footer.fable52')}</a>
+      {models.map((entry) => (
+        <a href={localePath(lang, modelPath(entry.model))}>{modelDisplayName(entry.model)}</a>
+      ))}
       <a href={localePath(lang, duelsPath())}>{t(lang, 'footer.duels')}</a>
+      {topCompare && (
+        <a href={localePath(lang, comparePath(topCompare.slug))}>{t(lang, 'footer.comparisons')}</a>
+      )}
       <a href={localePath(lang, receiptsPath())}>{t(lang, 'footer.receipts')}</a>
       <a href={localePath(lang, '/about')}>{t(lang, 'footer.about')}</a>
       <a href={`${localePath(lang, '/about')}#sponsor`}>{t(lang, 'footer.sponsor')}</a>
@@ -24,6 +40,8 @@ const rssAbsoluteUrl = `${SITE_URL}${rssPath}`;
       <a href={TAKEDOWN_URL} rel="noopener noreferrer">{t(lang, 'footer.takedown')}</a>
       <a href={SUBMIT_URL} rel="noopener noreferrer">{t(lang, 'footer.form')}</a>
       <a href={rssPath}>{t(lang, 'footer.rss')}</a>
+      <a href="/llms.txt">{t(lang, 'footer.llms')}</a>
+      <a href={X_URL} target="_blank" rel="noopener noreferrer">{t(lang, 'common.x')}</a>
       <a class="footer-repo" href={GITHUB_REPO} rel="noopener noreferrer"
         >{t(lang, 'footer.repo')}<span aria-hidden="true"> ↗</span></a
       >

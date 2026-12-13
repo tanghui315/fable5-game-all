@@ -1,4 +1,4 @@
-import { getSiteData, qualifyingModels, qualifyingTags } from './data';
+import { allDuels, getSiteData, modelComparisonPairs, qualifyingModels, qualifyingTags } from './data';
 
 /** getStaticPaths helper shared by the English and Chinese detail wrappers. */
 export function gameStaticPaths() {
@@ -29,5 +29,21 @@ export function tagStaticPaths() {
   return qualifyingTags().map(({ tag }) => ({
     params: { tag },
     props: { kind: 'tag' as const, value: tag },
+  }));
+}
+
+/** getStaticPaths helper shared by English and Chinese duel detail pages. */
+export function duelStaticPaths() {
+  return allDuels().map((duel) => ({
+    params: { id: duel.id },
+    props: { id: duel.id },
+  }));
+}
+
+/** getStaticPaths helper shared by English and Chinese model comparison pages. */
+export function compareStaticPaths() {
+  return modelComparisonPairs().map((pair) => ({
+    params: { slug: pair.slug },
+    props: { slug: pair.slug },
   }));
 }

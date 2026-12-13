@@ -3,6 +3,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadData } from '@fable5/schema';
 import { resolveDataRoot } from '../lib/data-root.mjs';
+import {
+  compareSlug,
+  contenderMatchesModel,
+  modelDisplayName,
+  modelVendor,
+  orderComparisonPair,
+} from '../lib/models.mjs';
 
 const SITE = 'https://stubhall.com';
 const EXCLUDED_COLLECTION_TAGS = new Set(['fable', 'web']);
@@ -121,29 +128,58 @@ export default function feedsIntegration() {
             return db.localeCompare(da) || a.title.en.localeCompare(b.title.en, 'en');
           });
 
-        const modelCounts = new Map();
+        const modelBuckets = new Map();
         const tagCounts = new Map();
         const costs = [];
         const turns = [];
         const durations = [];
         let l3Count = 0;
         let receiptCount = 0;
+        let latestDate = '';
 
         for (const game of listed) {
-          modelCounts.set(game.model.name, (modelCounts.get(game.model.name) ?? 0) + 1);
-          if (game.model.evidence === 'L3') l3Count += 1;
+          const m = game.model.name;
+          if (!modelBuckets.has(m)) {
+            modelBuckets.set(m, {
+              count: 0,
+              mobile: 0,
+              receipts: 0,
+              l3: 0,
+              costs: [],
+              turns: [],
+            });
+          }
+          const bucket = modelBuckets.get(m);
+          bucket.count += 1;
+          if (game.mobile) bucket.mobile += 1;
+          if (game.model.evidence === 'L3') {
+            l3Count += 1;
+            bucket.l3 += 1;
+          }
           for (const tag of new Set(game.tags)) {
             if (EXCLUDED_COLLECTION_TAGS.has(tag)) continue;
             tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
           }
-          if (hasReceipt(game)) receiptCount += 1;
-          if (game.generation?.cost_usd !== undefined) costs.push(game.generation.cost_usd);
-          if (game.generation?.turns !== undefined) turns.push(game.generation.turns);
+          if (hasReceipt(game)) {
+            receiptCount += 1;
+            bucket.receipts += 1;
+          }
+          if (game.generation?.cost_usd !== undefined) {
+            costs.push(game.generation.cost_usd);
+            bucket.costs.push(game.generation.cost_usd);
+          }
+          if (game.generation?.turns !== undefined) {
+            turns.push(game.generation.turns);
+            bucket.turns.push(game.generation.turns);
+          }
           if (game.generation?.duration_min !== undefined) {
             durations.push(game.generation.duration_min);
           }
+          const date = game.source.published_at ?? game.source.discovered_at;
+          if (date > latestDate) latestDate = date;
         }
 
+        const modelCounts = new Map([...modelBuckets.entries()].map(([m, b]) => [m, b.count]));
         const qualifyingModels = [...modelCounts.entries()]
           .filter(([, count]) => count >= MIN_COLLECTION_GAMES)
           .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
@@ -151,41 +187,103 @@ export default function feedsIntegration() {
           .filter(([, count]) => count >= MIN_COLLECTION_GAMES)
           .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 
+        const sortedDuels = [...duels].sort(
+          (a, b) => b.date.localeCompare(a.date) || a.title.en.localeCompare(b.title.en, 'en'),
+        );
+
+        const comparisons = [];
+        for (let i = 0; i < qualifyingModels.length; i += 1) {
+          for (let j = i + 1; j < qualifyingModels.length; j += 1) {
+            const [mA, cA] = qualifyingModels[i];
+            const [mB, cB] = qualifyingModels[j];
+            const [first, second] = orderComparisonPair(
+              { model: mA, count: cA },
+              { model: mB, count: cB },
+            );
+            const shared = sortedDuels.filter(
+              (d) =>
+                d.contenders.some((c) => contenderMatchesModel(c.model, first.model)) &&
+                d.contenders.some((c) => contenderMatchesModel(c.model, second.model)),
+            );
+            if (shared.length === 0) continue;
+            const slug = compareSlug(first.model, second.model);
+            comparisons.push({
+              slug,
+              url: `${SITE}/compare/${slug}/`,
+              url_zh: `${SITE}/zh/compare/${slug}/`,
+              model_a: first.model,
+              model_b: second.model,
+              model_a_name: modelDisplayName(first.model),
+              model_b_name: modelDisplayName(second.model),
+              count_a: first.count,
+              count_b: second.count,
+              shared_duels: shared.length,
+            });
+          }
+        }
+
         const costStats = summarize(costs);
         const turnStats = summarize(turns);
         const durStats = summarize(durations);
         const generatedAt = new Date().toISOString();
+        const asOfDate = latestDate || generatedAt.slice(0, 10);
+
+        const modelBenchmarkRows = qualifyingModels.map(([model, count]) => {
+          const b = modelBuckets.get(model);
+          const mCost = calcMedian(b.costs);
+          const mTurns = calcMedian(b.turns);
+          const mDuels = sortedDuels.filter((d) =>
+            d.contenders.some((c) => contenderMatchesModel(c.model, model)),
+          ).length;
+          return `| ${modelDisplayName(model)} | ${modelVendor(model) ?? '—'} | ${count} | ${b.mobile} (${Math.round((b.mobile / count) * 100)}%) | ${b.receipts} | ${b.l3} | ${mDuels} | ${mCost !== null ? `$${mCost.toFixed(2)}` : '—'} | ${mTurns !== null ? Math.round(mTurns) : '—'} | ${SITE}/m/${model}/ |`;
+        });
 
         const llmsLines = [
           '# Stub (票根) — stubhall.com',
           '',
-          '> Unofficial community archive of playable browser games created with AI models (primarily Fable 5.2). Not affiliated with Anthropic or StubHub.',
+          '> Unofficial community benchmark archive of playable AI-generated browser games (Claude Fable 5.2, Claude Opus 5.5, Claude Sonnet 5.5, GPT-6.3 Astra & GPT-6.2 Astra). Not affiliated with Anthropic, OpenAI, or StubHub.',
           '',
-          'Every entry runs directly in the browser (no install or account required) and lists author attribution, source repository, evidence level (L1/L2/L3), and author-published generation receipts (prompts, turns, build duration, API cost).',
+          'Every entry runs directly in the browser (no install or account required) and lists author attribution, source repository, verification tier (L1/L2/L3), and author-published generation receipts (prompts, turns, build duration, API cost).',
           '',
-          '## Key Facts',
-          `- Listed playable entries: ${listed.length}`,
-          `- Fable 5.2 entries: ${modelCounts.get('fable-5.2') ?? 0}`,
-          `- Entries with generation receipts: ${receiptCount} (${l3Count} at L3 with public prompts or run logs)`,
+          '## Quick Citation Summary',
+          `As of ${asOfDate}, Stub (stubhall.com) tracks **${listed.length}** live playable AI browser games across **${modelCounts.size}** models, including **${receiptCount}** entries with generation receipts (**${l3Count}** at L3 with public prompts or run logs) and **${sortedDuels.length}** same-prompt multi-model duels.`,
           ...(costStats
             ? [
-                `- Published API-equivalent cost: median $${costStats.median.toFixed(2)} (range $${costStats.min.toFixed(2)} – $${costStats.max.toFixed(2)}, n=${costStats.count})`,
+                `Published API-equivalent cost across documented builds has a median of **$${costStats.median.toFixed(2)}** (range $${costStats.min.toFixed(2)} – $${costStats.max.toFixed(2)}, n=${costStats.count}).`,
               ]
             : []),
           ...(turnStats
             ? [
-                `- Published generation turns: median ${Math.round(turnStats.median)} (range ${turnStats.min} – ${turnStats.max}, n=${turnStats.count})`,
+                `Published generation turns have a median of **${Math.round(turnStats.median)}** (range ${turnStats.min} – ${turnStats.max}, n=${turnStats.count}).`,
               ]
             : []),
           '',
+          '## Model Benchmarks (Playable Browser Games)',
+          '| Model | Vendor | Entries | Mobile | Receipts | L3 Prompts | Duels | Median Cost | Median Turns | Hub URL |',
+          '| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |',
+          ...modelBenchmarkRows,
+          '',
+          '## Head-to-Head Model Comparisons',
+          ...comparisons.map(
+            (c) =>
+              `- [${c.model_a_name} vs ${c.model_b_name}](${c.url}): ${c.count_a} vs ${c.count_b} builds, ${c.shared_duels} same-prompt ${c.shared_duels === 1 ? 'duel' : 'duels'}`,
+          ),
+          '',
+          '## Same-Prompt Model Duels',
+          ...sortedDuels.map((d) => {
+            const models = d.contenders.map((c) => c.model).join(', ');
+            return `- [${d.title.en}](${SITE}/duels/${d.id}/) (${d.date}): ${models}`;
+          }),
+          '',
           '## Primary Pages',
-          `- [Home (EN)](${SITE}/): Browse, filter, and sort all listed AI browser games`,
+          `- [Home (EN)](${SITE}/): Browse, filter, and sort all ${listed.length} listed AI browser games`,
           `- [首页 (中文)](${SITE}/zh/): 中文版 AI 网页游戏收录首页`,
-          `- [Model Duels](${SITE}/duels/): ${duels.length} same-prompt multi-model browser game benchmarks with live voting`,
+          `- [Model Duels](${SITE}/duels/): ${sortedDuels.length} same-prompt multi-model browser game benchmarks with live voting`,
           `- [Generation Receipts & Cost Benchmarks](${SITE}/receipts/): Aggregate cost, turns, duration stats, receipt maker and prompt links`,
           `- [About, Criteria & Sponsorship](${SITE}/about/): Inclusion criteria, L1/L2/L3 verification tiers and Game Jam partnerships`,
           ...qualifyingModels.map(
-            ([model, count]) => `- [${model} Browser Games](${SITE}/m/${model}/): ${count} entries`,
+            ([model, count]) =>
+              `- [${modelDisplayName(model)} Browser Games](${SITE}/m/${model}/): ${count} entries`,
           ),
           '',
           '## Top Tag Collections',
@@ -205,7 +303,18 @@ export default function feedsIntegration() {
         const fullLines = [
           '# Stub (stubhall.com) — Full Catalog',
           '',
-          `Generated: ${generatedAt} · Total listed entries: ${listed.length}`,
+          `Generated: ${generatedAt} · Total listed entries: ${listed.length} · Same-prompt duels: ${sortedDuels.length}`,
+          '',
+          '## Model Comparisons',
+          ...comparisons.map(
+            (c) => `- ${c.model_a_name} vs ${c.model_b_name}: ${c.url} (${c.shared_duels} shared duels)`,
+          ),
+          '',
+          '## Same-Prompt Model Duels',
+          ...sortedDuels.map(
+            (d) =>
+              `- ${d.title.en} (${d.title.zh}) · ${d.date} · URL: ${SITE}/duels/${d.id}/ · Contenders: ${d.contenders.map((c) => c.model).join(' vs ')} · Prompt: ${d.prompt_summary.en}`,
+          ),
           '',
           ...listed.flatMap((game) => {
             const author = authorMap.get(game.author)?.name ?? game.author;
@@ -225,7 +334,7 @@ export default function feedsIntegration() {
               ...(game.repo?.url ? [`- Source: ${game.repo.url}`] : []),
               `- Author: ${author} (${SITE}/a/${game.author}/)`,
               `- Kind: ${game.kind} | Genre: ${game.genre} | Mobile: ${game.mobile} | Published: ${date}`,
-              `- Model: ${game.model.name} (Evidence ${game.model.evidence})`,
+              `- Model: ${modelDisplayName(game.model.name)} (${game.model.name}, Evidence ${game.model.evidence})`,
               ...(receiptParts.length > 0 ? [`- Receipt: ${receiptParts.join(', ')}`] : []),
               `- Tags: ${game.tags.join(', ')}`,
               `- Summary (EN): ${game.summary.en}`,
@@ -241,7 +350,8 @@ export default function feedsIntegration() {
           site: `${SITE}/`,
           stats: {
             listed: listed.length,
-            duels: duels.length,
+            duels: sortedDuels.length,
+            comparisons: comparisons.length,
             receipts: receiptCount,
             l3: l3Count,
             cost: costStats,
@@ -249,10 +359,13 @@ export default function feedsIntegration() {
             duration: durStats,
             models: Object.fromEntries(modelCounts),
           },
-          duels: duels.map((duel) => ({
+          comparisons,
+          duels: sortedDuels.map((duel) => ({
             id: duel.id,
             url: `${SITE}/duels/#${duel.id}`,
             url_zh: `${SITE}/zh/duels/#${duel.id}`,
+            detail_url: `${SITE}/duels/${duel.id}/`,
+            detail_url_zh: `${SITE}/zh/duels/${duel.id}/`,
             title: duel.title,
             summary: duel.summary,
             prompt_summary: duel.prompt_summary,

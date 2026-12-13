@@ -9,8 +9,19 @@ import {
   formatCount,
   formatDuration,
   getSiteData,
+  modelComparisonPairs,
 } from '../lib/data';
-import { authorPath, duelsPath, gamePath, localePath, t, type Lang } from '../i18n';
+import { modelShortName } from '../lib/models.mjs';
+import {
+  authorPath,
+  comparePath,
+  duelDetailPath,
+  duelsPath,
+  gamePath,
+  localePath,
+  t,
+  type Lang,
+} from '../i18n';
 import { duelsJsonLd } from '../lib/seo';
 
 interface Props {
@@ -19,6 +30,7 @@ interface Props {
 
 const { lang } = Astro.props;
 const duels = allDuels();
+const comparisons = modelComparisonPairs();
 const siteData = getSiteData();
 const canonicalUrl = `${SITE_URL}${localePath(lang, duelsPath())}`;
 const homeHref = localePath(lang, '/');
@@ -28,6 +40,7 @@ const duelItems: DuelItem[] = duels.map((duel) => {
   const author = siteData.authorById.get(duel.author);
   return {
     id: duel.id,
+    detailHref: localePath(lang, duelDetailPath(duel.id)),
     title: duel.title[lang] || duel.title.en,
     summary: duel.summary[lang] || duel.summary.en,
     promptSummary: duel.prompt_summary[lang] || duel.prompt_summary.en,
@@ -65,6 +78,7 @@ const arenaStrings = {
   byAuthor: t(lang, 'common.byAuthor'),
   viewPrompt: t(lang, 'action.viewPrompt'),
   viewSource: t(lang, 'action.viewSource'),
+  openDetail: t(lang, 'duels.openDetail'),
   viewOnStub: t(lang, 'duels.viewOnStub'),
   playModel: t(lang, 'duels.playModel'),
   openNewTab: t(lang, 'action.openNewTab'),
@@ -109,6 +123,17 @@ const description = t(lang, 'duels.description');
         })
       }
     </p>
+    {
+      comparisons.length > 0 && (
+        <div class="collection-links" aria-label={t(lang, 'duels.comparisonsHeading')}>
+          {comparisons.map((pair) => (
+            <a class="tag" href={localePath(lang, comparePath(pair.slug))}>
+              {modelShortName(pair.modelA)} vs {modelShortName(pair.modelB)} ({pair.duels.length})
+            </a>
+          ))}
+        </div>
+      )
+    }
   </header>
 
   <SponsorSlot lang={lang} placement="duels" />

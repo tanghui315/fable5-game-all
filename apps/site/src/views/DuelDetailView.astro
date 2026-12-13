@@ -1,0 +1,223 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import DuelArena, { type DuelItem } from '../components/DuelArena.tsx';
+import {
+  SITE_URL,
+  allDuels,
+  formatCost,
+  formatDuration,
+  getSiteData,
+  hasCoverArt,
+  modelComparisonPairs,
+} from '../lib/data';
+import { contenderMatchesModel, modelShortName } from '../lib/models.mjs';
+import {
+  authorPath,
+  comparePath,
+  duelDetailPath,
+  duelsPath,
+  gamePath,
+  localePath,
+  t,
+  type Lang,
+} from '../i18n';
+import { duelDetailJsonLd } from '../lib/seo';
+
+interface Props {
+  lang: Lang;
+  id: string;
+}
+
+const { lang, id } = Astro.props;
+const duels = allDuels();
+const duel = duels.find((item) => item.id === id);
+if (!duel) throw new Error(`unknown duel id: ${id}`);
+
+const siteData = getSiteData();
+const author = siteData.authorById.get(duel.author);
+const title = duel.title[lang] || duel.title.en;
+const summary = duel.summary[lang] || duel.summary.en;
+const promptSummary = duel.prompt_summary[lang] || duel.prompt_summary.en;
+const modelsList = duel.contenders.map((c) => c.model).join(lang === 'zh' ? '、' : ', ');
+const answerParagraph = t(lang, 'duels.detailAnswer', {
+  title,
+  models: modelsList,
+  count: duel.contenders.length,
+  date: duel.date,
+});
+
+const canonicalUrl = `${SITE_URL}${localePath(lang, duelDetailPath(duel.id))}`;
+const homeHref = localePath(lang, '/');
+const duelsHref = localePath(lang, duelsPath());
+
+const duelItem: DuelItem = {
+  id: duel.id,
+  title,
+  summary,
+  promptSummary,
+  promptUrl: duel.prompt_url,
+  repoUrl: duel.repo_url,
+  authorName: author?.name ?? duel.author,
+  authorHref: localePath(lang, authorPath(duel.author)),
+  date: duel.date,
+  contenders: duel.contenders.map((contender) => {
+    const linked = contender.game_id ? siteData.byId.get(contender.game_id) : undefined;
+    return {
+      id: contender.id,
+      model: contender.model,
+      title: contender.title[lang] || contender.title.en,
+      playUrl: contender.play_url,
+      embeddable: contender.embeddable,
+      gameId: contender.game_id,
+      detailHref: linked ? localePath(lang, gamePath(linked.game.slug)) : undefined,
+      coverUrl: linked?.coverUrl,
+      repoPath: contender.repo_path,
+      turnsLabel:
+        contender.turns !== undefined ? t(lang, 'common.turns', { turns: contender.turns }) : undefined,
+      durationLabel:
+        contender.duration_min !== undefined
+          ? formatDuration(contender.duration_min, lang)
+          : undefined,
+      note: contender.note ? contender.note[lang] || contender.note.en : undefined,
+    };
+  }),
+};
+
+const arenaStrings = {
+  promptLabel: t(lang, 'duels.promptLabel'),
+  byAuthor: t(lang, 'common.byAuthor'),
+  viewPrompt: t(lang, 'action.viewPrompt'),
+  viewSource: t(lang, 'action.viewSource'),
+  viewOnStub: t(lang, 'duels.viewOnStub'),
+  playModel: t(lang, 'duels.playModel'),
+  openNewTab: t(lang, 'action.openNewTab'),
+  fullscreen: t(lang, 'action.fullscreen'),
+  exit: t(lang, 'action.exitGame'),
+  notEmbeddable: t(lang, 'player.notEmbeddable'),
+  iframeTitle: t(lang, 'duels.iframeTitle'),
+  voteHeading: t(lang, 'duels.voteHeading'),
+  voteAction: t(lang, 'duels.voteAction'),
+  votedAction: t(lang, 'duels.votedAction'),
+  votesUnit: t(lang, 'duels.votesUnit'),
+  totalVotes: t(lang, 'duels.totalVotes'),
+  voteRecorded: t(lang, 'duels.voteRecorded'),
+  voteAlready: t(lang, 'duels.voteAlready'),
+  stageEmptyHint: t(lang, 'duels.stageEmptyHint'),
+};
+
+const firstCoverGame = duel.contenders
+  .map((c) => (c.game_id ? siteData.byId.get(c.game_id) : undefined))
+  .find((v) => v && hasCoverArt(v) && v.coverUrl.startsWith('/media/'));
+
+const relatedComparisons = modelComparisonPairs().filter(
+  (pair) =>
+    duel.contenders.some((c) => contenderMatchesModel(c.model, pair.modelA)) &&
+    duel.contenders.some((c) => contenderMatchesModel(c.model, pair.modelB)),
+);
+const siblingDuels = duels.filter((d) => d.id !== duel.id).slice(0, 6);
+---
+
+<BaseLayout
+  title={title}
+  seoTitle={t(lang, 'duels.detailSeoTitle', { title })}
+  description={summary}
+  lang={lang}
+  path={duelDetailPath(duel.id)}
+  pagefindBody
+  ogImage={firstCoverGame ? `/og/${firstCoverGame.game.slug}.jpg` : undefined}
+  ogImageAlt={title}
+  jsonLd={duelDetailJsonLd(lang, duel, canonicalUrl, summary)}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb" data-pagefind-ignore>
+    <a href={homeHref}>{t(lang, 'breadcrumb.home')}</a>
+    <span aria-hidden="true">/</span>
+    <a href={duelsHref}>{t(lang, 'duels.title')}</a>
+    <span aria-hidden="true">/</span>
+    <span>{title}</span>
+  </nav>
+
+  <header class="collection-head">
+    <h1 class="page-title">{title}</h1>
+    <p class="lede">{answerParagraph}</p>
+    <div class="collection-links">
+      <a class="tag" href={duelsHref}>{t(lang, 'duels.backToDuels')}</a>
+      {relatedComparisons.map((pair) => (
+        <a class="tag" href={localePath(lang, comparePath(pair.slug))}>
+          {modelShortName(pair.modelA)} vs {modelShortName(pair.modelB)}
+        </a>
+      ))}
+    </div>
+  </header>
+
+  <DuelArena client:load lang={lang} duels={[duelItem]} strings={arenaStrings} />
+
+  <section class="receipt-table-section" aria-labelledby="duel-spec-table-title">
+    <h2 class="section-title" id="duel-spec-table-title">{t(lang, 'duels.tableHeading')}</h2>
+    <div
+      class="receipt-table-wrap"
+      tabindex="0"
+      role="region"
+      aria-labelledby="duel-spec-table-title"
+    >
+      <table class="receipt-table">
+        <caption class="visually-hidden">{t(lang, 'duels.tableHeading')}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{t(lang, 'duels.colModel')}</th>
+            <th scope="col">{t(lang, 'duels.colBuild')}</th>
+            <th scope="col">{t(lang, 'duels.colProcess')}</th>
+            <th scope="col">{t(lang, 'duels.colNotes')}</th>
+            <th scope="col">{t(lang, 'duels.colLinks')}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {duel.contenders.map((contender) => {
+            const linked = contender.game_id ? siteData.byId.get(contender.game_id) : undefined;
+            const cTitle = contender.title[lang] || contender.title.en;
+            const cNote = contender.note ? contender.note[lang] || contender.note.en : '—';
+            const processParts = [
+              contender.turns !== undefined ? t(lang, 'common.turns', { turns: contender.turns }) : null,
+              contender.duration_min !== undefined ? formatDuration(contender.duration_min, lang) : null,
+              contender.cost_usd !== undefined ? formatCost(contender.cost_usd) : null,
+            ].filter(Boolean);
+            return (
+              <tr>
+                <th scope="row">{contender.model}</th>
+                <td>
+                  {linked ? (
+                    <a href={localePath(lang, gamePath(linked.game.slug))}>{cTitle}</a>
+                  ) : (
+                    cTitle
+                  )}
+                </td>
+                <td class="mono">{processParts.length > 0 ? processParts.join(' · ') : '—'}</td>
+                <td>{cNote}</td>
+                <td>
+                  <a href={contender.play_url} target="_blank" rel="noopener noreferrer">
+                    {t(lang, 'action.play')} ↗
+                  </a>
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  {
+    siblingDuels.length > 0 && (
+      <section class="compare-duels-section" aria-labelledby="more-duels-title" data-pagefind-ignore>
+        <h2 class="section-title" id="more-duels-title">{t(lang, 'duels.moreDuels')}</h2>
+        <div class="compare-duels-list">
+          {siblingDuels.map((other) => (
+            <a class="compare-duel-card" href={localePath(lang, duelDetailPath(other.id))}>
+              <strong>{other.title[lang] || other.title.en}</strong>
+              <span class="mono">{other.contenders.map((c) => c.model).join(' · ')}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )
+  }
+</BaseLayout>

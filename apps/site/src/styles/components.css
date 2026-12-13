@@ -982,3 +982,128 @@ html[data-theater="on"] .player-controls {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* ---------- Home Hub Navigation & GEO Sections ---------- */
+
+.home-hubs {
+  display: grid;
+  gap: var(--space-2);
+  margin: var(--space-3) 0 var(--space-5);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.home-hub-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.home-hub-label {
+  min-inline-size: 7.5rem;
+  color: var(--muted);
+  font-size: var(--text-12, 12px);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.home-hub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.duel-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.duel-title a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.compare-duels-section,
+.compare-model-b {
+  margin-top: var(--space-7);
+}
+
+.compare-duels-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.compare-duel-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease;
+}
+
+.compare-duel-card:hover {
+  border-color: var(--signal);
+  background: rgba(140, 155, 255, 0.08);
+}
+
+.compare-duel-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-13);
+  line-height: 1.5;
+}
+
+.compare-duel-card .mono {
+  margin-top: auto;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.geo-faq {
+  margin-top: var(--space-7);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--line);
+}
+
+.geo-faq-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.geo-faq-item {
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.geo-faq-item h3 {
+  margin: 0 0 var(--space-2);
+  color: var(--ink-bright);
+  font-size: var(--text-15);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.geo-faq-item p {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-13);
+  line-height: 1.6;
+}

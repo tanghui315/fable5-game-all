@@ -1,0 +1,296 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GameCard from '../components/GameCard.astro';
+import {
+  formatCost,
+  formatCount,
+  hasCoverArt,
+  modelComparisonPairs,
+} from '../lib/data';
+import { modelDisplayName, modelShortName } from '../lib/models.mjs';
+import {
+  comparePath,
+  duelDetailPath,
+  duelsPath,
+  localePath,
+  modelPath,
+  t,
+  tagLabel,
+  type Lang,
+} from '../i18n';
+import { compareJsonLd, type FaqEntry } from '../lib/seo';
+
+interface Props {
+  lang: Lang;
+  slug: string;
+}
+
+const { lang, slug } = Astro.props;
+const allPairs = modelComparisonPairs();
+const pair = allPairs.find((item) => item.slug === slug);
+if (!pair) throw new Error(`unknown comparison slug: ${slug}`);
+
+const { modelA, modelB, benchA, benchB, duels, latestDate } = pair;
+const nameA = modelDisplayName(modelA);
+const nameB = modelDisplayName(modelB);
+const shortA = modelShortName(modelA);
+const shortB = modelShortName(modelB);
+const pct = (part: number, total: number) => `${Math.round((part / Math.max(total, 1)) * 100)}%`;
+
+const title = t(lang, 'compare.heading', { modelA: nameA, modelB: nameB });
+const seoTitle = t(lang, 'compare.seoTitle', {
+  modelA: shortA,
+  modelB: shortB,
+  count: duels.length,
+});
+const description = t(lang, 'compare.description', {
+  modelA: nameA,
+  modelB: nameB,
+  countA: formatCount(benchA.count, lang),
+  countB: formatCount(benchB.count, lang),
+  duels: formatCount(duels.length, lang),
+});
+const answerLead = t(lang, 'compare.answerLead', {
+  date: latestDate || new Date().toISOString().slice(0, 10),
+  modelA: nameA,
+  modelB: nameB,
+  countA: formatCount(benchA.count, lang),
+  countB: formatCount(benchB.count, lang),
+  duels: formatCount(duels.length, lang),
+});
+
+const sep = lang === 'zh' ? '、' : ', ';
+const duelNames = duels.map((d) => d.title[lang] || d.title.en).join(sep);
+
+const faqs: FaqEntry[] = [
+  {
+    question: t(lang, 'compare.faqDiffQ', { modelA: shortA, modelB: shortB }),
+    answer: t(lang, 'compare.faqDiffA', {
+      modelA: nameA,
+      modelB: nameB,
+      countA: formatCount(benchA.count, lang),
+      countB: formatCount(benchB.count, lang),
+      mobileA: formatCount(benchA.mobileCount, lang),
+      mobileB: formatCount(benchB.mobileCount, lang),
+      receiptA: formatCount(benchA.receiptCount, lang),
+      receiptB: formatCount(benchB.receiptCount, lang),
+    }),
+  },
+  {
+    question: t(lang, 'compare.faqDuelsQ', { modelA: shortA, modelB: shortB }),
+    answer: t(lang, 'compare.faqDuelsA', {
+      modelA: nameA,
+      modelB: nameB,
+      duels: formatCount(duels.length, lang),
+      duelNames,
+    }),
+  },
+  {
+    question: t(lang, 'compare.faqTryQ'),
+    answer: t(lang, 'compare.faqTryA'),
+  },
+];
+
+const formatDist = (
+  dist: { count: number; min: number; median: number; max: number } | null,
+  fmt: (v: number) => string,
+) => {
+  if (!dist) return '—';
+  if (dist.count === 1) return `${fmt(dist.median)} (n=1)`;
+  return `${fmt(dist.median)} (${fmt(dist.min)} – ${fmt(dist.max)}, n=${dist.count})`;
+};
+
+const costTextA = formatDist(benchA.cost, formatCost);
+const costTextB = formatDist(benchB.cost, formatCost);
+const turnsTextA = formatDist(benchA.turns, (v) => String(Math.round(v)));
+const turnsTextB = formatDist(benchB.turns, (v) => String(Math.round(v)));
+
+const ogCandidate =
+  benchA.games.find((v) => hasCoverArt(v) && v.coverUrl.startsWith('/media/')) ??
+  benchB.games.find((v) => hasCoverArt(v) && v.coverUrl.startsWith('/media/'));
+
+const peerComparisons = allPairs.filter((p) => p.slug !== slug);
+const homeHref = localePath(lang, '/');
+const duelsHref = localePath(lang, duelsPath());
+---
+
+<BaseLayout
+  title={title}
+  seoTitle={seoTitle}
+  description={description}
+  lang={lang}
+  path={comparePath(slug)}
+  pagefindBody
+  ogImage={ogCandidate ? `/og/${ogCandidate.game.slug}.jpg` : undefined}
+  ogImageAlt={`${shortA} vs ${shortB}`}
+  jsonLd={compareJsonLd(lang, {
+    slug,
+    title,
+    description,
+    modelAName: shortA,
+    modelBName: shortB,
+    duels,
+    faqs,
+  })}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb" data-pagefind-ignore>
+    <a href={homeHref}>{t(lang, 'breadcrumb.home')}</a>
+    <span aria-hidden="true">/</span>
+    <a href={duelsHref}>{t(lang, 'duels.title')}</a>
+    <span aria-hidden="true">/</span>
+    <span>{shortA} vs {shortB}</span>
+  </nav>
+
+  <header class="collection-head">
+    <h1 class="page-title">{title}</h1>
+    <p class="lede">{answerLead}</p>
+    <div class="collection-links">
+      <a class="tag" href={localePath(lang, modelPath(modelA))}>
+        {nameA} ({benchA.count})
+      </a>
+      <a class="tag" href={localePath(lang, modelPath(modelB))}>
+        {nameB} ({benchB.count})
+      </a>
+      <a class="tag" href={duelsHref}>{t(lang, 'duels.title')}</a>
+    </div>
+  </header>
+
+  <section class="receipt-table-section" aria-labelledby="compare-table-title">
+    <h2 class="section-title" id="compare-table-title">{t(lang, 'compare.tableTitle')}</h2>
+    <div
+      class="receipt-table-wrap"
+      tabindex="0"
+      role="region"
+      aria-labelledby="compare-table-title"
+    >
+      <table class="receipt-table">
+        <caption class="visually-hidden">{t(lang, 'compare.tableTitle')}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{t(lang, 'compare.metric')}</th>
+            <th scope="col">
+              <a href={localePath(lang, modelPath(modelA))}>{nameA}</a>
+            </th>
+            <th scope="col">
+              <a href={localePath(lang, modelPath(modelB))}>{nameB}</a>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">{t(lang, 'compare.metricGames')}</th>
+            <td class="mono">{formatCount(benchA.count, lang)}</td>
+            <td class="mono">{formatCount(benchB.count, lang)}</td>
+          </tr>
+          <tr>
+            <th scope="row">{t(lang, 'compare.metricKinds')}</th>
+            <td class="mono">{benchA.gameKindCount} / {benchA.demoKindCount}</td>
+            <td class="mono">{benchB.gameKindCount} / {benchB.demoKindCount}</td>
+          </tr>
+          <tr>
+            <th scope="row">{t(lang, 'compare.metricMobile')}</th>
+            <td class="mono">{benchA.mobileCount} / {benchA.count} ({pct(benchA.mobileCount, benchA.count)})</td>
+            <td class="mono">{benchB.mobileCount} / {benchB.count} ({pct(benchB.mobileCount, benchB.count)})</td>
+          </tr>
+          <tr>
+            <th scope="row">{t(lang, 'compare.metricReceipts')}</th>
+            <td class="mono">{benchA.receiptCount} (L3: {benchA.l3Count})</td>
+            <td class="mono">{benchB.receiptCount} (L3: {benchB.l3Count})</td>
+          </tr>
+          <tr>
+            <th scope="row">{t(lang, 'compare.metricDuels')}</th>
+            <td class="mono">{formatCount(benchA.duelCount, lang)}</td>
+            <td class="mono">{formatCount(benchB.duelCount, lang)}</td>
+          </tr>
+          <tr>
+            <th scope="row">{t(lang, 'compare.metricCost')}</th>
+            <td class="mono">{costTextA}</td>
+            <td class="mono">{costTextB}</td>
+          </tr>
+          <tr>
+            <th scope="row">{t(lang, 'compare.metricTurns')}</th>
+            <td class="mono">{turnsTextA}</td>
+            <td class="mono">{turnsTextB}</td>
+          </tr>
+          <tr>
+            <th scope="row">{t(lang, 'compare.metricTopTags')}</th>
+            <td>{benchA.topTags.map((tag) => tagLabel(lang, tag)).join(sep)}</td>
+            <td>{benchB.topTags.map((tag) => tagLabel(lang, tag)).join(sep)}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="compare-duels-section" aria-labelledby="compare-duels-title">
+    <h2 class="section-title" id="compare-duels-title">
+      {t(lang, 'compare.duelsTitle', { count: formatCount(duels.length, lang) })}
+    </h2>
+    <div class="compare-duels-list">
+      {duels.map((duel) => (
+        <a class="compare-duel-card" href={localePath(lang, duelDetailPath(duel.id))}>
+          <strong>{duel.title[lang] || duel.title.en}</strong>
+          <p>{duel.summary[lang] || duel.summary.en}</p>
+          <span class="mono">
+            {duel.date} · {duel.contenders.map((c) => c.model).join(' vs ')}
+          </span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section aria-labelledby="compare-games-a-title">
+    <div class="sec-head">
+      <h2 class="section-title" id="compare-games-a-title">
+        {t(lang, 'compare.gamesByModel', { model: nameA, count: formatCount(benchA.count, lang) })}
+      </h2>
+      <a class="tag" href={localePath(lang, modelPath(modelA))}>
+        {t(lang, 'compare.viewAllModel', { model: shortA, count: formatCount(benchA.count, lang) })}
+      </a>
+    </div>
+    <div class="game-grid">
+      {benchA.games.slice(0, 6).map((view) => <GameCard view={view} lang={lang} />)}
+    </div>
+  </section>
+
+  <section class="compare-model-b" aria-labelledby="compare-games-b-title">
+    <div class="sec-head">
+      <h2 class="section-title" id="compare-games-b-title">
+        {t(lang, 'compare.gamesByModel', { model: nameB, count: formatCount(benchB.count, lang) })}
+      </h2>
+      <a class="tag" href={localePath(lang, modelPath(modelB))}>
+        {t(lang, 'compare.viewAllModel', { model: shortB, count: formatCount(benchB.count, lang) })}
+      </a>
+    </div>
+    <div class="game-grid">
+      {benchB.games.slice(0, 6).map((view) => <GameCard view={view} lang={lang} />)}
+    </div>
+  </section>
+
+  {
+    peerComparisons.length > 0 && (
+      <section class="compare-duels-section" aria-labelledby="more-compare-title" data-pagefind-ignore>
+        <h2 class="section-title" id="more-compare-title">{t(lang, 'compare.moreComparisons')}</h2>
+        <div class="collection-links">
+          {peerComparisons.map((other) => (
+            <a class="tag" href={localePath(lang, comparePath(other.slug))}>
+              {modelShortName(other.modelA)} vs {modelShortName(other.modelB)} ({other.duels.length})
+            </a>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <section class="geo-faq" aria-labelledby="compare-faq-title">
+    <h2 class="section-title" id="compare-faq-title">{t(lang, 'compare.faqTitle')}</h2>
+    <div class="geo-faq-list">
+      {faqs.map((faq) => (
+        <article class="geo-faq-item">
+          <h3>{faq.question}</h3>
+          <p>{faq.answer}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

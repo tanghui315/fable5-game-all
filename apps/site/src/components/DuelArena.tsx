@@ -18,6 +18,7 @@ export interface DuelContenderItem {
 
 export interface DuelItem {
   id: string;
+  detailHref?: string | undefined;
   title: string;
   summary: string;
   promptSummary: string;
@@ -34,6 +35,7 @@ export interface DuelArenaStrings {
   byAuthor: string;
   viewPrompt: string;
   viewSource: string;
+  openDetail?: string | undefined;
   viewOnStub: string;
   playModel: string;
   openNewTab: string;
@@ -218,8 +220,16 @@ export default function DuelArena({ lang, duels, strings }: DuelArenaProps) {
                       </a>
                     </>
                   )}
+                  {duel.detailHref && strings.openDetail && (
+                    <>
+                      <span aria-hidden="true">·</span>
+                      <a href={duel.detailHref}>{strings.openDetail}</a>
+                    </>
+                  )}
                 </p>
-                <h2 className="duel-title">{duel.title}</h2>
+                <h2 className="duel-title">
+                  {duel.detailHref ? <a href={duel.detailHref}>{duel.title}</a> : duel.title}
+                </h2>
                 <p className="duel-summary">{duel.summary}</p>
               </div>
               <div className="duel-prompt-box">

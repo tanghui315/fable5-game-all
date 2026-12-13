@@ -2,15 +2,19 @@ import type { Author, Duel } from '@fable5/schema';
 import {
   GITHUB_REPO,
   SITE_URL,
+  X_URL,
   authorName,
   gameSummary,
   gameTitle,
   hasCoverArt,
   type GameView,
 } from './data';
+import { modelDisplayName } from './models.mjs';
 import {
   HTML_LANG,
   authorPath,
+  comparePath,
+  duelDetailPath,
   duelsPath,
   gamePath,
   genreLabel,
@@ -72,8 +76,8 @@ export function homeJsonLd(lang: Lang, games: GameView[]): JsonLdObject[] {
   const orgId = `${SITE_URL}/#organization`;
   const orgDescription =
     lang === 'zh'
-      ? '票根（Stub / stubhall.com）是一个非官方社区 AI 网页游戏收录站点（以 Fable 5.2 作品为主），与 Anthropic 及 StubHub 无关。'
-      : 'Stub (stubhall.com) is an unofficial community directory of playable browser games made with AI models, primarily Fable 5.2 — not affiliated with Anthropic or StubHub.';
+      ? '票根（Stub / stubhall.com）是一个非官方社区 AI 网页游戏收录站点（涵盖 Claude Fable 5.2、Opus 5.5、Sonnet 5.5、GPT-6.3 Astra 等），附带生成小票与同题模型擂台；与 Anthropic、OpenAI 及 StubHub 无关。'
+      : 'Stub (stubhall.com) is an unofficial community directory of playable browser games made with AI models (Claude Fable 5.2, Opus 5.5, Sonnet 5.5, GPT-6.3 Astra & more), featuring generation receipts and same-prompt duels — not affiliated with Anthropic, OpenAI, or StubHub.';
 
   return [
     {
@@ -100,7 +104,7 @@ export function homeJsonLd(lang: Lang, games: GameView[]): JsonLdObject[] {
       url: `${SITE_URL}/`,
       logo: `${SITE_URL}/og-default-en.jpg`,
       description: orgDescription,
-      sameAs: [GITHUB_REPO],
+      sameAs: [GITHUB_REPO, X_URL],
     },
     {
       '@context': 'https://schema.org',
@@ -135,6 +139,12 @@ export function gameJsonLd(
     authorObject.sameAs = sameAs;
   }
 
+  const playMode = game.tags.includes('multiplayer')
+    ? game.tags.includes('single-player')
+      ? ['SinglePlayer', 'MultiPlayer']
+      : 'MultiPlayer'
+    : 'SinglePlayer';
+
   const videoGame: JsonLdObject = {
     '@context': 'https://schema.org',
     '@type': 'VideoGame',
@@ -150,7 +160,7 @@ export function gameJsonLd(
     applicationCategory: 'Game',
     operatingSystem: 'Web Browser',
     gamePlatform: 'Web Browser',
-    playMode: 'SinglePlayer',
+    playMode,
     isAccessibleForFree: true,
     offers: {
       '@type': 'Offer',
@@ -169,7 +179,7 @@ export function gameJsonLd(
   ];
   if (hasModelPage) {
     crumbs.push({
-      name: game.model.name,
+      name: modelDisplayName(game.model.name),
       url: `${SITE_URL}${localePath(lang, modelPath(game.model.name))}`,
     });
   }
@@ -260,6 +270,24 @@ export function aboutJsonLd(lang: Lang): JsonLdObject[] {
   ];
 }
 
+export interface FaqEntry {
+  question: string;
+  answer: string;
+}
+
+export function faqJsonLd(lang: Lang, faqs: FaqEntry[]): JsonLdObject {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: HTML_LANG[lang],
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
+  };
+}
+
 export function collectionJsonLd(
   lang: Lang,
   opts: {
@@ -268,9 +296,10 @@ export function collectionJsonLd(
     url: string;
     breadcrumbName: string;
     games: GameView[];
+    faqs?: FaqEntry[];
   },
 ): JsonLdObject[] {
-  return [
+  const blocks: JsonLdObject[] = [
     {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
@@ -289,6 +318,10 @@ export function collectionJsonLd(
       { name: opts.breadcrumbName, url: opts.url },
     ]),
   ];
+  if (opts.faqs && opts.faqs.length > 0) {
+    blocks.push(faqJsonLd(lang, opts.faqs));
+  }
+  return blocks;
 }
 
 export function receiptsJsonLd(
@@ -345,7 +378,6 @@ export function duelsJsonLd(
   description: string,
   duels: Duel[],
 ): JsonLdObject[] {
-  const baseUrl = `${SITE_URL}${localePath(lang, duelsPath())}`;
   return [
     {
       '@context': 'https://schema.org',
@@ -360,7 +392,7 @@ export function duelsJsonLd(
         itemListElement: duels.map((duel, index) => ({
           '@type': 'ListItem',
           position: index + 1,
-          url: `${baseUrl}#${duel.id}`,
+          url: `${SITE_URL}${localePath(lang, duelDetailPath(duel.id))}`,
           name: duel.title[lang] || duel.title.en,
         })),
       },
@@ -368,6 +400,82 @@ export function duelsJsonLd(
     breadcrumbJsonLd([
       { name: t(lang, 'breadcrumb.home'), url: `${SITE_URL}${localePath(lang, '/')}` },
       { name: t(lang, 'duels.title'), url },
+    ]),
+  ];
+}
+
+export function duelDetailJsonLd(
+  lang: Lang,
+  duel: Duel,
+  url: string,
+  description: string,
+): JsonLdObject[] {
+  const title = duel.title[lang] || duel.title.en;
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      url,
+      name: title,
+      description,
+      datePublished: duel.date,
+      inLanguage: HTML_LANG[lang],
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: duel.contenders.length,
+        itemListElement: duel.contenders.map((contender, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: `${contender.model} — ${contender.title[lang] || contender.title.en}`,
+          url: contender.play_url,
+        })),
+      },
+    },
+    breadcrumbJsonLd([
+      { name: t(lang, 'breadcrumb.home'), url: `${SITE_URL}${localePath(lang, '/')}` },
+      { name: t(lang, 'duels.title'), url: `${SITE_URL}${localePath(lang, duelsPath())}` },
+      { name: title, url },
+    ]),
+  ];
+}
+
+export function compareJsonLd(
+  lang: Lang,
+  opts: {
+    slug: string;
+    title: string;
+    description: string;
+    modelAName: string;
+    modelBName: string;
+    duels: Duel[];
+    faqs: FaqEntry[];
+  },
+): JsonLdObject[] {
+  const url = `${SITE_URL}${localePath(lang, comparePath(opts.slug))}`;
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      url,
+      name: opts.title,
+      description: opts.description,
+      inLanguage: HTML_LANG[lang],
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: opts.duels.length,
+        itemListElement: opts.duels.map((duel, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          url: `${SITE_URL}${localePath(lang, duelDetailPath(duel.id))}`,
+          name: duel.title[lang] || duel.title.en,
+        })),
+      },
+    },
+    faqJsonLd(lang, opts.faqs),
+    breadcrumbJsonLd([
+      { name: t(lang, 'breadcrumb.home'), url: `${SITE_URL}${localePath(lang, '/')}` },
+      { name: t(lang, 'duels.title'), url: `${SITE_URL}${localePath(lang, duelsPath())}` },
+      { name: `${opts.modelAName} vs ${opts.modelBName}`, url },
     ]),
   ];
 }

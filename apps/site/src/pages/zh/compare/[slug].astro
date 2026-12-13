@@ -1,0 +1,12 @@
+---
+import CompareView from '../../../views/CompareView.astro';
+import { compareStaticPaths } from '../../../lib/paths';
+
+export function getStaticPaths() {
+  return compareStaticPaths();
+}
+
+const { slug } = Astro.props;
+---
+
+<CompareView lang="zh" slug={slug} />

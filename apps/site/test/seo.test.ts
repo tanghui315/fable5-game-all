@@ -4,6 +4,8 @@ import { fileURLToPath } from 'node:url';
 import { afterAll, describe, expect, it } from 'vitest';
 import {
   authorPath,
+  comparePath,
+  duelDetailPath,
   duelsPath,
   gamePath,
   localePath,
@@ -12,16 +14,23 @@ import {
   tagPath,
 } from '../src/i18n';
 import {
+  X_URL,
   allDuels,
   getSiteData,
   median,
+  modelBenchmarkSummary,
+  modelComparisonPairs,
   qualifyingModels,
   qualifyingTags,
   receiptStats,
   similarGames,
 } from '../src/lib/data';
+import { contenderMatchesModel, modelDisplayName } from '../src/lib/models.mjs';
 import {
   aboutJsonLd,
+  collectionJsonLd,
+  compareJsonLd,
+  duelDetailJsonLd,
   duelsJsonLd,
   gameJsonLd,
   homeJsonLd,
@@ -51,8 +60,32 @@ describe('SEO helpers & JSON-LD', () => {
     expect(localePath('zh', receiptsPath())).toBe('/zh/receipts/');
     expect(localePath('en', duelsPath())).toBe('/duels/');
     expect(localePath('zh', duelsPath())).toBe('/zh/duels/');
+    expect(localePath('en', duelDetailPath('kinetic-wave'))).toBe('/duels/kinetic-wave/');
+    expect(localePath('zh', duelDetailPath('kinetic-wave'))).toBe('/zh/duels/kinetic-wave/');
+    expect(localePath('en', comparePath('gpt-6-3-vs-fable-5-2'))).toBe(
+      '/compare/gpt-6-3-vs-fable-5-2/',
+    );
+    expect(localePath('zh', comparePath('gpt-6-3-vs-fable-5-2'))).toBe(
+      '/zh/compare/gpt-6-3-vs-fable-5-2/',
+    );
     expect(localePath('en', '/rss.xml')).toBe('/rss.xml');
     expect(localePath('zh', '/rss.xml')).toBe('/zh/rss.xml');
+  });
+
+  it('matches contender strings accurately and aggregates GEO comparisons', () => {
+    expect(modelDisplayName('gpt-6.3')).toBe('GPT-6.3 Astra');
+    expect(modelDisplayName('fable-5.2')).toBe('Claude Fable 5.2');
+    expect(contenderMatchesModel('GPT-6.3 Astra', 'gpt-6.3')).toBe(true);
+    expect(contenderMatchesModel('GPT-6.3 Astra', 'gpt-6')).toBe(false);
+    expect(contenderMatchesModel('GPT-6.2 Astra', 'gpt-6')).toBe(false);
+    expect(contenderMatchesModel('GPT-6 Astra', 'gpt-6')).toBe(true);
+
+    const summary = modelBenchmarkSummary();
+    expect(summary.length).toBeGreaterThan(0);
+    const comparisons = modelComparisonPairs();
+    expect(comparisons.some((p) => p.slug === 'gpt-6-3-vs-fable-5-2' && p.duels.length > 0)).toBe(
+      true,
+    );
   });
 
   it('computes medians accurately for odd and even arrays', () => {
@@ -103,17 +136,41 @@ describe('SEO helpers & JSON-LD', () => {
     const home = homeJsonLd('en', listed);
     expect(home.map((item) => item['@type'])).toEqual(['WebSite', 'Organization', 'ItemList']);
     expect((home[0] as { url: string }).url).toBe('https://stubhall.com/');
+    expect((home[1] as { sameAs: string[] }).sameAs).toContain(X_URL);
 
-    const sample = listed[0];
-    expect(sample).toBeDefined();
-    if (sample) {
-      const gameLd = gameJsonLd('zh', sample, true);
-      expect(gameLd.map((item) => item['@type'])).toEqual(['VideoGame', 'BreadcrumbList']);
-      expect((gameLd[0] as { url: string }).url).toMatch(/\/zh\/g\/[^/]+\/$/);
+    const multiplayer = listed.find((v) => v.game.tags.includes('multiplayer'));
+    expect(multiplayer).toBeDefined();
+    if (multiplayer) {
+      const mpLd = gameJsonLd('en', multiplayer, true);
+      expect(mpLd[0]?.playMode).toBeTruthy();
+      expect(String(mpLd[0]?.playMode)).toContain('MultiPlayer');
+    }
+
+    const singlePlayer = listed.find((v) => !v.game.tags.includes('multiplayer'));
+    expect(singlePlayer).toBeDefined();
+    if (singlePlayer) {
+      const spLd = gameJsonLd('zh', singlePlayer, true);
+      expect(spLd.map((item) => item['@type'])).toEqual(['VideoGame', 'BreadcrumbList']);
+      expect(spLd[0]?.playMode).toBe('SinglePlayer');
+      expect((spLd[0] as { url: string }).url).toMatch(/\/zh\/g\/[^/]+\/$/);
     }
 
     const aboutLd = aboutJsonLd('en');
     expect(aboutLd.map((item) => item['@type'])).toEqual(['AboutPage', 'FAQPage']);
+
+    const collectionLd = collectionJsonLd('en', {
+      title: 'GPT-6.3 Astra',
+      description: 'desc',
+      url: 'https://stubhall.com/m/gpt-6.3/',
+      breadcrumbName: 'GPT-6.3 Astra',
+      games: listed.slice(0, 3),
+      faqs: [{ question: 'Q?', answer: 'A.' }],
+    });
+    expect(collectionLd.map((item) => item['@type'])).toEqual([
+      'CollectionPage',
+      'BreadcrumbList',
+      'FAQPage',
+    ]);
 
     const receiptsLd = receiptsJsonLd('en', 'https://stubhall.com/receipts/', 'desc', listed);
     expect(receiptsLd.map((item) => item['@type'])).toEqual([
@@ -122,8 +179,36 @@ describe('SEO helpers & JSON-LD', () => {
       'BreadcrumbList',
     ]);
 
-    const duelsLd = duelsJsonLd('zh', 'https://stubhall.com/zh/duels/', 'desc', allDuels());
+    const duels = allDuels();
+    const duelsLd = duelsJsonLd('zh', 'https://stubhall.com/zh/duels/', 'desc', duels);
     expect(duelsLd.map((item) => item['@type'])).toEqual(['CollectionPage', 'BreadcrumbList']);
+
+    const sampleDuel = duels[0];
+    expect(sampleDuel).toBeDefined();
+    if (sampleDuel) {
+      const detailLd = duelDetailJsonLd(
+        'en',
+        sampleDuel,
+        `https://stubhall.com/duels/${sampleDuel.id}/`,
+        'desc',
+      );
+      expect(detailLd.map((item) => item['@type'])).toEqual(['WebPage', 'BreadcrumbList']);
+    }
+
+    const compLd = compareJsonLd('en', {
+      slug: 'gpt-6-3-vs-fable-5-2',
+      title: 'GPT-6.3 Astra vs Claude Fable 5.2',
+      description: 'desc',
+      modelAName: 'GPT-6.3',
+      modelBName: 'Fable 5.2',
+      duels: duels.slice(0, 2),
+      faqs: [{ question: 'Q?', answer: 'A.' }],
+    });
+    expect(compLd.map((item) => item['@type'])).toEqual([
+      'CollectionPage',
+      'FAQPage',
+      'BreadcrumbList',
+    ]);
   });
 
   it('skips application/ld+json script blocks when collecting CSP hashes', () => {

@@ -1,0 +1,12 @@
+---
+import DuelDetailView from '../../views/DuelDetailView.astro';
+import { duelStaticPaths } from '../../lib/paths';
+
+export function getStaticPaths() {
+  return duelStaticPaths();
+}
+
+const { id } = Astro.props;
+---
+
+<DuelDetailView lang="en" id={id} />

@@ -6,7 +6,7 @@ export const en = {
   'site.name': 'Stub',
   'site.tagline': 'AI-made browser games, with their receipts',
   'site.description':
-    'An unofficial community collection of browser games made with AI models, mostly Fable 5.x — play them in place, then read the prompt, turns and cost.',
+    'An unofficial community archive of playable browser games made with AI models — Claude Fable 5.2, Opus 5.5, Sonnet 5.5, GPT-6.3 Astra & more — with generation receipts and same-prompt duels.',
   'site.skip': 'Skip to main content',
   'site.url': 'https://stubhall.com',
 
@@ -35,6 +35,8 @@ export const en = {
   'footer.fable52': 'Fable 5.2 games',
   'footer.duels': 'Model duels',
   'footer.receipts': 'Generation receipts',
+  'footer.comparisons': 'Model comparisons',
+  'footer.llms': 'llms.txt',
   'footer.sponsor': 'Sponsor & Jams',
   'footer.submit': 'Submit a game',
   'footer.takedown': 'Request removal',
@@ -102,8 +104,11 @@ export const en = {
   'home.allGames': 'All games',
   'home.featured': 'Featured',
   'home.nowPlaying': 'Now playing',
-  'home.seoTitle': 'Stub - Playable AI & Fable 5.2 browser games, with their receipts',
+  'home.seoTitle': 'Stub - Playable AI browser games (Fable 5.2, Opus 5.5, GPT-6.3 Astra) & receipts',
   'home.heading': 'Playable AI browser games',
+  'home.browseModels': 'Models',
+  'home.browseTags': 'Top tags',
+  'home.browseComparisons': 'Head-to-head',
   'home.ledeBefore': 'An unofficial archive of browser games made with AI models — mostly ',
   'home.ledeModel': 'Fable 5.2',
   'home.ledeMid': ' — playable in place with ',
@@ -255,10 +260,32 @@ export const en = {
   'breadcrumb.tags': 'Tags',
 
   'collection.modelTitle': '{model} browser games',
+  'collection.modelSeoTitle': '{model} Browser Games ({count} Playable Online) - Stub',
   'collection.modelDescription':
-    'Play {count} browser games and demos built with {model}, with source repositories and generation receipts.',
+    'Play {count} verified browser games and demos built with {model}, complete with source repositories, generation receipts, and live embeds.',
   'collection.modelIntro':
     '{count} playable entries built with {model}, including {receiptCount} with generation receipts and {mobileCount} mobile-friendly.',
+  'collection.statGames': 'Playable entries',
+  'collection.statReceipts': 'With receipts',
+  'collection.statMobile': 'Mobile-friendly',
+  'collection.statDuels': 'Same-prompt duels',
+  'collection.statCost': 'Median API cost',
+  'collection.answerSummary':
+    'As of {date}, Stub (stubhall.com) lists {count} live, browser-playable entries made with {model} ({gameCount} games, {demoCount} tech demos), {receiptCount} with published generation receipts ({l3Count} at L3) and {mobileCount} mobile-compatible.',
+  'collection.compareHeading': 'Compare {model} head-to-head',
+  'collection.otherModels': 'Other AI model hubs',
+  'collection.faqTitle': 'Frequently asked questions',
+  'collection.faqCountQ': 'How many browser games made with {model} are playable here?',
+  'collection.faqCountA':
+    'There are currently {count} verified live {model} entries ({gameCount} full games and {demoCount} tech demos), all playable directly in your browser with zero install.',
+  'collection.faqCompareQ': 'Are there same-prompt comparisons featuring {model}?',
+  'collection.faqCompareAWithDuels':
+    'Yes. {model} appears in {duelCount} documented same-prompt Model Duels on Stub where different AI models build playable games from the exact same prompt.',
+  'collection.faqCompareANone':
+    'We track source links, evidence tiers (L1–L3), and author-published receipts across {model} and peer models so builders can compare outputs cleanly.',
+  'collection.faqFreeQ': 'Are these {model} games free and open source?',
+  'collection.faqFreeA':
+    'All {count} listed {model} entries are free to play in the browser; open-source projects link directly to their source repositories while closed-source builds are labeled clearly.',
   'collection.tagTitle': '{tag} AI browser games',
   'collection.tagDescription':
     'Browse and play {count} AI-made {tag} browser games on Stub, with source links and generation receipts.',
@@ -292,6 +319,16 @@ export const en = {
   'receipts.toolsNote':
     'Aggregated directly from published receipts. Official links below (any future partner links carry disclosure).',
   'receipts.toolsGames': '{count} games',
+  'receipts.byModelTitle': 'Receipts & benchmarks by AI model',
+  'receipts.byModelNote':
+    'Direct rollups across qualifying models (5+ listed entries). Click any model to browse all builds or compare head-to-head.',
+  'receipts.colGames': 'Games',
+  'receipts.colReceipts': 'Receipts',
+  'receipts.colL3': 'L3 prompts',
+  'receipts.colMobile': 'Mobile',
+  'receipts.colDuels': 'Duels',
+  'receipts.colMedianTurns': 'Median turns',
+  'receipts.colMedianCost': 'Median cost',
 
   'receiptShare.downloadPng': 'Download receipt PNG',
   'receiptShare.downloading': 'Rendering…',
@@ -348,6 +385,50 @@ export const en = {
   'duels.stageEmptyHint': 'Loads directly from the original host inside a sandboxed frame.',
   'duels.submitTitle': 'Know another same-prompt AI game benchmark?',
   'duels.submitBody': 'Send us the repository and shared prompt via GitHub Issues.',
+  'duels.openDetail': 'Dedicated benchmark page →',
+  'duels.backToDuels': '← All model duels',
+  'duels.detailSeoTitle': '{title} — Same-Prompt AI Model Duel | Stub',
+  'duels.detailAnswer':
+    '{title} compares {count} playable browser builds generated from the same prompt by {models} (published {date}). Switch builds below to play in place and compare results.',
+  'duels.tableHeading': 'Contender builds & process specs',
+  'duels.colModel': 'Model',
+  'duels.colBuild': 'Build',
+  'duels.colProcess': 'Turns / Time',
+  'duels.colNotes': 'Notes',
+  'duels.colLinks': 'Links',
+  'duels.moreDuels': 'More same-prompt model duels',
+  'duels.comparisonsHeading': 'Aggregate model vs model comparisons',
+
+  'compare.seoTitle': '{modelA} vs {modelB} for Browser Games: {count} Benchmarks & Playable Builds - Stub',
+  'compare.heading': '{modelA} vs {modelB}: AI browser games benchmark',
+  'compare.description':
+    'Compare {countA} {modelA} and {countB} {modelB} playable browser games side by side, including {duels} same-prompt head-to-head duels, API cost receipts, and mobile support.',
+  'compare.answerLead':
+    'As of {date}, Stub indexes {countA} playable browser entries built with {modelA} and {countB} built with {modelB}, alongside {duels} verified same-prompt head-to-head duels where both models implemented identical game prompts.',
+  'compare.tableTitle': 'Side-by-side catalog benchmark',
+  'compare.metric': 'Metric',
+  'compare.metricGames': 'Listed playable entries',
+  'compare.metricKinds': 'Games / Tech demos',
+  'compare.metricMobile': 'Mobile-friendly share',
+  'compare.metricReceipts': 'Published receipts (L3 public prompts)',
+  'compare.metricDuels': 'Same-prompt Model Duels',
+  'compare.metricCost': 'Published API cost median (range)',
+  'compare.metricTurns': 'Published turns median (range)',
+  'compare.metricTopTags': 'Most frequent tags',
+  'compare.duelsTitle': 'Shared same-prompt duels ({count})',
+  'compare.gamesByModel': 'Latest playable {model} builds ({count})',
+  'compare.viewAllModel': 'Browse all {count} {model} games →',
+  'compare.moreComparisons': 'More AI model comparisons',
+  'compare.faqTitle': 'Model comparison FAQ',
+  'compare.faqDiffQ': 'How do {modelA} and {modelB} compare on Stub browser game builds?',
+  'compare.faqDiffA':
+    'Stub catalogs {countA} live {modelA} builds ({mobileA} mobile-friendly, {receiptA} with receipts) versus {countB} live {modelB} builds ({mobileB} mobile-friendly, {receiptB} with receipts), offering real-world samples across 3D/Three.js, WebGPU, physics, and arcade genres.',
+  'compare.faqDuelsQ': 'Can I test {modelA} and {modelB} on the exact same prompt?',
+  'compare.faqDuelsA':
+    'Yes — both models competed directly in {duels} documented same-prompt duels on Stub ({duelNames}), where you can switch tabs to play each model output side by side.',
+  'compare.faqTryQ': 'What kind of prompts and evidence are verified for these models?',
+  'compare.faqTryA':
+    'Every listed build is verified live and labeled L1 (author statement), L2 (repo/commit model trace), or L3 (public original prompt, turns, duration, or API cost).',
 
   'sponsor.label': 'Sponsor',
 

@@ -94,6 +94,8 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <meta name="twitter:image:alt" content={resolvedOgImageAlt} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title={siteName} href={rssHref} />
+    <link rel="alternate" type="text/plain" title="LLM Context (llms.txt)" href={`${SITE_URL}/llms.txt`} />
+    <link rel="alternate" type="application/json" title="Game Catalog (JSON)" href={`${SITE_URL}/catalog.json`} />
     {
       !noindex && (
         <>

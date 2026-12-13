@@ -13,6 +13,7 @@ import {
   type SponsorPlacement,
 } from '@fable5/schema';
 import { resolveDataRoot } from './data-root.mjs';
+import { compareSlug, contenderMatchesModel, orderComparisonPair } from './models.mjs';
 import { t, tagLabel, type Lang } from '../i18n';
 import { normalizeToolName } from './tools';
 
@@ -20,6 +21,7 @@ export const DATA_ROOT = resolveDataRoot();
 
 export const SITE_URL = 'https://stubhall.com';
 export const GITHUB_REPO = 'https://github.com/tanghui315/fable5-game-all';
+export const X_URL = 'https://x.com/felixtang4v';
 export const SUBMIT_URL = `${GITHUB_REPO}/issues/new?template=submit-game.yml`;
 export const TAKEDOWN_URL = `${GITHUB_REPO}/issues/new?template=takedown.yml`;
 
@@ -539,4 +541,145 @@ export function toolStackSummary(): ToolCount[] {
   return [...counts.entries()]
     .map(([name, count]) => ({ name, count }))
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'en'));
+}
+
+export function duelsForModel(modelId: string): Duel[] {
+  return allDuels().filter((duel) =>
+    duel.contenders.some((contender) => contenderMatchesModel(contender.model, modelId)),
+  );
+}
+
+export function sharedDuels(modelA: string, modelB: string): Duel[] {
+  return allDuels().filter(
+    (duel) =>
+      duel.contenders.some((c) => contenderMatchesModel(c.model, modelA)) &&
+      duel.contenders.some((c) => contenderMatchesModel(c.model, modelB)),
+  );
+}
+
+export interface ModelBenchmarkRow {
+  model: string;
+  games: GameView[];
+  count: number;
+  gameKindCount: number;
+  demoKindCount: number;
+  receiptCount: number;
+  l3Count: number;
+  mobileCount: number;
+  threejsCount: number;
+  webgpuCount: number;
+  duelCount: number;
+  cost: NumericDistribution | null;
+  turns: NumericDistribution | null;
+  duration: NumericDistribution | null;
+  topTags: string[];
+  latestDate: string;
+}
+
+export function modelBenchmarkSummary(min = MIN_COLLECTION_GAMES): ModelBenchmarkRow[] {
+  return qualifyingModels(min).map(({ model, games }) => {
+    const costs: number[] = [];
+    const turns: number[] = [];
+    const durations: number[] = [];
+    let gameKindCount = 0;
+    let demoKindCount = 0;
+    let receiptCount = 0;
+    let l3Count = 0;
+    let mobileCount = 0;
+    let threejsCount = 0;
+    let webgpuCount = 0;
+    let latestDate = '';
+    const tagFreq = new Map<string, number>();
+
+    for (const view of games) {
+      const { game } = view;
+      if (game.kind === 'game') gameKindCount += 1;
+      else demoKindCount += 1;
+      if (hasGenerationReceipt(view)) receiptCount += 1;
+      if (game.model.evidence === 'L3') l3Count += 1;
+      if (game.mobile) mobileCount += 1;
+      if (game.tags.includes('threejs')) threejsCount += 1;
+      if (game.tags.includes('webgpu')) webgpuCount += 1;
+      if (view.date > latestDate) latestDate = view.date;
+      if (game.generation?.cost_usd !== undefined) costs.push(game.generation.cost_usd);
+      if (game.generation?.turns !== undefined) turns.push(game.generation.turns);
+      if (game.generation?.duration_min !== undefined) durations.push(game.generation.duration_min);
+      for (const tag of new Set(game.tags)) {
+        if (EXCLUDED_COLLECTION_TAGS.has(tag)) continue;
+        tagFreq.set(tag, (tagFreq.get(tag) ?? 0) + 1);
+      }
+    }
+
+    const topTags = [...tagFreq.entries()]
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en'))
+      .slice(0, 4)
+      .map(([tag]) => tag);
+
+    return {
+      model,
+      games,
+      count: games.length,
+      gameKindCount,
+      demoKindCount,
+      receiptCount,
+      l3Count,
+      mobileCount,
+      threejsCount,
+      webgpuCount,
+      duelCount: duelsForModel(model).length,
+      cost: summarizeNumbers(costs),
+      turns: summarizeNumbers(turns),
+      duration: summarizeNumbers(durations),
+      topTags,
+      latestDate,
+    };
+  });
+}
+
+export interface ModelComparisonPair {
+  slug: string;
+  modelA: string;
+  modelB: string;
+  benchA: ModelBenchmarkRow;
+  benchB: ModelBenchmarkRow;
+  duels: Duel[];
+  latestDate: string;
+}
+
+export function modelComparisonPairs(min = MIN_COLLECTION_GAMES): ModelComparisonPair[] {
+  const rows = modelBenchmarkSummary(min);
+  const seen = new Set<string>();
+  const pairs: ModelComparisonPair[] = [];
+
+  for (let i = 0; i < rows.length; i += 1) {
+    for (let j = i + 1; j < rows.length; j += 1) {
+      const [first, second] = orderComparisonPair(rows[i]!, rows[j]!);
+      const slug = compareSlug(first.model, second.model);
+      if (seen.has(slug)) continue;
+      seen.add(slug);
+      const duels = sharedDuels(first.model, second.model);
+      if (duels.length === 0) continue;
+      const latestDuelDate = duels.reduce((max, duel) => (duel.date > max ? duel.date : max), '');
+      const latestDate = [first.latestDate, second.latestDate, latestDuelDate]
+        .filter(Boolean)
+        .sort()
+        .pop() ?? '';
+      pairs.push({
+        slug,
+        modelA: first.model,
+        modelB: second.model,
+        benchA: first,
+        benchB: second,
+        duels,
+        latestDate,
+      });
+    }
+  }
+
+  return pairs.sort(
+    (a, b) =>
+      b.duels.length - a.duels.length ||
+      b.latestDate.localeCompare(a.latestDate) ||
+      a.slug.localeCompare(b.slug, 'en'),
+  );
 }

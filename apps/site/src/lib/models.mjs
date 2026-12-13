@@ -1,0 +1,130 @@
+/**
+ * Canonical model metadata & duel contender matching helpers.
+ * Authored as `.mjs` (paired with `models.d.ts`) so both Astro TypeScript
+ * views and Node-only build integrations (`feeds.mjs`, `sitemap.mjs`) share
+ * one source of truth.
+ */
+
+export const MODEL_CATALOG = {
+  'fable-5.2': {
+    id: 'fable-5.2',
+    displayName: 'Claude Fable 5.2',
+    shortName: 'Fable 5.2',
+    vendor: 'Anthropic',
+    aliases: ['claude fable 5.2', 'fable 5.2', 'fable-5.2', 'fable 5-2'],
+  },
+  'opus-5.5': {
+    id: 'opus-5.5',
+    displayName: 'Claude Opus 5.5',
+    shortName: 'Opus 5.5',
+    vendor: 'Anthropic',
+    aliases: ['claude opus 5.5', 'opus 5.5', 'opus-5.5', 'opus 5-5'],
+  },
+  'gpt-6.3': {
+    id: 'gpt-6.3',
+    displayName: 'GPT-6.3 Astra',
+    shortName: 'GPT-6.3 Astra',
+    vendor: 'OpenAI',
+    aliases: ['gpt-6.3 astra', 'gpt 6.3 astra', 'gpt-6.3', 'gpt 6.3', 'gpt-6-3', 'astra 6.3'],
+  },
+  'sonnet-5.5': {
+    id: 'sonnet-5.5',
+    displayName: 'Claude Sonnet 5.5',
+    shortName: 'Sonnet 5.5',
+    vendor: 'Anthropic',
+    aliases: ['claude sonnet 5.5', 'sonnet 5.5', 'sonnet-5.5', 'sonnet 5-5'],
+  },
+  'gpt-6.2': {
+    id: 'gpt-6.2',
+    displayName: 'GPT-6.2 Astra',
+    shortName: 'GPT-6.2 Astra',
+    vendor: 'OpenAI',
+    aliases: ['gpt-6.2 astra', 'gpt 6.2 astra', 'gpt-6.2', 'gpt 6.2', 'gpt-6-2', 'astra 6.2'],
+  },
+  'fable-5.1': {
+    id: 'fable-5.1',
+    displayName: 'Claude Fable 5.1',
+    shortName: 'Fable 5.1',
+    vendor: 'Anthropic',
+    aliases: ['claude fable 5.1', 'fable 5.1', 'fable-5.1'],
+  },
+  'gpt-6': {
+    id: 'gpt-6',
+    displayName: 'GPT-6 Astra',
+    shortName: 'GPT-6 Astra',
+    vendor: 'OpenAI',
+    aliases: ['gpt-6 astra', 'gpt 6 astra', 'gpt-6', 'gpt 6'],
+  },
+  'deepseek-4.1': {
+    id: 'deepseek-4.1',
+    displayName: 'DeepSeek V4.1 Flash',
+    shortName: 'DeepSeek 4.1',
+    vendor: 'DeepSeek',
+    aliases: ['deepseek v4.1 flash', 'deepseek 4.1', 'deepseek-4.1', 'deepseek v4.1'],
+  },
+  'gemini-3.8': {
+    id: 'gemini-3.8',
+    displayName: 'Gemini 3.8 Flash',
+    shortName: 'Gemini 3.8',
+    vendor: 'Google',
+    aliases: ['gemini 3.8 flash', 'gemini 3.8', 'gemini-3.8'],
+  },
+};
+
+function fallbackDisplayName(modelId) {
+  return modelId
+    .split('-')
+    .map((part) => (/^\d/.test(part) ? part : part.charAt(0).toUpperCase() + part.slice(1)))
+    .join(' ');
+}
+
+export function getModelMeta(modelId) {
+  return MODEL_CATALOG[modelId] ?? null;
+}
+
+export function modelDisplayName(modelId) {
+  return MODEL_CATALOG[modelId]?.displayName ?? fallbackDisplayName(modelId);
+}
+
+export function modelShortName(modelId) {
+  return MODEL_CATALOG[modelId]?.shortName ?? fallbackDisplayName(modelId);
+}
+
+export function modelVendor(modelId) {
+  return MODEL_CATALOG[modelId]?.vendor ?? null;
+}
+
+function escapeRegex(value) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+/**
+ * Match free-form contender strings like `"Claude Fable 5.2"` or `"GPT-6 Astra"`
+ * against a canonical model ID without allowing `"gpt-6"` to match `"gpt-6.3"`.
+ */
+export function contenderMatchesModel(contenderModel, modelId) {
+  const hay = contenderModel.trim().toLowerCase();
+  const meta = MODEL_CATALOG[modelId];
+  const candidates = meta ? meta.aliases : [modelId.toLowerCase(), modelId.replace(/-/g, ' ').toLowerCase()];
+  return candidates.some((alias) => {
+    const pattern = new RegExp(`(?:^|[^a-z0-9.])${escapeRegex(alias)}(?:$|[^0-9.])`, 'i');
+    return pattern.test(hay);
+  });
+}
+
+export function compareSlug(modelA, modelB) {
+  const slugify = (m) => m.toLowerCase().replace(/\./g, '-');
+  return `${slugify(modelA)}-vs-${slugify(modelB)}`;
+}
+
+/**
+ * Order comparison pairs so challengers appear before the incumbent `fable-5.2`
+ * (matching natural comparison queries such as "GPT-6.3 vs Fable 5.2"), while
+ * ordering all other pairs consistently by descending game count then ID.
+ */
+export function orderComparisonPair(rowA, rowB) {
+  if (rowA.model === 'fable-5.2' && rowB.model !== 'fable-5.2') return [rowB, rowA];
+  if (rowB.model === 'fable-5.2' && rowA.model !== 'fable-5.2') return [rowA, rowB];
+  if (rowA.count !== rowB.count) return rowA.count > rowB.count ? [rowA, rowB] : [rowB, rowA];
+  return rowA.model.localeCompare(rowB.model, 'en') <= 0 ? [rowA, rowB] : [rowB, rowA];
+}

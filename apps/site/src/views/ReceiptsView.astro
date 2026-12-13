@@ -10,11 +10,13 @@ import {
   formatCount,
   formatDuration,
   gameTitle,
+  modelBenchmarkSummary,
   qualifyingModelSet,
   receiptGames,
   receiptStats,
   toolStackSummary,
 } from '../lib/data';
+import { modelDisplayName } from '../lib/models.mjs';
 import { gamePath, localePath, modelPath, receiptsPath, t, type Lang } from '../i18n';
 import { receiptsJsonLd } from '../lib/seo';
 import { lookupToolEntry } from '../lib/tools';
@@ -26,6 +28,7 @@ interface Props {
 const { lang } = Astro.props;
 const games = receiptGames();
 const stats = receiptStats();
+const modelRows = modelBenchmarkSummary();
 const tools = toolStackSummary();
 const modelPages = qualifyingModelSet();
 const canonicalUrl = `${SITE_URL}${localePath(lang, receiptsPath())}`;
@@ -159,6 +162,59 @@ const makerStrings = {
   </section>
 
   <SponsorSlot lang={lang} placement="receipts" />
+
+  {
+    modelRows.length > 0 && (
+      <section class="receipt-table-section" aria-labelledby="receipts-by-model-title">
+        <div class="receipt-tools-head">
+          <h2 class="section-title" id="receipts-by-model-title">
+            {t(lang, 'receipts.byModelTitle')}
+          </h2>
+          <p class="receipt-tools-note">{t(lang, 'receipts.byModelNote')}</p>
+        </div>
+        <div
+          class="receipt-table-wrap"
+          tabindex="0"
+          role="region"
+          aria-labelledby="receipts-by-model-title"
+        >
+          <table class="receipt-table">
+            <caption class="visually-hidden">{t(lang, 'receipts.byModelTitle')}</caption>
+            <thead>
+              <tr>
+                <th scope="col">{t(lang, 'receipts.colModel')}</th>
+                <th scope="col" class="num">{t(lang, 'receipts.colGames')}</th>
+                <th scope="col" class="num">{t(lang, 'receipts.colReceipts')}</th>
+                <th scope="col" class="num">{t(lang, 'receipts.colL3')}</th>
+                <th scope="col" class="num">{t(lang, 'receipts.colMobile')}</th>
+                <th scope="col" class="num">{t(lang, 'receipts.colDuels')}</th>
+                <th scope="col" class="num">{t(lang, 'receipts.colMedianTurns')}</th>
+                <th scope="col" class="num">{t(lang, 'receipts.colMedianCost')}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {modelRows.map((row) => (
+                <tr>
+                  <th scope="row">
+                    <a class="receipt-table-game" href={localePath(lang, modelPath(row.model))}>
+                      {modelDisplayName(row.model)}
+                    </a>
+                  </th>
+                  <td class="num mono">{formatCount(row.count, lang)}</td>
+                  <td class="num mono">{formatCount(row.receiptCount, lang)}</td>
+                  <td class="num mono">{formatCount(row.l3Count, lang)}</td>
+                  <td class="num mono">{Math.round((row.mobileCount / row.count) * 100)}%</td>
+                  <td class="num mono">{formatCount(row.duelCount, lang)}</td>
+                  <td class="num mono">{row.turns ? Math.round(row.turns.median) : '—'}</td>
+                  <td class="num mono">{row.cost ? formatCost(row.cost.median) : '—'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )
+  }
 
   {
     tools.length > 0 && (

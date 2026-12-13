@@ -24,7 +24,7 @@ import {
   similarGames,
   type GameView,
 } from '../lib/data';
-import { duelsPath, gamePath, kindLabel, localePath, modelPath, t, tagLabel, tagPath, type Lang } from '../i18n';
+import { duelDetailPath, gamePath, kindLabel, localePath, modelPath, t, tagLabel, tagPath, type Lang } from '../i18n';
 import { gameJsonLd } from '../lib/seo';
 
 interface Props {
@@ -168,7 +168,7 @@ const playsSummary =
           primaryDuel && (
             <div class="detail-duel-banner">
               <span>{t(lang, 'detail.duelBanner')}</span>
-              <a href={`${localePath(lang, duelsPath())}#${primaryDuel.id}`}>
+              <a href={localePath(lang, duelDetailPath(primaryDuel.id))}>
                 {t(lang, 'detail.duelCta')}
               </a>
             </div>
