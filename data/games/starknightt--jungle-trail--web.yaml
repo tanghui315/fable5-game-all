@@ -19,6 +19,7 @@ play:
   mirror_url: null
 media:
   cover: media/starknightt--jungle-trail--web/cover.webp
+  preview: media/starknightt--jungle-trail--web/preview.webp
 genre: showcase
 tags:
   - 3d

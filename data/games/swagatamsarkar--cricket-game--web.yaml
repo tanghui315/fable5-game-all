@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: swagatamsarkar--cricket-game--web
+slug: arcade-cricket
+kind: game
+status: published
+title:
+  zh: "3D 街机板球联赛 · Arcade Cricket"
+  en: Arcade Cricket 3D
+summary:
+  zh: "Three.js + Vite 打造的风格化 3D 板球街机游戏：在国际与 T20 虚构联赛中和 AI 打满两局完整比赛，包含猜边、击球、投球、超级加赛、实时解说字幕与赛场欢呼音效（纯键盘操作）。"
+  en: "A stylized 3D arcade cricket game (Three.js + Vite): play a full two-innings match against the AI across fictional international and T20 leagues with toss, batting, bowling, super overs, commentary ticker, and crowd audio (keyboard only)."
+author: swagatamsarkar
+repo:
+  url: https://github.com/SwagatamSarkar/cricket-game
+play:
+  url: https://swagatamsarkar.github.io/cricket-game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/swagatamsarkar--cricket-game--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - arcade
+  - simulation
+  - single-player
+  - keyboard
+controls:
+  - keyboard
+mobile: false
+model:
+  name: sonnet-5.5
+  evidence: L2
+  evidence_notes: "仓库提交记录明确包含 Co-Authored-By: Claude Sonnet 5.5（L2）。"
+generation:
+  tool: Claude Code
+  notes: "Three.js + Vite 打造的完整双局 AI 对战板球街机，程序化球员外观、草皮磨损与观众欢呼音效。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-13
+  published_at: 2026-12-12

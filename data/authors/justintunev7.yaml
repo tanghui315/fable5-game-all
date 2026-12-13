@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: justintunev7
+name: Justin Hendrickson
+github: justintunev7
+website: https://justin-hendrickson.now.sh/
+avatar: https://avatars.githubusercontent.com/u/37857239?v=4
+claimed: false

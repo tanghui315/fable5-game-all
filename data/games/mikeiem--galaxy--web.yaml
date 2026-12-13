@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mikeiem--galaxy--web
+slug: galaxy
+kind: game
+status: published
+title:
+  zh: "Galaxy · 荧光绿 HUD 3D 太空射击"
+  en: Galaxy
+summary:
+  zh: "Three.js 单文件打造的 3D 街机太空射击游戏，采用复古绿色荧光科幻终端 HUD：迎战编队俯冲的外星舰队、击毁抓捕飞船的母巢指挥官解救并合体双联战机，支持 iPhone、iPad 与桌面浏览器。"
+  en: "A single-file 3D arcade space shooter in Three.js styled like a green phosphor sci-fi terminal HUD: battle diving alien formations, rescue captured interceptors for twin fire, and play on iPhone, iPad, or desktop."
+author: mikeiem
+repo:
+  url: https://github.com/mikeiem/Galaxy
+play:
+  url: https://mikeiem.github.io/Galaxy/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mikeiem--galaxy--web/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - space
+  - shooter
+  - arcade
+  - retro
+  - single-file
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库提交记录明确包含 Co-Authored-By: Claude Opus 5.5（L2）。"
+generation:
+  tool: Claude Code
+  notes: "单文件自包含 index.html，零构建步骤，Three.js 3D 渲染配绿色荧光终端风格 HUD。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-13
+  published_at: 2026-12-12

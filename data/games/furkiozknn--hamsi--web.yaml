@@ -19,6 +19,7 @@ play:
   mirror_url: null
 media:
   cover: media/furkiozknn--hamsi--web/cover.webp
+  preview: media/furkiozknn--hamsi--web/preview.webp
 genre: simulation
 tags:
   - 3d

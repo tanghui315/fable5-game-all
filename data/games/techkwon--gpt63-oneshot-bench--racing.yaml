@@ -19,6 +19,7 @@ play:
   mirror_url: null
 media:
   cover: media/techkwon--gpt63-oneshot-bench--racing/cover.webp
+  preview: media/techkwon--gpt63-oneshot-bench--racing/preview.webp
 genre: racing
 tags:
   - racing

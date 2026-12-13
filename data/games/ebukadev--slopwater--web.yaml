@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ebukadev--slopwater--web
+slug: slopwater
+kind: game
+status: published
+title:
+  zh: "Slopwater · 深海声呐潜航"
+  en: Slopwater
+summary:
+  zh: "由 GPT-6.3 Astra 构建的深海潜艇探索游戏：驾驶小型潜水器下潜幽暗外星海底，借助探照灯与声呐近距离穿行发光巨型水母与深海珊瑚群。"
+  en: "An atmospheric deep-sea submarine exploration game built with GPT-6.3 Astra: pilot your submersible across a dark ocean floor illuminated by spotlights and bioluminescent jellyfish."
+author: ebukadev
+play:
+  url: https://games.tslop.org/slopwater/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ebukadev--slopwater--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - simulation
+  - atmospheric
+  - water
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "作者 ebukadev 于 2026-12-11 在 Hacker News (#50860930) 发布，明确标注由 GPT-6.3 Astra 构建（L1）。"
+source:
+  discovered_by: hn
+  discovered_at: 2026-12-13
+  published_at: 2026-12-11

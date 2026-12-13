@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: huckleberryhamilton--fall-of-caer-velyn--web
+slug: fall-of-caer-velyn
+kind: game
+status: published
+title:
+  zh: "凯尔维林之陨 · Fall of Caer Velyn"
+  en: Fall of Caer Velyn
+summary:
+  zh: "单 HTML 文件实现的单手竖屏 3D 等距殿后 Roguelite 动作游戏（Three.js + Web Audio）：在哥布林、攻城巨人与龙息火雨中护送平民撤离五大燃烧街区，盾反巨石、解锁勇气祝福并通向四种结局。"
+  en: "A single-file, one-handed 3D isometric rearguard roguelite action game (Three.js + Web Audio): escort fleeing townsfolk through five burning districts with touch or keyboard controls, bash back boulders, unlock Valor Boons, and reach four endings."
+author: huckleberryhamilton
+repo:
+  url: https://github.com/HuckleberryHamilton/fall-of-caer-velyn
+play:
+  url: https://huckleberryhamilton.github.io/fall-of-caer-velyn/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/huckleberryhamilton--fall-of-caer-velyn--web/cover.webp
+genre: rpg
+tags:
+  - 3d
+  - threejs
+  - roguelike
+  - fantasy
+  - single-file
+  - mobile
+  - touch
+  - webaudio
+  - procedural
+controls:
+  - touch
+  - keyboard
+  - mouse
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库提交记录包含 Co-Authored-By: Claude Opus 5.5（L2）。"
+generation:
+  tool: Claude Code
+  notes: "零外部素材单 HTML 文件，内建程序化法线纹理、后处理泛光与 Web Audio 合成音效，专配竖屏单手触控。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-13
+  published_at: 2026-12-12

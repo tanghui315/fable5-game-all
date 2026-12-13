@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: swagatamsarkar
+name: Swagatam Sarkar
+github: SwagatamSarkar
+avatar: https://avatars.githubusercontent.com/u/42534617?v=4
+claimed: false

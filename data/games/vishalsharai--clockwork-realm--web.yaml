@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: vishalsharai--clockwork-realm--web
+slug: clockwork-realm
+kind: demo
+status: published
+title:
+  zh: "Clockwork Realm · 权游片头程序化 3D 重制（非官方同人）"
+  en: Clockwork Realm (Unofficial Game of Thrones Fan Recreation)
+summary:
+  zh: "非官方同人技术重制（致敬 HBO《权力的游戏》第八季由 Elastic 设计的片头序列，非官方作品）：用 Three.js 程序化重构星盘太阳与齿轮机械版图并配以原创合成发条配乐，支持自由漫游探索（MIT 开源）。"
+  en: "An unofficial fan recreation of HBO's Game of Thrones Season 8 opening titles (originally designed by Elastic for HBO): procedurally rebuilt in Three.js with original synthesized clockwork music and a free-roam explore mode (MIT)."
+author: vishalsharai
+repo:
+  url: https://github.com/vishalsharai/clockwork-realm
+  license: MIT
+play:
+  url: https://clockwork-realm.vishalsharai.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/vishalsharai--clockwork-realm--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - procedural
+  - animation
+  - lighting
+  - sound-design
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库提交记录包含 Co-Authored-By: Claude Opus 5.5，采用 world-taste 分镜评审流程构建（L2）。"
+generation:
+  tool: Claude Code
+  notes: "基于 world-taste 视觉评审工作流以 Three.js 程序化重构，含自由漫游模式与原创合成发条配乐。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-13
+  published_at: 2026-12-13

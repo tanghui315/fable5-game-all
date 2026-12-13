@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: ebukadev
+name: ebukadev
+github: null
+website: https://games.tslop.org/slopwater/
+claimed: false

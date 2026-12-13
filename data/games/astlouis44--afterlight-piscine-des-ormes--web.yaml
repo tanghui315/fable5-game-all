@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: astlouis44--afterlight-piscine-des-ormes--web
+slug: afterlight-piscine-des-ormes
+kind: demo
+status: published
+title:
+  zh: "余光 · 奥尔姆废弃泳池（WebGL 全局光照）"
+  en: Afterlight · Piscine des Ormes (WebGL GI)
+summary:
+  zh: "使用 GPT-6.3 构建的 Three.js WebGL 全局光照（Global Illumination）建筑漫游演示：第一人称漫步废弃的法国奥尔姆室内泳池主池、浅水池与玻璃画廊，支持 F 键手电筒实时照亮积水与阳光穿透大厅。"
+  en: "An atmospheric Three.js WebGL Global Illumination architectural walkthrough of an abandoned French indoor swimming pool built with GPT-6.3: explore multiple halls with sunbeams, reflections, and an interactive flashlight."
+author: astlouis44
+play:
+  url: https://afterlight-piscine-des-ormes.openai.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/astlouis44--afterlight-piscine-des-ormes--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - lighting
+  - atmospheric
+  - first-person
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "作者 astlouis44 于 2026-12-12 在 Hacker News (#50867949) 发布的 GPT-6.3 Three.js WebGL 全局光照演示，托管于 openai.chatgpt.site（L1）。"
+source:
+  discovered_by: hn
+  discovered_at: 2026-12-13
+  published_at: 2026-12-12

@@ -18,6 +18,7 @@ play:
   mirror_url: null
 media:
   cover: media/joji228--skyglide--web/cover.webp
+  preview: media/joji228--skyglide--web/preview.webp
 genre: simulation
 tags:
   - 3d

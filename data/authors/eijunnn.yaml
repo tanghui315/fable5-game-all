@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: eijunnn
+name: Arturo Meza
+github: EijunnN
+avatar: https://avatars.githubusercontent.com/u/105135291?v=4
+claimed: false

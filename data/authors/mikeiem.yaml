@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: mikeiem
+name: Mike Iem
+github: mikeiem
+avatar: https://avatars.githubusercontent.com/u/62668041?v=4
+claimed: false

@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: asv3nd3r--fruit-blade--web
+slug: fruit-blade
+kind: game
+status: published
+title:
+  zh: "Fruit Blade 4.0 · 群马雨夜斩果"
+  en: Fruit Blade 4.0
+summary:
+  zh: "GPT-6.3 Astra 与 Three.js 打造的第一人称雨夜山道无尽斩果游戏：在日本群马雨夜山路上挥刃凌空斩裂飞跃水果、挑战沿途守护灵并触发慢动作连击，支持手机触屏与桌面端。"
+  en: "An endless first-person arcade fruit-slicing game on a rainy Japanese mountain pass built with GPT-6.3 Astra and Three.js: cleave midair fruit, face spirit guardians along the road, and trigger slow-motion combos on desktop or mobile."
+author: asv3nd3r
+repo:
+  url: https://github.com/asv3nd3r/fruit-blade
+play:
+  url: https://asv3nd3r.github.io/fruit-blade/?lang=en
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/asv3nd3r--fruit-blade--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - first-person
+  - arcade
+  - mobile
+  - touch
+  - webgl
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 与项目简介明确标注由 GPT-6.3 Astra 和 Three.js 构建（L1）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-13
+  published_at: 2026-12-12

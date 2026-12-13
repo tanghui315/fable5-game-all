@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: justintunev7--starlight-sleigh--web
+slug: starlight-sleigh
+kind: game
+status: published
+title:
+  zh: "Starlight Sleigh · 星光雪橇圣诞夜"
+  en: Starlight Sleigh
+summary:
+  zh: "Three.js 程序化生成的 3D 圣诞夜飞行投递游戏：驾驶圣诞老人雪橇飞跃极光下的雪景村落，启用驯鹿加速冲刺，在日出前把礼物精准投进每座烟囱。"
+  en: "A procedural 3D Christmas Eve flight game built in Three.js: steer Santa's sleigh over a snow-covered village under the northern lights, boost with reindeer magic, and drop presents down chimneys before sunrise."
+author: justintunev7
+repo:
+  url: https://github.com/justintunev7/starlight-sleigh
+play:
+  url: https://justintunev7.github.io/starlight-sleigh/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/justintunev7--starlight-sleigh--web/cover.webp
+  preview: media/justintunev7--starlight-sleigh--web/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - flight
+  - arcade
+  - procedural
+  - single-file
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库提交记录明确包含 Co-Authored-By: Claude Opus 5.5（L2）。"
+generation:
+  tool: Claude Code
+  notes: "Three.js + esbuild 打包为单文件自包含 HTML，全部模型、纹理与着色器均程序化生成。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-13
+  published_at: 2026-12-12

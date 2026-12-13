@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: eijunnn--estrato--web
+slug: estrato
+kind: game
+status: published
+title:
+  zh: "Estrato · 3D 多人第一人称工厂建造"
+  en: Estrato
+summary:
+  zh: "无限程序化世界中的第一人称多人合作 3D 工厂建造游戏：支持采矿冶炼、多层传送带与管道、核反应堆、跨湖火车、货运无人机与滑索穿梭（Three.js + 自定义 GLSL + Bun 联机服务端，MIT 开源）。"
+  en: "A co-op first-person 3D factory-building game in an infinite procedural world with mining, stacked conveyor belts, pipes, a nuclear reactor, trains, drones, and ziplines (Three.js + custom GLSL + Bun server, MIT)."
+author: eijunnn
+repo:
+  url: https://github.com/EijunnN/estrato
+  license: MIT
+play:
+  url: https://factory.bezenti.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/eijunnn--estrato--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - first-person
+  - multiplayer
+  - sandbox
+  - simulation
+  - management
+  - shaders
+  - procedural
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: "仓库提交记录明确包含 Co-Authored-By: Claude Fable 5.2（以及 Opus 5.5 / Haiku 5.5 协同提交，L2）。"
+generation:
+  tool: Claude Code
+  notes: "Three.js + 自定义 GLSL 着色器 + Bun 联机权威服务端，树木岩石由 Python/Blender 脚本程序化生成。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-13
+  published_at: 2026-12-12

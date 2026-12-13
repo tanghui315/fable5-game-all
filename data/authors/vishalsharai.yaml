@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: vishalsharai
+name: Vishal Sharai
+github: vishalsharai
+x: vishalsharai
+avatar: https://avatars.githubusercontent.com/u/77039300?v=4
+claimed: false

@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: timothy192001--elemental-bastions--web
+slug: elemental-bastions
+kind: game
+status: published
+title:
+  zh: "元素堡垒 · Elemental Bastions"
+  en: Elemental Bastions
+summary:
+  zh: "第三人称 3D 四元素武士阵营混战游戏（Three.js + TypeScript）：任选土、火、风、水四系之一统帅己方士兵与阵营推进，施放元素护墙与奥义法术，击碎其余三座敌对堡垒核心。"
+  en: "A third-person 3D four-base elemental samurai field battle (Three.js + TypeScript): choose Earth, Fire, Air, or Water, fight alongside marching soldiers with elemental walls and skills, and shatter the three rival bastion cores."
+author: timothy192001
+repo:
+  url: https://github.com/Timothy192001/elemental-bastions
+play:
+  url: https://timothy192001.github.io/elemental-bastions/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/timothy192001--elemental-bastions--web/cover.webp
+genre: strategy
+tags:
+  - 3d
+  - threejs
+  - strategy
+  - arena
+  - third-person
+  - fantasy
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库提交记录明确包含 Co-Authored-By: Claude Opus 5.5，并含 CLAUDE.md / HANDOFF.md 开发文档（L2）。"
+generation:
+  tool: Claude Code
+  notes: "静态 Three.js + Vite 单人四阵营元素战场，支持地/火/风/水四种元素技与阵营兵线推进。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-13
+  published_at: 2026-12-13
