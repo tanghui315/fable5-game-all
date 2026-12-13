@@ -98,6 +98,9 @@ export const en = {
   'evidence.L1': 'Author statement',
   'evidence.L2': 'Checkable traces',
   'evidence.L3': 'Published process',
+  'evidence.descL1': 'Author-reported in a post, README, or submission.',
+  'evidence.descL2': 'Verified via repo traces (model badge, commit trail, or model ID in code).',
+  'evidence.descL3': 'Public prompt, run logs, or build metrics published by the author.',
   'evidence.label': 'Evidence level {level} ({name})',
   'evidence.labelNotes': 'Evidence level {level} ({name}): {notes}',
 

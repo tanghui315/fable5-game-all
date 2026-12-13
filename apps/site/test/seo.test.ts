@@ -16,6 +16,7 @@ import {
 import {
   X_URL,
   allDuels,
+  evidenceLabel,
   getSiteData,
   median,
   modelBenchmarkSummary,
@@ -230,5 +231,27 @@ describe('SEO helpers & JSON-LD', () => {
     const hashes = collectHashes([htmlFile]);
     expect(hashes.scripts).toHaveLength(1);
     expect(hashes.styles).toHaveLength(1);
+  });
+
+  it('localizes evidence labels cleanly without leaking CJK notes into English pages', () => {
+    const enFromCjk = evidenceLabel('en', 'L3', '作者公开了完整提示词');
+    expect(enFromCjk).not.toMatch(/[\u3400-\u9fff]/);
+    expect(enFromCjk).toContain('Evidence level L3 (Published process):');
+    expect(enFromCjk).toContain(
+      'Public prompt, run logs, or build metrics published by the author.',
+    );
+
+    const enFromEn = evidenceLabel('en', 'L2', 'Repo contains Co-Authored-By: Claude Sonnet 5.5.');
+    expect(enFromEn).toBe(
+      'Evidence level L2 (Checkable traces): Repo contains Co-Authored-By: Claude Sonnet 5.5.',
+    );
+
+    const zhFromCjk = evidenceLabel('zh', 'L3', '作者公开了完整提示词');
+    expect(zhFromCjk).toBe('证据等级 L3（公开了生成过程）：作者公开了完整提示词');
+
+    const zhDefault = evidenceLabel('zh', 'L1');
+    expect(zhDefault).toBe(
+      '证据等级 L1（作者自述）：作者在帖子、README 或提交说明中声明所用模型。',
+    );
   });
 });

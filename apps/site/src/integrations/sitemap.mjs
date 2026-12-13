@@ -220,6 +220,7 @@ export default function sitemapIntegration() {
           path.join(outDir, 'robots.txt'),
           [
             'User-agent: *',
+            'Content-Signal: ai-train=yes, search=yes, ai-input=yes',
             'Allow: /',
             'Disallow: /api/',
             '',

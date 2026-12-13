@@ -100,6 +100,9 @@ export const zh: Record<MessageKey, string> = {
   'evidence.L1': '作者自述',
   'evidence.L2': '有可检查的痕迹',
   'evidence.L3': '公开了生成过程',
+  'evidence.descL1': '作者在帖子、README 或提交说明中声明所用模型。',
+  'evidence.descL2': '仓库或代码中存在可核查痕迹（模型徽章、提交记录或模型 ID）。',
+  'evidence.descL3': '作者公开了原始提示词、运行日志或制作指标。',
   'evidence.label': '证据等级 {level}（{name}）',
   'evidence.labelNotes': '证据等级 {level}（{name}）：{notes}',
 

@@ -260,15 +260,14 @@ export function controlsLabel(lang: Lang, controls: Control[]): string {
   return controls.map((control) => t(lang, `control.${control}` as const)).join(separator);
 }
 
-export function evidenceLabel(
-  lang: Lang,
-  level: 'L1' | 'L2' | 'L3',
-  notes?: string,
-): string {
+const HAS_CJK_RE = /[\u3400-\u9fff]/;
+
+export function evidenceLabel(lang: Lang, level: 'L1' | 'L2' | 'L3', notes?: string): string {
   const name = t(lang, `evidence.${level}` as const);
-  return notes
-    ? t(lang, 'evidence.labelNotes', { level, name, notes })
-    : t(lang, 'evidence.label', { level, name });
+  const trimmed = notes?.trim();
+  const useNotes = Boolean(trimmed) && !(lang === 'en' && HAS_CJK_RE.test(trimmed!));
+  const detail = useNotes ? trimmed! : t(lang, `evidence.desc${level}` as const);
+  return t(lang, 'evidence.labelNotes', { level, name, notes: detail });
 }
 
 export function formatMonthDay(value: string | undefined, lang: Lang): string {
