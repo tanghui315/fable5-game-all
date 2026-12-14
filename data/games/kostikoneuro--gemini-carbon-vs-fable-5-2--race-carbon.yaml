@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--gemini-carbon-vs-fable-5-2--race-carbon
+slug: neon-night-racer-carbon
+kind: game
+status: published
+title:
+  zh: 霓虹夜行竞速（Gemini 4 Carbon 版）
+  en: Neon Night Racer (Gemini 4 Carbon)
+summary:
+  zh: "Google Gemini 4 Carbon 与 Claude Fable 5.2 同题单提示词竞速胜出作品：高推理模式耗时 25 分钟、花费 $1.76 构建的 1986 午夜高速拦截者街机赛车，支持三款跑车选择、CRT 滤镜、视角切换与程序化合成音轨。"
+  en: "Google Gemini 4 Carbon's winning Neon Night Racer build against Claude Fable 5.2, completed in 25 minutes ($1.76 API cost) with three selectable machines, CRT shader toggle, multiple cameras, and synthesized synthwave audio."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2
+  path: 1-race/carbon
+play:
+  url: https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/1-race/carbon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--gemini-carbon-vs-fable-5-2--race-carbon/cover.webp
+genre: racing
+tags:
+  - 3d
+  - racing
+  - arcade
+  - single-file
+  - model-duel
+  - one-prompt
+  - webaudio
+controls:
+  - keyboard
+mobile: false
+model:
+  name: gemini-4
+  evidence: L3
+  evidence_notes: "基准仓库完整公开 prompts/en/1-race.md 原生提示词、25 分钟独立耗时与 $1.76 主模型成本（该回合 Carbon 胜出，L3）。"
+generation:
+  tool: Google Agent
+  prompt_url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2/blob/main/prompts/en/1-race.md
+  duration_min: 25
+  cost_usd: 1.76
+  runs: 1
+  notes: "Google 原生代理高推理模式单提示词一次生成，含三车属性对比、榜单与超近擦车超级涡轮机制。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-13

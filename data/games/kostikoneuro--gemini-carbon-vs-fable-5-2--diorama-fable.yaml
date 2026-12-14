@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--gemini-carbon-vs-fable-5-2--diorama-fable
+slug: shenzhen-night-market-fable
+kind: demo
+status: published
+title:
+  zh: 雨夜深圳夜市 · 体素 3D 景观（Claude Fable 5.2 版）
+  en: Shenzhen Night Market Diorama (Claude Fable 5.2)
+summary:
+  zh: "Google Gemini 4 Carbon vs Claude Fable 5.2 同题盲测对比作品：Fable 5.2 在 Claude Code (High) 配无头浏览器自检下耗时 43 分钟、花费 $12.44 构建的单文件 Three.js 3D 体素雨夜深圳夜市景观。"
+  en: "Claude Fable 5.2's voxel diorama entry against Gemini 4 Carbon, created in 43 minutes ($12.44 API cost) via Claude Code with Playwright self-checks: a single-file Three.js rain-drenched Shenzhen night market."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2
+  path: 2-diorama/fable
+play:
+  url: https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/2-diorama/fable/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--gemini-carbon-vs-fable-5-2--diorama-fable/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - voxel
+  - single-file
+  - model-duel
+  - one-prompt
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "基准仓库完整公开 prompts/en/2-diorama.md 提示词、43 分钟耗时与 $12.44 API 成本记录（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2/blob/main/prompts/en/2-diorama.md
+  duration_min: 43
+  cost_usd: 12.44
+  runs: 1
+  notes: "按 C 键进入自由相机（鼠标拖拽）、按空格暂停世界，呈现霓虹灯牌、铁锅热气、小电驴与湿润路面反光。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-13

@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: kostikoneuro
+name: Ботанутый Костя
+github: KostiKoNeuro
+avatar: https://avatars.githubusercontent.com/u/180767486?v=4
+claimed: false

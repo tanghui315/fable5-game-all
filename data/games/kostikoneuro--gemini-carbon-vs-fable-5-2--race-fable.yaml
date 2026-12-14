@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--gemini-carbon-vs-fable-5-2--race-fable
+slug: neon-night-racer-fable
+kind: game
+status: published
+title:
+  zh: 霓虹夜行竞速（Claude Fable 5.2 版）
+  en: Neon Night Racer (Claude Fable 5.2)
+summary:
+  zh: "Google Gemini 4 Carbon vs Claude Fable 5.2 同题单提示词竞速实测作品：Fable 5.2 在 Claude Code (High) 下耗时 43 分钟、花费 $13.71 从零构建的 80 年代霓虹夜城超高速街机赛车。"
+  en: "Claude Fable 5.2's Neon Night Racer build from the head-to-head comparison against Gemini 4 Carbon, created in 43 minutes ($13.71 API cost) using Claude Code with an 80s synthwave city and up to x10 near-miss combo multipliers."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2
+  path: 1-race/fable
+play:
+  url: https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/1-race/fable/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--gemini-carbon-vs-fable-5-2--race-fable/cover.webp
+genre: racing
+tags:
+  - 3d
+  - racing
+  - arcade
+  - single-file
+  - model-duel
+  - one-prompt
+  - webaudio
+controls:
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "基准仓库完整公开 prompts/en/1-race.md 原生提示词、43 分钟耗时与 $13.71 API 成本记录（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2/blob/main/prompts/en/1-race.md
+  duration_min: 43
+  cost_usd: 13.71
+  runs: 1
+  notes: "Claude Code 高推理配置配无头 Playwright 自测一次成型，支持近距擦车 x10 连击与逆行双倍积分。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-13

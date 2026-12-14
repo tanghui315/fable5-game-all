@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: harshit-dixit-ai--aura-farmer-6-3--web
+slug: aura-farmer
+kind: game
+status: published
+title:
+  zh: Aura Farmer · 草帽猫气场收割机（30 秒挑战）
+  en: Aura Farmer
+summary:
+  zh: "由 GPT-6.3 构建的 30 秒快节奏二选一像素街机小游戏，收录 100 道无厘头日常突发状况、程序化合成的 Web Audio 背景音乐与自制像素画——连续选出更酷的回应叠加最高 5 倍连击，收割气场值！"
+  en: "A 30-second arcade choice game crafted with GPT-6.3 featuring a straw-hat cat, 100 rapid-fire situations, custom pixel art, and Web Audio music — pick the cooler move to chain up to a 5x aura multiplier."
+author: harshit-dixit-ai
+repo:
+  url: https://github.com/harshit-dixit-ai/aura-farmer-6-3
+play:
+  url: https://harshit-dixit-ai.github.io/aura-farmer-6-3/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/harshit-dixit-ai--aura-farmer-6-3--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - pixel-art
+  - webaudio
+  - single-file
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库名与描述明确标注由 GPT 6.3 构建（内置 100 个情境题库与单文件离线打包能力，L1）。"
+generation:
+  notes: "单 HTML 内嵌代码、像素美术、字体与 Web Audio 合成音乐，最后 5 秒气场得分翻倍。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-13

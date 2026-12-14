@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: ammosu
+name: ammosu
+github: ammosu
+avatar: https://avatars.githubusercontent.com/u/2581690?v=4
+claimed: false

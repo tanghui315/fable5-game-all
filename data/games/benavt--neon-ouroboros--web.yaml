@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: benavt--neon-ouroboros--web
+slug: neon-ouroboros
+kind: game
+status: published
+title:
+  zh: Neon Ouroboros · 霓虹衔尾蛇动作街机
+  en: NEON OUROBOROS
+summary:
+  zh: "由 Codex GPT-6.3 Astra 自主视觉循环打磨的 2D 霓虹动作街机游戏，融合 Geometry Wars 弹性网格变形、吃豆人 DX+ 追击快感、Rez 5 层自适应 D-Dorian 合成音轨与现代街机贪吃蛇玩法，含冲刺绕尾引爆与 EMP 震荡波。"
+  en: "A 2D neon arcade action game forged via an autonomous Codex GPT-6.3 Astra visual gauntlet loop, fusing Geometry Wars deformable grids, Rez 5-layer adaptive D-Dorian synthwave, and high-speed arcade Snake — loop your plasma tail around enemies to detonate them."
+author: benavt
+repo:
+  url: https://github.com/benavt/neon-ouroboros
+play:
+  url: https://benavt.github.io/neon-ouroboros/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/benavt--neon-ouroboros--web/cover.webp
+  preview: media/benavt--neon-ouroboros--web/preview.webp
+genre: arcade
+tags:
+  - arcade
+  - shaders
+  - webaudio
+  - music
+  - boss-fight
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README 与 GAUNTLET_BRIEF.md 明确由 Codex (gpt-6.3-astra) 自主视觉对比循环构建（L3）。"
+generation:
+  tool: Codex
+  prompt_url: https://github.com/benavt/neon-ouroboros/blob/main/GAUNTLET_BRIEF.md
+  notes: "含 HDR 保真霓虹泛光、视差星云弹性网格、擦弹子弹时间连携、x32 狂热超载与 Apex Boss 战。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-14

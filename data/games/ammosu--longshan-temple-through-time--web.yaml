@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ammosu--longshan-temple-through-time--web
+slug: longshan-temple-through-time
+kind: demo
+status: published
+title:
+  zh: 艋舺龙山寺 · 走过六个年代（1740–2026）
+  en: Longshan Temple Through Time (1740-2026)
+summary:
+  zh: "GPT-6.3 Astra 通过 Codex CLI 在 3 小时连续会话内用约 2.5 万行 Rust + WGSL 编写并随后移植至 WebGPU + WebAssembly 的历史建筑第一人称漫游展：按数字键实时切换 1740 至 2026 六个时期的台北万华艋舺龙山寺并左右擦除对比战火前后的变迁。"
+  en: "A first-person architectural walk through six historical reconstructions (1740-2026) of Bangka Lungshan Temple in Taipei, written in ~25,000 lines of Rust and WGSL by GPT-6.3 Astra during a single 3-hour Codex CLI session and ported to WebGPU + WebAssembly for desktop Chrome/Edge."
+author: ammosu
+repo:
+  url: https://github.com/ammosu/longshan-temple-through-time
+play:
+  url: https://ammosu.github.io/longshan-temple-through-time/play/
+  embeddable: true
+  mirror_url: https://ammosu.github.io/longshan-temple-through-time/
+media:
+  cover: media/ammosu--longshan-temple-through-time--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgpu
+  - wasm
+  - first-person
+  - procedural
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库公开 PROMPT.md、AGENTS.md、JOURNAL.md 与 logs/：GPT-6.3 Astra 在 Codex CLI 连续 3 小时会话（180 分钟）从零生成 Rust + WGSL 原生程序，随后由 Claude Fable 5.2 移植至 WebAssembly + WebGPU（L3）。"
+generation:
+  tool: Codex CLI
+  prompt_url: https://github.com/ammosu/longshan-temple-through-time/blob/main/PROMPT.md
+  duration_min: 180
+  notes: "所有建筑斗拱、龙柱雕饰、碑刻文字、人物与天空均由代码生成；浏览器端需桌面版 Chrome 或 Edge（WebGPU），项目主页提供年代对比图册。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-14

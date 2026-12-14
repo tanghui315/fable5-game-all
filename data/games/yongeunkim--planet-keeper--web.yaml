@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: yongeunkim--planet-keeper--web
+slug: planet-keeper
+kind: game
+status: published
+title:
+  zh: Planet Keeper · 别晃动地球！护星街机
+  en: "Planet Keeper: Don't Shake Earth"
+summary:
+  zh: "由 Claude Opus 5.5 制作的移动端倾斜感应（兼支持按键）守护星球街机游戏：在 45 秒回合中收集星星、躲避陨石并用爱心回血，抵御尘埃云、闪电水母与黑洞三大 Boss，随战绩见证星球与居民进化。"
+  en: "A tilt-controlled (or button-operated) mobile web arcade game built with Claude Opus 5.5: catch stars, dodge meteors, battle Dust Cloud, Lightning Jellyfish, and Black Hole bosses, and watch your tiny planet grow."
+author: yongeunkim
+repo:
+  url: https://github.com/yongeunkim/planet_keeper
+play:
+  url: https://yongeunkim.github.io/planet_keeper/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/yongeunkim--planet-keeper--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - mobile
+  - space
+  - boss-fight
+  - touch
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库描述标注 opus 5.5，Git 提交记录明确包含 Co-Authored-By: Claude Opus 5.5 与 Claude Code 会话追踪（L2）。"
+generation:
+  tool: Claude Code
+  notes: "支持手机陀螺仪左右倾斜与触屏/键盘降级按钮，含 3 种攻击模式不同的 Boss 战。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-12

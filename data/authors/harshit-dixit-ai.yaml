@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: harshit-dixit-ai
+name: harshit-dixit-ai
+github: harshit-dixit-ai
+avatar: https://avatars.githubusercontent.com/u/368598095?v=4
+claimed: false

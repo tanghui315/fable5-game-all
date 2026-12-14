@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--gemini-carbon-vs-fable-5-2--diorama-carbon
+slug: shenzhen-night-market-carbon
+kind: demo
+status: published
+title:
+  zh: 雨夜深圳夜市 · 体素 3D 景观（Gemini 4 Carbon 版）
+  en: Shenzhen Night Market Diorama (Gemini 4 Carbon)
+summary:
+  zh: "Google Gemini 4 Carbon 与 Claude Fable 5.2 同题盲测对比胜出作品：在 Google 代理高推理模式下耗时 57 分钟、花费 $2.81 生成的单文件 Three.js 3D 体素雨夜深圳夜市景观，支持 30 秒自动巡游与自由漫游。"
+  en: "Google Gemini 4 Carbon's winning voxel diorama entry against Claude Fable 5.2, built with High reasoning in 57 minutes ($2.81 API cost): a single-file Three.js scene of rain-slicked Shenzhen night market stalls, overhead wires, and neon signs."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2
+  path: 2-diorama/carbon
+play:
+  url: https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/2-diorama/carbon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--gemini-carbon-vs-fable-5-2--diorama-carbon/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - voxel
+  - single-file
+  - model-duel
+  - one-prompt
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gemini-4
+  evidence: L3
+  evidence_notes: "基准仓库完整公开 prompts/en/2-diorama.md 提示词、57 分钟独立运行耗时与 $2.81 主模型成本（视频盲评胜出 Fable 5.2，L3）。"
+generation:
+  tool: Google Agent
+  prompt_url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2/blob/main/prompts/en/2-diorama.md
+  duration_min: 57
+  cost_usd: 2.81
+  runs: 1
+  notes: "按 C 键可切换自由相机（WASD + 鼠标），含 30 秒开场运镜、架空电线、摊位热气与湿润霓虹倒影。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-13

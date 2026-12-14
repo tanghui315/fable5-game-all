@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ovidiuvio--worldsmith--web
+slug: worldsmith
+kind: demo
+status: published
+title:
+  zh: Worldsmith · 101 种 WebGL2 程序化星球生成器
+  en: Worldsmith
+summary:
+  zh: "由 Claude Sonnet 5.5 协同构建的零依赖、零贴图纯 WebGL 2 GPU 程序化星球生成器：内置地球、海洋、沙漠、冰川、木卫二冰下海与奇异外星等 101 类星球，每次输入种子即可精确复现并探索。"
+  en: "A zero-dependency, zero-texture procedural planet generator running in raw WebGL 2 shaders built with Claude Sonnet 5.5: generate 101 world types from fertile Terran earths to subsurface oceans with exact shareable seeds (MIT)."
+author: ovidiuvio
+repo:
+  url: https://github.com/ovidiuvio/worldsmith
+  license: MIT
+play:
+  url: https://ovidiuvio.github.io/worldsmith/
+  embeddable: true
+  mirror_url: https://worldsmith-an1.pages.dev/
+media:
+  cover: media/ovidiuvio--worldsmith--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgl
+  - shaders
+  - procedural
+  - space
+  - sandbox
+  - mobile
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: sonnet-5.5
+  evidence: L2
+  evidence_notes: "仓库 Git 提交记录包含 8 次 Co-Authored-By: Claude Sonnet 5.5 与 2 次 Claude Opus 5.5 协同提交（L2）。"
+generation:
+  tool: Claude Code
+  notes: "无第三方运行时依赖、无贴图文件的纯 WebGL 2 着色器管线，支持轨道/近景/极区/新月多视角切换。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-12

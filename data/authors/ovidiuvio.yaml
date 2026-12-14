@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: ovidiuvio
+name: Ovidiu Ionescu
+github: ovidiuvio
+website: https://www.vsdebug.pro
+avatar: https://avatars.githubusercontent.com/u/271461?v=4
+claimed: false

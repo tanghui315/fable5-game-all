@@ -62,6 +62,13 @@ export const MODEL_CATALOG = {
     vendor: 'DeepSeek',
     aliases: ['deepseek v4.1 flash', 'deepseek 4.1', 'deepseek-4.1', 'deepseek v4.1'],
   },
+  'gemini-4': {
+    id: 'gemini-4',
+    displayName: 'Gemini 4 Carbon',
+    shortName: 'Gemini 4 Carbon',
+    vendor: 'Google',
+    aliases: ['gemini 4 carbon', 'gemini 4', 'gemini-4', 'gemini-4-carbon'],
+  },
   'gemini-3.8': {
     id: 'gemini-3.8',
     displayName: 'Gemini 3.8 Flash',

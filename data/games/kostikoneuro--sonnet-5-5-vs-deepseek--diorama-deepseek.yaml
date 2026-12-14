@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--sonnet-5-5-vs-deepseek--diorama-deepseek
+slug: shenzhen-night-market-deepseek
+kind: demo
+status: published
+title:
+  zh: 雨夜深圳夜市 · 体素 3D 景观（DeepSeek V4.1 Flash 版）
+  en: Shenzhen Night Market Diorama (DeepSeek V4.1 Flash)
+summary:
+  zh: "Claude Sonnet 5.5 vs DeepSeek V4.1 Flash 同题盲测场景（DeepSeek 回合胜出作品）：在 Claude Code 驱动 DeepSeek V4.1 Flash 最高推理耗时 65 分钟、仅花费 $1.25 构建的雨后深圳夜市 Three.js 3D 体素微型世界。"
+  en: "DeepSeek V4.1 Flash's winning diorama build in the head-to-head blind test against Claude Sonnet 5.5, created in 65 minutes for just $1.25 USD: an atmospheric Three.js voxel street of Shenzhen's rain-wet night market."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/sonnet-5-5-vs-deepseek
+  path: 2-diorama/deepseek
+play:
+  url: https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/2-diorama/deepseek/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--sonnet-5-5-vs-deepseek--diorama-deepseek/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - voxel
+  - single-file
+  - model-duel
+  - one-prompt
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: deepseek-4.1
+  evidence: L3
+  evidence_notes: "基准仓库完整公开 prompts/2-diorama.md 提示词、65 分钟纯运行时间与 $1.25 API 账单（盲评回合 DeepSeek 胜出，L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/KostiKoNeuro/sonnet-5-5-vs-deepseek/blob/main/prompts/2-diorama.md
+  duration_min: 65
+  cost_usd: 1.25
+  runs: 1
+  notes: "Claude Code 运行 DeepSeek V4.1 Flash (1017) 最高推理单提示词生成，体素霓虹灯牌、铁锅热气与湿润路面反光质感突出。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-13

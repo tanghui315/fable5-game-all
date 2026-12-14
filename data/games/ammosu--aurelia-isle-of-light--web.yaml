@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ammosu--aurelia-isle-of-light--web
+slug: aurelia-isle-of-light
+kind: game
+status: published
+title:
+  zh: Aurelia · 光之岛滑翔探索
+  en: "Aurelia: Isle of Light"
+summary:
+  zh: "由 GPT-6.3 Astra 在 Codex CLI 从零开始分三次无人值守会话（共 99 分钟）打造的纯代码 Three.js 开放世界海岛游戏：在落日余晖中奔跑、游泳、展开滑翔翼穿越海湾收集七枚光之碎片并点亮灯塔（MIT 开源）。"
+  en: "An open-world Three.js island exploration game built from an empty directory by GPT-6.3 Astra in Codex CLI across three sessions (99 minutes total): run, swim, and glide across sunlit coves to gather seven sun shards and relight the lighthouse with zero external assets (MIT)."
+author: ammosu
+repo:
+  url: https://github.com/ammosu/aurelia-isle-of-light
+  license: MIT
+play:
+  url: https://ammosu.github.io/aurelia-isle-of-light/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ammosu--aurelia-isle-of-light--web/cover.webp
+  preview: media/ammosu--aurelia-isle-of-light--web/preview.webp
+genre: adventure
+tags:
+  - 3d
+  - threejs
+  - open-world
+  - procedural
+  - flight
+  - webaudio
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README 与提交记录详述 GPT-6.3 Astra 在 Codex CLI 分 3 次会话（9 + 30 + 60 = 99 分钟）完成，公开 docs/PROMPT.md 与 docs/DEVLOG.md（L3）。"
+generation:
+  tool: Codex CLI
+  prompt_url: https://github.com/ammosu/aurelia-isle-of-light/blob/main/docs/PROMPT.md
+  duration_min: 99
+  runs: 3
+  notes: "零外部贴图纯代码 Three.js + Web Audio 探索游戏；第 2 与第 3 次会话之间借助 Claude Code 完成鼠标视角方向的人工试玩修正。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-13

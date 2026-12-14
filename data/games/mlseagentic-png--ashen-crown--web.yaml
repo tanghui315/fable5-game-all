@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mlseagentic-png--ashen-crown--web
+slug: ashen-crown
+kind: game
+status: published
+title:
+  zh: Ashen Crown · 灰烬王冠横版奇幻动作
+  en: Ashen Crown
+summary:
+  zh: "完全由 Claude Opus 5.5 构建的经典街机风横版奇幻清版动作游戏（受《战斧》启发）：全角色、怪兽、场景与合成音效均由代码程序化绘制与生成，支持连击重击、跳跃、魔法释放与多位角色招式切换。"
+  en: "A classic arcade-inspired side-scrolling fantasy beat-'em-up built entirely by Claude Opus 5.5, with all characters, beasts, backgrounds, and synthesized audio generated procedurally in code."
+author: mlseagentic-png
+repo:
+  url: https://github.com/mlseagentic-png/ashen-crown
+play:
+  url: https://mlseagentic-png.github.io/ashen-crown/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mlseagentic-png--ashen-crown--web/cover.webp
+genre: beat-em-up
+tags:
+  - arcade
+  - fantasy
+  - pixel-art
+  - procedural
+  - webaudio
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L1
+  evidence_notes: "仓库 README 明确声明全部设计、代码、程序化角色美术与合成音效均由 Claude (Opus 5.5) 构建（L1）。"
+generation:
+  tool: Claude Code
+  notes: "致敬经典横版奇幻清版过关街机，含盾反、破防、中毒异常状态与多名可操作角色。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-13

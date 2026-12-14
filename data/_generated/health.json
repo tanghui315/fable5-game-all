@@ -1395,5 +1395,131 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://starknightt.github.io/storm-run/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://ammosu.github.io/aurelia-isle-of-light/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://ammosu.github.io/longshan-temple-through-time/play/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://ovidiuvio.github.io/worldsmith/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://benavt.github.io/neon-ouroboros/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://mlseagentic-png.github.io/ashen-crown/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://sekinchan-ghibli-wind.vercel.app": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://myvi-vice-kl.vercel.app": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://yongeunkim.github.io/planet_keeper/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://harshit-dixit-ai.github.io/aura-farmer-6-3/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/1-race/sonnet/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/1-race/deepseek/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/2-diorama/sonnet/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/2-diorama/deepseek/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/1-race/carbon/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/1-race/fable/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/2-diorama/carbon/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/2-diorama/fable/": {
+    "checked_at": "2026-12-14T03:23:51Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
   }
 }

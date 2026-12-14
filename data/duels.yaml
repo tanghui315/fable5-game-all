@@ -681,3 +681,180 @@
         en: Roman Colosseum (Fable 5.2)
       play_url: https://techkwon.github.io/gpt62-oneshot-bench/results/equal/colosseum/fable-r3/index.html
       embeddable: true
+
+- id: sonnet-vs-deepseek-neon-racer
+  title:
+    zh: Neon Night Racer · 霓虹夜行竞速（Sonnet 5.5 vs DeepSeek V4.1）
+    en: Neon Night Racer (Sonnet 5.5 vs DeepSeek V4.1)
+  summary:
+    zh: 在 Claude Code 框架下以完全相同的 Neon Night Racer 英文单次提示词运行：对比 Claude Sonnet 5.5（38 分钟 / $6.56）与 DeepSeek V4.1 Flash 1017（57 分钟 / $1.16）的速度感与街机手感（Sonnet 胜出回合）。
+    en: Same single-file Neon Night Racer prompt run inside Claude Code at maximum reasoning — compare Claude Sonnet 5.5 (38 min, $6.56) against DeepSeek V4.1 Flash 1017 (57 min, $1.16).
+  prompt_summary:
+    zh: 用单文件构建 80 年代 Synthwave 霓虹都市夜行高速街机赛车游戏，主打极致夜行速度感、险象擦车与一撞即毁。
+    en: Create a polished single-file 80s neon synthwave arcade highway racer emphasizing high-speed night driving, near-miss risk, and one-hit crash tension.
+  prompt_url: https://github.com/KostiKoNeuro/sonnet-5-5-vs-deepseek/blob/main/prompts/1-race.md
+  repo_url: https://github.com/KostiKoNeuro/sonnet-5-5-vs-deepseek
+  author: kostikoneuro
+  date: "2026-12-13"
+  contenders:
+    - id: sonnet-5-5
+      model: Claude Sonnet 5.5
+      game_id: kostikoneuro--sonnet-5-5-vs-deepseek--race-sonnet
+      title:
+        zh: Neon Night Racer (Sonnet 5.5)
+        en: Neon Night Racer (Sonnet 5.5)
+      play_url: https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/1-race/sonnet/
+      embeddable: true
+      repo_path: 1-race/sonnet
+      duration_min: 38
+      cost_usd: 6.56
+      note:
+        zh: Claude Code X-High 38 分钟一次生成（该回合评比胜出，费用约 $6.56）。
+        en: Built in 38 min on X-High reasoning ($6.56 API cost); won the speedrun round.
+    - id: deepseek-4-1
+      model: DeepSeek V4.1 Flash
+      game_id: kostikoneuro--sonnet-5-5-vs-deepseek--race-deepseek
+      title:
+        zh: Neon Night Racer (DeepSeek V4.1)
+        en: Neon Night Racer (DeepSeek V4.1)
+      play_url: https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/1-race/deepseek/
+      embeddable: true
+      repo_path: 1-race/deepseek
+      duration_min: 57
+      cost_usd: 1.16
+      note:
+        zh: Claude Code 驱动 DeepSeek V4.1 Flash 57 分钟生成，费用仅约 $1.16。
+        en: Built in 57 min inside Claude Code for only ~$1.16 USD.
+
+- id: sonnet-vs-deepseek-shenzhen-diorama
+  title:
+    zh: 雨夜深圳夜市 · 体素 3D 景观（Sonnet 5.5 vs DeepSeek V4.1）
+    en: Shenzhen Night Market Diorama (Sonnet 5.5 vs DeepSeek V4.1)
+  summary:
+    zh: 盲测同题对比：两款模型基于同一段雨后深圳夜市 3D 体素微缩景观提示词独立生成单文件 Three.js 场景——DeepSeek V4.1 Flash 以仅 $1.25 的成本在盲评回合胜出。
+    en: Blind same-prompt voxel diorama benchmark recreating a rain-wet Shenzhen night market in Three.js — DeepSeek V4.1 Flash won the blind visual vote at $1.25 USD versus Sonnet 5.5 at $11.24 USD.
+  prompt_summary:
+    zh: 打造雨夜深圳夜市 3D 体素街区微缩景观：锅气蒸汽、架空电线、小电驴、灯牌食客与湿润路面霓虹倒影。
+    en: Build a 3D voxel diorama of a lively Shenzhen night market after rain with steaming woks, scooters, overhead wires, diners, and wet neon reflections.
+  prompt_url: https://github.com/KostiKoNeuro/sonnet-5-5-vs-deepseek/blob/main/prompts/2-diorama.md
+  repo_url: https://github.com/KostiKoNeuro/sonnet-5-5-vs-deepseek
+  author: kostikoneuro
+  date: "2026-12-13"
+  contenders:
+    - id: sonnet-5-5
+      model: Claude Sonnet 5.5
+      game_id: kostikoneuro--sonnet-5-5-vs-deepseek--diorama-sonnet
+      title:
+        zh: 深圳夜市体素景观 (Sonnet 5.5)
+        en: Shenzhen Night Market (Sonnet 5.5)
+      play_url: https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/2-diorama/sonnet/
+      embeddable: true
+      repo_path: 2-diorama/sonnet
+      duration_min: 55
+      cost_usd: 11.24
+      note:
+        zh: Claude Code X-High 55 分钟生成，API 成本约 $11.24。
+        en: Built in 55 min on X-High reasoning ($11.24 API cost).
+    - id: deepseek-4-1
+      model: DeepSeek V4.1 Flash
+      game_id: kostikoneuro--sonnet-5-5-vs-deepseek--diorama-deepseek
+      title:
+        zh: 深圳夜市体素景观 (DeepSeek V4.1)
+        en: Shenzhen Night Market (DeepSeek V4.1)
+      play_url: https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/2-diorama/deepseek/
+      embeddable: true
+      repo_path: 2-diorama/deepseek
+      duration_min: 65
+      cost_usd: 1.25
+      note:
+        zh: 65 分钟完成且花费仅 $1.25，盲评投票胜出该回合。
+        en: Built in 65 min for $1.25 USD; won the diorama round in blind testing.
+
+- id: gemini-carbon-vs-fable-neon-racer
+  title:
+    zh: Neon Night Racer · 霓虹夜行竞速（Gemini 4 Carbon vs Fable 5.2）
+    en: Neon Night Racer (Gemini 4 Carbon vs Fable 5.2)
+  summary:
+    zh: Google 原生代理驱动 Gemini 4 Carbon（25 分钟 / $1.76）与 Claude Code 驱动 Claude Fable 5.2（43 分钟 / $13.71）同题单提示词对决，Gemini 4 Carbon 在画面速度感与车库系统表现胜出。
+    en: Native-harness same-prompt racer battle pitting Google Gemini 4 Carbon (25 min, $1.76) against Claude Fable 5.2 (43 min, $13.71), won by Gemini 4 Carbon.
+  prompt_summary:
+    zh: 单提示词打造 80 年代霓虹都市夜行街机赛车，支持音乐声效代码合成与高速擦车超车机制。
+    en: Single-prompt 80s synthwave night highway arcade racer with procedural music/SFX and high-risk near-miss overtaking.
+  prompt_url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2/blob/main/prompts/en/1-race.md
+  repo_url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2
+  author: kostikoneuro
+  date: "2026-12-13"
+  contenders:
+    - id: gemini-4-carbon
+      model: Gemini 4 Carbon
+      game_id: kostikoneuro--gemini-carbon-vs-fable-5-2--race-carbon
+      title:
+        zh: Neon Night Racer (Gemini 4 Carbon)
+        en: Neon Night Racer (Gemini 4 Carbon)
+      play_url: https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/1-race/carbon/
+      embeddable: true
+      repo_path: 1-race/carbon
+      duration_min: 25
+      cost_usd: 1.76
+      note:
+        zh: Google 代理 High 推理 25 分钟完成（主模型成本 $1.76），含三台可选跑车与 CRT 开关，赢得本回合。
+        en: Finished in 25 min ($1.76 primary cost) with 3 selectable cars and CRT mode; won the round.
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      game_id: kostikoneuro--gemini-carbon-vs-fable-5-2--race-fable
+      title:
+        zh: Neon Night Racer (Fable 5.2)
+        en: Neon Night Racer (Fable 5.2)
+      play_url: https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/1-race/fable/
+      embeddable: true
+      repo_path: 1-race/fable
+      duration_min: 43
+      cost_usd: 13.71
+      note:
+        zh: Claude Code High 43 分钟配无头浏览器自检生成（$13.71 API 成本）。
+        en: Built in 43 min ($13.71 API cost) using Claude Code with Playwright self-checks.
+
+- id: gemini-carbon-vs-fable-shenzhen-diorama
+  title:
+    zh: 雨夜深圳夜市 · 体素 3D 景观（Gemini 4 Carbon vs Fable 5.2）
+    en: Shenzhen Night Market Diorama (Gemini 4 Carbon vs Fable 5.2)
+  summary:
+    zh: 同一份深圳雨夜夜市体素景观提示词下，Google Gemini 4 Carbon（57 分钟 / $2.81）与 Claude Fable 5.2（43 分钟 / $12.44）同台盲评，Gemini 4 Carbon 赢得该回合。
+    en: Blind diorama duel over the exact same Shenzhen night market prompt between Google Gemini 4 Carbon (57 min, $2.81) and Claude Fable 5.2 (43 min, $12.44), won by Gemini 4 Carbon.
+  prompt_summary:
+    zh: 构建 Three.js 3D 体素雨夜深圳夜市：蒸汽摊位、悬挂灯笼与电线、骑行电驴、食客互动与湿润路面反光。
+    en: Build a Three.js 3D voxel Shenzhen night market after rain with steaming stalls, hanging lanterns, wires, scooters, and wet asphalt reflections.
+  prompt_url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2/blob/main/prompts/en/2-diorama.md
+  repo_url: https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2
+  author: kostikoneuro
+  date: "2026-12-13"
+  contenders:
+    - id: gemini-4-carbon
+      model: Gemini 4 Carbon
+      game_id: kostikoneuro--gemini-carbon-vs-fable-5-2--diorama-carbon
+      title:
+        zh: 深圳夜市体素景观 (Gemini 4 Carbon)
+        en: Shenzhen Night Market (Gemini 4 Carbon)
+      play_url: https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/2-diorama/carbon/
+      embeddable: true
+      repo_path: 2-diorama/carbon
+      duration_min: 57
+      cost_usd: 2.81
+      note:
+        zh: 57 分钟一次生成（$2.81 主模型成本），开场 30 秒运镜与霓虹街景细节赢得盲评回合。
+        en: Built in 57 min ($2.81 primary cost); won the blind visual diorama comparison.
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      game_id: kostikoneuro--gemini-carbon-vs-fable-5-2--diorama-fable
+      title:
+        zh: 深圳夜市体素景观 (Fable 5.2)
+        en: Shenzhen Night Market (Fable 5.2)
+      play_url: https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/2-diorama/fable/
+      embeddable: true
+      repo_path: 2-diorama/fable
+      duration_min: 43
+      cost_usd: 12.44
+      note:
+        zh: 43 分钟完成（$12.44），支持 C 键自由视角与空格世界暂停。
+        en: Built in 43 min ($12.44) with C free-camera mode and Space world pause.
+

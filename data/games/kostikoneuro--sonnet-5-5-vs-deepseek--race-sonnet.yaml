@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--sonnet-5-5-vs-deepseek--race-sonnet
+slug: neon-night-racer-sonnet
+kind: game
+status: published
+title:
+  zh: 霓虹夜行竞速（Claude Sonnet 5.5 版）
+  en: Neon Night Racer (Claude Sonnet 5.5)
+summary:
+  zh: "Claude Sonnet 5.5 与 DeepSeek V4.1 Flash 同题单文件网页竞速挑战实测作品：在 Claude Code (X-High) 下单提示词耗时 38 分钟、花费 $6.56 生成 80 年代霓虹夜景高速赛车街机游戏。"
+  en: "Claude Sonnet 5.5's single-file entry in the Neon Night Racer same-prompt speedrun benchmark, built in 38 minutes ($6.56 API cost) using Claude Code with X-High reasoning against DeepSeek V4.1 Flash."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/sonnet-5-5-vs-deepseek
+  path: 1-race/sonnet
+play:
+  url: https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/1-race/sonnet/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--sonnet-5-5-vs-deepseek--race-sonnet/cover.webp
+genre: racing
+tags:
+  - 3d
+  - racing
+  - arcade
+  - single-file
+  - model-duel
+  - one-prompt
+  - webaudio
+controls:
+  - keyboard
+mobile: false
+model:
+  name: sonnet-5.5
+  evidence: L3
+  evidence_notes: "基准仓库完整公开 prompts/1-race.md 原生提示词、38 分钟纯模型耗时与 $6.56 API 成本记录（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/KostiKoNeuro/sonnet-5-5-vs-deepseek/blob/main/prompts/1-race.md
+  duration_min: 38
+  cost_usd: 6.56
+  runs: 1
+  notes: "Claude Code X-High 推理配置单提示词无人工修改一次成型（27:24 总分胜出回合之一）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-13

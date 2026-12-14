@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: yongeunkim
+name: yongeunkim
+github: yongeunkim
+avatar: https://avatars.githubusercontent.com/u/343378882?v=4
+claimed: false

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: starknightt--storm-run--web
+slug: storm-run
+kind: game
+status: published
+title:
+  zh: Storm Run · 暴风夜海木船航行
+  en: Storm Run
+summary:
+  zh: "驾驶木质渔船 Mairi 在夜间暴风雨中穿越巨浪，绕过灯塔并穿过红绿航标驶入港湾的 Three.js / WebGL 2 第一/第三人称航海游戏，由 GPT-6.3 Astra 在 Codex 经过 4 轮独立图像评审循环打磨而成。"
+  en: "Steer the wooden fishing boat Mairi through a night squall, round the rocky headland lighthouse, and thread the red-and-green harbour lights in this Three.js and WebGL 2 seafaring game built by GPT-6.3 Astra in Codex across four visual critic rounds."
+author: starknightt
+repo:
+  url: https://github.com/StarKnightt/storm-run
+play:
+  url: https://starknightt.github.io/storm-run/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/starknightt--storm-run--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - water
+  - simulation
+  - atmospheric
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库描述明确由 GPT-6.3 Astra 在 Codex 中构建，公开 PROMPT.md 与 PROGRESS.md（4 轮独立图像评审从 10 个重大问题收敛至 0，L3）。"
+generation:
+  tool: Codex
+  prompt_url: https://github.com/StarKnightt/storm-run/blob/master/PROMPT.md
+  turns: 4
+  notes: "Three.js + WebGL 2 暴风夜海木船航行游戏，经 4 轮独立图像评审循环优化船体纵摇浮力、破浪飞沫、闪电与港口灯光反射。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
+  published_at: 2026-12-12

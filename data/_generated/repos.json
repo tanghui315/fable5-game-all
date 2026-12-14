@@ -670,5 +670,77 @@
     "last_commit": "2026-12-01T06:43:43Z",
     "alive": true,
     "checked_at": "2026-12-13T19:14:05.387Z"
+  },
+  "https://github.com/StarKnightt/storm-run": {
+    "stars": 14,
+    "last_commit": "2026-12-13T14:06:56Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
+  },
+  "https://github.com/ammosu/aurelia-isle-of-light": {
+    "stars": 3,
+    "last_commit": "2026-12-13T15:02:45Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
+  },
+  "https://github.com/ammosu/longshan-temple-through-time": {
+    "stars": 0,
+    "last_commit": "2026-12-14T01:18:36Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
+  },
+  "https://github.com/ovidiuvio/worldsmith": {
+    "stars": 16,
+    "last_commit": "2026-12-13T22:50:39Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
+  },
+  "https://github.com/benavt/neon-ouroboros": {
+    "stars": 0,
+    "last_commit": "2026-12-14T03:16:18Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
+  },
+  "https://github.com/mlseagentic-png/ashen-crown": {
+    "stars": 0,
+    "last_commit": "2026-12-14T02:58:22Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
+  },
+  "https://github.com/dylanler/sekinchan-ghibli-wind": {
+    "stars": 0,
+    "last_commit": "2026-12-13T23:47:26Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
+  },
+  "https://github.com/dylanler/myvi-vice-kl": {
+    "stars": 0,
+    "last_commit": "2026-12-13T19:43:56Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
+  },
+  "https://github.com/yongeunkim/planet_keeper": {
+    "stars": 0,
+    "last_commit": "2026-12-12T02:53:48Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
+  },
+  "https://github.com/harshit-dixit-ai/aura-farmer-6-3": {
+    "stars": 0,
+    "last_commit": "2026-12-13T15:04:25Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
+  },
+  "https://github.com/KostiKoNeuro/sonnet-5-5-vs-deepseek": {
+    "stars": 0,
+    "last_commit": "2026-12-13T06:20:46Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
+  },
+  "https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2": {
+    "stars": 0,
+    "last_commit": "2026-12-13T06:13:25Z",
+    "alive": true,
+    "checked_at": "2026-12-14T03:23:51Z"
   }
 }
