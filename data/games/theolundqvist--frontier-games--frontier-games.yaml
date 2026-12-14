@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: theolundqvist--frontier-games--frontier-games
+slug: frontier-games
+kind: game
+status: published
+title:
+  zh: Frontier Games
+  en: Frontier Games
+summary:
+  zh: Games, demos and short films made with frontier AI models.
+  en: Games, demos and short films made with frontier AI models.
+author: theolundqvist
+repo:
+  url: https://github.com/theolundqvist/frontier-games
+  path: frontier-games
+play:
+  url: https://theolundqvist.github.io/frontier-games/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/theolundqvist--frontier-games--frontier-games/cover.webp
+genre: audio-demo
+tags:
+  - ai-games
+  - awesome-list
+  - browser-games
+  - claude
+  - claude-code
+  - codex
+  - creative-coding
+  - game-development
+  - gemini
+  - openai
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: README/描述引用：[Blameless](https://blameless.petruha.ge/) · [Petyok](https://github.com/Petyok) · Claude Fable 5.2 · [Prompt](https://github.com/Petyok/blameless#blameless) | [Robo Tennis](https://sorrycc.github.io/fable-arcade/games/robot-tennis/) · [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · [Prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis#prompt) | [Rail Rush](https://sorrycc.github.io/fable-arcade/games/subway-runner/) · [sorrycc](https://github.com/s
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-14
