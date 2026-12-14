@@ -165,8 +165,8 @@
   },
   "dwarkeshsp/clocktower": {
     "repo": "dwarkeshsp/clocktower",
-    "last_seen": "2026-11-22T11:30:26.103Z",
-    "pushed_at": "2026-11-18T08:53:26Z"
+    "last_seen": "2026-12-14T19:25:38.298Z",
+    "pushed_at": "2026-12-11T22:53:49Z"
   },
   "ebullioscopic/atoll": {
     "repo": "ebullioscopic/atoll",
@@ -200,6 +200,11 @@
     "last_seen": "2026-11-13T12:37:39.792Z",
     "pushed_at": "2026-11-13T02:00:59Z",
     "last_pr": 6
+  },
+  "enlightenanimation/render-box": {
+    "repo": "enlightenanimation/render-box",
+    "last_seen": "2026-12-14T19:25:44.378Z",
+    "pushed_at": "2026-12-13T20:46:51Z"
   },
   "eternalvision/node.js-course": {
     "repo": "eternalvision/node.js-course",
@@ -316,8 +321,8 @@
   },
   "hwywl/open-games": {
     "repo": "hwywl/open-games",
-    "last_seen": "2026-11-22T11:29:56.512Z",
-    "pushed_at": "2026-11-20T03:48:30Z"
+    "last_seen": "2026-12-14T19:25:33.605Z",
+    "pushed_at": "2026-12-11T06:36:52Z"
   },
   "ilien-dev/quiron": {
     "repo": "ilien-dev/quiron",
@@ -375,8 +380,8 @@
   },
   "ksenxx/kiss_ai": {
     "repo": "ksenxx/kiss_ai",
-    "last_seen": "2026-12-09T16:53:56.706Z",
-    "pushed_at": "2026-12-07T22:52:12Z"
+    "last_seen": "2026-12-14T19:25:19.910Z",
+    "pushed_at": "2026-12-14T18:56:35Z"
   },
   "lappemic/awesome-ai-built-games": {
     "repo": "lappemic/awesome-ai-built-games",
@@ -482,8 +487,8 @@
   },
   "nexu-io/opengame": {
     "repo": "nexu-io/opengame",
-    "last_seen": "2026-12-13T17:46:05.055Z",
-    "pushed_at": "2026-12-13T14:52:04Z"
+    "last_seen": "2026-12-14T19:24:54.589Z",
+    "pushed_at": "2026-12-14T18:57:19Z"
   },
   "nickthelegend/hydra-minecraft": {
     "repo": "nickthelegend/hydra-minecraft",
@@ -690,6 +695,12 @@
     "repo": "themizeguy/fable-5.2-potatobench",
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-13T04:12:03Z"
+  },
+  "theolundqvist/frontier-games": {
+    "repo": "theolundqvist/frontier-games",
+    "last_seen": "2026-12-14T19:25:15.924Z",
+    "pushed_at": "2026-12-14T10:09:01Z",
+    "last_pr": 87
   },
   "ttmens/ai-radar-wiki": {
     "repo": "ttmens/ai-radar-wiki",
