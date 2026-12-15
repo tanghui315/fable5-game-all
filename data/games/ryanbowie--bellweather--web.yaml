@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ryanbowie--bellweather--web
+slug: bellweather
+kind: game
+status: published
+title:
+  zh: Bellweather · 猫咪布兰布尔的港町 3D 冒险
+  en: "Bellweather: Bramble & the Skyfish"
+summary:
+  zh: "由 GitHub Copilot 驱动 GPT-6.3 Astra 迭代打造的 MIT 开源 Three.js 港町探索冒险：操控猫咪布兰布尔飞跃屋顶、运河与朱红大桥，收集 30 条飞鱼并敲响四座风铃以点亮整座海港，还能帮助七位猫邻找回失物。"
+  en: "An MIT-licensed Three.js harbour adventure built iteratively with GitHub Copilot and GPT-6.3 Astra: guide Bramble the cat across rooftops, canals, and a vermilion bridge to gather 30 skyfish, ring four wind bells, and complete side quests for seven neighbourhood cats."
+author: ryanbowie
+repo:
+  url: https://github.com/RyanBowie/bellweather
+  license: MIT
+play:
+  url: https://ryanbow230.com/bellweather/play/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ryanbowie--bellweather--web/cover.webp
+genre: platformer
+tags:
+  - 3d
+  - threejs
+  - platformer
+  - open-world
+  - third-person
+  - single-file
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 明确标注由 GitHub Copilot 与 GPT-6.3 Astra 迭代构建，且提交记录包含 Co-authored-by: Copilot App 痕迹（MIT 开源，L2）。"
+generation:
+  tool: GitHub Copilot
+  notes: "全单文件离线可运行（4.32 MiB），支持猫眼视角、拍照模式、自适应画质以及键鼠/触屏/手柄操作。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-15

@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mizchi--astra-6-3-game--powder-rush
+slug: powder-rush
+kind: game
+status: published
+title:
+  zh: Powder Rush · 雪山 3D 花式单板滑雪
+  en: Powder Rush
+summary:
+  zh: "由 GPT-6.3 Astra 构建的 Three.js 3D 花式单板滑雪街机游戏：在三座雪山赛道穿梭橙色旗门、起跳穿过空中金环完成双周后空翻，串联惊险擦障（Close Call）将倍率推至 5 倍，并与自己的幽灵回放同场竞速。"
+  en: "A 3D freestyle snowboarding arcade built with GPT-6.3 Astra, Three.js, and Web Audio: carve through orange slalom gates across three alpine runs, chain double backflips through aerial rings, stack close-call multipliers up to 5x, and race your own recorded ghost replay."
+author: mizchi
+repo:
+  url: https://github.com/mizchi/astra-6-3-game
+play:
+  url: https://mizchi.github.io/astra-6-3-game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mizchi--astra-6-3-game--powder-rush/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - racing
+  - arcade
+  - webaudio
+  - single-file
+  - mobile
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库名为 astra-6-3-game，包含单文件 Three.js 120Hz 物理构建与封面提示词记录（L2）。"
+generation:
+  notes: "120Hz 固定步长物理与回放系统（src/replay.ts），含程序化 Web Audio 配乐并支持手机触控操作。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-14

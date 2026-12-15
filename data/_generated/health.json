@@ -1577,5 +1577,75 @@
     "http_status": 200,
     "embeddable": true,
     "console_errors": 0
+  },
+  "https://mitfleg.github.io/pulsecore-ai-battle/antigravity/": {
+    "checked_at": "2026-12-15T13:20:50.538Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mitfleg.github.io/pulsecore-ai-battle/gpt-6.3-astra/": {
+    "checked_at": "2026-12-15T13:20:50.538Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://starknightt.github.io/volcano-run/": {
+    "checked_at": "2026-12-15T13:20:50.538Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ryanbow230.com/bellweather/play/": {
+    "checked_at": "2026-12-15T13:20:50.538Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mizchi.github.io/astra-6-3-game/": {
+    "checked_at": "2026-12-15T13:20:50.538Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kl-railcraft.vercel.app/": {
+    "checked_at": "2026-12-15T13:20:50.538Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://thatmattcat.github.io/heirloom-downs/": {
+    "checked_at": "2026-12-15T13:20:50.538Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://oofangoo.github.io/Meridian/": {
+    "checked_at": "2026-12-15T13:20:50.538Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://az9713.github.io/opus-5.5-music-visualization/husk-visualizer.html": {
+    "checked_at": "2026-12-15T13:20:50.538Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/": {
+    "checked_at": "2026-12-15T13:20:50.538Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

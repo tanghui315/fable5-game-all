@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mitfleg--pulsecore-ai-battle--gpt-6-3-astra
+slug: pulsecore-gpt-6-3
+kind: game
+status: published
+title:
+  zh: PulseCore · 霓虹防线（GPT-6.3 Astra 版）
+  en: PulseCore (GPT-6.3 Astra)
+summary:
+  zh: "由 ChatGPT Work (GPT-6.3 Astra) 基于相同单提示词零修改耗时 18 分 19 秒生成（1,425 行单文件 HTML5 Canvas + Web Audio）：Synthwave 3D 网格与宇宙星云背景下的核心防御街机，带敌人尾迹与双环 EMP 冲击波。"
+  en: "Built from the exact same shared prompt in 18m 19s with zero hand edits by ChatGPT Work (GPT-6.3 Astra, 1,425-line single-file HTML5 Canvas + Web Audio): a synthwave grid and nebula core-defense arcade featuring enemy motion trails and dual-ring EMP shockwaves."
+author: mitfleg
+repo:
+  url: https://github.com/mitfleg/pulsecore-ai-battle
+  path: gpt-6.3-astra
+  license: MIT
+play:
+  url: https://mitfleg.github.io/pulsecore-ai-battle/gpt-6.3-astra/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mitfleg--pulsecore-ai-battle--gpt-6-3-astra/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - shooter
+  - canvas
+  - webaudio
+  - single-file
+  - one-prompt
+  - model-duel
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库公开完整单提示词 PROMPT.md 并记录 ChatGPT Work (GPT-6.3 Astra) 零人工修改耗时 18 分 19 秒构建（L3）。"
+generation:
+  tool: ChatGPT Work
+  prompt_url: https://github.com/mitfleg/pulsecore-ai-battle/blob/main/PROMPT.md
+  duration_min: 18.3
+  runs: 1
+  notes: "与 Gemini 4 Neon 同题对决作品（Synthwave 网格山峦背景与双环 EMP 特效，俄语 HUD 界面）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-14

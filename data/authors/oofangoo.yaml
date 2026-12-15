@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: oofangoo
+name: Thunyut Chienpairoj
+github: oofangoo
+avatar: https://avatars.githubusercontent.com/u/5644993?v=4
+claimed: false

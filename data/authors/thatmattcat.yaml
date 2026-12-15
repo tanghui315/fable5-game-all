@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: thatmattcat
+name: Matt
+github: ThatMattCat
+avatar: https://avatars.githubusercontent.com/u/26681997?v=4
+claimed: false

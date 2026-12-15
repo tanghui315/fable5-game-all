@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: az9713--opus-5-5-music-visualization--husk
+slug: husk-music-visualizer
+kind: demo
+status: published
+title:
+  zh: HUSK · 声学驱动实时 3D 音乐可视化
+  en: HUSK Music Visualizer
+summary:
+  zh: "由 Claude Opus 5.5 编写的实时浏览器 WebGL / Web Audio 音乐可视化工具（致敬作曲家 Michael Wall 的颗粒单色 husk 风格）：内置 26 种曲风 57 首器乐试听或拖入本地音频，以音量、低频、亮度、噪度与瞬态五个数学特征实时驱动三维丝带形态。"
+  en: "A live browser WebGL and Web Audio music visualizer built with Claude Opus 5.5 (inspired by Michael Wall's grainy monochrome 'husk' aesthetic): test 57 tracks across 26 genres or drop your own audio as volume, bass, spectral centroid, flatness, and onsets drive 3D ribbons in real time."
+author: az9713
+repo:
+  url: https://github.com/az9713/opus-5.5-music-visualization
+play:
+  url: https://az9713.github.io/opus-5.5-music-visualization/husk-visualizer.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/az9713--opus-5-5-music-visualization--husk/cover.webp
+genre: audio-tool
+tags:
+  - audio-visual
+  - music
+  - webaudio
+  - shaders
+  - webgl
+  - mobile
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库名为 opus-5.5-music-visualization 且提交历史含 Co-Authored-By: Claude Opus 5.5（L2）。"
+generation:
+  tool: Claude Code
+  notes: "配套完整数学推导页（husk-math.html）与 26 种曲风特征图谱，支持麦克风输入与录像导出。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-15

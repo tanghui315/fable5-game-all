@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dylanler--kl-railcraft--web
+slug: kl-railcraft
+kind: demo
+status: published
+title:
+  zh: KL Railcraft · 吉隆坡轨道交通 3D 微缩铁路沙盘
+  en: KL Railcraft
+summary:
+  zh: "由 GPT-6.3 Astra 打造的吉隆坡轨道交通 3D 微缩沙盘展示：在日落黄昏的吉隆坡城市微缩模型中操控 RapidKL 轻快铁、吉隆坡单轨与 KTM 通勤铁路运行，支持自由视角环绕与站点切换。"
+  en: "A 3D miniature Kuala Lumpur model train diorama built with GPT-6.3 Astra: operate RapidKL LRT, KL Monorail, and KTM commuter rail lines through a golden-hour cityscape with free-orbit camera controls and station views."
+author: dylanler
+repo:
+  url: https://github.com/dylanler/kl-railcraft
+play:
+  url: https://kl-railcraft.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/dylanler--kl-railcraft--web/cover.webp
+  preview: media/dylanler--kl-railcraft--web/preview.webp
+genre: simulation
+tags:
+  - 3d
+  - simulation
+  - sandbox
+  - modeling
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库描述明确标注 (GPT-6.3 Astra) 打造的吉隆坡 RapidKL / 单轨 / KTM 3D 微缩铁路沙盘（L1）。"
+generation:
+  notes: "含油门推杆、鸣笛、急刹控制与双子塔/吉隆坡塔夜景照明切换。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-14

@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mitfleg--pulsecore-ai-battle--antigravity
+slug: pulsecore-gemini-neon
+kind: game
+status: published
+title:
+  zh: PulseCore · 霓虹防线（Gemini 4 Neon 版）
+  en: PulseCore (Gemini 4 Neon)
+summary:
+  zh: "由 Google Antigravity (Gemini 4 Neon) 在 7 分 45 秒内根据同一单提示词零修改生成（4,088 行单文件 HTML5 Canvas + Web Audio）：操控持续进化的多管激光炮台抵御霓虹无人机、装甲六边形、分裂体与相位 Boss，支持 EMP 时缓冲击波。"
+  en: "Built from a single shared prompt in 7m 45s with zero manual edits by Google Antigravity (Gemini 4 Neon, 4,088-line single-file HTML5 Canvas + Web Audio): pilot an evolving multi-barrel laser turret against neon drones, armored hexagons, splitters, and phase bosses with EMP time-dilation."
+author: mitfleg
+repo:
+  url: https://github.com/mitfleg/pulsecore-ai-battle
+  path: antigravity
+  license: MIT
+play:
+  url: https://mitfleg.github.io/pulsecore-ai-battle/antigravity/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mitfleg--pulsecore-ai-battle--antigravity/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - shooter
+  - canvas
+  - webaudio
+  - single-file
+  - one-prompt
+  - model-duel
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gemini-neon-4
+  evidence: L3
+  evidence_notes: "仓库公开完整单提示词 PROMPT.md 并记录 Google Antigravity (Gemini 4 Neon) 零人工修改耗时 7 分 45 秒构建（L3）。"
+generation:
+  tool: Google Antigravity
+  prompt_url: https://github.com/mitfleg/pulsecore-ai-battle/blob/main/PROMPT.md
+  duration_min: 7.8
+  runs: 1
+  notes: "与 GPT-6.3 Astra 同题对决作品（含炮台 2–5 管进化视觉反馈与俄语 HUD 界面）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-14

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: mizchi
+name: Kotaro Chikuba
+github: mizchi
+x: mizchi
+website: https://mizchi.dev
+avatar: https://avatars.githubusercontent.com/u/73962?v=4
+claimed: false

@@ -858,3 +858,46 @@
         zh: 43 分钟完成（$12.44），支持 C 键自由视角与空格世界暂停。
         en: Built in 43 min ($12.44) with C free-camera mode and Space world pause.
 
+- id: pulsecore-neon-vs-astra
+  title:
+    zh: PulseCore · 霓虹防线（Gemini 4 Neon vs GPT-6.3 Astra）
+    en: PulseCore Neon Arcade (Gemini 4 Neon vs GPT-6.3 Astra)
+  summary:
+    zh: 同一份单文件 60 FPS 霓虹防御街机提示词，零人工修改分别在 Google Antigravity（Gemini 4 Neon，7 分 45 秒 / 4,088 行）与 ChatGPT Work（GPT-6.3 Astra，18 分 19 秒 / 1,425 行）生成，可直接切换游玩对比视觉进化与手感想象力。
+    en: Same zero-dependency single-file 60 FPS HTML5 Canvas + Web Audio neon turret arcade prompt built with zero manual edits in Google Antigravity (Gemini 4 Neon, 7m 45s, 4,088 lines) versus ChatGPT Work (GPT-6.3 Astra, 18m 19s, 1,425 lines).
+  prompt_summary:
+    zh: 使用纯 HTML5 Canvas、CSS 与 Web Audio API 在单文件构建 60 FPS 霓虹核心防御街机：鼠标瞄准射击、A 键切换自动炮台、空格释放 EMP 时缓冲击波并抵御多阶段无人机与 Boss。
+    en: Build a self-contained single-file 60 FPS neon core-defense arcade using pure HTML5 Canvas, CSS, and Web Audio API with mouse aiming, auto-aim toggle (A), EMP time-dilation pulse (Space), and phased wave bosses.
+  prompt_url: https://github.com/mitfleg/pulsecore-ai-battle/blob/main/PROMPT.md
+  repo_url: https://github.com/mitfleg/pulsecore-ai-battle
+  author: mitfleg
+  date: "2026-12-14"
+  contenders:
+    - id: gemini-4-neon
+      model: Gemini 4 Neon
+      game_id: mitfleg--pulsecore-ai-battle--antigravity
+      title:
+        zh: PulseCore (Gemini 4 Neon)
+        en: PulseCore (Gemini 4 Neon)
+      play_url: https://mitfleg.github.io/pulsecore-ai-battle/antigravity/
+      embeddable: true
+      repo_path: antigravity
+      duration_min: 7.8
+      note:
+        zh: Google Antigravity 7 分 45 秒生成 4,088 行单文件代码，支持 2–5 管炮台进化外观与 HUD 升级图标。
+        en: Built in 7m 45s (4,088 lines) in Google Antigravity featuring evolving 2-5 barrel turret visuals and active upgrade HUD badges.
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: mitfleg--pulsecore-ai-battle--gpt-6-3-astra
+      title:
+        zh: PulseCore (GPT-6.3 Astra)
+        en: PulseCore (GPT-6.3 Astra)
+      play_url: https://mitfleg.github.io/pulsecore-ai-battle/gpt-6.3-astra/
+      embeddable: true
+      repo_path: gpt-6.3-astra
+      duration_min: 18.3
+      note:
+        zh: ChatGPT Work 18 分 19 秒生成 1,425 行代码，自带 Synthwave 3D 网格山峦、宇宙星云与双环 EMP。
+        en: Built in 18m 19s (1,425 lines) in ChatGPT Work with a synthwave 3D wireframe grid, nebula backdrop, enemy trails, and dual-ring EMP.
+
+

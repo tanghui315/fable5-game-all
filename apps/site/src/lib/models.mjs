@@ -67,7 +67,14 @@ export const MODEL_CATALOG = {
     displayName: 'Gemini 4 Carbon',
     shortName: 'Gemini 4 Carbon',
     vendor: 'Google',
-    aliases: ['gemini 4 carbon', 'gemini 4', 'gemini-4', 'gemini-4-carbon'],
+    aliases: ['gemini 4 carbon', 'gemini-4-carbon', 'gemini-4'],
+  },
+  'gemini-neon-4': {
+    id: 'gemini-neon-4',
+    displayName: 'Gemini 4 Neon',
+    shortName: 'Gemini 4 Neon',
+    vendor: 'Google',
+    aliases: ['gemini 4 neon', 'gemini-4-neon', 'gemini-neon-4', 'neon 4'],
   },
   'gemini-3.8': {
     id: 'gemini-3.8',

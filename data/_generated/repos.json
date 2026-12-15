@@ -790,5 +790,59 @@
     "last_commit": "2026-12-13T13:41:53Z",
     "alive": true,
     "checked_at": "2026-12-15T07:23:49Z"
+  },
+  "https://github.com/mitfleg/pulsecore-ai-battle": {
+    "stars": 0,
+    "last_commit": "2026-12-14T20:45:56Z",
+    "alive": true,
+    "checked_at": "2026-12-15T13:20:50.538Z"
+  },
+  "https://github.com/StarKnightt/volcano-run": {
+    "stars": 1,
+    "last_commit": "2026-12-14T13:16:41Z",
+    "alive": true,
+    "checked_at": "2026-12-15T13:20:50.538Z"
+  },
+  "https://github.com/RyanBowie/bellweather": {
+    "stars": 0,
+    "last_commit": "2026-12-15T02:17:12Z",
+    "alive": true,
+    "checked_at": "2026-12-15T13:20:50.538Z"
+  },
+  "https://github.com/mizchi/astra-6-3-game": {
+    "stars": 0,
+    "last_commit": "2026-12-14T17:52:27Z",
+    "alive": true,
+    "checked_at": "2026-12-15T13:20:50.538Z"
+  },
+  "https://github.com/dylanler/kl-railcraft": {
+    "stars": 0,
+    "last_commit": "2026-12-14T12:09:43Z",
+    "alive": true,
+    "checked_at": "2026-12-15T13:20:50.538Z"
+  },
+  "https://github.com/ThatMattCat/heirloom-downs": {
+    "stars": 0,
+    "last_commit": "2026-12-15T07:03:02Z",
+    "alive": true,
+    "checked_at": "2026-12-15T13:20:50.538Z"
+  },
+  "https://github.com/oofangoo/Meridian": {
+    "stars": 0,
+    "last_commit": "2026-12-14T09:21:47Z",
+    "alive": true,
+    "checked_at": "2026-12-15T13:20:50.538Z"
+  },
+  "https://github.com/az9713/opus-5.5-music-visualization": {
+    "stars": 0,
+    "last_commit": "2026-12-15T12:58:38Z",
+    "alive": true,
+    "checked_at": "2026-12-15T13:20:50.538Z"
+  },
+  "https://github.com/OgrodMichal/advent-of-slop-12-philosophers-fighting": {
+    "stars": 0,
+    "last_commit": "2026-12-13T09:38:56Z",
+    "alive": true,
+    "checked_at": "2026-12-15T13:20:50.538Z"
   }
 }

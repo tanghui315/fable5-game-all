@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: oofangoo--meridian--web
+slug: meridian-observatory
+kind: demo
+status: published
+title:
+  zh: Meridian · 玻璃天文台发条地球 3D 实时场景
+  en: "Meridian: The Glass Observatory"
+summary:
+  zh: "由 GPT-6.3 Astra 呈现的 Three.js / WebGL 2 / GLSL 写实光影实时 3D 场景：在玻璃温室天文台内，黄铜发条浑天仪地球于睡莲池上方缓缓转动，支持点击池面灯影激起涟漪并一键切换黄金时刻、雨夜与月光氛围。"
+  en: "A real-time Three.js, WebGL 2, and GLSL visual showcase built with GPT-6.3 Astra: inside a glass observatory, a brass clockwork Earth orrery turns above a ripple-interactive lily pond with Golden Hour, Rain, and Moonlight lighting modes."
+author: oofangoo
+repo:
+  url: https://github.com/oofangoo/Meridian
+play:
+  url: https://oofangoo.github.io/Meridian/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/oofangoo--meridian--web/cover.webp
+  preview: media/oofangoo--meridian--web/preview.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - shaders
+  - lighting
+  - water
+  - post-processing
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库描述明确标注 Hyper Realistic 3d rendering capability showcase of GPT 6.3 Astra（L1）。"
+generation:
+  notes: "含 5 组预设机位、钟表转速调节（0–3x）、体积光、环境光遮蔽与玻璃风铃声效。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-14

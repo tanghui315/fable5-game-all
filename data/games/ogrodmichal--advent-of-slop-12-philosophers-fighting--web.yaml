@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ogrodmichal--advent-of-slop-12-philosophers-fighting--web
+slug: deep-court
+kind: game
+status: published
+title:
+  zh: Deep Court · 哲学家像素辩论锦标赛
+  en: "Deep Court: Philosophers Fighting"
+summary:
+  zh: "由 Claude Code 驱动 Claude Fable 5.2 完成的 Advent of AI Slop 第 12 日零素材像素风哲学家辩论锦标赛：从苏格拉底、康德、尼采等八位哲人中择一参战，拆穿对手伪深度格言并施展专属反驳技。"
+  en: "A zero-asset pixel-art debate tournament built by Claude Fable 5.2 in Claude Code (Advent of AI Slop Day 12): choose from eight classical philosophers, dismantle pseudo-deep parody quotes with tailored rebuttals, and confront an unexpected finalist."
+author: ogrodmichal
+repo:
+  url: https://github.com/OgrodMichal/advent-of-slop-12-philosophers-fighting
+play:
+  url: https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ogrodmichal--advent-of-slop-12-philosophers-fighting--web/cover.webp
+genre: arcade
+tags:
+  - pixel-art
+  - arcade
+  - retro
+  - webaudio
+  - procedural
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "README Sources 明确标注 Model: Claude Fable 5.2 与 Agent: Claude Code，像素画与音频全代码生成（L1）。"
+generation:
+  tool: Claude Code
+  notes: "全像素画面由 src/stage.ts 程序绘制、音效由 src/audio.ts 实时合成，内置 8 位哲学家专属辩论卡牌与典故。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-13

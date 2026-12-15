@@ -76,10 +76,15 @@ describe('SEO helpers & JSON-LD', () => {
   it('matches contender strings accurately and aggregates GEO comparisons', () => {
     expect(modelDisplayName('gpt-6.3')).toBe('GPT-6.3 Astra');
     expect(modelDisplayName('fable-5.2')).toBe('Claude Fable 5.2');
+    expect(modelDisplayName('gemini-neon-4')).toBe('Gemini 4 Neon');
     expect(contenderMatchesModel('GPT-6.3 Astra', 'gpt-6.3')).toBe(true);
     expect(contenderMatchesModel('GPT-6.3 Astra', 'gpt-6')).toBe(false);
     expect(contenderMatchesModel('GPT-6.2 Astra', 'gpt-6')).toBe(false);
     expect(contenderMatchesModel('GPT-6 Astra', 'gpt-6')).toBe(true);
+    expect(contenderMatchesModel('Gemini 4 Neon', 'gemini-neon-4')).toBe(true);
+    expect(contenderMatchesModel('Gemini 4 Neon', 'gemini-4')).toBe(false);
+    expect(contenderMatchesModel('Gemini 4 Carbon', 'gemini-4')).toBe(true);
+    expect(contenderMatchesModel('Gemini 4 Carbon', 'gemini-neon-4')).toBe(false);
 
     const summary = modelBenchmarkSummary();
     expect(summary.length).toBeGreaterThan(0);
