@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: splyen--star-cat--web
+slug: star-cat
+kind: game
+status: published
+title:
+  zh: 星夜接星猫 · 별똥별 고양이
+  en: Star Cat
+summary:
+  zh: "由 Claude Opus 5.5 制作的轻松夜间街机小游戏：操控屋顶上的小猫接住流星与小鱼干回血、躲避坠落陨石，每 15 秒节奏升级一次，支持键盘与触屏拖拽。"
+  en: "A cozy nighttime arcade catcher built with Claude Opus 5.5: steer a rooftop cat to collect shooting stars and extra-life fish while dodging meteors across escalating 15-second waves on desktop or touch."
+author: splyen
+repo:
+  url: https://github.com/SPLYEN/star-cat
+play:
+  url: https://splyen.github.io/star-cat/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/splyen--star-cat--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L1
+  evidence_notes: "仓库描述与 README 明确标注使用 Claude Opus 5.5 制作的网页小游戏（L1）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-13

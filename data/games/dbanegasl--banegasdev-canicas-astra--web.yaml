@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dbanegasl--banegasdev-canicas-astra--web
+slug: canicas-astra
+kind: game
+status: published
+title:
+  zh: Canicas Astra · 霓虹自由落体弹珠竞速
+  en: Canicas Astra (Marble Fall Racing)
+summary:
+  zh: "由 GPT-6.3 Astra 在 Codex CLI 从零开始经 5 轮提示词生成的霓虹街机自由落体弹珠大乱斗游戏：最多支持 100 名玩家同场滚落穿过传送门与挡板机关（MIT 开源）。"
+  en: "A chaotic neon marble-drop racing game generated from an empty directory in five prompts by GPT-6.3 Astra via Codex, supporting up to 100 named marbles racing through portals and bumpers (MIT)."
+author: dbanegasl
+repo:
+  url: https://github.com/dbanegasl/banegasdev-canicas-astra
+  license: MIT
+play:
+  url: https://banegas.dev/juegos/canicas-astra/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/dbanegasl--banegasdev-canicas-astra--web/cover.webp
+genre: racing
+tags:
+  - arcade
+  - racing
+  - physics
+  - single-file
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README、AGENTS.md 与提交记录完整证明首版由 GPT-6.3 Astra 在 Codex 经 5 轮提示词从零生成且保留原版 index.html（L3）。"
+generation:
+  tool: Codex
+  turns: 5
+  notes: "含赛跑与锦标赛模式、可复用随机种子以及多套视觉主题赛道。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-14

@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../packages/schema/json/author.schema.json
 id: ryansael
 name: RyanSael
-github: null
+github: rsael
 x: RyanSael
 website: null
-avatar: https://unavatar.io/x/RyanSael
+avatar: https://avatars.githubusercontent.com/u/57199115?v=4
 claimed: false

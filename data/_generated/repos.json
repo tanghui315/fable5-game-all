@@ -742,5 +742,53 @@
     "last_commit": "2026-12-01T06:43:43Z",
     "alive": true,
     "checked_at": "2026-12-14T21:07:21.119Z"
+  },
+  "https://github.com/zhenzhenliu-propel/midnight-shift": {
+    "stars": 1,
+    "last_commit": "2026-12-15T03:10:29Z",
+    "alive": true,
+    "checked_at": "2026-12-15T07:23:49Z"
+  },
+  "https://github.com/zhenzhenliu-propel/neon-kaido": {
+    "stars": 0,
+    "last_commit": "2026-12-14T05:46:31Z",
+    "alive": true,
+    "checked_at": "2026-12-15T07:23:49Z"
+  },
+  "https://github.com/az9713/gpt-6.3-astra-fps-game": {
+    "stars": 0,
+    "last_commit": "2026-12-14T04:39:42Z",
+    "alive": true,
+    "checked_at": "2026-12-15T07:23:49Z"
+  },
+  "https://github.com/AKCodez/night-dash": {
+    "stars": 1,
+    "last_commit": "2026-12-15T00:35:58Z",
+    "alive": true,
+    "checked_at": "2026-12-15T07:23:49Z"
+  },
+  "https://github.com/dbanegasl/banegasdev-canicas-astra": {
+    "stars": 0,
+    "last_commit": "2026-12-14T20:01:51Z",
+    "alive": true,
+    "checked_at": "2026-12-15T07:23:49Z"
+  },
+  "https://github.com/dylanler/monsoon-2099-chowkit": {
+    "stars": 0,
+    "last_commit": "2026-12-14T12:09:39Z",
+    "alive": true,
+    "checked_at": "2026-12-15T07:23:49Z"
+  },
+  "https://github.com/rsael/siege": {
+    "stars": 4,
+    "last_commit": "2026-12-13T11:03:34Z",
+    "alive": true,
+    "checked_at": "2026-12-15T07:23:49Z"
+  },
+  "https://github.com/SPLYEN/star-cat": {
+    "stars": 0,
+    "last_commit": "2026-12-13T13:41:53Z",
+    "alive": true,
+    "checked_at": "2026-12-15T07:23:49Z"
   }
 }

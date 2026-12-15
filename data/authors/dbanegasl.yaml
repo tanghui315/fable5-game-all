@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: dbanegasl
+name: Daniel Banegas
+github: dbanegasl
+website: https://www.duotics.com
+avatar: https://avatars.githubusercontent.com/u/1542518?v=4
+claimed: false

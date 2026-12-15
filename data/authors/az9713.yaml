@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: az9713
+name: az9713
+github: az9713
+avatar: https://avatars.githubusercontent.com/u/565379?v=4
+claimed: false

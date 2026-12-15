@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zhenzhenliu-propel--neon-kaido--web
+slug: neon-kaido
+kind: game
+status: published
+title:
+  zh: NEON KAIDŌ · 东京首都高霓虹开放世界赛车
+  en: "NEON KAIDO: Tokyo Night Open-World Racer"
+summary:
+  zh: "由 Claude Opus 5.5 在 Claude Code 从零打造的 Three.js WebGPU + Blender 东京夜间开放世界赛车游戏：包含靠左行驶且遵守信号灯的城市车流、雨中撑伞行人，以及可调天气与昼夜时段。"
+  en: "An open-world Tokyo night racer built from scratch with Claude Opus 5.5 in Claude Code using Three.js WebGPU and Blender: explore rain-slicked expressways with left-hand traffic obeying signals, animated pedestrians, and dynamic time and weather."
+author: zhenzhenliu-propel
+repo:
+  url: https://github.com/zhenzhenliu-propel/neon-kaido
+play:
+  url: https://zhenzhenliu-propel.github.io/neon-kaido/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zhenzhenliu-propel--neon-kaido--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - webgpu
+  - racing
+  - driving
+  - open-world
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "README 明确声明由 Claude Opus 5.5 在 Claude Code 中从零原创构建，Git 提交记录含 Co-Authored-By: Claude Opus 5.5（L2）。"
+generation:
+  tool: Claude Code
+  notes: "Three.js WebGPU + meshoptimizer + Blender 车模从零构建的东京夜飙开放世界。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-14

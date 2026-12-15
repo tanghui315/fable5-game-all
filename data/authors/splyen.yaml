@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: splyen
+name: SPLYEN
+github: SPLYEN
+avatar: https://avatars.githubusercontent.com/u/42854052?v=4
+claimed: false

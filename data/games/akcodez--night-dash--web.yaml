@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: akcodez--night-dash--web
+slug: night-dash
+kind: game
+status: published
+title:
+  zh: Night Dash · 霓虹滨水夜间计时跑酷
+  en: "Night Dash: Waterfront Time Trial"
+summary:
+  zh: "由 GPT-6.3 Astra 在 Codex 通过单条提示词结合两张 Higgsfield 视觉素材生成的滨水霓虹夜雨计时跑酷游戏：在 400 米赛道穿梭障碍与五道计时门，支持左右移动、跳跃与滑铲。"
+  en: "A waterfront night-rain runner time trial generated in Codex by GPT-6.3 Astra from a single prompt and two Higgsfield visuals: sprint a 400-meter neon boardwalk through five timing gates with dodge, jump, and slide controls."
+author: akcodez
+repo:
+  url: https://github.com/AKCodez/night-dash
+play:
+  url: https://akcodez.github.io/night-dash/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/akcodez--night-dash--web/cover.webp
+genre: runner
+tags:
+  - runner
+  - arcade
+  - one-prompt
+  - 3d
+  - webgl
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库 README 公开完整原始提示词（The two prompts）并注明由 GPT-6.3 Astra 在 Codex 中单提示词生成（L3）。"
+generation:
+  tool: Codex
+  prompt_url: https://github.com/AKCodez/night-dash#the-two-prompts
+  runs: 1
+  notes: "单条代码提示词搭配两张 Higgsfield 素材打造的 400 米五门计时滨水夜跑游戏。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-15

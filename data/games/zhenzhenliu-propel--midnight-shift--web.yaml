@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zhenzhenliu-propel--midnight-shift--web
+slug: midnight-shift
+kind: game
+status: published
+title:
+  zh: Midnight Shift · 东京午夜街头赛车（WebGPU / Three.js）
+  en: "Midnight Shift: Tokyo Night Driving"
+summary:
+  zh: "由 OpenAI Codex（GPT-6.2 Astra 与 GPT-6.3 Astra）打造的原创东京午夜驾驶与环线竞速游戏：搭配 Blender 原创 Akari GT / Hikari RS 车型与 Three.js r169 WebGPU 湿润路面平面反射效果，支持自由巡航与三条赛道计时。"
+  en: "An original Tokyo night-driving and circuit-racing game crafted with OpenAI Codex (GPT-6.2 Astra and GPT-6.3 Astra), pairing custom Blender cars (Akari GT and Hikari RS) with Three.js WebGPU/WebGL 2 wet-road reflections across keyboard, touch, and gamepad."
+author: zhenzhenliu-propel
+repo:
+  url: https://github.com/zhenzhenliu-propel/midnight-shift
+play:
+  url: https://zhenzhenliu-propel.github.io/midnight-shift/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zhenzhenliu-propel--midnight-shift--web/cover.webp
+  preview: media/zhenzhenliu-propel--midnight-shift--web/preview.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - webgpu
+  - webgl
+  - racing
+  - driving
+  - open-world
+  - mobile
+  - gamepad
+controls:
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库描述与 README 明确由 OpenAI Codex 驱动 GPT-6.2 Astra 与 GPT-6.3 Astra 构建，提交记录亦含 Claude Opus 5.5 协同痕迹（L2）。"
+generation:
+  tool: Codex
+  notes: "Blender 原创双跑车模型 + 合成声浪与雨夜湿地反射，支持自由探索新宿街区与三项赛事。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-14

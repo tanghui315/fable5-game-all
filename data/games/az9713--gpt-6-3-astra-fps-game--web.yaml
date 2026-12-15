@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: az9713--gpt-6-3-astra-fps-game--web
+slug: dead-air-tempest
+kind: game
+status: published
+title:
+  zh: Dead Air / Tempest · 暴风雨夜 3D 第一人称无人机防御 FPS
+  en: Dead Air / Tempest
+summary:
+  zh: "由 GPT-6.3 Astra 构建的双引擎 FPS 同题作品浏览器版（Three.js，MIT 开源，仓库另附 UE5.8 C++ 同场景对比版）：暴风雨狂作的采石场夜色中死守 07 号中继站，击退三波无人机与重装指挥机。"
+  en: "A rainy quarry first-person defense shooter built with GPT-6.3 Astra and Three.js (MIT, paired with an Unreal Engine 5.8 C++ comparison build in the same repo): hold Relay 07 through three drone waves culminating in an armored command craft."
+author: az9713
+repo:
+  url: https://github.com/az9713/gpt-6.3-astra-fps-game
+  license: MIT
+play:
+  url: https://dead-air-tempest.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/az9713--gpt-6-3-astra-fps-game--web/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - fps
+  - first-person
+  - shooter
+  - atmospheric
+  - boss-fight
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库名 gpt-6.3-astra-fps-game 与开发日志 DEVELOPMENT-JOURNEY-2.md 记录由 GPT-6.3 Astra 构建 Three.js 网页版与 Unreal Engine 5.8 双版本（L2）。"
+generation:
+  tool: Codex
+  notes: "暴风雨夜采石场闪电效果与无人机编队突袭，仓库同步提供 UE5.8 原生对比项目与视频。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-15
+  published_at: 2026-12-14

@@ -1521,5 +1521,61 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://zhenzhenliu-propel.github.io/midnight-shift/": {
+    "checked_at": "2026-12-15T07:23:49Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://zhenzhenliu-propel.github.io/neon-kaido/": {
+    "checked_at": "2026-12-15T07:23:49Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://dead-air-tempest.vercel.app/": {
+    "checked_at": "2026-12-15T07:23:49Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://akcodez.github.io/night-dash/": {
+    "checked_at": "2026-12-15T07:23:49Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://banegas.dev/juegos/canicas-astra/": {
+    "checked_at": "2026-12-15T07:23:49Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "console_errors": 0
+  },
+  "https://monsoon-2099-chowkit.vercel.app": {
+    "checked_at": "2026-12-15T07:23:49Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://sael.net/siege/": {
+    "checked_at": "2026-12-15T07:23:49Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
+  },
+  "https://splyen.github.io/star-cat/": {
+    "checked_at": "2026-12-15T07:23:49Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0
   }
 }
