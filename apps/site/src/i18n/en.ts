@@ -136,6 +136,8 @@ export const en = {
   'filter.modelsLabel': 'Models',
   'filter.allModels': 'All models',
   'filter.tagsLabel': 'Tags',
+  'filter.scrollPrev': 'Scroll left',
+  'filter.scrollNext': 'Scroll right',
   'filter.moreTags': 'More tags',
   'filter.fewerTags': 'Fewer tags',
   'filter.moreShort': '+ More',

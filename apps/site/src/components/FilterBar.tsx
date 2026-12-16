@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { type RefObject, useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import type { ModelFacet, TagFacet } from '../lib/filter-facets';
 
 export interface FilterStrings {
@@ -9,6 +9,8 @@ export interface FilterStrings {
   modelsLabel: string;
   allModels: string;
   tagsLabel: string;
+  scrollPrev: string;
+  scrollNext: string;
   moreShort: string;
   lessShort: string;
   filters: string;
@@ -101,28 +103,128 @@ function cardNumber(element: HTMLElement, attribute: string): number {
   return Number.isFinite(value) ? value : -1;
 }
 
-/**
- * Fallback scrollability hints for browsers lacking CSS `animation-timeline: scroll()`.
- */
-function observeScrollEdges(el: HTMLElement | null): (() => void) | undefined {
-  if (!el || typeof window === 'undefined') return;
-  if (typeof CSS !== 'undefined' && CSS.supports('animation-timeline', 'scroll()')) return;
-  const first = el.firstElementChild;
-  const last = el.lastElementChild;
-  if (!first || !last || first === last || typeof IntersectionObserver === 'undefined') return;
+const RAIL_EDGE_EPSILON = 2;
+const RAIL_FADE_PAD = 48;
 
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const { target, intersectionRatio } of entries) {
-        if (target === first) el.classList.toggle('more-start', intersectionRatio < 1);
-        if (target === last) el.classList.toggle('more-end', intersectionRatio < 1);
-      }
-    },
-    { root: el, threshold: 1, rootMargin: '1px' },
+function prefersReducedMotion(): boolean {
+  return (
+    typeof window !== 'undefined' &&
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches
   );
-  observer.observe(first);
-  observer.observe(last);
-  return () => observer.disconnect();
+}
+
+/**
+ * Scroll only the horizontal rail so clicked or deep-linked items sit clear of
+ * the edge fade masks without scrolling the outer page.
+ */
+function scrollItemIntoRail(rail: HTMLElement | null, item: HTMLElement, instant = false) {
+  if (!rail || rail.scrollWidth <= rail.clientWidth) return;
+  const railRect = rail.getBoundingClientRect();
+  const itemRect = item.getBoundingClientRect();
+  const behavior: ScrollBehavior = instant || prefersReducedMotion() ? 'auto' : 'smooth';
+  if (itemRect.left < railRect.left + RAIL_FADE_PAD) {
+    rail.scrollBy({ left: itemRect.left - (railRect.left + RAIL_FADE_PAD), behavior });
+  } else if (itemRect.right > railRect.right - RAIL_FADE_PAD) {
+    rail.scrollBy({ left: itemRect.right - (railRect.right - RAIL_FADE_PAD), behavior });
+  }
+}
+
+function stepScrollRail(rail: HTMLElement | null, direction: -1 | 1) {
+  if (!rail) return;
+  const distance = Math.max(160, Math.round(rail.clientWidth * 0.55));
+  rail.scrollBy({
+    left: direction * distance,
+    behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+  });
+}
+
+/**
+ * Track horizontal rail overflow edges for prev/next buttons and sync fallback
+ * fade classes in browsers lacking CSS `animation-timeline: scroll()`.
+ */
+function useHorizontalRail(
+  ref: RefObject<HTMLDivElement | null>,
+  depsKey: number,
+): { canStart: boolean; canEnd: boolean } {
+  const [edges, setEdges] = useState({ canStart: false, canEnd: false });
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof window === 'undefined') return;
+    let cancelled = false;
+    const needsFadeFallback =
+      typeof CSS === 'undefined' || !CSS.supports('animation-timeline', 'scroll()');
+
+    const measure = () => {
+      if (cancelled) return;
+      const maxScroll = Math.max(0, el.scrollWidth - el.clientWidth);
+      const canStart = el.scrollLeft > RAIL_EDGE_EPSILON;
+      const canEnd = el.scrollLeft < maxScroll - RAIL_EDGE_EPSILON;
+      if (needsFadeFallback) {
+        el.classList.toggle('more-start', canStart);
+        el.classList.toggle('more-end', canEnd);
+      }
+      setEdges((prev) =>
+        prev.canStart === canStart && prev.canEnd === canEnd ? prev : { canStart, canEnd },
+      );
+    };
+
+    measure();
+    el.addEventListener('scroll', measure, { passive: true });
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null;
+    if (ro) {
+      ro.observe(el);
+    } else {
+      window.addEventListener('resize', measure);
+    }
+    if (typeof document !== 'undefined' && document.fonts?.ready) {
+      void document.fonts.ready.then(measure);
+    }
+
+    return () => {
+      cancelled = true;
+      el.removeEventListener('scroll', measure);
+      ro?.disconnect();
+      if (!ro) window.removeEventListener('resize', measure);
+    };
+  }, [ref, depsKey]);
+
+  return edges;
+}
+
+function RailArrow({
+  direction,
+  label,
+  onClick,
+}: {
+  direction: 'prev' | 'next';
+  label: string;
+  onClick: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      tabIndex={-1}
+      className={`filter-rail-arrow filter-rail-arrow-${direction}`}
+      aria-label={label}
+      onClick={onClick}
+    >
+      <svg
+        width="14"
+        height="14"
+        viewBox="0 0 16 16"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        <path d={direction === 'prev' ? 'M9.75 3.5 5.25 8l4.5 4.5' : 'M6.25 3.5 10.75 8l-4.5 4.5'} />
+      </svg>
+    </button>
+  );
 }
 
 export default function FilterBar({
@@ -250,16 +352,20 @@ export default function FilterBar({
       setFiltersOpen(true);
     }
     apply(initial);
+    if (initial.model === '') return;
+    const rafId = window.requestAnimationFrame(() => {
+      const rail = modelsRailRef.current;
+      if (!rail) return;
+      const target = Array.from(rail.querySelectorAll<HTMLElement>('[data-model-id]')).find(
+        (el) => el.dataset.modelId === initial.model,
+      );
+      if (target) scrollItemIntoRail(rail, target, true);
+    });
+    return () => window.cancelAnimationFrame(rafId);
   }, [knownModels, knownTags, allowedSorts, apply]);
 
-  useEffect(() => {
-    const cleanupModels = observeScrollEdges(modelsRailRef.current);
-    const cleanupTags = observeScrollEdges(tagsRailRef.current);
-    return () => {
-      cleanupModels?.();
-      cleanupTags?.();
-    };
-  }, [models.length, pinnedTags.length]);
+  const modelsRail = useHorizontalRail(modelsRailRef, models.length);
+  const tagsRail = useHorizontalRail(tagsRailRef, pinnedTags.length);
 
   const update = (patch: Partial<FilterState>) => {
     const next = { ...state, ...patch };
@@ -336,45 +442,87 @@ export default function FilterBar({
       </div>
 
       {models.length > 0 && (
-        <div className="filter-models" ref={modelsRailRef} role="group" aria-label={strings.modelsLabel}>
-          <button
-            type="button"
-            className="filter-model-tab"
-            aria-pressed={state.model === ''}
-            onClick={() => update({ model: '' })}
-          >
-            <span>{strings.allModels}</span>
-            <span className="filter-tab-count">{totalCount}</span>
-          </button>
-          {models.map((model) => (
+        <div className="filter-rail-wrap filter-models-wrap">
+          {modelsRail.canStart && (
+            <RailArrow
+              direction="prev"
+              label={strings.scrollPrev}
+              onClick={() => stepScrollRail(modelsRailRef.current, -1)}
+            />
+          )}
+          <div className="filter-models" ref={modelsRailRef} role="group" aria-label={strings.modelsLabel}>
             <button
-              key={model.id}
               type="button"
               className="filter-model-tab"
-              aria-pressed={state.model === model.id}
-              onClick={() => update({ model: state.model === model.id ? '' : model.id })}
+              aria-pressed={state.model === ''}
+              onClick={(event) => {
+                update({ model: '' });
+                scrollItemIntoRail(modelsRailRef.current, event.currentTarget);
+              }}
             >
-              <span>{model.label}</span>
-              <span className="filter-tab-count">{model.count}</span>
+              <span>{strings.allModels}</span>
+              <span className="filter-tab-count">{totalCount}</span>
             </button>
-          ))}
+            {models.map((model) => (
+              <button
+                key={model.id}
+                type="button"
+                className="filter-model-tab"
+                data-model-id={model.id}
+                aria-pressed={state.model === model.id}
+                onClick={(event) => {
+                  update({ model: state.model === model.id ? '' : model.id });
+                  scrollItemIntoRail(modelsRailRef.current, event.currentTarget);
+                }}
+              >
+                <span>{model.label}</span>
+                <span className="filter-tab-count">{model.count}</span>
+              </button>
+            ))}
+          </div>
+          {modelsRail.canEnd && (
+            <RailArrow
+              direction="next"
+              label={strings.scrollNext}
+              onClick={() => stepScrollRail(modelsRailRef.current, 1)}
+            />
+          )}
         </div>
       )}
 
       <div className="filter-toolbar">
         {pinnedTags.length > 0 && (
-          <div className="filter-tag-rail" ref={tagsRailRef} role="group" aria-label={strings.tagsLabel}>
-            {pinnedTags.map((tag) => (
-              <button
-                key={tag.id}
-                type="button"
-                className="chip"
-                aria-pressed={state.tags.includes(tag.id)}
-                onClick={() => toggleTag(tag.id)}
-              >
-                {tag.label}
-              </button>
-            ))}
+          <div className="filter-rail-wrap filter-tag-rail-wrap">
+            {tagsRail.canStart && (
+              <RailArrow
+                direction="prev"
+                label={strings.scrollPrev}
+                onClick={() => stepScrollRail(tagsRailRef.current, -1)}
+              />
+            )}
+            <div className="filter-tag-rail" ref={tagsRailRef} role="group" aria-label={strings.tagsLabel}>
+              {pinnedTags.map((tag) => (
+                <button
+                  key={tag.id}
+                  type="button"
+                  className="chip"
+                  aria-pressed={state.tags.includes(tag.id)}
+                  onClick={(event) => {
+                    toggleTag(tag.id);
+                    scrollItemIntoRail(tagsRailRef.current, event.currentTarget);
+                  }}
+                >
+                  {tag.label}
+                </button>
+              ))}
+            </div>
+            {tagsRail.canEnd && (
+              <RailArrow
+                direction="next"
+                label={strings.scrollNext}
+                onClick={() => stepScrollRail(tagsRailRef.current, 1)}
+              />
+            )}
           </div>
         )}
 

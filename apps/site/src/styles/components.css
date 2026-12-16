@@ -145,23 +145,81 @@
   color: var(--ink);
 }
 
-/* Shared horizontal scroll rail: fade affordance hints + subtle thin scrollbar */
+/* Shared horizontal scroll rail: hidden scrollbar + fade affordance hints + arrow controls */
+.filter-rail-wrap {
+  position: relative;
+  min-width: 0;
+}
+
 .filter-models,
 .filter-tag-rail {
-  --fade-size: 2.25rem;
-  --scrollbar-thumb: var(--line-strong);
-  --scrollbar-track: transparent;
+  --fade-size: 3rem;
   display: flex;
   align-items: center;
   overflow-x: auto;
   overscroll-behavior-x: contain;
   scroll-padding-inline: var(--fade-size);
-  scrollbar-width: thin;
-  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  scrollbar-width: none;
   mask:
     linear-gradient(black, black) no-clip subtract,
     linear-gradient(to right, black, transparent) 0 0 / var(--fade-start) 100% no-repeat no-clip,
     linear-gradient(to right, transparent, black) 100% 0 / var(--fade-end) 100% no-repeat no-clip;
+}
+
+.filter-models::-webkit-scrollbar,
+.filter-tag-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-rail-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  backdrop-filter: blur(4px);
+  color: var(--muted);
+  cursor: pointer;
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.filter-rail-arrow:hover {
+  border-color: var(--line-strong);
+  background: var(--surface-2);
+  color: var(--ink-bright);
+}
+
+.filter-rail-arrow-prev {
+  inset-inline-start: 0;
+}
+
+.filter-rail-arrow-next {
+  inset-inline-end: 0;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .filter-rail-arrow {
+    display: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .filter-rail-arrow {
+    border-color: var(--ink);
+    background: var(--bg);
+    color: var(--ink-bright);
+  }
 }
 
 @supports (animation-timeline: scroll()) {
@@ -190,33 +248,14 @@
   }
 }
 
-@supports not (scrollbar-color: auto) {
-  .filter-models,
-  .filter-tag-rail {
-    scrollbar-width: auto;
-  }
-
-  .filter-models::-webkit-scrollbar,
-  .filter-tag-rail::-webkit-scrollbar {
-    height: 4px;
-  }
-
-  .filter-models::-webkit-scrollbar-thumb,
-  .filter-tag-rail::-webkit-scrollbar-thumb {
-    border-radius: var(--radius-pill);
-    background: var(--scrollbar-thumb);
-  }
-
-  .filter-models::-webkit-scrollbar-track,
-  .filter-tag-rail::-webkit-scrollbar-track {
-    background: var(--scrollbar-track);
-  }
+.filter-models-wrap {
+  grid-column: 1 / -1;
+  border-bottom: 1px solid var(--line);
 }
 
 .filter-models {
-  grid-column: 1 / -1;
   gap: 2px;
-  border-bottom: 1px solid var(--line);
+  margin-bottom: -1px;
 }
 
 .filter-model-tab {
@@ -268,8 +307,12 @@
   min-width: 0;
 }
 
-.filter-tag-rail {
+.filter-tag-rail-wrap {
   flex: 1 1 auto;
+  min-width: 0;
+}
+
+.filter-tag-rail {
   min-width: 0;
   gap: var(--space-2);
   padding-block: 2px;
@@ -389,7 +432,8 @@ html.js .filter-drawer:not(.is-open) {
 }
 
 html:not(.js) .filter-more,
-html:not(.js) .filter-toggle {
+html:not(.js) .filter-toggle,
+html:not(.js) .filter-rail-arrow {
   display: none;
 }
 

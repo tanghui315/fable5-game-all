@@ -137,6 +137,8 @@ export const zh: Record<MessageKey, string> = {
   'filter.modelsLabel': '模型',
   'filter.allModels': '全部模型',
   'filter.tagsLabel': '标签',
+  'filter.scrollPrev': '向左滚动',
+  'filter.scrollNext': '向右滚动',
   'filter.moreTags': '更多标签',
   'filter.fewerTags': '收起标签',
   'filter.moreShort': '+ 更多',
