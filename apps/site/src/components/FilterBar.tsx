@@ -1,30 +1,21 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import type { ModelFacet, TagFacet } from '../lib/filter-facets';
 
-export type Lang = 'en' | 'zh';
-
-export interface FilterItem {
-  id: string;
-  kind: 'game' | 'demo';
-  tags: string[];
-  controls: string[];
-  mobile: boolean;
-  stars: number | null;
-  popular: number;
-  rising: number;
-  date: number;
-}
-
-/** Localized copy handed to the island so it ships no dictionary of its own. */
 export interface FilterStrings {
   kindLabel: string;
   all: string;
   game: string;
   demo: string;
+  modelsLabel: string;
+  allModels: string;
   tagsLabel: string;
-  moreTags: string;
-  fewerTags: string;
+  moreShort: string;
+  lessShort: string;
+  filters: string;
   controlsLabel: string;
+  deviceLabel: string;
   mobile: string;
+  reset: string;
   sort: string;
   latest: string;
   popular: string;
@@ -33,14 +24,13 @@ export interface FilterStrings {
   empty: string;
   clear: string;
   controls: { value: string; label: string }[];
-  /** Localized labels keyed by raw tag value; unknown tags fall back to raw. */
-  tagLabels: Record<string, string>;
 }
 
 export type SortMode = 'latest' | 'popular' | 'rising' | 'stars';
 
 interface FilterState {
   kind: 'game' | 'demo' | 'all';
+  model: string;
   tags: string[];
   controls: string[];
   mobileOnly: boolean;
@@ -49,6 +39,7 @@ interface FilterState {
 
 const DEFAULT_STATE: FilterState = {
   kind: 'all',
+  model: '',
   tags: [],
   controls: [],
   mobileOnly: false,
@@ -57,19 +48,25 @@ const DEFAULT_STATE: FilterState = {
 
 const CONTROL_VALUES = ['keyboard', 'mouse', 'touch', 'gamepad'];
 
-/** Chips shown before the "More tags" toggle; the rest stay in the DOM. */
+/** Chips visible inline in the tag rail before moving overflow into "+ More". */
 const TAG_LIMIT = 8;
 
-function readState(knownTags: string[], allowedSorts: Set<SortMode>): FilterState {
+function readState(
+  knownModels: Set<string>,
+  knownTags: Set<string>,
+  allowedSorts: Set<SortMode>,
+): FilterState {
   if (typeof window === 'undefined') return DEFAULT_STATE;
   const params = new URLSearchParams(window.location.search);
   const kindParam = params.get('kind');
   const kind =
     kindParam === 'demo' || kindParam === 'game' || kindParam === 'all' ? kindParam : 'all';
+  const modelParam = (params.get('model') ?? '').trim();
+  const model = knownModels.has(modelParam) ? modelParam : '';
   const tags = (params.get('tag') ?? '')
     .split(',')
     .map((tag) => tag.trim())
-    .filter((tag) => tag !== '' && knownTags.includes(tag));
+    .filter((tag) => tag !== '' && knownTags.has(tag));
   const controls = (params.get('controls') ?? '')
     .split(',')
     .map((control) => control.trim())
@@ -78,6 +75,7 @@ function readState(knownTags: string[], allowedSorts: Set<SortMode>): FilterStat
   const sort = sortParam && allowedSorts.has(sortParam) ? sortParam : 'latest';
   return {
     kind,
+    model,
     tags,
     controls,
     mobileOnly: params.get('mobile') === '1',
@@ -89,6 +87,7 @@ function writeState(state: FilterState) {
   if (typeof window === 'undefined') return;
   const params = new URLSearchParams();
   if (state.kind !== DEFAULT_STATE.kind) params.set('kind', state.kind);
+  if (state.model !== '') params.set('model', state.model);
   if (state.tags.length > 0) params.set('tag', state.tags.join(','));
   if (state.controls.length > 0) params.set('controls', state.controls.join(','));
   if (state.mobileOnly) params.set('mobile', '1');
@@ -102,39 +101,57 @@ function cardNumber(element: HTMLElement, attribute: string): number {
   return Number.isFinite(value) ? value : -1;
 }
 
+/**
+ * Fallback scrollability hints for browsers lacking CSS `animation-timeline: scroll()`.
+ */
+function observeScrollEdges(el: HTMLElement | null): (() => void) | undefined {
+  if (!el || typeof window === 'undefined') return;
+  if (typeof CSS !== 'undefined' && CSS.supports('animation-timeline', 'scroll()')) return;
+  const first = el.firstElementChild;
+  const last = el.lastElementChild;
+  if (!first || !last || first === last || typeof IntersectionObserver === 'undefined') return;
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const { target, intersectionRatio } of entries) {
+        if (target === first) el.classList.toggle('more-start', intersectionRatio < 1);
+        if (target === last) el.classList.toggle('more-end', intersectionRatio < 1);
+      }
+    },
+    { root: el, threshold: 1, rootMargin: '1px' },
+  );
+  observer.observe(first);
+  observer.observe(last);
+  return () => observer.disconnect();
+}
+
 export default function FilterBar({
-  items,
-  lang,
+  totalCount,
+  models,
+  tags,
+  hasPopular,
+  hasRising,
   strings,
 }: {
-  items: FilterItem[];
-  lang: Lang;
+  totalCount: number;
+  models: ModelFacet[];
+  tags: TagFacet[];
+  hasPopular: boolean;
+  hasRising: boolean;
   strings: FilterStrings;
 }) {
-  const tags = useMemo(() => {
-    const counts = new Map<string, number>();
-    for (const item of items) {
-      for (const tag of item.tags) counts.set(tag, (counts.get(tag) ?? 0) + 1);
-    }
-    const locale = lang === 'zh' ? 'zh-CN' : 'en';
-    return [...counts.entries()]
-      .sort(
-        (a, b) =>
-          b[1] - a[1] ||
-          (strings.tagLabels[a[0]] ?? a[0]).localeCompare(
-            strings.tagLabels[b[0]] ?? b[0],
-            locale,
-          ),
-      )
-      .map(([tag]) => tag);
-  }, [items, lang, strings.tagLabels]);
-
   const [state, setState] = useState<FilterState>(DEFAULT_STATE);
-  const [visibleCount, setVisibleCount] = useState(items.length);
+  const [visibleCount, setVisibleCount] = useState(totalCount);
   const [tagsExpanded, setTagsExpanded] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState(false);
 
-  const hasPopular = useMemo(() => items.some((item) => item.popular > 0), [items]);
-  const hasRising = useMemo(() => items.some((item) => item.rising > 0), [items]);
+  const modelsRailRef = useRef<HTMLDivElement>(null);
+  const tagsRailRef = useRef<HTMLDivElement>(null);
+  const filtersDrawerId = useId();
+  const tagsDrawerId = useId();
+
+  const knownModels = useMemo(() => new Set(models.map((m) => m.id)), [models]);
+  const knownTags = useMemo(() => new Set(tags.map((t) => t.id)), [tags]);
   const allowedSorts = useMemo(() => {
     const set = new Set<SortMode>(['latest', 'stars']);
     if (hasPopular) set.add('popular');
@@ -142,67 +159,107 @@ export default function FilterBar({
     return set;
   }, [hasPopular, hasRising]);
 
-  // Top tags plus whatever the URL selected, so a rare active tag never hides
-  // behind the "More tags" toggle.
-  const pinnedTags = useMemo(() => {
-    const pinned = new Set(tags.slice(0, TAG_LIMIT));
-    for (const tag of state.tags) pinned.add(tag);
+  const pinnedIds = useMemo(() => {
+    const pinned = new Set(tags.slice(0, TAG_LIMIT).map((t) => t.id));
+    for (const tag of state.tags) {
+      if (knownTags.has(tag)) pinned.add(tag);
+    }
     return pinned;
-  }, [tags, state.tags]);
-  const pinned = tags.filter((tag) => pinnedTags.has(tag));
-  const extraTags = tags.filter((tag) => !pinnedTags.has(tag));
+  }, [tags, state.tags, knownTags]);
+
+  const pinnedTags = useMemo(() => tags.filter((t) => pinnedIds.has(t.id)), [tags, pinnedIds]);
+  const extraTags = useMemo(() => tags.filter((t) => !pinnedIds.has(t.id)), [tags, pinnedIds]);
   const showTagToggle = extraTags.length > 0;
 
-  const apply = useCallback((next: FilterState) => {
-    const grid = document.querySelector<HTMLElement>('[data-game-grid]');
-    if (!grid) return;
-    grid.dataset.sort = next.sort;
-    const cards = Array.from(grid.querySelectorAll<HTMLElement>('[data-game-card]'));
-    const visible: HTMLElement[] = [];
+  const activeSecondaryCount = state.controls.length + (state.mobileOnly ? 1 : 0);
+  const hasActiveFilter =
+    state.kind !== 'all' ||
+    state.model !== '' ||
+    state.tags.length > 0 ||
+    state.controls.length > 0 ||
+    state.mobileOnly ||
+    state.sort !== 'latest';
 
-    for (const card of cards) {
-      const kind = card.dataset.kind ?? '';
-      const cardTags = (card.dataset.tags ?? '').split(',').filter(Boolean);
-      const cardControls = (card.dataset.controls ?? '').split(',').filter(Boolean);
-      const matchesKind = next.kind === 'all' || kind === next.kind;
-      const matchesTags = next.tags.length === 0 || next.tags.some((tag) => cardTags.includes(tag));
-      const matchesControls =
-        next.controls.length === 0 || next.controls.every((control) => cardControls.includes(control));
-      const matchesMobile = !next.mobileOnly || card.dataset.mobile === 'true';
-      const visibleCard = matchesKind && matchesTags && matchesControls && matchesMobile;
-      card.hidden = !visibleCard;
-      if (visibleCard) visible.push(card);
-    }
+  const apply = useCallback(
+    (next: FilterState) => {
+      const grid = document.querySelector<HTMLElement>('[data-game-grid]');
+      if (!grid) return;
+      grid.dataset.sort = next.sort;
+      const cards = Array.from(grid.querySelectorAll<HTMLElement>('[data-game-card]'));
+      const visible: HTMLElement[] = [];
 
-    visible.sort((a, b) => {
-      if (next.sort === 'popular') {
-        const byPopular = cardNumber(b, 'popular') - cardNumber(a, 'popular');
-        if (byPopular !== 0) return byPopular;
-        const byPlays = cardNumber(b, 'plays') - cardNumber(a, 'plays');
-        if (byPlays !== 0) return byPlays;
-      } else if (next.sort === 'rising') {
-        const byRising = cardNumber(b, 'rising') - cardNumber(a, 'rising');
-        if (byRising !== 0) return byRising;
-        const byPopular = cardNumber(b, 'popular') - cardNumber(a, 'popular');
-        if (byPopular !== 0) return byPopular;
-      } else if (next.sort === 'stars') {
-        const byStars = cardNumber(b, 'stars') - cardNumber(a, 'stars');
-        if (byStars !== 0) return byStars;
+      for (const card of cards) {
+        const kind = card.dataset.kind ?? '';
+        const model = card.dataset.model ?? '';
+        const cardTags = (card.dataset.tags ?? '').split(',').filter(Boolean);
+        const cardControls = (card.dataset.controls ?? '').split(',').filter(Boolean);
+        const matchesKind = next.kind === 'all' || kind === next.kind;
+        const matchesModel = next.model === '' || model === next.model;
+        const matchesTags = next.tags.length === 0 || next.tags.some((tag) => cardTags.includes(tag));
+        const matchesControls =
+          next.controls.length === 0 ||
+          next.controls.every((control) => cardControls.includes(control));
+        const matchesMobile = !next.mobileOnly || card.dataset.mobile === 'true';
+        const visibleCard =
+          matchesKind && matchesModel && matchesTags && matchesControls && matchesMobile;
+        card.hidden = !visibleCard;
+        if (visibleCard) visible.push(card);
       }
-      return cardNumber(b, 'date') - cardNumber(a, 'date');
-    });
-    for (const card of visible) grid.append(card);
 
-    setVisibleCount(visible.length);
-  }, []);
+      visible.sort((a, b) => {
+        if (next.sort === 'popular') {
+          const byPopular = cardNumber(b, 'popular') - cardNumber(a, 'popular');
+          if (byPopular !== 0) return byPopular;
+          const byPlays = cardNumber(b, 'plays') - cardNumber(a, 'plays');
+          if (byPlays !== 0) return byPlays;
+        } else if (next.sort === 'rising') {
+          const byRising = cardNumber(b, 'rising') - cardNumber(a, 'rising');
+          if (byRising !== 0) return byRising;
+          const byPopular = cardNumber(b, 'popular') - cardNumber(a, 'popular');
+          if (byPopular !== 0) return byPopular;
+        } else if (next.sort === 'stars') {
+          const byStars = cardNumber(b, 'stars') - cardNumber(a, 'stars');
+          if (byStars !== 0) return byStars;
+        }
+        return cardNumber(b, 'date') - cardNumber(a, 'date');
+      });
+      for (const card of visible) grid.append(card);
 
-  // Apply the URL state once the island hydrates (the server-rendered list
-  // already contains every entry, so no-JS visitors still see everything).
+      const hasFilteredCriteria =
+        next.kind !== 'all' ||
+        next.model !== '' ||
+        next.tags.length > 0 ||
+        next.controls.length > 0 ||
+        next.mobileOnly;
+      const counter = document.querySelector<HTMLElement>('[data-catalogue-count]');
+      if (counter) {
+        counter.textContent = hasFilteredCriteria
+          ? `${visible.length} / ${totalCount}`
+          : String(totalCount);
+      }
+
+      setVisibleCount(visible.length);
+    },
+    [totalCount],
+  );
+
   useEffect(() => {
-    const initial = readState(tags, allowedSorts);
+    const initial = readState(knownModels, knownTags, allowedSorts);
     setState(initial);
+    if (initial.controls.length > 0 || initial.mobileOnly) {
+      setFiltersOpen(true);
+    }
     apply(initial);
-  }, [allowedSorts, apply, tags]);
+  }, [knownModels, knownTags, allowedSorts, apply]);
+
+  useEffect(() => {
+    const cleanupModels = observeScrollEdges(modelsRailRef.current);
+    const cleanupTags = observeScrollEdges(tagsRailRef.current);
+    return () => {
+      cleanupModels?.();
+      cleanupTags?.();
+    };
+  }, [models.length, pinnedTags.length]);
 
   const update = (patch: Partial<FilterState>) => {
     const next = { ...state, ...patch };
@@ -211,10 +268,10 @@ export default function FilterBar({
     apply(next);
   };
 
-  const toggleTag = (tag: string) => {
-    const selected = state.tags.includes(tag)
-      ? state.tags.filter((value) => value !== tag)
-      : [...state.tags, tag];
+  const toggleTag = (tagId: string) => {
+    const selected = state.tags.includes(tagId)
+      ? state.tags.filter((value) => value !== tagId)
+      : [...state.tags, tagId];
     update({ tags: selected });
   };
 
@@ -233,11 +290,11 @@ export default function FilterBar({
 
   return (
     <div className="filter-bar">
-      <div className="filter-top">
-        <div className="filter-group" role="group" aria-label={strings.kindLabel}>
+      <div className="filter-primary">
+        <div className="filter-seg" role="group" aria-label={strings.kindLabel}>
           <button
             type="button"
-            className="chip"
+            className="filter-seg-btn"
             aria-pressed={state.kind === 'all'}
             onClick={() => update({ kind: 'all' })}
           >
@@ -245,7 +302,7 @@ export default function FilterBar({
           </button>
           <button
             type="button"
-            className="chip"
+            className="filter-seg-btn"
             aria-pressed={state.kind === 'game'}
             onClick={() => update({ kind: 'game' })}
           >
@@ -253,7 +310,7 @@ export default function FilterBar({
           </button>
           <button
             type="button"
-            className="chip"
+            className="filter-seg-btn"
             aria-pressed={state.kind === 'demo'}
             onClick={() => update({ kind: 'demo' })}
           >
@@ -262,7 +319,7 @@ export default function FilterBar({
         </div>
 
         <label className="filter-sort">
-          {strings.sort}
+          <span className="filter-sort-label">{strings.sort}</span>
           <select
             value={state.sort}
             onChange={(event) => {
@@ -278,51 +335,100 @@ export default function FilterBar({
         </label>
       </div>
 
-      <div className="filter-strip">
-        {tags.length > 0 && (
-          <div
-            className={tagsExpanded ? 'filter-group filter-tags is-expanded' : 'filter-group filter-tags'}
-            role="group"
-            aria-label={strings.tagsLabel}
+      {models.length > 0 && (
+        <div className="filter-models" ref={modelsRailRef} role="group" aria-label={strings.modelsLabel}>
+          <button
+            type="button"
+            className="filter-model-tab"
+            aria-pressed={state.model === ''}
+            onClick={() => update({ model: '' })}
           >
-            {pinned.map((tag) => (
+            <span>{strings.allModels}</span>
+            <span className="filter-tab-count">{totalCount}</span>
+          </button>
+          {models.map((model) => (
+            <button
+              key={model.id}
+              type="button"
+              className="filter-model-tab"
+              aria-pressed={state.model === model.id}
+              onClick={() => update({ model: state.model === model.id ? '' : model.id })}
+            >
+              <span>{model.label}</span>
+              <span className="filter-tab-count">{model.count}</span>
+            </button>
+          ))}
+        </div>
+      )}
+
+      <div className="filter-toolbar">
+        {pinnedTags.length > 0 && (
+          <div className="filter-tag-rail" ref={tagsRailRef} role="group" aria-label={strings.tagsLabel}>
+            {pinnedTags.map((tag) => (
               <button
-                key={tag}
+                key={tag.id}
                 type="button"
                 className="chip"
-                aria-pressed={state.tags.includes(tag)}
-                onClick={() => toggleTag(tag)}
+                aria-pressed={state.tags.includes(tag.id)}
+                onClick={() => toggleTag(tag.id)}
               >
-                {strings.tagLabels[tag] ?? tag}
-              </button>
-            ))}
-            {showTagToggle && (
-              <button
-                type="button"
-                className="chip filter-more"
-                aria-expanded={tagsExpanded}
-                onClick={() => setTagsExpanded((value) => !value)}
-              >
-                {tagsExpanded ? strings.fewerTags : strings.moreTags}
-              </button>
-            )}
-            {extraTags.map((tag) => (
-              <button
-                key={tag}
-                type="button"
-                className="chip chip-extra"
-                aria-pressed={state.tags.includes(tag)}
-                onClick={() => toggleTag(tag)}
-              >
-                {strings.tagLabels[tag] ?? tag}
+                {tag.label}
               </button>
             ))}
           </div>
         )}
 
-        {tags.length > 0 && <span className="filter-divider" aria-hidden="true" />}
+        <div className="filter-actions">
+          {showTagToggle && (
+            <button
+              type="button"
+              className="chip filter-more"
+              aria-expanded={tagsExpanded}
+              aria-controls={tagsDrawerId}
+              onClick={() => setTagsExpanded((value) => !value)}
+            >
+              {tagsExpanded ? strings.lessShort : strings.moreShort}
+            </button>
+          )}
+          <button
+            type="button"
+            className="filter-toggle"
+            aria-expanded={filtersOpen}
+            aria-controls={filtersDrawerId}
+            data-active={activeSecondaryCount > 0 ? 'true' : undefined}
+            onClick={() => setFiltersOpen((value) => !value)}
+          >
+            <svg
+              width="13"
+              height="13"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.6"
+              strokeLinecap="round"
+              aria-hidden="true"
+            >
+              <path d="M2 4h12M4.5 8h7M7 12h2" />
+            </svg>
+            <span>{strings.filters}</span>
+            {activeSecondaryCount > 0 && (
+              <span className="filter-badge">{activeSecondaryCount}</span>
+            )}
+          </button>
+          {hasActiveFilter && (
+            <button type="button" className="filter-reset" onClick={clear}>
+              {strings.reset}
+            </button>
+          )}
+        </div>
+      </div>
 
-        <div className="filter-group" role="group" aria-label={strings.controlsLabel}>
+      <div
+        id={filtersDrawerId}
+        className={filtersOpen ? 'filter-drawer filter-drawer-controls is-open' : 'filter-drawer filter-drawer-controls'}
+      >
+        <div className="filter-drawer-group" role="group" aria-label={strings.controlsLabel}>
+          <span className="filter-drawer-label">{strings.controlsLabel}</span>
           {strings.controls.map((option) => (
             <button
               key={option.value}
@@ -334,6 +440,9 @@ export default function FilterBar({
               {option.label}
             </button>
           ))}
+        </div>
+        <div className="filter-drawer-group" role="group" aria-label={strings.deviceLabel}>
+          <span className="filter-drawer-label">{strings.deviceLabel}</span>
           <button
             type="button"
             className="chip"
@@ -344,6 +453,27 @@ export default function FilterBar({
           </button>
         </div>
       </div>
+
+      {showTagToggle && (
+        <div
+          id={tagsDrawerId}
+          className={tagsExpanded ? 'filter-drawer filter-drawer-tags is-open' : 'filter-drawer filter-drawer-tags'}
+          role="group"
+          aria-label={strings.moreShort}
+        >
+          {extraTags.map((tag) => (
+            <button
+              key={tag.id}
+              type="button"
+              className="chip"
+              aria-pressed={state.tags.includes(tag.id)}
+              onClick={() => toggleTag(tag.id)}
+            >
+              {tag.label}
+            </button>
+          ))}
+        </div>
+      )}
 
       {visibleCount === 0 && (
         <div className="filter-empty" role="status">

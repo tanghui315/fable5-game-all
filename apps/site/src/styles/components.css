@@ -1,74 +1,123 @@
 /* Styles for the React islands and the pieces they share. */
 
-/* ---------- FilterBar: two pill rows that scale past forty games ---------- */
+/* ---------- CatalogueControls & FilterBar: Option B ---------- */
 
-.filter-bar {
+@property --fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@keyframes reveal-fade-start {
+  to {
+    --fade-start: var(--fade-size);
+  }
+}
+
+@keyframes hide-fade-end {
+  from {
+    --fade-end: var(--fade-size);
+  }
+}
+
+.catalogue-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 14px var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.catalogue-controls > astro-island,
+.catalogue-controls .filter-bar {
+  display: contents;
+}
+
+.catalogue-intro {
+  min-width: 0;
+}
+
+.catalogue-title-row {
   display: flex;
-  flex: 1 1 620px;
-  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 10px;
+}
+
+.catalogue-title-row .section-title {
+  padding-top: 0;
+}
+
+.catalogue-count {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.catalogue-controls .catalogue-lede {
+  margin: 6px 0 0;
+  font-size: 0.875rem;
+}
+
+.filter-primary {
+  display: flex;
+  align-items: center;
   gap: 10px;
-  min-width: 0;
+  justify-self: end;
 }
 
-.filter-top {
-  display: flex;
-  flex-wrap: wrap;
+.filter-seg {
+  display: inline-flex;
   align-items: center;
-  gap: var(--space-2);
-  min-width: 0;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
 }
 
-.filter-group {
-  display: flex;
-  flex: 0 1 auto;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2);
-  min-width: 0;
-  max-width: 100%;
+.filter-seg-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--muted);
+  font-size: var(--text-13);
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 160ms ease,
+    color 160ms ease;
 }
 
-/* Tag and control chips wrap onto as many rows as they need; the tag list is
-   collapsed to the most-used chips by FilterBar, with the rest kept in the DOM
-   for no-JS visitors and revealed by the "More tags" toggle. */
-.filter-strip {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2);
-  min-width: 0;
-}
-
-html.js .filter-tags:not(.is-expanded) .chip-extra {
-  display: none;
-}
-
-html:not(.js) .filter-more {
-  display: none;
-}
-
-.filter-more {
-  border-style: dashed;
+.filter-seg-btn:hover {
   color: var(--ink);
 }
 
-.filter-more[aria-expanded="true"] {
-  border-style: solid;
-}
-
-.filter-divider {
-  flex: none;
-  width: 1px;
-  height: 16px;
-  margin-inline: var(--space-1);
-  background: var(--line);
+.filter-seg-btn[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--bg);
 }
 
 .filter-sort {
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  margin-left: auto;
   color: var(--muted);
   font-size: var(--text-13);
   white-space: nowrap;
@@ -96,10 +145,258 @@ html:not(.js) .filter-more {
   color: var(--ink);
 }
 
-.filter-empty {
+/* Shared horizontal scroll rail: fade affordance hints + subtle thin scrollbar */
+.filter-models,
+.filter-tag-rail {
+  --fade-size: 2.25rem;
+  --scrollbar-thumb: var(--line-strong);
+  --scrollbar-track: transparent;
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-padding-inline: var(--fade-size);
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  mask:
+    linear-gradient(black, black) no-clip subtract,
+    linear-gradient(to right, black, transparent) 0 0 / var(--fade-start) 100% no-repeat no-clip,
+    linear-gradient(to right, transparent, black) 100% 0 / var(--fade-end) 100% no-repeat no-clip;
+}
+
+@supports (animation-timeline: scroll()) {
+  .filter-models,
+  .filter-tag-rail {
+    animation: reveal-fade-start linear both, hide-fade-end linear both;
+    animation-timeline: scroll(self inline);
+    animation-range: 0 var(--fade-size), calc(100% - var(--fade-size)) 100%;
+  }
+}
+
+@supports not (animation-timeline: scroll()) {
+  .filter-models,
+  .filter-tag-rail {
+    transition: --fade-start 160ms ease, --fade-end 160ms ease;
+  }
+
+  .filter-models.more-start,
+  .filter-tag-rail.more-start {
+    --fade-start: var(--fade-size);
+  }
+
+  .filter-models.more-end,
+  .filter-tag-rail.more-end {
+    --fade-end: var(--fade-size);
+  }
+}
+
+@supports not (scrollbar-color: auto) {
+  .filter-models,
+  .filter-tag-rail {
+    scrollbar-width: auto;
+  }
+
+  .filter-models::-webkit-scrollbar,
+  .filter-tag-rail::-webkit-scrollbar {
+    height: 4px;
+  }
+
+  .filter-models::-webkit-scrollbar-thumb,
+  .filter-tag-rail::-webkit-scrollbar-thumb {
+    border-radius: var(--radius-pill);
+    background: var(--scrollbar-thumb);
+  }
+
+  .filter-models::-webkit-scrollbar-track,
+  .filter-tag-rail::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+}
+
+.filter-models {
+  grid-column: 1 / -1;
+  gap: 2px;
+  border-bottom: 1px solid var(--line);
+}
+
+.filter-model-tab {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 11px 10px;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font-size: var(--text-13);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    color 160ms ease,
+    border-color 160ms ease;
+}
+
+.filter-model-tab:hover {
+  color: var(--ink);
+}
+
+.filter-model-tab[aria-pressed="true"] {
+  border-bottom-color: var(--ink);
+  color: var(--ink-bright);
+}
+
+.filter-tab-count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+.filter-model-tab[aria-pressed="true"] .filter-tab-count {
+  color: var(--ink);
+  opacity: 0.9;
+}
+
+.filter-toolbar {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.filter-tag-rail {
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: var(--space-2);
+  padding-block: 2px;
+}
+
+.filter-tag-rail .chip {
+  flex: none;
+}
+
+.filter-actions {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.filter-more {
+  border-style: dashed;
+  color: var(--ink);
+}
+
+.filter-more[aria-expanded="true"] {
+  border-style: solid;
+}
+
+.filter-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--text-13);
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease;
+}
+
+.filter-toggle:hover,
+.filter-toggle[aria-expanded="true"],
+.filter-toggle[data-active="true"] {
+  border-color: var(--line-strong);
+  background: var(--surface-2);
+}
+
+.filter-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.filter-reset {
+  padding: 6px 8px;
+  border: none;
+  background: transparent;
+  color: var(--signal);
+  font-size: var(--text-13);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.filter-reset:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.filter-drawer {
+  grid-column: 1 / -1;
   display: flex;
   flex-wrap: wrap;
-  flex-basis: 100%;
+  align-items: center;
+  gap: 10px 18px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.filter-drawer-tags {
+  gap: var(--space-2);
+}
+
+.filter-drawer-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.filter-drawer-label {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-right: 2px;
+}
+
+html.js .filter-drawer:not(.is-open) {
+  display: none;
+}
+
+html:not(.js) .filter-more,
+html:not(.js) .filter-toggle {
+  display: none;
+}
+
+.filter-empty {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: var(--space-2) var(--space-4);
   padding-top: var(--space-1);
@@ -115,9 +412,19 @@ html:not(.js) .filter-more {
   font-size: var(--text-13);
 }
 
-@media (max-width: 760px) {
-  .filter-bar {
-    flex-basis: 100%;
+@media (max-width: 860px) {
+  .catalogue-controls {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .filter-primary {
+    justify-self: start;
+    flex-wrap: wrap;
+  }
+
+  .filter-toolbar {
+    flex-wrap: wrap;
   }
 
   .chip {
@@ -125,12 +432,9 @@ html:not(.js) .filter-more {
     font-size: 12px;
   }
 
-  .filter-top {
-    width: 100%;
-  }
-
-  .filter-divider {
-    display: none;
+  .filter-seg-btn {
+    padding: 5px 10px;
+    font-size: 12px;
   }
 
   .filter-sort select {
@@ -983,38 +1287,67 @@ html[data-theater="on"] .player-controls {
   }
 }
 
-/* ---------- Home Hub Navigation & GEO Sections ---------- */
+/* ---------- Pre-footer SEO/GEO Directory & Compare Sections ---------- */
 
-.home-hubs {
+.home-directory {
+  margin-top: var(--space-7);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--line);
   display: grid;
-  gap: var(--space-2);
-  margin: var(--space-3) 0 var(--space-5);
-  padding: var(--space-3) var(--space-4);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--surface);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5) var(--space-6);
 }
 
-.home-hub-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2) var(--space-3);
+.home-dir-col {
+  min-width: 0;
 }
 
-.home-hub-label {
-  min-inline-size: 7.5rem;
+.home-dir-heading {
+  margin-bottom: var(--space-3);
   color: var(--muted);
-  font-size: var(--text-12, 12px);
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 
-.home-hub-links {
+:lang(zh) .home-dir-heading {
+  letter-spacing: 0.02em;
+}
+
+.home-dir-list {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-2);
+  gap: 8px 16px;
+}
+
+.home-dir-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  color: var(--ink);
+  font-size: var(--text-13);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.home-dir-link:hover {
+  color: var(--signal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.home-dir-count {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+@media (max-width: 860px) {
+  .home-directory {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+  }
 }
 
 .duel-title a {
@@ -1111,7 +1444,7 @@ html[data-theater="on"] .player-controls {
 /* ---------- Home Model Duel Spotlight ---------- */
 
 .home-duels {
-  margin: 0 0 var(--space-5);
+  margin: var(--space-7) 0 0;
   padding: var(--space-4);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
