@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: protocol314
+name: Protocol314
+github: Protocol314
+avatar: https://avatars.githubusercontent.com/u/355129027?v=4
+claimed: false

@@ -20,6 +20,7 @@ play:
   mirror_url: null
 media:
   cover: media/mitfleg--pulsecore-ai-battle--gpt-6-3-astra/cover.webp
+  preview: media/mitfleg--pulsecore-ai-battle--gpt-6-3-astra/preview.webp
 genre: arcade
 tags:
   - arcade

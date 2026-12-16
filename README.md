@@ -22,27 +22,27 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 <!-- catalog:start -->
 ## Browse & Featured Games
 
-**233 playable browser games** (**155** built with **Fable 5.2**) by **142** authors — **105** with published generation receipts (prompts, turns, or API cost).
+**239 playable browser games** (**154** built with **Fable 5.2**) by **149** authors — **106** with published generation receipts (prompts, turns, or API cost).
 
 - **Play all games**: [stubhall.com](https://stubhall.com/) ([中文版](https://stubhall.com/zh/))
-- **Model duels**: [Same-prompt AI game benchmarks & voting (20 duels)](https://stubhall.com/duels/)
-- **Model hubs**: [fable-5.2 (155)](https://stubhall.com/m/fable-5.2/) · [gpt-6.3 (29)](https://stubhall.com/m/gpt-6.3/) · [opus-5.5 (22)](https://stubhall.com/m/opus-5.5/) · [sonnet-5.5 (10)](https://stubhall.com/m/sonnet-5.5/) · [gpt-6.2 (5)](https://stubhall.com/m/gpt-6.2/)
-- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (105)](https://stubhall.com/receipts/#maker)
-- **Topic hubs**: [3D (124)](https://stubhall.com/t/3d/) · [Three.js (91)](https://stubhall.com/t/threejs/) · [Mobile (69)](https://stubhall.com/t/mobile/) · [Single file (44)](https://stubhall.com/t/single-file/) · [Arcade (43)](https://stubhall.com/t/arcade/) · [Touch (43)](https://stubhall.com/t/touch/) · [Procedural (41)](https://stubhall.com/t/procedural/) · [Model duel (33)](https://stubhall.com/t/model-duel/) · [WebGL (32)](https://stubhall.com/t/webgl/) · [Driving (25)](https://stubhall.com/t/driving/) · [Open world (25)](https://stubhall.com/t/open-world/) · [Simulation (23)](https://stubhall.com/t/simulation/)
+- **Model duels**: [Same-prompt AI game benchmarks & voting (21 duels)](https://stubhall.com/duels/)
+- **Model hubs**: [fable-5.2 (154)](https://stubhall.com/m/fable-5.2/) · [gpt-6.3 (34)](https://stubhall.com/m/gpt-6.3/) · [opus-5.5 (23)](https://stubhall.com/m/opus-5.5/) · [sonnet-5.5 (9)](https://stubhall.com/m/sonnet-5.5/) · [gpt-6.2 (5)](https://stubhall.com/m/gpt-6.2/)
+- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (106)](https://stubhall.com/receipts/#maker)
+- **Topic hubs**: [3D (130)](https://stubhall.com/t/3d/) · [Three.js (95)](https://stubhall.com/t/threejs/) · [Mobile (71)](https://stubhall.com/t/mobile/) · [Single file (47)](https://stubhall.com/t/single-file/) · [Arcade (45)](https://stubhall.com/t/arcade/) · [Touch (43)](https://stubhall.com/t/touch/) · [Procedural (42)](https://stubhall.com/t/procedural/) · [Model duel (35)](https://stubhall.com/t/model-duel/) · [WebGL (31)](https://stubhall.com/t/webgl/) · [Driving (25)](https://stubhall.com/t/driving/) · [Open world (25)](https://stubhall.com/t/open-world/) · [One-prompt (23)](https://stubhall.com/t/one-prompt/)
 - **Feeds & AI/data endpoints**: [RSS](https://stubhall.com/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | Game | Model | Highlight | Receipt / Source |
 | --- | --- | --- | --- |
 | [SkyGlide](https://stubhall.com/g/skyglide/) | `gpt-6.3` | A 3D browser wingsuit flying game built with Three.js: leap from Mount Olympus (2,918 m) or Kestrel Pass… | 2★ · [Source](https://github.com/Joji228/SkyGlide) |
-| [Jungle Trail](https://stubhall.com/g/jungle-trail/) | `opus-5.5` | A first-person walk down a winding jungle trail to overgrown stone ruins and a waterfall in Three.js with zero… | 327★ · [Prompt](https://github.com/StarKnightt/jungle-trail/blob/main/PROMPT.md) · [Source](https://github.com/StarKnightt/jungle-trail) |
-| [Hamsi · Black Sea Fishing](https://stubhall.com/g/hamsi/) | `sonnet-5.5` | A 3D Black Sea fishing boat simulator built by Claude Sonnet 5.5: track fish schools on sonar, circle them… | [Prompt](https://github.com/Furkiozknn/hamsi/blob/main/prompts/hamsi.md) · [Source](https://github.com/Furkiozknn/hamsi) |
-| [Vesper — The Drowned Cathedral](https://stubhall.com/g/vesper-drowned-cathedral/) | `gpt-6` | A realtime study of a drowned cathedral — isometric camera, wet-floor reflections and an ink-quill cursor… | 2,795★ · [Prompt](https://github.com/achimala/dream-loop#example) · [Source](https://github.com/achimala/dream-loop) |
-| [Mist-Locked Mountain Gate](https://stubhall.com/g/wumen-gate/) | `fable-5.2` | A wuxia encounter at a snowbound mountain gate — three-hit combos, parries, sword flight and a "ten thousand… | 588★ · [Source](https://github.com/op7418/guizang-game-skill) |
-| [Cinderwatch](https://stubhall.com/g/cinderwatch/) | `fable-5.2` | A self-playing 3D isometric tower defense in a single HTML file: four upgradeable towers guard a ruined keep's… | 587★ · [Source](https://github.com/kevintngo/cinderwatch) |
+| [PulseCore (GPT-6.3 Astra)](https://stubhall.com/g/pulsecore-gpt-6-3/) | `gpt-6.3` | Built from the exact same shared prompt in 18m 19s with zero hand edits by ChatGPT Work (GPT-6.3 Astra… | [Prompt](https://github.com/mitfleg/pulsecore-ai-battle/blob/main/PROMPT.md) · [Source](https://github.com/mitfleg/pulsecore-ai-battle) |
+| [Midnight Shift: Tokyo Night Driving](https://stubhall.com/g/midnight-shift/) | `gpt-6.3` | An original Tokyo night-driving and circuit-racing game crafted with OpenAI Codex (GPT-6.2 Astra and GPT-6.3… | 1★ · [Source](https://github.com/zhenzhenliu-propel/midnight-shift) |
+| [Vesper — The Drowned Cathedral](https://stubhall.com/g/vesper-drowned-cathedral/) | `gpt-6` | A realtime study of a drowned cathedral — isometric camera, wet-floor reflections and an ink-quill cursor… | 2,807★ · [Prompt](https://github.com/achimala/dream-loop#example) · [Source](https://github.com/achimala/dream-loop) |
+| [Mist-Locked Mountain Gate](https://stubhall.com/g/wumen-gate/) | `fable-5.2` | A wuxia encounter at a snowbound mountain gate — three-hit combos, parries, sword flight and a "ten thousand… | 598★ · [Source](https://github.com/op7418/guizang-game-skill) |
+| [Cinderwatch](https://stubhall.com/g/cinderwatch/) | `fable-5.2` | A self-playing 3D isometric tower defense in a single HTML file: four upgradeable towers guard a ruined keep's… | 590★ · [Source](https://github.com/kevintngo/cinderwatch) |
 | [Claude of Tanks](https://stubhall.com/g/claude-of-tanks/) | `opus-5.5` | A World of Tanks-style 3D armored combat simulator built with Three.js and Vite: 316 vehicles, 33 destructible… | 584★ · [Source](https://github.com/Kevin-Liu-01/Claude-of-Tanks) |
-| [Papertrails](https://stubhall.com/g/papertrails/) | `fable-5.2` | An endless papercraft world built with Three.js where trees, roads and village buildings pop up like a… | 400★ · [Source](https://github.com/xikhar/papertrails) |
-| [Uno com Escada](https://stubhall.com/g/uno-com-escada/) | `fable-5.2` | A 1996 Fiat Uno Mille with an aluminium ladder strapped to the roof, lapping the Serra da Mata forest circuit… | 201★ · [Source](https://github.com/viktorkav/uno-com-escada) |
-| [Atlantis](https://stubhall.com/g/atlantis/) | `fable-5.2` | A procedural Atlantis at golden hour packed into a 96 KB single-file WebGPU HTML with zero images, models or… | 171★ · [Prompt](https://github.com/Noniv/atlantis/blob/main/prompt.txt) · [Source](https://github.com/Noniv/atlantis) |
+| [Papertrails](https://stubhall.com/g/papertrails/) | `fable-5.2` | An endless papercraft world built with Three.js where trees, roads and village buildings pop up like a… | 404★ · [Source](https://github.com/xikhar/papertrails) |
+| [Jungle Trail](https://stubhall.com/g/jungle-trail/) | `opus-5.5` | A first-person walk down a winding jungle trail to overgrown stone ruins and a waterfall in Three.js with zero… | 327★ · [Prompt](https://github.com/StarKnightt/jungle-trail/blob/main/PROMPT.md) · [Source](https://github.com/StarKnightt/jungle-trail) |
+| [Uno com Escada](https://stubhall.com/g/uno-com-escada/) | `fable-5.2` | A 1996 Fiat Uno Mille with an aluminium ladder strapped to the roof, lapping the Serra da Mata forest circuit… | 204★ · [Source](https://github.com/viktorkav/uno-com-escada) |
 <!-- catalog:end -->
 
 ## Add a "Play on Stub" badge

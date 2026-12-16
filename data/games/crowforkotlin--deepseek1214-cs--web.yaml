@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: crowforkotlin--deepseek1214-cs--web
+slug: dustline
+kind: game
+status: published
+title:
+  zh: DUSTLINE · 尘线行动（5v5 爆破战术 FPS）
+  en: "DUSTLINE: 5v5 Tactical FPS"
+summary:
+  zh: "由 DeepSeek V4.1 Flash（deepseek-v4.1-flash-1214）打造的完全自包含 Three.js 5v5 爆破模式第一人称射击游戏：玩家率 4 名队友 bot 对阵 5 名敌方 bot，涵盖 A/B 双包点安放拆弹、7 类武器道具经济购买菜单及全代码生成贴图与音效。"
+  en: "A self-contained Three.js 5v5 bomb-defusal tactical FPS built with DeepSeek V4.1 Flash requiring zero external assets or accounts: lead four ally bots against five defenders across Sites A and B with a full buy menu, economy, and procedural textures and audio."
+author: crowforkotlin
+repo:
+  url: https://github.com/crowforkotlin/deepseek1214-cs
+play:
+  url: https://crowforkotlin.github.io/deepseek1214-cs/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/crowforkotlin--deepseek1214-cs--web/cover.webp
+  preview: media/crowforkotlin--deepseek1214-cs--web/preview.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - fps
+  - first-person
+  - shooter
+  - procedural
+  - webaudio
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: deepseek-4.1
+  evidence: L1
+  evidence_notes: "仓库描述明确标注 deepseek-v4.1-flash-1214 threejs game（L1）。"
+generation:
+  notes: "全模型、贴图与音效均为代码生成，附 esbuild 单文件打包与 Playwright 自动对局测试。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-15

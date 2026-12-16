@@ -25,6 +25,8 @@ import {
   type GameView,
 } from '../lib/data';
 import { duelDetailPath, gamePath, kindLabel, localePath, modelPath, t, tagLabel, tagPath, type Lang } from '../i18n';
+import { modelDisplayName } from '../lib/models.mjs';
+import { buildGameSearchKeywords } from '../lib/search-keywords';
 import { gameJsonLd } from '../lib/seo';
 
 interface Props {
@@ -185,9 +187,11 @@ const playsSummary =
           <span class="fact-label">{t(lang, 'common.model')}</span>
           <span class="fact-value">
             {hasModelPage ? (
-              <a href={localePath(lang, modelPath(game.model.name))}>{game.model.name}</a>
+              <a href={localePath(lang, modelPath(game.model.name))}>
+                {modelDisplayName(game.model.name)}
+              </a>
             ) : (
-              game.model.name
+              modelDisplayName(game.model.name)
             )}
           </span>
         </p>
@@ -261,6 +265,10 @@ const playsSummary =
           )
         }
       </div>
+
+      <p class="visually-hidden" aria-hidden="true">
+        {buildGameSearchKeywords(game, lang)}
+      </p>
     </div>
 
     <aside class="detail-aside">

@@ -900,4 +900,43 @@
         zh: ChatGPT Work 18 分 19 秒生成 1,425 行代码，自带 Synthwave 3D 网格山峦、宇宙星云与双环 EMP。
         en: Built in 18m 19s (1,425 lines) in ChatGPT Work with a synthwave 3D wireframe grid, nebula backdrop, enemy trails, and dual-ring EMP.
 
+- id: ai-rocket-battle
+  title:
+    zh: Rocket Arena 3D · 汽车足球（GPT-6.3 Astra vs Claude Opus 5.5）
+    en: Rocket Arena 3D Car Soccer (GPT-6.3 Astra vs Claude Opus 5.5)
+  summary:
+    zh: 同一份 3D 汽车足球提示词在一次生成、零手动修改条件下的双模型正面对比：Codex app（GPT-6.3 Astra，661 KB 单文件夜间赛道风格）对阵 Claude Code（Claude Opus 5.5，102 KB 霓虹六角玻璃竞技场）。
+    en: Same-prompt one-shot 3D car-soccer showdown with zero manual fixes between GPT-6.3 Astra in the Codex app (661 KB Night Circuit build) and Claude Opus 5.5 in Claude Code (102 KB neon hex-glass arena build).
+  prompt_summary:
+    zh: 基于相同提示词一次直出零修复构建浏览器端 3D 汽车足球对战游戏：支持赛车加速、跳跃翻滚、飞檐走壁撞球破门与 AI 对战，并配备合成音效与慢镜头进球反馈。
+    en: Build a playable browser 3D car-soccer game in one shot with no manual fixes from the same prompt, featuring turbo boost, dodge flips, wall riding, AI opponent play, synthesized audio, and goal explosions.
+  repo_url: https://github.com/Mausertheking/ai-rocket-battle
+  author: mausertheking
+  date: "2026-12-15"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: mausertheking--ai-rocket-battle--codex
+      title:
+        zh: Night Circuit (GPT-6.3 Astra)
+        en: Night Circuit (GPT-6.3 Astra)
+      play_url: https://mausertheking.github.io/ai-rocket-battle/codex/
+      embeddable: true
+      repo_path: codex
+      note:
+        zh: Codex app 单文件生成（661 KB），主打夜间赛场视效、赛博切斜角 HUD 与加速冲刺手感。
+        en: Single-file build in the Codex app (661 KB) with a Night Circuit stadium aesthetic, skewed broadcast HUD, and responsive boost physics.
+    - id: claude-opus-5-5
+      model: Claude Opus 5.5
+      game_id: mausertheking--ai-rocket-battle--claude
+      title:
+        zh: Hex Arena (Claude Opus 5.5)
+        en: Hex Arena (Claude Opus 5.5)
+      play_url: https://mausertheking.github.io/ai-rocket-battle/claude/
+      embeddable: true
+      repo_path: claude
+      note:
+        zh: Claude Code 单文件生成（102 KB），主打霓虹六角玻璃穹顶、地面能量垫与慢镜头爆炸进球。
+        en: Single-file build in Claude Code (102 KB) featuring a neon hex-glass dome, collectible boost pads, demolitions, and slow-motion goal explosions.
+
 

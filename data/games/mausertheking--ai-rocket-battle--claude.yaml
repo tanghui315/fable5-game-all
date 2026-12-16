@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mausertheking--ai-rocket-battle--claude
+slug: ai-rocket-battle-opus-5-5
+kind: game
+status: published
+title:
+  zh: Rocket Arena 3D · 霓虹六角竞技场（Claude Opus 5.5 版）
+  en: "Rocket Arena 3D: Hex Arena (Claude Opus 5.5)"
+summary:
+  zh: "由 Claude Opus 5.5 在 Claude Code 中基于同一份提示词单次直出零人工修改打造的 3D 汽车足球游戏：在霓虹六角玻璃竞技场内飞檐走壁、抢夺能量垫并撞毁对手轰入慢镜头爆破进球，附全合成音效。"
+  en: "A 3D car-soccer game generated in one shot with zero hand edits by Claude Opus 5.5 in Claude Code from a shared duel prompt: wall-ride across a neon hex-glass arena, hit boost pads, demolish your rival, and score slow-motion goal explosions with synthesized audio."
+author: mausertheking
+repo:
+  url: https://github.com/Mausertheking/ai-rocket-battle
+  path: claude
+play:
+  url: https://mausertheking.github.io/ai-rocket-battle/claude/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mausertheking--ai-rocket-battle--claude/cover.webp
+genre: sports
+tags:
+  - 3d
+  - sports
+  - arcade
+  - racing
+  - webaudio
+  - single-file
+  - one-prompt
+  - model-duel
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库 README 与源码 meta 标签明确说明 claude/ 目录由 Claude Code 驱动 Claude Opus 5.5 单次无修改生成（L2）。"
+generation:
+  tool: Claude Code
+  runs: 1
+  notes: "同题对决（GPT-6.3 Astra vs Claude Opus 5.5），claude/index.html 单文件。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-15

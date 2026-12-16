@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
 import { trackSearch } from '../lib/analytics';
+import { splitSearchTokens } from '../lib/search-keywords';
 
 export type Lang = 'en' | 'zh';
 
@@ -12,6 +13,7 @@ export interface SearchStrings {
   idle: string;
   error: string;
   found: string;
+  fallbackFound: string;
   none: string;
 }
 
@@ -22,6 +24,7 @@ interface PagefindResultData {
 }
 
 interface PagefindSearchResult {
+  id?: string;
   data: () => Promise<PagefindResultData>;
 }
 
@@ -58,6 +61,7 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
   const [results, setResults] = useState<PagefindResultData[] | null>(null);
   const [status, setStatus] = useState<Status>('idle');
   const [searched, setSearched] = useState('');
+  const [usedFallback, setUsedFallback] = useState(false);
   const debounceRef = useRef<number | null>(null);
   const trackTimerRef = useRef<number | null>(null);
   const pendingTrackRef = useRef<{ query: string; hits: number } | null>(null);
@@ -88,6 +92,7 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
       clearPendingTrack();
       if (!trimmed) {
         setResults(null);
+        setUsedFallback(false);
         setStatus('idle');
         return;
       }
@@ -99,19 +104,56 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
         // the language of the page it is rendered on.
         const pagefind = await loadPagefind();
         const search = await pagefind.search(trimmed);
-        const totalHits = search.results.length;
-        const data = await Promise.all(search.results.slice(0, 20).map((result) => result.data()));
+        const exactHits = search.results.length;
+        let fallback = false;
+        let data: PagefindResultData[];
+
+        if (exactHits > 0) {
+          data = await Promise.all(search.results.slice(0, 20).map((result) => result.data()));
+        } else {
+          const tokens = splitSearchTokens(trimmed);
+          if (tokens.length >= 2) {
+            const perToken = await Promise.all(tokens.map((token) => pagefind.search(token)));
+            const counts = new Map<string, { result: PagefindSearchResult; score: number }>();
+            for (let i = 0; i < perToken.length; i += 1) {
+              const tokenResults = perToken[i]?.results ?? [];
+              for (let j = 0; j < tokenResults.length; j += 1) {
+                const res = tokenResults[j]!;
+                const key = res.id ?? `idx-${i}-${j}`;
+                const existing = counts.get(key);
+                if (existing) existing.score += 1;
+                else counts.set(key, { result: res, score: 1 });
+              }
+            }
+            const ranked = [...counts.values()]
+              .sort((a, b) => b.score - a.score)
+              .slice(0, 12);
+            const loaded = await Promise.all(ranked.map((entry) => entry.result.data()));
+            const seenUrls = new Set<string>();
+            data = [];
+            for (const item of loaded) {
+              if (seenUrls.has(item.url)) continue;
+              seenUrls.add(item.url);
+              data.push(item);
+            }
+            fallback = data.length > 0;
+          } else {
+            data = [];
+          }
+        }
+
         if (requestId !== requestRef.current) return;
         setResults(data);
+        setUsedFallback(fallback);
         setSearched(trimmed);
         setStatus('ready');
         const params = new URLSearchParams(window.location.search);
         params.set('q', trimmed);
         window.history.replaceState(null, '', `${window.location.pathname}?${params.toString()}`);
         if (immediate) {
-          trackSearch(trimmed, totalHits, lang);
+          trackSearch(trimmed, exactHits, lang);
         } else {
-          pendingTrackRef.current = { query: trimmed, hits: totalHits };
+          pendingTrackRef.current = { query: trimmed, hits: exactHits };
           trackTimerRef.current = window.setTimeout(() => {
             flushTrack();
           }, 1000);
@@ -119,6 +161,7 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
       } catch {
         if (requestId !== requestRef.current) return;
         setResults(null);
+        setUsedFallback(false);
         setStatus('error');
       }
     },
@@ -141,9 +184,10 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
     setQuery(value);
     if (debounceRef.current !== null) window.clearTimeout(debounceRef.current);
     clearPendingTrack();
-    if (value.trim() === '') {
+      if (value.trim() === '') {
       requestRef.current += 1;
       setResults(null);
+      setUsedFallback(false);
       setStatus('idle');
       return;
     }
@@ -184,7 +228,9 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
         {status === 'error' && strings.error}
         {status === 'ready' &&
           (results && results.length > 0
-            ? fill(strings.found, { count: results.length })
+            ? usedFallback
+              ? fill(strings.fallbackFound, { query: searched, count: results.length })
+              : fill(strings.found, { count: results.length })
             : fill(strings.none, { query: searched }))}
       </p>
 

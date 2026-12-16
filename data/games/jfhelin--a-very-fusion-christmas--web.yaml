@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jfhelin--a-very-fusion-christmas--web
+slug: a-very-fusion-christmas
+kind: demo
+status: published
+title:
+  zh: A Very Fusion Christmas · 北极圣诞铁路交互故事
+  en: A Very Fusion Christmas
+summary:
+  zh: "由 GPT-6.3 Astra 与 Three.js 打造的圣诞北极铁路 3D 交互叙事体验：将技术演示转化为可拖拽环视、缩放探索的雪花水晶球世界，可切换软件任务与精力档位观察不同 AI 模型精灵的调度路径，并内嵌两款可游玩的足球模拟器小游戏。"
+  en: "An interactive 3D North Pole railway story crafted with GPT-6.3 Astra and Three.js inside a snowy crystal globe: orbit and zoom around Santa's dispatch desk, adjust task effort to reroute AI model elves, and test two playable mini football simulators."
+author: jfhelin
+repo:
+  url: https://github.com/Jfhelin/a-very-fusion-christmas
+play:
+  url: https://jfhelin.github.io/a-very-fusion-christmas/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jfhelin--a-very-fusion-christmas--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - narrative
+  - simulation
+  - christmas
+  - snow
+  - audio
+  - mobile
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库描述与 README 明确由 GPT-6.3 Astra 协作生成 3D 世界，含完整 AGENTS.md 构建规范与本地配乐音频（L2）。"
+generation:
+  notes: "含开场音频配乐与故事末尾双模型足球模拟器对比试玩环节。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-15

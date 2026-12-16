@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: josemarindelafuente
+name: Jose Marin de la Fuente
+github: josemarindelafuente
+x: Marindelafuente
+website: https://www.marindelafuente.com.ar
+avatar: https://avatars.githubusercontent.com/u/12788566?v=4
+claimed: false

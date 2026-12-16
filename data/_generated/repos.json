@@ -844,5 +844,47 @@
     "last_commit": "2026-12-01T06:43:43Z",
     "alive": true,
     "checked_at": "2026-12-16T00:30:45.744Z"
+  },
+  "https://github.com/Mausertheking/ai-rocket-battle": {
+    "stars": 0,
+    "last_commit": "2026-12-15T20:05:18Z",
+    "alive": true,
+    "checked_at": "2026-12-16T01:40:24.246Z"
+  },
+  "https://github.com/thatsavant/echo-seven": {
+    "stars": 0,
+    "last_commit": "2026-12-15T20:44:01Z",
+    "alive": true,
+    "checked_at": "2026-12-16T01:40:24.246Z"
+  },
+  "https://github.com/tyler-lemke/neon-test-game-2": {
+    "stars": 0,
+    "last_commit": "2026-12-15T18:30:27Z",
+    "alive": true,
+    "checked_at": "2026-12-16T01:40:24.246Z"
+  },
+  "https://github.com/crowforkotlin/deepseek1214-cs": {
+    "stars": 0,
+    "last_commit": "2026-12-15T15:56:11Z",
+    "alive": true,
+    "checked_at": "2026-12-16T01:40:24.246Z"
+  },
+  "https://github.com/josemarindelafuente/Republica-Zombie-Tucuman": {
+    "stars": 0,
+    "last_commit": "2026-12-16T01:02:09Z",
+    "alive": true,
+    "checked_at": "2026-12-16T01:40:24.246Z"
+  },
+  "https://github.com/Protocol314/Cyberpunk-Building-Design": {
+    "stars": 0,
+    "last_commit": "2026-12-16T01:14:02Z",
+    "alive": true,
+    "checked_at": "2026-12-16T01:40:24.246Z"
+  },
+  "https://github.com/Jfhelin/a-very-fusion-christmas": {
+    "stars": 0,
+    "last_commit": "2026-12-15T22:52:05Z",
+    "alive": true,
+    "checked_at": "2026-12-16T01:40:24.246Z"
   }
 }

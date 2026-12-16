@@ -1647,5 +1647,62 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://mausertheking.github.io/ai-rocket-battle/codex/": {
+    "checked_at": "2026-12-16T01:40:24.246Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mausertheking.github.io/ai-rocket-battle/claude/": {
+    "checked_at": "2026-12-16T01:40:24.246Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://echo-seven-seven.vercel.app/": {
+    "checked_at": "2026-12-16T01:40:24.246Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "X-Frame-Options: SAMEORIGIN",
+    "consecutive_failures": 0
+  },
+  "https://snowbrawl.vercel.app/": {
+    "checked_at": "2026-12-16T01:40:24.246Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://crowforkotlin.github.io/deepseek1214-cs/": {
+    "checked_at": "2026-12-16T01:40:24.246Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://josemarindelafuente.github.io/Republica-Zombie-Tucuman/": {
+    "checked_at": "2026-12-16T01:40:24.246Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://protocol314.github.io/Cyberpunk-Building-Design/1.%20Nexus%20Megacorp/web/": {
+    "checked_at": "2026-12-16T01:40:24.246Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://jfhelin.github.io/a-very-fusion-christmas/": {
+    "checked_at": "2026-12-16T01:40:24.246Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

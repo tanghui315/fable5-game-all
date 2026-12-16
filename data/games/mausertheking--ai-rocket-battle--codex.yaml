@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mausertheking--ai-rocket-battle--codex
+slug: ai-rocket-battle-gpt-6-3
+kind: game
+status: published
+title:
+  zh: Rocket Arena 3D · 夜间赛场（GPT-6.3 Astra 版）
+  en: "Rocket Arena 3D: Night Circuit (GPT-6.3 Astra)"
+summary:
+  zh: "由 GPT-6.3 Astra 在 Codex 应用中基于同一份提示词单次直出零人工修改打造的 3D 汽车足球游戏：驾驶具备氮气加速与空中翻滚能力的赛车，在夜间霓虹赛场与 AI 对手角逐撞球破门。"
+  en: "A 3D car-soccer arcade game built in one try with zero manual fixes by GPT-6.3 Astra in the Codex app from a shared duel prompt: boost, jump, and flip across the Night Circuit arena against an AI opponent."
+author: mausertheking
+repo:
+  url: https://github.com/Mausertheking/ai-rocket-battle
+  path: codex
+play:
+  url: https://mausertheking.github.io/ai-rocket-battle/codex/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mausertheking--ai-rocket-battle--codex/cover.webp
+  preview: media/mausertheking--ai-rocket-battle--codex/preview.webp
+genre: sports
+tags:
+  - 3d
+  - sports
+  - arcade
+  - racing
+  - single-file
+  - one-prompt
+  - model-duel
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库 README 明确说明 codex/ 目录由 Codex app 驱动 GPT-6.3 Astra 基于同提示词单次无修改生成（L2）。"
+generation:
+  tool: Codex
+  runs: 1
+  notes: "同题对决（GPT-6.3 Astra vs Claude Opus 5.5），codex/index.html 单文件。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-15

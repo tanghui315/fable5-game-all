@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tyler-lemke--neon-test-game-2--snowbrawl
+slug: snowbrawl
+kind: game
+status: published
+title:
+  zh: SNOWBRAWL · 雪球大战（致敬 1999 经典原作）
+  en: "SNOWBRAWL (1999 Blackeye Software Tribute)"
+summary:
+  zh: "致敬 Derek Yu 与 Jon Perry（Blackeye Software）1999 年经典免费游戏《Snowbrawl》的 16-bit 像素风雪堡塔防动作游戏，作为 Gemini 4 Neon 实时演示作品打造：趁备战倒计时垒起雪墙、雪人诱饵、滚木陷阱与自动雪球投石机，迎战愈发疯狂的邻里小孩与第 5 波 Boss 铲雪车。"
+  en: "A 16-bit pixel-art fort-defense snowball brawler paying tribute to Blackeye Software's 1999 cult classic Snowbrawl (by Derek Yu and Jon Perry), built as a live Gemini 4 Neon demo: build snow barricades, decoy snowmen, log traps, and catapults between waves and battle THE SNOWPLOW boss."
+author: tyler-lemke
+repo:
+  url: https://github.com/tyler-lemke/neon-test-game-2
+play:
+  url: https://snowbrawl.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tyler-lemke--neon-test-game-2--snowbrawl/cover.webp
+genre: arcade
+tags:
+  - pixel-art
+  - retro
+  - arcade
+  - tower-defense
+  - boss-fight
+  - tribute
+  - snow
+  - mobile
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gemini-neon-4
+  evidence: L2
+  evidence_notes: "仓库描述与 README 明确标注为 gemini-4-neon（Gemini 4 Neon）实时演示项目，显式致敬 1999 原作 Snowbrawl（L2）。"
+generation:
+  notes: "支持 PWA 离线安装与移动端全屏触控 HUD，并附 Playwright 自动化测试。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-15

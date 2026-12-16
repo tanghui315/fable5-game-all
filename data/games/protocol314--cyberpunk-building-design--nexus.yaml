@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: protocol314--cyberpunk-building-design--nexus
+slug: nexus-megacorp
+kind: demo
+status: published
+title:
+  zh: Nexus Megacorp · 770 米赛博朋克巨构 3D 漫游
+  en: Nexus Megacorp 3D Architectural Viewer
+summary:
+  zh: "压测 GPT-6.3 Astra 3D 渲染极限的 1:1 比例赛博朋克企业总部建筑 WebGL 2 交互展示：占地 1,540×1,540 米、高 770 米且拥有逾 161 万三角形的多塔金字塔巨构，支持 1.8 米第一人称步行登阶或切换最高 250 km/h 四旋翼无人机巡航天际线。"
+  en: "A full 1:1 scale cyberpunk architectural showcase pushing GPT-6.3 Astra's WebGL 2 rendering performance across a 770 m stepped-pyramid headquarters (1.61M+ triangles): walk 240 entrance steps on foot as a 1.8 m visitor or pilot a 250 km/h quadcopter above the skyline."
+author: protocol314
+repo:
+  url: https://github.com/Protocol314/Cyberpunk-Building-Design
+  path: 1. Nexus Megacorp/web
+  license: MIT
+play:
+  url: https://protocol314.github.io/Cyberpunk-Building-Design/1.%20Nexus%20Megacorp/web/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/protocol314--cyberpunk-building-design--nexus/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl2
+  - modeling
+  - flight
+  - exploration
+  - lighting
+  - atmospheric
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库描述、README 与 AGENTS.md 明确旨在压测 GPT-6.3 Astra 渲染能力，含完整 1:1 建筑数据与自包含 WebGL 2 浏览器（L2）。"
+generation:
+  notes: "几何体拆分模块加载且保持离线 web/index.html 直接运行，支持人物步行与无人机双模式切换。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-16

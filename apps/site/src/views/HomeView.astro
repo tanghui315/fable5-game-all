@@ -5,7 +5,9 @@ import Receipt from '../components/Receipt.astro';
 import SponsorSlot from '../components/SponsorSlot.astro';
 import FilterBar from '../components/FilterBar';
 import {
+  allDuels,
   cardMeta,
+  duelsForGame,
   gameSummary,
   heroSlides,
   gameTitle,
@@ -19,6 +21,7 @@ import {
 import { modelDisplayName, modelShortName } from '../lib/models.mjs';
 import {
   comparePath,
+  duelDetailPath,
   duelsPath,
   gamePath,
   kindLabel,
@@ -46,17 +49,23 @@ const hasFable52Page = qualifyingModelSet().has('fable-5.2');
 const fable52Href = localePath(lang, modelPath('fable-5.2'));
 const receiptsHref = localePath(lang, receiptsPath());
 const duelsHref = localePath(lang, duelsPath());
-const slides = heroSlides().map((view) => ({
-  view,
-  href: localePath(lang, gamePath(view.game.slug)),
-  title: gameTitle(view, lang),
-  summary: gameSummary(view, lang),
-  meta: cardMeta(view, lang),
-  authorHref: view.author ? localePath(lang, `/a/${view.author.id}`) : null,
-  cover: view.coverUrl,
-  preview: view.previewUrl,
-  repoUrl: view.game.repo?.url ?? null,
-}));
+const allDuelList = allDuels();
+const featuredDuels = allDuelList.slice(0, 3);
+const slides = heroSlides().map((view) => {
+  const primaryDuel = duelsForGame(view.game.id)[0] ?? null;
+  return {
+    view,
+    href: localePath(lang, gamePath(view.game.slug)),
+    title: gameTitle(view, lang),
+    summary: gameSummary(view, lang),
+    meta: cardMeta(view, lang),
+    authorHref: view.author ? localePath(lang, `/a/${view.author.id}`) : null,
+    cover: view.coverUrl,
+    preview: view.previewUrl,
+    repoUrl: view.game.repo?.url ?? null,
+    duelHref: primaryDuel ? localePath(lang, duelDetailPath(primaryDuel.id)) : null,
+  };
+});
 const items = games.map((view: GameView) => ({
   id: view.game.id,
   kind: view.game.kind,
@@ -127,6 +136,7 @@ const filterStrings = {
                   width="640"
                   height="400"
                   loading={index === 0 ? 'eager' : 'lazy'}
+                  fetchpriority={index === 0 ? 'high' : 'low'}
                   decoding="async"
                 />
               </a>
@@ -156,6 +166,11 @@ const filterStrings = {
                   <a class="btn btn-primary" href={slide.href}>
                     {t(lang, 'action.playNow')}
                   </a>
+                  {slide.duelHref && (
+                    <a class="btn btn-ghost" href={slide.duelHref}>
+                      {t(lang, 'detail.duelCta')}
+                    </a>
+                  )}
                   {slide.repoUrl && (
                     <a
                       class="btn btn-ghost"
@@ -271,6 +286,44 @@ const filterStrings = {
                 </div>
               )}
             </nav>
+          )
+        }
+        {
+          featuredDuels.length > 0 && (
+            <section class="home-duels" aria-labelledby="home-duels-title">
+              <div class="home-duels-head">
+                <div>
+                  <h2 class="home-duels-heading" id="home-duels-title">
+                    {t(lang, 'home.duelsHeading')}
+                  </h2>
+                  <p class="home-duels-lede">{t(lang, 'home.duelsLede')}</p>
+                </div>
+                <a class="home-duels-all" href={duelsHref}>
+                  {t(lang, 'home.duelsAll', { count: allDuelList.length })}
+                </a>
+              </div>
+              <ul class="home-duel-grid" role="list">
+                {featuredDuels.map((duel) => {
+                  const shownContenders = duel.contenders.slice(0, 3);
+                  const extraCount = duel.contenders.length - shownContenders.length;
+                  return (
+                    <li class="home-duel-item">
+                      <a class="home-duel-card" href={localePath(lang, duelDetailPath(duel.id))}>
+                        <div class="home-duel-models">
+                          {shownContenders.map((c) => (
+                            <span class="home-duel-pill">{c.model}</span>
+                          ))}
+                          {extraCount > 0 && <span class="home-duel-pill">+{extraCount}</span>}
+                        </div>
+                        <h3 class="home-duel-title">{duel.title[lang]}</h3>
+                        <p class="home-duel-prompt">{duel.prompt_summary[lang]}</p>
+                        <span class="home-duel-cta">{t(lang, 'home.duelsCardCta')}</span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
           )
         }
         <SponsorSlot lang={lang} placement="home" />

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: thatsavant--echo-seven--web
+slug: echo-seven
+kind: game
+status: published
+title:
+  zh: Echo Seven · 南极失落日记飞行探险
+  en: Echo Seven
+summary:
+  zh: "围绕“海军上将伯德失落日记”传说创作的 26 MB 单文件 Three.js 3D 南极飞行探险游戏：驾驶双引擎 Echo Seven 飞机从极地基地起飞，调谐驾驶舱无线电穿越隐秘极地世界并做出带回何物的抉择。"
+  en: "A 26 MB self-contained single-file Three.js 3D Antarctic expedition game inspired by the legend of Admiral Byrd's missing diary: pilot the twin-engine Echo Seven aircraft out of Polar Base, tune the cockpit receiver, cross into a hidden polar world, and decide what to bring back."
+author: thatsavant
+repo:
+  url: https://github.com/thatsavant/echo-seven
+play:
+  url: https://echo-seven-seven.vercel.app/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/thatsavant--echo-seven--web/cover.webp
+genre: adventure
+tags:
+  - 3d
+  - threejs
+  - flight
+  - flight-sim
+  - exploration
+  - narrative
+  - atmospheric
+  - single-file
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库描述与 README 徽章明确标注 GPT-6.3 Astra (Persistent mode) 生成，含 .superdesign 视觉系统档案（L2）。"
+generation:
+  notes: "单文件 Echo-Seven-3D.html 内置全部资源，无构建步骤直接打开运行。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-15

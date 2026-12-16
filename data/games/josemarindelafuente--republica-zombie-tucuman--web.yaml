@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: josemarindelafuente--republica-zombie-tucuman--web
+slug: republica-zombie-tucuman
+kind: game
+status: published
+title:
+  zh: República Zombie · 图库曼独立广场僵尸生存
+  en: República Zombie Tucumán
+summary:
+  zh: "基于阿根廷圣米格尔-德图库曼独立广场与大教堂真实地块测绘构建的 Three.js 第一人称僵尸生存射击游戏：在七条封锁出口中抵御三波感染者进攻，清波后沿国会步行街冲向历史之家蓝色传送门突围，另附纯观光立面漫游模式。"
+  en: "A Three.js first-person zombie survival shooter built atop real-world architectural parcels of Plaza Independencia in San Miguel de Tucumán: survive three waves of infected at barricaded street exits, escape down Congreso to Casa Histórica, or explore in facade-tour mode."
+author: josemarindelafuente
+repo:
+  url: https://github.com/josemarindelafuente/Republica-Zombie-Tucuman
+  license: MIT
+play:
+  url: https://josemarindelafuente.github.io/Republica-Zombie-Tucuman/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/josemarindelafuente--republica-zombie-tucuman--web/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - fps
+  - first-person
+  - shooter
+  - survival
+  - zombies
+  - real-map
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库描述明确标注 Juego realizado con GPT-6.3 Astra（L1）。"
+generation:
+  notes: "利用图库曼市政 Parcel/XML 地块数据结合 Three.js 场景与声音脚本生成，支持西班牙语完整音频设定。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-16
