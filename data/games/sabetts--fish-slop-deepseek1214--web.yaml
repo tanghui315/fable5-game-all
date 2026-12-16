@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sabetts--fish-slop-deepseek1214--web
+slug: the-drowned-light
+kind: demo
+status: published
+title:
+  zh: The Drowned Light · 沉光深海（DeepSeek V4.1）
+  en: The Drowned Light
+summary:
+  zh: "由 DeepSeek V4.1 Flash（1214）经 8 轮自动视觉审查打造的 220 KB 零依赖单文件 WebGL2 深海探索演示：环游沉没帆船、290 条集群鱼群、巡游礁鲨、390 株 GPU 海带林与生物发光洞窟，配程序化 Web Audio 音效。"
+  en: "Self-contained 220 KB WebGL2 underwater 3D exploration built with DeepSeek V4.1 Flash (1214) over eight automated visual review rounds: swim around a sunken galleon, 290 boid fish, a patrolling reef shark, 390 GPU-animated kelp fronds, and a bioluminescent cave with procedural Web Audio."
+author: sabetts
+repo:
+  url: https://github.com/sabetts/fish_slop_deepseek1214
+play:
+  url: https://sabetts.github.io/fish_slop_deepseek1214/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sabetts--fish-slop-deepseek1214--web/cover.webp
+  preview: media/sabetts--fish-slop-deepseek1214--web/preview.webp
+genre: showcase
+tags:
+  - 3d
+  - webgl
+  - water
+  - single-file
+  - procedural
+  - shaders
+  - post-processing
+  - webaudio
+  - atmospheric
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: deepseek-4.1
+  evidence: L3
+  evidence_notes: "Repo name and commit ('add deepseek's prompt') attribute DeepSeek V4.1 Flash 1214 with full prompt.txt and 8-round visual review summary."
+generation:
+  prompt_url: https://github.com/sabetts/fish_slop_deepseek1214/blob/main/prompt.txt
+  runs: 8
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-15

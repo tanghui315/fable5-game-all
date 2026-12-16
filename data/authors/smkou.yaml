@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: smkou
+name: Stella Marie
+github: SmKou
+x: kou_dblue
+avatar: https://avatars.githubusercontent.com/u/66178856?v=4
+claimed: false

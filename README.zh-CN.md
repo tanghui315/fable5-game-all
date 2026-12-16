@@ -22,13 +22,13 @@
 <!-- catalog:start -->
 ## 精选入口与代表作品
 
-共收录 **239 款可玩网页游戏**（其中 **154 款**使用 **Fable 5.2**），来自 **149** 位作者——**106 款**公开了生成小票（提示词、轮数或 API 成本）。
+共收录 **252 款可玩网页游戏**（其中 **156 款**使用 **Fable 5.2**），来自 **157** 位作者——**117 款**公开了生成小票（提示词、轮数或 API 成本）。
 
 - **全部作品试玩**：[stubhall.com/zh/](https://stubhall.com/zh/)（[English](https://stubhall.com/)）
-- **同题多模型擂台**：[模型对比试玩与投票（21 组）](https://stubhall.com/zh/duels/)
-- **模型合集**：[fable-5.2（154）](https://stubhall.com/zh/m/fable-5.2/) · [gpt-6.3（34）](https://stubhall.com/zh/m/gpt-6.3/) · [opus-5.5（23）](https://stubhall.com/zh/m/opus-5.5/) · [sonnet-5.5（9）](https://stubhall.com/zh/m/sonnet-5.5/) · [gpt-6.2（5）](https://stubhall.com/zh/m/gpt-6.2/)
-- **成本与小票工坊**：[生成小票汇总与卡片生成器（106）](https://stubhall.com/zh/receipts/#maker)
-- **热门标签专题**：[3D（130）](https://stubhall.com/zh/t/3d/) · [Three.js（95）](https://stubhall.com/zh/t/threejs/) · [手机（71）](https://stubhall.com/zh/t/mobile/) · [单文件（47）](https://stubhall.com/zh/t/single-file/) · [街机（45）](https://stubhall.com/zh/t/arcade/) · [触屏（43）](https://stubhall.com/zh/t/touch/) · [程序化（42）](https://stubhall.com/zh/t/procedural/) · [模型对决（35）](https://stubhall.com/zh/t/model-duel/) · [WebGL（31）](https://stubhall.com/zh/t/webgl/) · [驾驶（25）](https://stubhall.com/zh/t/driving/) · [开放世界（25）](https://stubhall.com/zh/t/open-world/) · [单提示词（23）](https://stubhall.com/zh/t/one-prompt/)
+- **同题多模型擂台**：[模型对比试玩与投票（23 组）](https://stubhall.com/zh/duels/)
+- **模型合集**：[fable-5.2（156）](https://stubhall.com/zh/m/fable-5.2/) · [gpt-6.3（38）](https://stubhall.com/zh/m/gpt-6.3/) · [opus-5.5（25）](https://stubhall.com/zh/m/opus-5.5/) · [sonnet-5.5（9）](https://stubhall.com/zh/m/sonnet-5.5/) · [deepseek-4.1（6）](https://stubhall.com/zh/m/deepseek-4.1/) · [gpt-6.2（5）](https://stubhall.com/zh/m/gpt-6.2/)
+- **成本与小票工坊**：[生成小票汇总与卡片生成器（117）](https://stubhall.com/zh/receipts/#maker)
+- **热门标签专题**：[3D（140）](https://stubhall.com/zh/t/3d/) · [Three.js（101）](https://stubhall.com/zh/t/threejs/) · [手机（74）](https://stubhall.com/zh/t/mobile/) · [单文件（53）](https://stubhall.com/zh/t/single-file/) · [程序化（49）](https://stubhall.com/zh/t/procedural/) · [街机（48）](https://stubhall.com/zh/t/arcade/) · [触屏（46）](https://stubhall.com/zh/t/touch/) · [模型对决（41）](https://stubhall.com/zh/t/model-duel/) · [WebGL（36）](https://stubhall.com/zh/t/webgl/) · [Web Audio（30）](https://stubhall.com/zh/t/webaudio/) · [开放世界（28）](https://stubhall.com/zh/t/open-world/) · [单提示词（27）](https://stubhall.com/zh/t/one-prompt/)
 - **订阅与 AI/数据接口**：[RSS 订阅](https://stubhall.com/zh/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | 作品 | 模型 | 简介 | 小票 / 源码 |

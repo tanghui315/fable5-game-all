@@ -1704,5 +1704,96 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/fable-5.2/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/opus-5.5/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-4/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-carbon/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://jonghyun-an.github.io/ai-game-duel/loopurr/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://jonghyun-an.github.io/ai-game-duel/tailbite/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sabetts.github.io/floating_island_slop_deepseek1214/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sabetts.github.io/fish_slop_deepseek1214/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://elcronos.github.io/perth-synthetic-reality/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://lastwhisper9312-creator.github.io/astra-games/aftershock/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://carsonjan.github.io/project-aspera-playtest/hollow-sea/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://maximusmaximus.github.io/ant-colony-gingerbread-mansion-sim/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://smkou.github.io/larkspur-front-desk/": {
+    "checked_at": "2026-12-16T13:13:26.527Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

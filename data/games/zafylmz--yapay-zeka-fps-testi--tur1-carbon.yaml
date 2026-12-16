@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zafylmz--yapay-zeka-fps-testi--tur1-carbon
+slug: carsi-operasyonu-carbon
+kind: game
+status: published
+title:
+  zh: Çarşı Operasyonu · 伊斯坦布尔集市 FPS（Gemini 4 Carbon）
+  en: "Carsi Operasyonu (Gemini 4 Carbon)"
+summary:
+  zh: "由 Gemini 4 Carbon 在 Google Antigravity 约 13 分钟单文件一次生成的 Three.js 3D 战术 FPS：还原香料广场（A 点）与旅店庭院（B 点）集市路线、击杀播报 HUD 与 Web Audio 音效。"
+  en: "Single-file Three.js 3D tactical FPS built one-shot in ~13 minutes by Gemini 4 Carbon in Google Antigravity from the shared Istanbul bazaar prompt, with Spice Square (A) and Han Courtyard (B) bomb sites and Web Audio."
+author: zafylmz
+repo:
+  url: https://github.com/zafylmz/yapay-zeka-fps-testi
+  path: tur1/neon-carbon
+play:
+  url: https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-carbon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zafylmz--yapay-zeka-fps-testi--tur1-carbon/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - fps
+  - first-person
+  - shooter
+  - single-file
+  - one-prompt
+  - model-duel
+  - webaudio
+  - procedural
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gemini-4
+  evidence: L3
+  evidence_notes: "README publishes verbatim Round 1 prompt, ~13 min runtime, and Google Antigravity / Gemini 4 Carbon build without human edits."
+generation:
+  tool: Google Antigravity
+  prompt_url: https://github.com/zafylmz/yapay-zeka-fps-testi#tur-1-komutu-ayr%C4%B1nt%C4%B1l%C4%B1
+  turns: 1
+  duration_min: 13
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-16

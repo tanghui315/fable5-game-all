@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: smkou--larkspur-front-desk--web
+slug: larkspur-front-desk
+kind: game
+status: published
+title:
+  zh: Larkspur Front Desk · 机械钟表事务所打字模拟
+  en: Larkspur Front Desk
+summary:
+  zh: "由 Claude Opus 5.5 编写的办公室题材打字模拟游戏：在建造自动机械与钟表雕塑的 Larkspur 工作室担任前台录入员，处理 14 位同事递来的备忘录、日志与加急文件，支持计时与限时双模式统计速度及准确率。"
+  en: "Cozy office typing simulator built with Claude Opus 5.5: work reception and data entry at a clockwork sculpture studio where 14 coworkers hand you handwritten memos, logs, and urgent reports across stopwatch or timed modes with speed and accuracy tracking."
+author: smkou
+repo:
+  url: https://github.com/SmKou/larkspur-front-desk
+play:
+  url: https://smkou.github.io/larkspur-front-desk/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/smkou--larkspur-front-desk--web/cover.webp
+genre: simulation
+tags:
+  - simulation
+  - keyboard
+  - single-player
+  - atmospheric
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L1
+  evidence_notes: "Repo description explicitly states 'Typing office-sim game made with Opus 5.5, B: with encouragement'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-16

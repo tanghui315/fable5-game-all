@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: elcronos--perth-synthetic-reality--web
+slug: perth-synthetic-reality
+kind: demo
+status: published
+title:
+  zh: Perth · Synthetic Reality（珀斯 3D 航飞与街头驾驶）
+  en: "Perth: Synthetic Reality"
+summary:
+  zh: "由 GPT-6.3 Astra Ultra 基于真实 OpenStreetMap 数据构建的珀斯 3D WebGL 城市漫游展示：可在天鹅河畔五个高空机位环视航拍，或切换街道驾驶模式在日落车流中沿映射路网巡航。"
+  en: "Interactive 3D WebGL city showcase built with GPT-6.3 Astra Ultra from real OpenStreetMap data: orbit five aerial viewpoints over Perth and the Swan River or drop to street level to drive mapped roads through sunset traffic."
+author: elcronos
+repo:
+  url: https://github.com/elcronos/perth-synthetic-reality
+  license: MIT
+play:
+  url: https://elcronos.github.io/perth-synthetic-reality/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/elcronos--perth-synthetic-reality--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - webgl
+  - flight
+  - driving
+  - open-world
+  - terrain
+  - lighting
+  - simulation
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README documents GPT-6.3 Astra Ultra experiment and publishes verbatim brief in docs/ORIGINAL-PROMPT.md."
+generation:
+  prompt_url: https://github.com/elcronos/perth-synthetic-reality/blob/main/docs/ORIGINAL-PROMPT.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-13

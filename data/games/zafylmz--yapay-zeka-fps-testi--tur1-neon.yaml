@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zafylmz--yapay-zeka-fps-testi--tur1-neon
+slug: carsi-harekati-neon
+kind: game
+status: published
+title:
+  zh: Çarşı Harekâtı · 伊斯坦布尔集市 FPS（Gemini 4 Neon）
+  en: "Carsi Harekati (Gemini 4 Neon)"
+summary:
+  zh: "由 Gemini 4 Neon 在 Google Antigravity 约 5 分钟极速单文件一次生成的 Three.js 3D 战术 FPS：包含伊斯坦布尔窄巷拱门店铺、5 名巡逻机器人与合成枪声脚步声效。"
+  en: "Single-file Three.js 3D tactical FPS built one-shot in ~5 minutes by Gemini 4 Neon in Google Antigravity from the shared Istanbul bazaar prompt, featuring arched alleyways, five patrolling bots, and synthesized Web Audio."
+author: zafylmz
+repo:
+  url: https://github.com/zafylmz/yapay-zeka-fps-testi
+  path: tur1/neon-4
+play:
+  url: https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-4/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zafylmz--yapay-zeka-fps-testi--tur1-neon/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - fps
+  - first-person
+  - shooter
+  - single-file
+  - one-prompt
+  - model-duel
+  - webaudio
+  - procedural
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gemini-neon-4
+  evidence: L3
+  evidence_notes: "README publishes verbatim Round 1 prompt, ~5 min runtime, and Google Antigravity / Gemini 4 Neon build without human edits."
+generation:
+  tool: Google Antigravity
+  prompt_url: https://github.com/zafylmz/yapay-zeka-fps-testi#tur-1-komutu-ayr%C4%B1nt%C4%B1l%C4%B1
+  turns: 1
+  duration_min: 5
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-16

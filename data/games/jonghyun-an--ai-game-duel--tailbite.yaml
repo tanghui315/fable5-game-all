@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jonghyun-an--ai-game-duel--tailbite
+slug: tailbite
+kind: game
+status: published
+title:
+  zh: TAILBITE · 衔尾吞灵（Fable 5.2）
+  en: "TAILBITE (Fable 5.2)"
+summary:
+  zh: "Claude Fable 5.2 在同题幸存者对决第 1 回合提交的作品：扮演一条真正的蟒蛇（蟒龙）在夜色中游走，将成群鬼魂围入身体并咬住自己尾巴完成整圈吞噬。"
+  en: "Claude Fable 5.2's entry for Round 1 of the Codex vs Claude survivors-like duel: coil a serpent around swarming spirits and bite your own tail to swallow entire packs in a single loop."
+author: jonghyun-an
+repo:
+  url: https://github.com/Jonghyun-An/ai-game-duel
+  path: tailbite
+play:
+  url: https://jonghyun-an.github.io/ai-game-duel/tailbite/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jonghyun-an--ai-game-duel--tailbite/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - arena
+  - canvas
+  - model-duel
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: "README and landing page explicitly attribute tailbite/ to Anthropic Claude (claude-fable-5-2)."
+generation:
+  tool: Claude Code
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-16

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: lastwhisper9312-creator--astra-games--aftershock
+slug: iron-dome-aftershock
+kind: game
+status: published
+title:
+  zh: "IRON DOME: AFTERSHOCK · 霓虹港防空拦截"
+  en: "IRON DOME: AFTERSHOCK"
+summary:
+  zh: "由 GPT-6.3 Astra 零外部贴图音频资源构建的 60fps 3D WebGL / Three.js 导弹拦截街机游戏：在霓虹海港夜空操纵近防炮曳光弹幕与物理拦截火箭齐射，全部着色器与 Web Audio 音效均由代码生成。"
+  en: "Zero-asset 60fps 3D WebGL and Three.js missile defense arcade game built with GPT-6.3 Astra: protect a neon harbor skyline from saturation rocket barrages using procedural shaders, CIWS tracer bursts, physics, and Web Audio."
+author: lastwhisper9312-creator
+repo:
+  url: https://github.com/lastwhisper9312-creator/astra-games
+  path: aftershock
+play:
+  url: https://lastwhisper9312-creator.github.io/astra-games/aftershock/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/lastwhisper9312-creator--astra-games--aftershock/cover.webp
+  preview: media/lastwhisper9312-creator--astra-games--aftershock/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - arcade
+  - shooter
+  - tower-defense
+  - shaders
+  - physics
+  - webaudio
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repo description and page metadata explicitly tag GPT-6.3 Astra zero-asset WebGL lab."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-15

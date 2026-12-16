@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: jonghyun-an
+name: Jonghyun An
+github: Jonghyun-An
+avatar: https://avatars.githubusercontent.com/u/30888112?v=4
+claimed: false

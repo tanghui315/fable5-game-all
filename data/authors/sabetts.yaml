@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: sabetts
+name: Shawn Betts
+github: sabetts
+avatar: https://avatars.githubusercontent.com/u/114847?v=4
+claimed: false

@@ -939,4 +939,115 @@
         zh: Claude Code 单文件生成（102 KB），主打霓虹六角玻璃穹顶、地面能量垫与慢镜头爆炸进球。
         en: Single-file build in Claude Code (102 KB) featuring a neon hex-glass dome, collectible boost pads, demolitions, and slow-motion goal explosions.
 
+- id: istanbul-bazaar-fps-4models
+  title:
+    zh: 伊斯坦布尔集市 3D 战术 FPS · 四模型单文件对决
+    en: Istanbul Bazaar 3D Tactical FPS (4-Model One-Shot Duel)
+  summary:
+    zh: 同一份伊斯坦布尔大巴扎 3D 第一人称战术射击提示词交给 Claude Fable 5.2、Claude Opus 5.5、Gemini 4 Neon 与 Gemini 4 Carbon 在零人工修改下单文件一次直出，直接横向体验四款模型的枪战手感与街景还原。
+    en: Four frontier models (Claude Fable 5.2, Claude Opus 5.5, Gemini 4 Neon, Gemini 4 Carbon) built a single-file Three.js tactical FPS from the exact same Istanbul bazaar prompt with zero human edits.
+  prompt_summary:
+    zh: 单文件 index.html 构建 Three.js 3D 战术 FPS：还原带拱廊店铺、木箱与 A/B 双包点的伊斯坦布尔集市街道，包含 5 名巡逻射击 AI 机器人、1 分 55 秒回合计时、HUD 击杀提示及 Web Audio 合成音效。
+    en: Build a single-file index.html Three.js 3D tactical FPS set in an Istanbul bazaar street with A/B bomb sites, five patrolling AI bots, HUD kill feed, 1:55 round timer, and synthesized Web Audio.
+  prompt_url: https://github.com/zafylmz/yapay-zeka-fps-testi#tur-1-komutu-ayr%C4%B1nt%C4%B1l%C4%B1
+  repo_url: https://github.com/zafylmz/yapay-zeka-fps-testi
+  author: zafylmz
+  date: "2026-12-16"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      game_id: zafylmz--yapay-zeka-fps-testi--tur1-fable
+      title:
+        zh: Çarşı Baskını (Fable 5.2)
+        en: Carsi Baskini (Fable 5.2)
+      play_url: https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/fable-5.2/
+      embeddable: true
+      repo_path: tur1/fable-5.2
+      turns: 1
+      duration_min: 14
+      note:
+        zh: Claude Code 默认推理约 14 分钟单文件一次完成，带脚步声吸引警戒机制。
+        en: Built one-shot in ~14 min with Claude Code; enemies react to running footsteps and gunfire.
+    - id: opus-5-5
+      model: Claude Opus 5.5
+      game_id: zafylmz--yapay-zeka-fps-testi--tur1-opus
+      title:
+        zh: Çarşı (Opus 5.5)
+        en: Carsi (Opus 5.5)
+      play_url: https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/opus-5.5/
+      embeddable: true
+      repo_path: tur1/opus-5.5
+      turns: 1
+      duration_min: 23
+      note:
+        zh: Claude Code 默认推理约 23 分钟单文件完成，集市商铺招牌与石板广场质感饱满。
+        en: Built one-shot in ~23 min with Claude Code featuring richly textured market stalls and cobblestone square.
+    - id: gemini-4-neon
+      model: Gemini 4 Neon
+      game_id: zafylmz--yapay-zeka-fps-testi--tur1-neon
+      title:
+        zh: Çarşı Harekâtı (Gemini 4 Neon)
+        en: Carsi Harekati (Gemini 4 Neon)
+      play_url: https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-4/
+      embeddable: true
+      repo_path: tur1/neon-4
+      turns: 1
+      duration_min: 5
+      note:
+        zh: Google Antigravity 约 5 分钟极速直出，节奏明快支持跳跃与 Shift 静步。
+        en: Fastest round build (~5 min) in Google Antigravity with jump and Shift walk controls.
+    - id: gemini-4-carbon
+      model: Gemini 4 Carbon
+      game_id: zafylmz--yapay-zeka-fps-testi--tur1-carbon
+      title:
+        zh: Çarşı Operasyonu (Gemini 4 Carbon)
+        en: Carsi Operasyonu (Gemini 4 Carbon)
+      play_url: https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-carbon/
+      embeddable: true
+      repo_path: tur1/neon-carbon
+      turns: 1
+      duration_min: 13
+      note:
+        zh: Google Antigravity 约 13 分钟完成，划分香料广场（A）与旅店庭院（B）双区域。
+        en: Built in ~13 min in Google Antigravity with named Spice Square (A) and Han Courtyard (B) callouts.
+
+- id: survivors-like-duel
+  title:
+    zh: LOOPURR vs TAILBITE · 幸存者绕圈割草双模型对决
+    en: LOOPURR vs TAILBITE (Codex GPT-6.3 vs Claude Fable 5.2)
+  summary:
+    zh: 同一份幸存者类（Survivors-like）简报分别交给 OpenAI Codex（GPT-6.3 Astra）与 Anthropic Claude（Fable 5.2）自主立项实现：对比毛线猫绕圈抓灰尘与蟒蛇咬尾吞噬鬼魂两款完整可玩佳作。
+    en: One survivors-like brief given independently to OpenAI Codex (GPT-6.3 Astra) and Anthropic Claude (Fable 5.2) — compare a yarn-looping cat against a tail-biting serpent right in your browser.
+  prompt_summary:
+    zh: 基于相同幸存者动作简报自主构思题材并完整交付网页端游戏，同时适配键鼠与移动端触控，零安装零登录即开即玩。
+    en: Take a shared survivors-like brief from concept to finished browser game supporting desktop and touch controls with zero install or login.
+  repo_url: https://github.com/Jonghyun-An/ai-game-duel
+  author: jonghyun-an
+  date: "2026-12-16"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: jonghyun-an--ai-game-duel--loopurr
+      title:
+        zh: LOOPURR (GPT-6.3 Astra)
+        en: LOOPURR (GPT-6.3 Astra)
+      play_url: https://jonghyun-an.github.io/ai-game-duel/loopurr/
+      embeddable: true
+      repo_path: loopurr
+      note:
+        zh: OpenAI Codex（gpt-6.3-astra）出品：拖拽毛线划出闭合圆环一网打尽灰尘军团，带换装衣橱与每日挑战。
+        en: Built with GPT-6.3 Astra in Codex — loop yarn around dust swarms with a cat closet and daily challenge mode.
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      game_id: jonghyun-an--ai-game-duel--tailbite
+      title:
+        zh: TAILBITE (Fable 5.2)
+        en: TAILBITE (Fable 5.2)
+      play_url: https://jonghyun-an.github.io/ai-game-duel/tailbite/
+      embeddable: true
+      repo_path: tailbite
+      note:
+        zh: Anthropic Claude（Fable 5.2）出品：控制灵蛇绕群鬼成环后咬尾触发大范围吞噬暴击与突变构筑。
+        en: Built with Claude Fable 5.2 — coil a serpent around spirit packs and bite your tail to trigger combo swallows and mutations.
+
 

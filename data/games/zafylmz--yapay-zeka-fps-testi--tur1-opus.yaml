@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zafylmz--yapay-zeka-fps-testi--tur1-opus
+slug: carsi-opus
+kind: game
+status: published
+title:
+  zh: Çarşı · 伊斯坦布尔集市 FPS（Opus 5.5）
+  en: "Carsi (Opus 5.5)"
+summary:
+  zh: "由 Claude Opus 5.5 基于同一段伊斯坦布尔集市提示词单文件一次生成的 Three.js 3D 战术 FPS（耗时约 23 分钟）：在拱廊街巷、木箱掩体与 A/B 区域之间在 1 分 55 秒回合内歼灭 5 名敌方机器人。"
+  en: "Single-file Three.js 3D tactical FPS generated one-shot in ~23 minutes by Claude Opus 5.5 from the shared Istanbul bazaar prompt: clear five patrolling bots across Sites A and B within a 1:55 round timer with procedural Web Audio."
+author: zafylmz
+repo:
+  url: https://github.com/zafylmz/yapay-zeka-fps-testi
+  path: tur1/opus-5.5
+play:
+  url: https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/opus-5.5/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zafylmz--yapay-zeka-fps-testi--tur1-opus/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - fps
+  - first-person
+  - shooter
+  - single-file
+  - one-prompt
+  - model-duel
+  - webaudio
+  - procedural
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "README publishes verbatim Round 1 prompt, ~23 min runtime, and Claude Code / Opus 5.5 build without human edits."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/zafylmz/yapay-zeka-fps-testi#tur-1-komutu-ayr%C4%B1nt%C4%B1l%C4%B1
+  turns: 1
+  duration_min: 23
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-16

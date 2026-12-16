@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: maximusmaximus--ant-colony-gingerbread-mansion-sim--web
+slug: ant-colony-gingerbread
+kind: demo
+status: published
+title:
+  zh: 姜饼豪宅蚁群生态 3D 模拟
+  en: Ant Colony Gingerbread Mansion Sim
+summary:
+  zh: "由 Gemini 4 Neon 在 Google Antigravity 打造的 Three.js 四面剖视生态盒 3D 模拟：观察切叶蚁、火蚁、木工蚁与收获蚁在玻璃剖面土壤中实时挖掘隧道，并成群攀入维多利亚风姜饼豪宅啃食糖果与糖霜。"
+  en: "Interactive Three.js 3D diorama built with Gemini 4 Neon in Google Antigravity: watch four distinct ant species dig real-time subterranean tunnels inside a four-sided glass cutaway terrarium and swarm a multi-room Victorian gingerbread mansion."
+author: maximusmaximus
+repo:
+  url: https://github.com/maximusmaximus/ant-colony-gingerbread-mansion-sim
+play:
+  url: https://maximusmaximus.github.io/ant-colony-gingerbread-mansion-sim/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/maximusmaximus--ant-colony-gingerbread-mansion-sim--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - simulation
+  - sandbox
+  - procedural
+  - lighting
+  - ai
+controls:
+  - mouse
+mobile: false
+model:
+  name: gemini-neon-4
+  evidence: L2
+  evidence_notes: "Repo description and HANDOFF.md explicitly specify Google Antigravity / Gemini 4 Neon."
+generation:
+  tool: Google Antigravity
+  prompt_url: https://github.com/maximusmaximus/ant-colony-gingerbread-mansion-sim/blob/main/SPEC.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-16
+  published_at: 2026-12-16
