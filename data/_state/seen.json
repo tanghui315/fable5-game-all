@@ -158,6 +158,11 @@
     "last_seen": "2026-12-07T13:33:22.292Z",
     "pushed_at": null
   },
+  "driftproofhq/driftproof": {
+    "repo": "driftproofhq/driftproof",
+    "last_seen": "2026-12-16T14:33:56.888Z",
+    "pushed_at": null
+  },
   "durableprogramming/durable-llm-registry": {
     "repo": "durableprogramming/durable-llm-registry",
     "last_seen": "2026-12-07T13:33:40.813Z",
@@ -254,6 +259,11 @@
     "repo": "finderchangchang/cloud-stunt-3d",
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-11T07:02:42Z"
+  },
+  "frankzweers11/nunkichannels": {
+    "repo": "frankzweers11/nunkichannels",
+    "last_seen": "2026-12-16T14:34:17.134Z",
+    "pushed_at": null
   },
   "furkiozknn/cini-ustasi": {
     "repo": "furkiozknn/cini-ustasi",
@@ -492,8 +502,8 @@
   },
   "nexu-io/opengame": {
     "repo": "nexu-io/opengame",
-    "last_seen": "2026-12-14T19:24:54.589Z",
-    "pushed_at": "2026-12-14T18:57:19Z"
+    "last_seen": "2026-12-16T14:33:20.241Z",
+    "pushed_at": "2026-12-16T14:15:12Z"
   },
   "nickthelegend/hydra-minecraft": {
     "repo": "nickthelegend/hydra-minecraft",
