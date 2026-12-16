@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:32:42.091Z",
+  "updated_at": "2026-12-16T15:30:55.827Z",
   "games": {
     "0xchuckstock--hoppy-meadow--web": {
       "plays_7d": 0,
@@ -14,6 +14,12 @@
       "plays_total": 4
     },
     "akcodez--night-dash--web": {
+      "plays_7d": 4,
+      "plays_prev_7d": 0,
+      "plays_30d": 4,
+      "plays_total": 4
+    },
+    "ammosu--aurelia-isle-of-light--web": {
       "plays_7d": 2,
       "plays_prev_7d": 0,
       "plays_30d": 2,
@@ -26,10 +32,10 @@
       "plays_total": 1
     },
     "astlouis44--afterlight-piscine-des-ormes--web": {
-      "plays_7d": 5,
+      "plays_7d": 9,
       "plays_prev_7d": 0,
-      "plays_30d": 5,
-      "plays_total": 5
+      "plays_30d": 9,
+      "plays_total": 9
     },
     "asv3nd3r--fruit-blade--web": {
       "plays_7d": 1,
@@ -44,6 +50,12 @@
       "plays_total": 3
     },
     "avaterxxx--pelican-ride-3d-hub--gpt-6-3-astra": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "az9713--opus-5-5-music-visualization--husk": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
@@ -67,6 +79,12 @@
       "plays_30d": 1,
       "plays_total": 1
     },
+    "dylanler--monsoon-2099-chowkit--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "dylanler--myvi-vice-kl--web": {
       "plays_7d": 2,
       "plays_prev_7d": 0,
@@ -80,10 +98,10 @@
       "plays_total": 1
     },
     "ebukadev--slopwater--web": {
-      "plays_7d": 19,
+      "plays_7d": 20,
       "plays_prev_7d": 0,
-      "plays_30d": 19,
-      "plays_total": 19
+      "plays_30d": 20,
+      "plays_total": 20
     },
     "eddizege--nightshift-fable--web": {
       "plays_7d": 3,
@@ -122,10 +140,10 @@
       "plays_total": 1
     },
     "harshit-dixit-ai--aura-farmer-6-3--web": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 2,
-      "plays_total": 2
+      "plays_30d": 3,
+      "plays_total": 3
     },
     "huiskylabs--cold-smoke--web": {
       "plays_7d": 3,
@@ -152,16 +170,28 @@
       "plays_total": 1
     },
     "jaydev-27--india-follow-the-sun--web": {
-      "plays_7d": 4,
-      "plays_prev_7d": 0,
-      "plays_30d": 4,
-      "plays_total": 4
-    },
-    "joji228--skyglide--web": {
       "plays_7d": 5,
       "plays_prev_7d": 0,
       "plays_30d": 5,
       "plays_total": 5
+    },
+    "jfhelin--a-very-fusion-christmas--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "jjguai166--black-tide-planet--game": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "joji228--skyglide--web": {
+      "plays_7d": 6,
+      "plays_prev_7d": 0,
+      "plays_30d": 6,
+      "plays_total": 6
     },
     "jsnnsa--orrow--web": {
       "plays_7d": 1,
@@ -200,10 +230,10 @@
       "plays_total": 1
     },
     "kevintngo--starglade--web": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 2,
-      "plays_total": 2,
+      "plays_30d": 3,
+      "plays_total": 3,
       "upvotes_total": 1
     },
     "kevintngo--voidlight--web": {
@@ -236,6 +266,12 @@
       "plays_30d": 2,
       "plays_total": 2
     },
+    "mausertheking--ai-rocket-battle--codex": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "modelbehavioryt--claude-vs-chatgpt-ai-games--chatgpt": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
@@ -266,6 +302,12 @@
       "plays_30d": 1,
       "plays_total": 1
     },
+    "oofangoo--meridian--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "oorbitproductivity-oss--horizon-run--web": {
       "plays_7d": 3,
       "plays_prev_7d": 0,
@@ -290,6 +332,12 @@
       "plays_30d": 3,
       "plays_total": 3
     },
+    "protocol314--cyberpunk-building-design--nexus": {
+      "plays_7d": 2,
+      "plays_prev_7d": 0,
+      "plays_30d": 2,
+      "plays_total": 2
+    },
     "robinduckett--boo-mas--boo-mas": {
       "plays_7d": 0,
       "plays_prev_7d": 1,
@@ -297,10 +345,10 @@
       "plays_total": 1
     },
     "ryanbowie--bellweather--web": {
-      "plays_7d": 1,
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 1,
-      "plays_total": 1
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "s-shigel--ignition--web": {
       "plays_7d": 1,
@@ -308,7 +356,19 @@
       "plays_30d": 1,
       "plays_total": 1
     },
+    "sabetts--floating-island-slop-deepseek1214--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "sashatchersunov6-rgb--lisenok-game--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
+    "smkou--larkspur-front-desk--web": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
@@ -321,10 +381,10 @@
       "plays_total": 1
     },
     "starknightt--firefly-jar--web": {
-      "plays_7d": 1,
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 1,
-      "plays_total": 1
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "starknightt--jungle-trail--web": {
       "plays_7d": 1,
@@ -333,10 +393,10 @@
       "plays_total": 1
     },
     "starknightt--rollercoaster--web": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 2,
-      "plays_total": 2
+      "plays_30d": 3,
+      "plays_total": 3
     },
     "starknightt--volcano-run--web": {
       "plays_7d": 1,
@@ -363,10 +423,10 @@
       "plays_total": 2
     },
     "techkwon--gpt63-oneshot-bench--racing": {
-      "plays_7d": 1,
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 1,
-      "plays_total": 1
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "tetriss22--dead-summer--web": {
       "plays_7d": 0,
@@ -399,10 +459,10 @@
       "plays_total": 1
     },
     "xikhar--blight--web": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 2,
-      "plays_total": 2
+      "plays_30d": 3,
+      "plays_total": 3
     },
     "xikhar--emberwick-demo--web": {
       "plays_7d": 4,
