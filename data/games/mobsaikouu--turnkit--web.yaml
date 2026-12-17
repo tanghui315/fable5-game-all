@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mobsaikouu--turnkit--web
+slug: turnkit
+kind: demo
+status: published
+title:
+  zh: Turnkit · Rust + WASM 3D WCA 魔方模拟器
+  en: Turnkit 3D WCA Puzzle Simulator
+summary:
+  zh: "由 GPT-6.3 Astra 从零编写的 Rust + WebAssembly 3D WCA 异形魔方模拟器：纯浏览器运行无需外部服务，支持拖拽观察多款魔方、输入标准公式序列播放动画、变速调试与自定义步骤。"
+  en: "From-scratch Rust and WebAssembly 3D WCA twisty puzzle simulator built with GPT-6.3 Astra: inspect puzzles in 3D, run standard move sequences, adjust playback speed, and test manual turns directly in the browser."
+author: mobsaikouu
+repo:
+  url: https://github.com/MOBSAIKOUU/turnkit
+  license: MIT
+play:
+  url: https://turnkit-gules.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mobsaikouu--turnkit--web/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - puzzle
+  - wasm
+  - simulation
+  - mouse
+  - single-player
+controls:
+  - mouse
+  - keyboard
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repo description explicitly states 'A from-scratch Rust library for 3D WCA puzzle previews made using Astra 6.3'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-15

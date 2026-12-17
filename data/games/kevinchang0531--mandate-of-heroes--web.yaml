@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevinchang0531--mandate-of-heroes--web
+slug: mandate-of-heroes
+kind: game
+status: published
+title:
+  zh: 天命群雄 · Mandate of Heroes 3D 三国 MOBA
+  en: Mandate of Heroes
+summary:
+  zh: "由 Claude Opus 5.5 协同开发的原创神话奇幻三国 5v5 浏览器 3D MOBA（Three.js）：包含 30 位武将、三路兵线与箭塔、三阶装备合成、小地图传送与回城系统、Web Audio 动态战鼓配乐及全功能移动端摇杆适配。"
+  en: "Original Three.js 5v5 mythic Three Kingdoms browser MOBA co-authored with Claude Opus 5.5: pick from 30 heroes across three lanes with 3-tier item crafting, minimap teleport, recall channels, synthesized Web Audio war drums, and full mobile controls."
+author: kevinchang0531
+repo:
+  url: https://github.com/kevinchang0531/mandate-of-heroes
+play:
+  url: https://kevinchang0531.github.io/mandate-of-heroes/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevinchang0531--mandate-of-heroes--web/cover.webp
+genre: strategy
+tags:
+  - 3d
+  - moba
+  - strategy
+  - fantasy
+  - threejs
+  - webaudio
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "Git commit history carries Co-Authored-By: Claude Opus 5.5 trailers across gameplay, audio, and skill animation commits."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-17

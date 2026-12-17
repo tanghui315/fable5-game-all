@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: smkou--model-liberty-opus--web
+slug: five-turns-of-the-cup
+kind: game
+status: published
+title:
+  zh: 五转之杯 · 焚城四重人生 (Opus 5.5)
+  en: Five Turns of the Cup (Opus 5.5)
+summary:
+  zh: "Model Liberties 四模型远古文明同题对决（Claude Opus 5.5 版）：以公元前 2600 年伊朗焚城（Shahr-i Sokhta）动画羊纹彩陶杯为灵感，透过琢石匠、仓官、驴队商人与陶工之子四条玩法各异的人生线并附 20 格古棋。"
+  en: "Claude Opus 5.5 entry in the Model Liberties ancient-civilization duel: live one year in Bronze Age Shahr-i Sokhta (Iran, c. 2600 BCE) through four distinct mechanics — lapis carving, ration sealing, caravan routing, and animated goblet painting — plus a 20-square board game."
+author: smkou
+repo:
+  url: https://github.com/SmKou/model-liberty-opus
+play:
+  url: https://smkou.github.io/model-liberty-opus/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/smkou--model-liberty-opus--web/cover.webp
+genre: simulation
+tags:
+  - simulation
+  - puzzle
+  - strategy
+  - model-duel
+  - one-prompt
+  - mobile
+  - touch
+  - single-player
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "opus.html publishes the exact Model Liberties prompt, model (Opus 5.5, medium effort), date (2026-12-17), and ending statement."
+generation:
+  prompt_url: https://github.com/SmKou/model-liberty-opus/blob/main/opus.html
+  turns: 1
+  notes: "Opus 5.5 (medium effort) one-prompt build for Model Liberties ancient-civilization duel."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-17

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: smkou--model-liberty-fable--web
+slug: cotton-and-tide
+kind: game
+status: published
+title:
+  zh: 棉与潮 · 苏佩谷四重人生 (Fable 5.2)
+  en: Cotton and Tide (Fable 5.2)
+summary:
+  zh: "Model Liberties 四模型远古文明同题对决（Claude Fable 5.2 版）：取材公元前 2600 年秘鲁海岸卡拉尔-苏佩文明，依次扮演渔夫、棉农、筑台者与结绳祭司经历四季气候与厄尔尼诺，附带考古史实说明。"
+  en: "Claude Fable 5.2 entry in the Model Liberties same-prompt ancient-civilization duel: experience Caral-Supe (Peru, c. 2600 BCE) through four interconnected lives — Fisher, Cotton Grower, Mound Builder, and Keeper of Cords — across seasons and El Nino years."
+author: smkou
+repo:
+  url: https://github.com/SmKou/model-liberty-fable
+play:
+  url: https://smkou.github.io/model-liberty-fable/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/smkou--model-liberty-fable--web/cover.webp
+genre: simulation
+tags:
+  - simulation
+  - strategy
+  - model-duel
+  - one-prompt
+  - mobile
+  - touch
+  - single-player
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "fable.html publishes the exact Model Liberties prompt, model (Fable 5.2, medium effort), date (2026-12-17), and ending statement."
+generation:
+  prompt_url: https://github.com/SmKou/model-liberty-fable/blob/main/fable.html
+  turns: 1
+  notes: "Fable 5.2 (medium effort) one-prompt build for Model Liberties ancient-civilization duel."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-17

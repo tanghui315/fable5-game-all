@@ -1893,5 +1893,75 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://cktang88.github.io/super-shot/": {
+    "checked_at": "2026-12-17T13:15:01.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://yamauchi-kaz.github.io/astra-6-3-games/": {
+    "checked_at": "2026-12-17T13:15:01.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kevinchang0531.github.io/mandate-of-heroes/": {
+    "checked_at": "2026-12-17T13:15:01.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://xfxf.github.io/dumbest-super-villains-game/": {
+    "checked_at": "2026-12-17T13:15:01.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://cinoitaly.github.io/Vespro-Il-bosco-Infestato/": {
+    "checked_at": "2026-12-17T13:15:01.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://turnkit-gules.vercel.app/": {
+    "checked_at": "2026-12-17T13:15:01.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://smkou.github.io/model-liberty-fable/": {
+    "checked_at": "2026-12-17T13:15:01.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://smkou.github.io/model-liberty-opus/": {
+    "checked_at": "2026-12-17T13:15:01.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://smkou.github.io/model-liberty-sonnet/caral/": {
+    "checked_at": "2026-12-17T13:15:01.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://smkou.github.io/model-liberty-haiku/liangzhu-game/": {
+    "checked_at": "2026-12-17T13:15:01.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

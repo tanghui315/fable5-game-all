@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: smkou--model-liberty-sonnet--web
+slug: four-lives-in-caral
+kind: game
+status: published
+title:
+  zh: 卡拉尔四重人生 (Sonnet 5.5)
+  en: Four Lives in Caral (Sonnet 5.5)
+summary:
+  zh: "Model Liberties 四模型远古文明同题对决（Claude Sonnet 5.5 版）：单文件呈现公元前 2600 年美洲最早古城卡拉尔的四位居民九年人生抉择，经 800 次自动模拟验证通关稳定性，附考古准确度说明。"
+  en: "Claude Sonnet 5.5 entry in the Model Liberties ancient-civilization duel: a single-file choice-driven simulation of four residents living nine-year arcs in ancient Caral (Peru, c. 2600 BCE), soak-tested across 800 simulated lives."
+author: smkou
+repo:
+  url: https://github.com/SmKou/model-liberty-sonnet
+  path: caral
+play:
+  url: https://smkou.github.io/model-liberty-sonnet/caral/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/smkou--model-liberty-sonnet--web/cover.webp
+genre: simulation
+tags:
+  - simulation
+  - strategy
+  - single-file
+  - model-duel
+  - one-prompt
+  - mobile
+  - touch
+  - single-player
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: sonnet-5.5
+  evidence: L3
+  evidence_notes: "sonnet.md publishes the exact Model Liberties prompt, model (Sonnet 5.5, medium effort), date (2026-12-17), and ending statement."
+generation:
+  prompt_url: https://github.com/SmKou/model-liberty-sonnet/blob/main/sonnet.md
+  turns: 1
+  notes: "Sonnet 5.5 (medium effort) single-file build for Model Liberties ancient-civilization duel."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-17

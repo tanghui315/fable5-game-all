@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: smkou--model-liberty-haiku--web
+slug: water-and-jade
+kind: game
+status: published
+title:
+  zh: 水与玉 · 良渚平原生活模拟 (Haiku 5.5)
+  en: "Water & Jade: Liangzhu Plain (Haiku 5.5)"
+summary:
+  zh: "Model Liberties 四模型远古文明同题对决（Claude Haiku 5.5 版）：以公元前 3300–2300 年长江下游良渚文化为舞台，单文件还原稻作水利、玉琮玉璧与高台聚落的多视角日常生存模拟。"
+  en: "Claude Haiku 5.5 entry in the Model Liberties ancient-civilization duel: a single-file multi-character life simulation set in the Liangzhu culture of the lower Yangtze (c. 3300-2300 BCE), exploring paddy rice, waterworks, and jade craft."
+author: smkou
+repo:
+  url: https://github.com/SmKou/model-liberty-haiku
+  path: liangzhu-game
+play:
+  url: https://smkou.github.io/model-liberty-haiku/liangzhu-game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/smkou--model-liberty-haiku--web/cover.webp
+genre: simulation
+tags:
+  - simulation
+  - strategy
+  - single-file
+  - model-duel
+  - one-prompt
+  - mobile
+  - touch
+  - single-player
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: haiku-5.5
+  evidence: L3
+  evidence_notes: "haiku.md publishes the exact Model Liberties prompt, model (Haiku 5.5 Medium), date (2026-12-17), and ending statement."
+generation:
+  prompt_url: https://github.com/SmKou/model-liberty-haiku/blob/main/haiku.md
+  turns: 1
+  notes: "Haiku 5.5 Medium single-file build for Model Liberties ancient-civilization duel."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-17

@@ -34,6 +34,13 @@ export const MODEL_CATALOG = {
     vendor: 'Anthropic',
     aliases: ['claude sonnet 5.5', 'sonnet 5.5', 'sonnet-5.5', 'sonnet 5-5'],
   },
+  'haiku-5.5': {
+    id: 'haiku-5.5',
+    displayName: 'Claude Haiku 5.5',
+    shortName: 'Haiku 5.5',
+    vendor: 'Anthropic',
+    aliases: ['claude haiku 5.5', 'haiku 5.5', 'haiku-5.5', 'haiku 5-5'],
+  },
   'gpt-6.2': {
     id: 'gpt-6.2',
     displayName: 'GPT-6.2 Astra',

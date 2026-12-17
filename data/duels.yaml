@@ -1133,5 +1133,71 @@
         zh: "ololo 会话 TY4ODX（评审 557 分）：驾驶 Vespera GT-7 挑战 12 弯 Solaris Circuit 赛道与 AI 对手。"
         en: "ololo session TY4ODX (557 judge pts) — Vespera GT-7 on the 12-point Solaris Circuit."
 
+- id: ancient-civilization-sim-4models
+  title:
+    zh: Model Liberties · 远古文明模拟四模型同题对决
+    en: "Model Liberties: Ancient Civilization Sim (4-Model Claude Duel)"
+  summary:
+    zh: 完全相同的单次提示词交给 Claude Fable 5.2、Opus 5.5、Sonnet 5.5 与 Haiku 5.5（均为 Medium 推理）各自挑选冷门史前古文明打造半小时生活模拟：分别演绎秘鲁苏佩谷、伊朗焚城、卡拉尔与长江下游良渚平原。
+    en: The exact same single prompt given to Claude Fable 5.2, Opus 5.5, Sonnet 5.5, and Haiku 5.5 (all at medium effort) — pick a poorly known civilization older than 1000 BCE and build a multi-perspective browser life simulation, producing Caral-Supe, Shahr-i Sokhta, Caral, and Liangzhu builds.
+  prompt_summary:
+    zh: 挑选一个公元前 1000 年以前的冷门古文明，打造托管于 GitHub Pages、多角色视角、可游玩约半小时的日常生活模拟小游戏，并附上历史准确度免责声明。
+    en: Pick a poorly known ancient civilization older than 1000 BCE and build a multi-character GitHub Pages life simulation game lasting around 30 minutes, complete with a historical accuracy disclaimer.
+  prompt_url: https://github.com/SmKou/model-liberty-sonnet/blob/main/sonnet.md
+  repo_url: https://github.com/SmKou/model-liberty-opus
+  author: smkou
+  date: "2026-12-17"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      game_id: smkou--model-liberty-fable--web
+      title:
+        zh: 棉与潮 (Fable 5.2)
+        en: Cotton and Tide (Fable 5.2)
+      play_url: https://smkou.github.io/model-liberty-fable/
+      embeddable: true
+      turns: 1
+      note:
+        zh: 演绎秘鲁苏佩谷文明的渔夫、棉农、筑台者与结绳祭司四段季节循环。
+        en: Four interconnected seasonal lives in Caral-Supe (Peru, c. 2600 BCE) with El Nino cycles.
+    - id: opus-5-5
+      model: Claude Opus 5.5
+      game_id: smkou--model-liberty-opus--web
+      title:
+        zh: 五转之杯 (Opus 5.5)
+        en: Five Turns of the Cup (Opus 5.5)
+      play_url: https://smkou.github.io/model-liberty-opus/
+      embeddable: true
+      turns: 1
+      note:
+        zh: 以伊朗焚城青铜文化为舞台，融合琢石、仓账、商队与动画彩陶杯四重玩法及 20 格古棋。
+        en: Bronze Age Shahr-i Sokhta (Iran) with four distinct mini-games plus a 20-square board game.
+    - id: sonnet-5-5
+      model: Claude Sonnet 5.5
+      game_id: smkou--model-liberty-sonnet--web
+      title:
+        zh: 卡拉尔四重人生 (Sonnet 5.5)
+        en: Four Lives in Caral (Sonnet 5.5)
+      play_url: https://smkou.github.io/model-liberty-sonnet/caral/
+      embeddable: true
+      repo_path: caral
+      turns: 1
+      note:
+        zh: 单文件打造卡拉尔古城九年抉择模拟，并经 800 次自动对局验证通关稳定性。
+        en: Single-file Caral nine-year simulation soak-tested across 800 automated runs.
+    - id: haiku-5-5
+      model: Claude Haiku 5.5
+      game_id: smkou--model-liberty-haiku--web
+      title:
+        zh: 水与玉 (Haiku 5.5)
+        en: "Water & Jade (Haiku 5.5)"
+      play_url: https://smkou.github.io/model-liberty-haiku/liangzhu-game/
+      embeddable: true
+      repo_path: liangzhu-game
+      turns: 1
+      note:
+        zh: 聚焦长江下游良渚文化，以单文件还原稻作治水、玉雕工坊与祭司家族十五年变迁。
+        en: Single-file Liangzhu culture simulation exploring paddy rice, embankment works, and jade carving.
+
 
 

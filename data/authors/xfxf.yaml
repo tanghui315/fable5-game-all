@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: xfxf
+name: Ryan Verner
+github: xfxf
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/138684?v=4
+claimed: false

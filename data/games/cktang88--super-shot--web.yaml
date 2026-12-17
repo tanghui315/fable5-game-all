@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: cktang88--super-shot--web
+slug: last-shot
+kind: game
+status: published
+title:
+  zh: Last Shot · 墨红时间停滞 FPS
+  en: Last Shot
+summary:
+  zh: "GPT-6.3 Astra 打造的高对比墨黑朱红钴蓝风格第一人称动作射击游戏：站立静止时世界时间降至 7% 慢动作，闪避飞弹、投掷道具夺枪反杀，包含 9 名迷你 Boss、28 项图鉴收藏、HDR 印刷网点特效与移动端触控适配。"
+  en: "Stylized black-ink, vermilion, and cobalt first-person tactical shooter built with GPT-6.3 Astra: standing still slows time to 7% speed as you dodge incoming fire, toss props to disarm foes, face 9 minibosses, and unlock a 28-item compendium."
+author: cktang88
+repo:
+  url: https://github.com/cktang88/super-shot
+play:
+  url: https://cktang88.github.io/super-shot/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/cktang88--super-shot--web/cover.webp
+  preview: media/cktang88--super-shot--web/preview.webp
+genre: shooter
+tags:
+  - 3d
+  - fps
+  - first-person
+  - shooter
+  - boss-fight
+  - lighting
+  - post-processing
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repo description explicitly states 'inspired by SuperHot, made by Astra 6.3' with full playable build."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-15

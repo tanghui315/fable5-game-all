@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: xfxf--dumbest-super-villains-game--web
+slug: villain-brawl
+kind: game
+status: published
+title:
+  zh: Villain Brawl · 街机搞笑反派格斗
+  en: Villain Brawl
+summary:
+  zh: "以 GPT-6.3 Astra 能力实验为初衷打造的荒诞讽刺风键盘街机格斗游戏：10 名虚构动物与机械反派角色，支持单人 5 关街机锦标赛（带回合强化词条与 Boss 战）、同机双人对战、随机混沌掉落与半速精彩回放。"
+  en: "Tongue-in-cheek keyboard arcade fighter built as a GPT-6.3 Astra experiment: 10 satirical animal and machine villains with 1P Arcade ladder and boss bouts, 2P local versus, chaos drops, timed parries, and half-speed replay."
+author: xfxf
+repo:
+  url: https://github.com/xfxf/dumbest-super-villains-game
+play:
+  url: https://xfxf.github.io/dumbest-super-villains-game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/xfxf--dumbest-super-villains-game--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - arena
+  - boss-fight
+  - multiplayer
+  - keyboard
+  - canvas
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repo description and README explicitly state 'built for fun as an Astra 6.3 experiment'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-17
