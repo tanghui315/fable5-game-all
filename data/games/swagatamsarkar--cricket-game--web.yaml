@@ -4,16 +4,16 @@ slug: arcade-cricket
 kind: game
 status: published
 title:
-  zh: "3D 街机板球联赛 · Arcade Cricket"
-  en: Arcade Cricket 3D
+  zh: "3D 街机板球联赛 · Prime Time Cricket"
+  en: Prime Time Cricket (Arcade Cricket 3D)
 summary:
   zh: "Three.js + Vite 打造的风格化 3D 板球街机游戏：在国际与 T20 虚构联赛中和 AI 打满两局完整比赛，包含猜边、击球、投球、超级加赛、实时解说字幕与赛场欢呼音效（纯键盘操作）。"
   en: "A stylized 3D arcade cricket game (Three.js + Vite): play a full two-innings match against the AI across fictional international and T20 leagues with toss, batting, bowling, super overs, commentary ticker, and crowd audio (keyboard only)."
 author: swagatamsarkar
 repo:
-  url: https://github.com/SwagatamSarkar/cricket-game
+  url: https://github.com/SwagatamSarkar/prime-time-cricket
 play:
-  url: https://swagatamsarkar.github.io/cricket-game/
+  url: https://swagatamsarkar.github.io/prime-time-cricket/
   embeddable: true
   mirror_url: null
 media:

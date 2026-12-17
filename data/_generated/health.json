@@ -1450,13 +1450,6 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://swagatamsarkar.github.io/cricket-game/": {
-    "checked_at": "2026-12-16T15:28:46.032Z",
-    "status": "broken",
-    "http_status": 404,
-    "embeddable": true,
-    "consecutive_failures": 2
-  },
   "https://car-game-fable-5-test.vercel.app/": {
     "checked_at": "2026-12-16T15:28:46.032Z",
     "status": "ok",
@@ -1896,6 +1889,13 @@
   },
   "https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/": {
     "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://swagatamsarkar.github.io/prime-time-cricket/": {
+    "checked_at": "2026-12-17T06:04:47.524Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,

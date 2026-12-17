@@ -285,6 +285,9 @@ export const zh: Record<MessageKey, string> = {
   'collection.answerSummary':
     '截至 {date}，票根（stubhall.com）共收录 {count} 款使用 {model} 生成且可直接游玩的浏览器作品（游戏 {gameCount} 款、技术演示 {demoCount} 款），其中 {receiptCount} 款附带制作过程数据（{l3Count} 款 L3 公开提示词或日志），{mobileCount} 款适配手机端。',
   'collection.compareHeading': '{model} 同题横向对比',
+  'collection.duelsHeading': '{model} 同题模型擂台',
+  'collection.duelsLede':
+    '同一份提示词横向对比 {model} 与其他前沿模型的实机作品，打开即玩并投票。',
   'collection.otherModels': '浏览其他模型合集',
   'collection.faqTitle': '常见问题（FAQ）',
   'collection.faqCountQ': '目前共收录多少款 {model} 生成的网页游戏？',

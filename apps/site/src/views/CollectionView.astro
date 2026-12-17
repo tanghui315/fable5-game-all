@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import GameCard from '../components/GameCard.astro';
 import {
   SITE_URL,
+  duelsForModel,
   formatCost,
   formatCount,
   gameTitle,
@@ -18,6 +19,7 @@ import {
 import { modelDisplayName, modelShortName } from '../lib/models.mjs';
 import {
   comparePath,
+  duelDetailPath,
   duelsPath,
   localePath,
   modelPath,
@@ -58,6 +60,8 @@ const modelComparisons =
   kind === 'model'
     ? modelComparisonPairs().filter((pair) => pair.modelA === value || pair.modelB === value)
     : [];
+const modelDuels = kind === 'model' ? duelsForModel(value) : [];
+const featuredModelDuels = modelDuels.slice(0, 3);
 const peerModels =
   kind === 'model' ? qualifyingModels().filter((entry) => entry.model !== value) : [];
 const asOfDate = latestPublishedDate(games) ?? new Date().toISOString().slice(0, 10);
@@ -243,6 +247,45 @@ const homeHref = localePath(lang, '/');
   <div class="game-grid">
     {games.map((view) => <GameCard view={view} lang={lang} />)}
   </div>
+
+  {
+    featuredModelDuels.length > 0 && (
+      <section class="home-duels" aria-labelledby="collection-duels-title">
+        <div class="home-duels-head">
+          <div>
+            <h2 class="home-duels-heading" id="collection-duels-title">
+              {t(lang, 'collection.duelsHeading', { model: label })}
+            </h2>
+            <p class="home-duels-lede">{t(lang, 'collection.duelsLede', { model: label })}</p>
+          </div>
+          <a class="home-duels-all" href={localePath(lang, duelsPath())}>
+            {t(lang, 'home.duelsAll', { count: modelDuels.length })}
+          </a>
+        </div>
+        <ul class="home-duel-grid" role="list">
+          {featuredModelDuels.map((duel) => {
+            const shownContenders = duel.contenders.slice(0, 3);
+            const extraCount = duel.contenders.length - shownContenders.length;
+            return (
+              <li class="home-duel-item">
+                <a class="home-duel-card" href={localePath(lang, duelDetailPath(duel.id))}>
+                  <div class="home-duel-models">
+                    {shownContenders.map((c) => (
+                      <span class="home-duel-pill">{c.model}</span>
+                    ))}
+                    {extraCount > 0 && <span class="home-duel-pill">+{extraCount}</span>}
+                  </div>
+                  <h3 class="home-duel-title">{duel.title[lang]}</h3>
+                  <p class="home-duel-prompt">{duel.prompt_summary[lang]}</p>
+                  <span class="home-duel-cta">{t(lang, 'home.duelsCardCta')}</span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    )
+  }
 
   {
     modelFaqs.length > 0 && (

@@ -292,6 +292,9 @@ export const en = {
   'collection.answerSummary':
     'As of {date}, Stub (stubhall.com) lists {count} live, browser-playable entries made with {model} ({gameCount} games, {demoCount} tech demos), {receiptCount} with published generation receipts ({l3Count} at L3) and {mobileCount} mobile-compatible.',
   'collection.compareHeading': 'Compare {model} head-to-head',
+  'collection.duelsHeading': '{model} same-prompt duels',
+  'collection.duelsLede':
+    'Play {model} head-to-head against peer models built from the exact same prompt and cast a vote.',
   'collection.otherModels': 'Other AI model hubs',
   'collection.faqTitle': 'Frequently asked questions',
   'collection.faqCountQ': 'How many browser games made with {model} are playable here?',
