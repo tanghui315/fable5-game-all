@@ -18,6 +18,7 @@ import {
   allDuels,
   evidenceLabel,
   getSiteData,
+  listedGames,
   median,
   modelBenchmarkSummary,
   modelComparisonPairs,
@@ -39,6 +40,7 @@ import {
   safeJsonLd,
 } from '../src/lib/seo';
 import { collectHashes } from '../src/integrations/headers.mjs';
+import { isNoindexHtml, walkHtml } from '../src/integrations/sitemap.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const tempBase = path.join(here, '.tmp-seo');
@@ -258,5 +260,51 @@ describe('SEO helpers & JSON-LD', () => {
     expect(zhDefault).toBe(
       '证据等级 L1（作者自述）：作者在帖子、README 或提交说明中声明所用模型。',
     );
+  });
+
+  it('detects robots noindex meta tags without matching body text', () => {
+    expect(isNoindexHtml('<head><meta name="robots" content="noindex, follow"></head>')).toBe(true);
+    expect(
+      isNoindexHtml("<head><meta content='NOINDEX' name='robots' /></head>"),
+    ).toBe(true);
+    expect(
+      isNoindexHtml('<head><meta name="description" content="noindex test"></head><body>noindex</body>'),
+    ).toBe(false);
+  });
+
+  it('omits noindex pages and 404.html when walking built HTML for the sitemap', () => {
+    mkdirSync(tempBase, { recursive: true });
+    const dir = mkdtempSync(path.join(tempBase, 'sitemap-'));
+    mkdirSync(path.join(dir, 'g', 'live-game'), { recursive: true });
+    mkdirSync(path.join(dir, 'g', 'archived-game'), { recursive: true });
+    mkdirSync(path.join(dir, 'a', 'empty-author'), { recursive: true });
+    mkdirSync(path.join(dir, 'pagefind'), { recursive: true });
+
+    writeFileSync(path.join(dir, 'index.html'), '<html><head></head><body>home</body></html>');
+    writeFileSync(path.join(dir, '404.html'), '<html><head><meta name="robots" content="noindex, follow"></head></html>');
+    writeFileSync(path.join(dir, 'g', 'live-game', 'index.html'), '<html><head></head><body>live</body></html>');
+    writeFileSync(
+      path.join(dir, 'g', 'archived-game', 'index.html'),
+      '<html><head><meta name="robots" content="noindex, follow"></head><body>archived</body></html>',
+    );
+    writeFileSync(
+      path.join(dir, 'a', 'empty-author', 'index.html'),
+      '<html><head><meta name="robots" content="noindex, follow"></head><body>empty</body></html>',
+    );
+    writeFileSync(path.join(dir, 'pagefind', 'index.html'), '<html><head></head></html>');
+
+    expect(walkHtml(dir).sort()).toEqual(['/', '/g/live-game/']);
+  });
+
+  it('excludes archived and broken entries from listedGames()', () => {
+    const data = getSiteData();
+    const listedIds = new Set(listedGames().map((view) => view.game.id));
+    for (const view of data.games) {
+      if (view.game.status !== 'published' || view.isBroken) {
+        expect(listedIds.has(view.game.id)).toBe(false);
+      } else {
+        expect(listedIds.has(view.game.id)).toBe(true);
+      }
+    }
   });
 });

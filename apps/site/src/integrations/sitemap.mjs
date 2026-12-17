@@ -9,7 +9,18 @@ const SITE = 'https://stubhall.com';
 const EXCLUDED_COLLECTION_TAGS = new Set(['fable', 'web']);
 const MIN_COLLECTION_GAMES = 5;
 
-function walkHtml(dir, base = '') {
+const META_TAG_RE = /<meta\b[^>]*>/gi;
+const ROBOTS_NAME_RE = /\bname\s*=\s*(['"])robots\1/i;
+const NOINDEX_CONTENT_RE = /\bcontent\s*=\s*(['"])[^'"]*\bnoindex\b[^'"]*\1/i;
+
+export function isNoindexHtml(html) {
+  for (const [tag] of html.matchAll(META_TAG_RE)) {
+    if (ROBOTS_NAME_RE.test(tag) && NOINDEX_CONTENT_RE.test(tag)) return true;
+  }
+  return false;
+}
+
+export function walkHtml(dir, base = '') {
   const urls = [];
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     if (entry.name.startsWith('.') || entry.name === 'pagefind') continue;
@@ -18,9 +29,13 @@ function walkHtml(dir, base = '') {
     if (entry.isDirectory()) {
       urls.push(...walkHtml(full, rel));
     } else if (entry.name === 'index.html') {
-      urls.push(`/${base ? `${base}/` : ''}`);
+      if (!isNoindexHtml(readFileSync(full, 'utf8'))) {
+        urls.push(`/${base ? `${base}/` : ''}`);
+      }
     } else if (entry.name.endsWith('.html') && entry.name !== '404.html') {
-      urls.push(`/${rel}`);
+      if (!isNoindexHtml(readFileSync(full, 'utf8'))) {
+        urls.push(`/${rel}`);
+      }
     }
   }
   return urls;
@@ -58,13 +73,13 @@ function buildLastmodMap() {
 
   for (const game of games) {
     const isBroken = generated.health[game.play.url]?.status === 'broken';
+    if (game.status !== 'published' || isBroken) continue;
+
     const date = game.source.published_at ?? game.source.discovered_at;
 
-    // Detail URLs exist for all entries (including archived).
+    // Archived and broken entries are noindex and omitted from the sitemap.
     map.set(`/g/${game.slug}/`, date);
     map.set(`/zh/g/${game.slug}/`, date);
-
-    if (game.status !== 'published' || isBroken) continue;
 
     if (date > siteLatest) siteLatest = date;
     maxDate(map, `/a/${game.author}/`, date);

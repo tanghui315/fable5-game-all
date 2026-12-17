@@ -164,6 +164,7 @@ export const en = {
   'player.loaded': 'Game loaded',
   'player.broken': 'The original address is temporarily unavailable.',
   'player.brokenChecked': 'The original address is temporarily unavailable (last checked: {date}).',
+  'player.archived': 'This entry has been archived because the original game address is no longer reachable.',
   'player.noscriptBefore': 'The player needs JavaScript. You can ',
   'player.noscriptLink': 'open it in a new tab',
   'player.noscriptAfter': '.',

@@ -165,6 +165,7 @@ export const zh: Record<MessageKey, string> = {
   'player.loaded': '游戏已加载',
   'player.broken': '原地址暂时打不开。',
   'player.brokenChecked': '原地址暂时打不开（上次检查：{date}）。',
+  'player.archived': '该作品原地址已失效，现已归档下线。',
   'player.noscriptBefore': '播放器需要 JavaScript。你可以',
   'player.noscriptLink': '新窗口打开',
   'player.noscriptAfter': '。',

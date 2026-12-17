@@ -18,6 +18,7 @@ import {
   gameTitle,
   getSiteData,
   hasCoverArt,
+  isListed,
   qualifyingModelSet,
   qualifyingTagSet,
   sameRepoGames,
@@ -40,6 +41,8 @@ const view = data.byId.get(id);
 if (!view) throw new Error(`unknown game id: ${id}`);
 
 const game = view.game;
+const isArchived = game.status === 'archived';
+const isUnavailable = !isListed(view);
 const title = gameTitle(view, lang);
 const summary = gameSummary(view, lang);
 const author = view.author;
@@ -95,15 +98,16 @@ const playsSummary =
   description={summary}
   lang={lang}
   path={gamePath(game.slug)}
-  pagefindBody
+  pagefindBody={!isUnavailable}
+  noindex={isUnavailable}
   ogImage={ogImage}
   ogImageAlt={ogImage ? t(lang, 'common.coverAlt', { title }) : undefined}
-  jsonLd={gameJsonLd(lang, view, hasModelPage)}
+  jsonLd={isUnavailable ? undefined : gameJsonLd(lang, view, hasModelPage)}
 >
   <a class="detail-back" href={homeHref} data-pagefind-ignore>{t(lang, 'common.backToAll')}</a>
 
   {
-    view.isBroken ? (
+    isUnavailable ? (
       <div class="game-player" data-pagefind-ignore>
         <div class="player-stage">
           <img
@@ -116,9 +120,11 @@ const playsSummary =
           />
         </div>
         <p class="player-message">
-          {checkedAt
-            ? t(lang, 'player.brokenChecked', { date: checkedAt })
-            : t(lang, 'player.broken')}
+          {isArchived
+            ? t(lang, 'player.archived')
+            : checkedAt
+              ? t(lang, 'player.brokenChecked', { date: checkedAt })
+              : t(lang, 'player.broken')}
         </p>
         {game.repo && (
           <div class="player-actions">
@@ -141,42 +147,50 @@ const playsSummary =
       />
     )
   }
-  <noscript data-pagefind-ignore>
-    <p class="player-message">
-      {t(lang, 'player.noscriptBefore')}<a href={game.play.url}>{t(lang, 'player.noscriptLink')}</a>{t(lang, 'player.noscriptAfter')}
-    </p>
-  </noscript>
+  {
+    !isUnavailable && (
+      <noscript data-pagefind-ignore>
+        <p class="player-message">
+          {t(lang, 'player.noscriptBefore')}<a href={game.play.url}>{t(lang, 'player.noscriptLink')}</a>{t(lang, 'player.noscriptAfter')}
+        </p>
+      </noscript>
+    )
+  }
 
   <div class="detail-layout">
     <div class="detail-main">
       <h1 class="detail-title marquee" data-pagefind-meta="title">{title}</h1>
       <p class="detail-summary">{summary}</p>
 
-      <div class="detail-actions" data-pagefind-ignore>
-        <UpvoteButton
-          client:load
-          gameId={game.id}
-          lang={lang}
-          initialCount={view.popularity?.upvotes_total ?? 0}
-          strings={{
-            label: t(lang, 'upvote.label'),
-            votedLabel: t(lang, 'upvote.voted'),
-            ariaLabel: t(lang, 'upvote.aria'),
-            statusAdded: t(lang, 'upvote.recorded'),
-            statusAlready: t(lang, 'upvote.already'),
-          }}
-        />
-        {
-          primaryDuel && (
-            <div class="detail-duel-banner">
-              <span>{t(lang, 'detail.duelBanner')}</span>
-              <a href={localePath(lang, duelDetailPath(primaryDuel.id))}>
-                {t(lang, 'detail.duelCta')}
-              </a>
-            </div>
-          )
-        }
-      </div>
+      {
+        (!isUnavailable || primaryDuel) && (
+          <div class="detail-actions" data-pagefind-ignore>
+            {!isUnavailable && (
+              <UpvoteButton
+                client:load
+                gameId={game.id}
+                lang={lang}
+                initialCount={view.popularity?.upvotes_total ?? 0}
+                strings={{
+                  label: t(lang, 'upvote.label'),
+                  votedLabel: t(lang, 'upvote.voted'),
+                  ariaLabel: t(lang, 'upvote.aria'),
+                  statusAdded: t(lang, 'upvote.recorded'),
+                  statusAlready: t(lang, 'upvote.already'),
+                }}
+              />
+            )}
+            {primaryDuel && (
+              <div class="detail-duel-banner">
+                <span>{t(lang, 'detail.duelBanner')}</span>
+                <a href={localePath(lang, duelDetailPath(primaryDuel.id))}>
+                  {t(lang, 'detail.duelCta')}
+                </a>
+              </div>
+            )}
+          </div>
+        )
+      }
 
       <div class="detail-facts">
         <p class="fact">
@@ -335,7 +349,7 @@ const playsSummary =
           />
         )
       }
-      <BadgeCard lang={lang} slug={game.slug} />
+      {!isUnavailable && <BadgeCard lang={lang} slug={game.slug} />}
     </aside>
   </div>
 
