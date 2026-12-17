@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: bigal1486--solaris-pinball--web
+slug: solaris-pinball
+kind: game
+status: published
+title:
+  zh: SOLARIS N°4 · 装饰艺术精密钟表弹珠台
+  en: SOLARIS N°4 Pinball
+summary:
+  zh: "由 Gemini 4 Neon 与 Nano Banana 3 联合打造的 1930 年代装饰艺术钟表机械弹珠台：基于 17 张像素对齐棚拍素材，搭载动态遮罩光效、480Hz 物理引擎、实时五层 3D 爆炸拆解与可拖拽 X 射线激光透视。"
+  en: "Playable 1930s Art-Deco horological pinball machine built with Gemini 4 Neon and Nano Banana 3: 17 pixel-locked studio renders, dynamic light-masking, 480Hz physics, live 5-layer Explode 3D view, and a draggable X-Ray laser."
+author: bigal1486
+repo:
+  url: https://github.com/BigAL1486/solaris-pinball
+play:
+  url: https://bigal1486.github.io/solaris-pinball/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/bigal1486--solaris-pinball--web/cover.webp
+  preview: media/bigal1486--solaris-pinball--web/preview.webp
+genre: arcade
+tags:
+  - arcade
+  - pinball
+  - 3d
+  - physics
+  - lighting
+  - canvas
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gemini-neon-4
+  evidence: L2
+  evidence_notes: "Repo description explicitly states 'Built with Gemini 4 Neon + Nano Banana 3'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-14

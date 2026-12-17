@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: rainxinss
+name: Rainxinss
+github: Rainxinss
+avatar: https://avatars.githubusercontent.com/u/123061645?v=4
+claimed: false

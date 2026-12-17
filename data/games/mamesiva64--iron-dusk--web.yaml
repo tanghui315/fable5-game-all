@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mamesiva64--iron-dusk--web
+slug: iron-dusk
+kind: game
+status: published
+title:
+  zh: IRON DUSK · 铁幕黄昏 3D 坦克巷战
+  en: IRON DUSK
+summary:
+  zh: "使用 GPT-6.3 Astra 与 Three.js r187 打造的 3D 可破坏城市坦克波次生存游戏：从夕阳余晖打到月夜街灯，建筑外壁可分段轰塌、每颗负重轮随废墟坡度独立起伏，支持桌面键鼠与手机双摇杆。"
+  en: "3D urban tank survival shooter built with GPT-6.3 Astra and Three.js r187: battle endless waves from dusk into moonlit night across destructible city blocks with terrain-following tank treads on desktop or twin-stick mobile."
+author: mamesiva64
+repo:
+  url: https://github.com/mamesiva64/iron-dusk
+play:
+  url: https://mamesiva64.github.io/iron-dusk/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mamesiva64--iron-dusk--web/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - shooter
+  - action
+  - threejs
+  - webgl
+  - physics
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README credits table lists 'GPT-6.3-Astra' for AI coding and testing."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-14

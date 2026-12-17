@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: kaihuatang
+name: Kaihua Tang
+github: KaihuaTang
+website: https://kaihuatang.github.io/
+avatar: https://avatars.githubusercontent.com/u/24402685?v=4
+claimed: false

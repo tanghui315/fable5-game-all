@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: rwrife
+name: Ryan Rife
+github: rwrife
+website: https://www.infinityball.com
+avatar: https://avatars.githubusercontent.com/u/1685329?v=4
+claimed: false

@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rainxinss--vitreum--web
+slug: vitreum
+kind: game
+status: published
+title:
+  zh: VITREUM · 威尼斯彩绘玻璃金缮物理谜题
+  en: VITREUM — Cut Reality Like Stained Glass
+summary:
+  zh: "Claude Fable 5.2 主导设计、GPT-6.3 Astra 负责 60Hz 物理与 Tone.js 音效、Gemini 4 Carbon 打造 GLSL 着色器的三模型协作解谜游戏：切割、旋转彩窗碎片改变局部重力，以金缮焊回世界或震碎成 32 片玻璃。"
+  en: "Venetian stained-glass & Kintsugi WebGL2 physics-puzzle game built by a 3-AI alliance (Claude Fable 5.2 game design, GPT-6.3 Astra 60Hz physics & Tone.js audio, Gemini 4 Carbon GLSL shaders): cut, rotate, weld, and shatter living reality across 6 levels and sandbox."
+author: rainxinss
+repo:
+  url: https://github.com/Rainxinss/vitreum
+play:
+  url: https://rainxinss.github.io/vitreum/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rainxinss--vitreum--web/cover.webp
+genre: puzzle
+tags:
+  - puzzle
+  - physics
+  - threejs
+  - webgl
+  - shaders
+  - webaudio
+  - single-player
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: "README 'Built By The 3-AI Alliance' credits Claude Fable 5.2 as Chief Game Designer & level architect, GPT-6.3 Astra for 60Hz physics/audio, and Gemini 4 Carbon for GLSL shaders."
+generation:
+  notes: "3-AI alliance: Claude Fable 5.2 (design & levels), GPT-6.3 Astra (60Hz physics & Tone.js audio), Gemini 4 Carbon (GLSL shaders)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-13

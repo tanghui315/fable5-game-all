@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rwrife--racing-game--web
+slug: slipstream-96
+kind: game
+status: published
+title:
+  zh: Slipstream 96 · 96 式头盔视角方程式
+  en: Slipstream 96
+summary:
+  zh: "GPT-6.3 Astra（GitHub Copilot + Godot 4.8）对照真实车载录像经多轮视觉评审打磨的广角头盔视角竞速：发车排在 10 车末尾，在 4.43 公里赛道上用三圈超越全部对手，还原胶片颗粒、过曝高光与镜头畸变。"
+  en: "Wide-angle helmet-cam open-wheel racer built in Godot 4.8 with GPT-6.3 Astra via GitHub Copilot against real onboard footage: start 10th on a standing grid and carve through traffic over three laps of a 4.43 km circuit."
+author: rwrife
+repo:
+  url: https://github.com/rwrife/racing-game
+play:
+  url: https://rwrife.github.io/racing-game/?play
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rwrife--racing-game--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - racing
+  - driving
+  - first-person
+  - godot
+  - webgl
+  - gamepad
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README states 'Built in Godot 4.8 with GitHub Copilot using Astra 6.3 (GPT-6.3 Astra)' and publishes the full original prompt."
+generation:
+  tool: GitHub Copilot
+  prompt_url: https://github.com/rwrife/racing-game#original-prompt
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-15

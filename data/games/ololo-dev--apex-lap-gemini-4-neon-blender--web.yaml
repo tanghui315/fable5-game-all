@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ololo-dev--apex-lap-gemini-4-neon-blender--web
+slug: apex-lap-neon
+kind: game
+status: published
+title:
+  zh: Apex Lap · Solaris Circuit（Gemini 4 Neon）
+  en: "Apex Lap: Solaris Circuit (Gemini 4 Neon)"
+summary:
+  zh: "Gemini 4 Neon 在 Antigravity CLI 中通过 Blender MCP 建模并单会话完成的三回合制 3D 竞速（评审 557 分）：驾驶 Vespera GT-7 驰骋 12 弯 Solaris Circuit，配备追尾视角、确定性自动巡航与计时赛。"
+  en: "3D browser racing game built by Gemini 4 Neon in Antigravity CLI with Blender MCP in a single ololo session (557 pts): race the Vespera GT-7 on the 12-point Solaris Circuit with chase camera, deterministic autopilot, and lap timing."
+author: ololo-dev
+repo:
+  url: https://github.com/ololo-dev/apex-lap-gemini-4-neon-blender
+play:
+  url: https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ololo-dev--apex-lap-gemini-4-neon-blender--web/cover.webp
+  preview: media/ololo-dev--apex-lap-gemini-4-neon-blender--web/preview.webp
+genre: racing
+tags:
+  - 3d
+  - racing
+  - driving
+  - threejs
+  - webgl
+  - blender
+  - model-duel
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: gemini-neon-4
+  evidence: L2
+  evidence_notes: "README states built by Gemini 4 Neon (high, in Antigravity CLI) with Blender MCP in one ololo session (TY4ODX, 557 points)."
+generation:
+  tool: Antigravity CLI
+  runs: 1
+  notes: "ololo.dev session TY4ODX (3 timed rounds, 557 judge points, Blender MCP glTF assets)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-11-25

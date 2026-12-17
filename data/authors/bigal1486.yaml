@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: bigal1486
+name: Alex Hansen
+github: BigAL1486
+x: BigAL1486
+website: https://loopedinapp.io
+avatar: https://avatars.githubusercontent.com/u/366747244?v=4
+claimed: false

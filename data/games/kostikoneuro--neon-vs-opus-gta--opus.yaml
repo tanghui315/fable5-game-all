@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--neon-vs-opus-gta--opus
+slug: last-light-vesperra
+kind: game
+status: published
+title:
+  zh: "Last Light: a Vesperra story（Opus 5.5 版 GTA 对决）"
+  en: "Last Light: a Vesperra story (Claude Opus 5.5)"
+summary:
+  zh: "Claude Opus 5.5 经 6 阶段同题提示词（累计 3 小时 12 分钟、约 $61.2 API 折算）从零打造的 3D 开放城市犯罪动作游戏，与 Gemini 4 Neon 同题正面交锋。"
+  en: "Open-world 3D GTA-style browser crime game built by Claude Opus 5.5 across the exact same six staged prompts (3h 12m, $61.2 API-equivalent) facing off against Gemini 4 Neon."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/neon-vs-opus-gta
+  path: 06-trailer/opus
+play:
+  url: https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--neon-vs-opus-gta--opus/cover.webp
+genre: action
+tags:
+  - 3d
+  - open-world
+  - driving
+  - action
+  - threejs
+  - webgl
+  - model-duel
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "README documents every stage prompt, duration (3h 12m), and API-equivalent cost ($61.2) for Claude Opus 5.5."
+generation:
+  prompt_url: https://github.com/KostiKoNeuro/neon-vs-opus-gta/tree/main/prompts
+  turns: 6
+  duration_min: 192
+  cost_usd: 61.2
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-14

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ololo-dev--apex-lap-gemini-4-carbon-blender--web
+slug: apex-lap-carbon
+kind: game
+status: published
+title:
+  zh: Apex Lap · Sundial Autodrome（Gemini 4 Carbon）
+  en: "Apex Lap: Sundial Autodrome (Gemini 4 Carbon)"
+summary:
+  zh: "Gemini 4 Carbon 在 Antigravity CLI 中通过 Blender MCP 建模并单会话完成的三回合制 3D 竞速（评审 420 分）：驾驶 Helion RS-7 挑战 12 弯 Sundial Autodrome 赛道，带氮气加速与离线物理校验。"
+  en: "3D browser racing game built by Gemini 4 Carbon in Antigravity CLI with Blender MCP in a single ololo session (420 pts): drive the Helion RS-7 around the 12-turn Sundial Autodrome circuit with boost and deterministic physics."
+author: ololo-dev
+repo:
+  url: https://github.com/ololo-dev/apex-lap-gemini-4-carbon-blender
+play:
+  url: https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ololo-dev--apex-lap-gemini-4-carbon-blender--web/cover.webp
+  preview: media/ololo-dev--apex-lap-gemini-4-carbon-blender--web/preview.webp
+genre: racing
+tags:
+  - 3d
+  - racing
+  - driving
+  - threejs
+  - webgl
+  - blender
+  - model-duel
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: gemini-4
+  evidence: L2
+  evidence_notes: "README states built by Gemini 4 Carbon (high, in Antigravity CLI) with Blender MCP in one ololo session (KTKJOQ, 420 points)."
+generation:
+  tool: Antigravity CLI
+  runs: 1
+  notes: "ololo.dev session KTKJOQ (3 timed rounds, 420 judge points, Blender MCP glTF assets)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-07

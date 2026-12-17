@@ -1050,4 +1050,88 @@
         zh: Anthropic Claude（Fable 5.2）出品：控制灵蛇绕群鬼成环后咬尾触发大范围吞噬暴击与突变构筑。
         en: Built with Claude Fable 5.2 — coil a serpent around spirit packs and bite your tail to trigger combo swallows and mutations.
 
+- id: neon-vs-opus-gta
+  title:
+    zh: 开放世界 GTA 犯罪都市 · Gemini 4 Neon vs Claude Opus 5.5
+    en: Open-World GTA Crime City (Gemini 4 Neon vs Claude Opus 5.5)
+  summary:
+    zh: 同一套 6 阶段提示词交给 Gemini 4 Neon 与 Claude Opus 5.5 各自从零搭建 3D 城市、加入车流路人、改造为犯罪动作游戏、根据玩家反馈修复并剪出游戏内预告片，双版本均可在线试玩并公开精确耗时与费用。
+    en: Gemini 4 Neon and Claude Opus 5.5 received the same six-stage prompt sequence — build a 3D city, bring it to life, turn it into a crime game, patch player complaints, add a map, and cut an in-game trailer — with full cost and timing receipts.
+  prompt_summary:
+    zh: 6 个阶段渐进式提示词：3D 城市搭建 → 昼夜交通与路人 → 犯罪任务与追逐 → 玩家反馈修复与自由模式 → 小地图与本地化 → 游戏内实时预告片。
+    en: "Six sequential prompts: 3D city from scratch -> day/night traffic & pedestrians -> crime missions -> player-feedback patch -> map & localization -> in-game trailer."
+  prompt_url: https://github.com/KostiKoNeuro/neon-vs-opus-gta/tree/main/prompts
+  repo_url: https://github.com/KostiKoNeuro/neon-vs-opus-gta
+  author: kostikoneuro
+  date: "2026-12-14"
+  contenders:
+    - id: gemini-4-neon
+      model: Gemini 4 Neon
+      game_id: kostikoneuro--neon-vs-opus-gta--neon
+      title:
+        zh: "Solmara: Sun & Sirens (Gemini 4 Neon)"
+        en: "Solmara: Sun & Sirens (Gemini 4 Neon)"
+      play_url: https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/
+      embeddable: true
+      repo_path: 06-trailer/neon
+      turns: 7
+      duration_min: 282
+      cost_usd: 56.9
+      note:
+        zh: 6 阶段 + 1 轮修错共约 4 小时 42 分钟（API 折算 $56.9），日光热带都市 Solmara、车流与警匪追逐节奏紧凑。
+        en: Six stages + bugfix in 4h 42m ($56.9 API-equivalent) — sunlit tropical Solmara with traffic, police chases, and missions.
+    - id: opus-5-5
+      model: Claude Opus 5.5
+      game_id: kostikoneuro--neon-vs-opus-gta--opus
+      title:
+        zh: "Last Light: a Vesperra story (Opus 5.5)"
+        en: "Last Light: a Vesperra story (Claude Opus 5.5)"
+      play_url: https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/
+      embeddable: true
+      repo_path: 06-trailer/opus
+      turns: 6
+      duration_min: 192
+      cost_usd: 61.2
+      note:
+        zh: 6 阶段共 3 小时 12 分钟（API 折算 $61.2），霓虹夜景 Vesperra 剧情氛围浓郁，内置多种载具与自由漫游玩具面板。
+        en: Six stages in 3h 12m ($61.2 API-equivalent) — moody night city Vesperra featuring rich story beats and a free-roam vehicle sandbox.
+
+- id: apex-lap-carbon-vs-neon
+  title:
+    zh: Apex Lap 3D 竞速 · Gemini 4 Carbon vs Gemini 4 Neon（Blender MCP）
+    en: Apex Lap 3D Racing (Gemini 4 Carbon vs Gemini 4 Neon · Blender MCP)
+  summary:
+    zh: 同在 ololo.dev 的 Apex Lap 三回合 3D 赛车命题下，Gemini 4 Carbon 与 Gemini 4 Neon 分别通过 Antigravity CLI 调用 Blender MCP 建模并导出 glTF 赛道与赛车，直接对比两代 Gemini 4 的 3D 资产质感与竞速手感。
+    en: Same three-round ololo.dev Apex Lap brief built with Blender MCP in Antigravity CLI — compare Gemini 4 Carbon (Helion RS-7, 420 pts) against Gemini 4 Neon (Vespera GT-7, 557 pts) side by side.
+  prompt_summary:
+    zh: 三回合限时命题（单圈驾驶 → 对手竞速 → 速度感强化），需使用 Blender MCP 制作 3D 车辆与赛道资产并在浏览器 Three.js 中可玩运行。
+    en: Three timed rounds (drive a lap, race rivals, make it feel fast) with Blender MCP 3D assets exported to glTF and playable in Three.js.
+  repo_url: https://github.com/ololo-dev/apex-lap-gemini-4-carbon-blender
+  author: ololo-dev
+  date: "2026-12-07"
+  contenders:
+    - id: gemini-4-carbon
+      model: Gemini 4 Carbon
+      game_id: ololo-dev--apex-lap-gemini-4-carbon-blender--web
+      title:
+        zh: Sundial Autodrome · Helion RS-7 (Gemini 4 Carbon)
+        en: "Apex Lap: Sundial Autodrome (Gemini 4 Carbon)"
+      play_url: https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/
+      embeddable: true
+      note:
+        zh: "ololo 会话 KTKJOQ（评审 420 分）：驾驶 Helion RS-7 驰骋 12 弯 Sundial Autodrome 赛道。"
+        en: "ololo session KTKJOQ (420 judge pts) — Helion RS-7 on the 12-turn Sundial Autodrome circuit."
+    - id: gemini-4-neon
+      model: Gemini 4 Neon
+      game_id: ololo-dev--apex-lap-gemini-4-neon-blender--web
+      title:
+        zh: Solaris Circuit · Vespera GT-7 (Gemini 4 Neon)
+        en: "Apex Lap: Solaris Circuit (Gemini 4 Neon)"
+      play_url: https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/
+      embeddable: true
+      note:
+        zh: "ololo 会话 TY4ODX（评审 557 分）：驾驶 Vespera GT-7 挑战 12 弯 Solaris Circuit 赛道与 AI 对手。"
+        en: "ololo session TY4ODX (557 judge pts) — Vespera GT-7 on the 12-point Solaris Circuit."
+
+
 

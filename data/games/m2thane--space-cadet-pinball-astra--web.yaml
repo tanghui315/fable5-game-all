@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: m2thane--space-cadet-pinball-astra--web
+slug: space-cadet-pinball-astra
+kind: game
+status: published
+title:
+  zh: 3D 太空弹球 · Space Cadet（GPT-6.3 Astra）
+  en: "3D Pinball: Space Cadet (GPT-6.3 Astra)"
+summary:
+  zh: "GPT-6.3 Astra 仅凭一段 YouTube 实机视频关键帧与频谱图、在零外部贴图零音频下自主还原的 83 KB 纯 Canvas + WebAudio 经典弹球：480Hz 子步进物理、任务系统、AI 自动演示与 V 键 X-Ray 碰撞体透视。"
+  en: "83 KB zero-asset HTML5 Canvas + WebAudio recreation of the 1995 Windows XP 3D Pinball: Space Cadet built autonomously by GPT-6.3 Astra from gameplay video keyframes and spectrogram, with 480Hz physics, auto-play AI, and X-Ray collider view."
+author: m2thane
+repo:
+  url: https://github.com/M2tHane/space-cadet-pinball-astra
+play:
+  url: https://m2thane.github.io/space-cadet-pinball-astra/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/m2thane--space-cadet-pinball-astra--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - pinball
+  - physics
+  - canvas
+  - webaudio
+  - procedural
+  - retro
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README attributes autonomous implementation & visual self-verification to OpenAI GPT-6.3 Astra (codex-cli 0.177.4, persistent reasoning) with prompt orchestration by Gemini 4 Neon."
+generation:
+  tool: Codex
+  notes: "codex-cli 0.177.4 with reasoning_effort = persistent; stress-tested across 1,200 simulated pinball games."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-15

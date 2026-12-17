@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rezait00--port-solana--web
+slug: port-solana
+kind: game
+status: published
+title:
+  zh: Port Solana · 公元万年程序化未来港城
+  en: Port Solana — 10 000 CE
+summary:
+  zh: "由 10 个 GPT-6.3 Astra 智能体分工开发、Claude Opus 5.5 统筹审校的零外部资源 Three.js 开放世界未来城：11 个城区、分层浮空车流、2 万架无人机群、完整轨道火箭发射与昼夜雷雨循环。"
+  en: "Procedural Three.js open-world sci-fi city built by ten GPT-6.3 Astra agents orchestrated by Claude Opus 5.5: explore 11 districts on foot or by flying car amid tiered sky lanes, a 20,000-drone murmuration, weather cycles, and a full orbital launch."
+author: rezait00
+repo:
+  url: https://github.com/RezAIT00/port-solana
+play:
+  url: https://rezait00.github.io/port-solana/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rezait00--port-solana--web/cover.webp
+genre: sandbox
+tags:
+  - 3d
+  - open-world
+  - sandbox
+  - driving
+  - threejs
+  - webgl
+  - procedural
+  - atmospheric
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 'How it was made' states Port Solana was built by ten GPT-6.3 Astra coding agents orchestrated and reviewed by Claude Opus 5.5."
+generation:
+  notes: "10 GPT-6.3 Astra coding agents orchestrated and benchmark-reviewed by Claude Opus 5.5."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-13

@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevin11kaikai--liejing-tiga--web
+slug: liejing-tiga
+kind: game
+status: published
+title:
+  zh: 《裂境》迪迦 VS 哥尔赞
+  en: "Liejing: Tiga vs Golza"
+summary:
+  zh: "由 GPT-6.3 Astra 打造的《奥特曼格斗进化 3》致敬 3D 浏览器格斗游戏：在雾峰市街操控迪迦复合、强力、空中三形态连招变身，释放哉佩利敖光线与迪拉休姆光流，支持手机触屏、键鼠与 PS5 手柄。"
+  en: "3D browser fighting game inspired by Ultraman Fighting Evolution 3, built with GPT-6.3 Astra: switch between Tiga's Multi, Power, and Sky types to chain combos and unleash finishers against Golza with keyboard, mouse, touch, or PS5 controller."
+author: kevin11kaikai
+repo:
+  url: https://github.com/Kevin11Kaikai/liejing-tiga
+play:
+  url: https://kevin11kaikai.github.io/liejing-tiga/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevin11kaikai--liejing-tiga--web/cover.webp
+genre: fighting
+tags:
+  - 3d
+  - fighting
+  - action
+  - webgl
+  - gamepad
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repo description and README explicitly state 'built with GPT 6.3 Astra'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-16

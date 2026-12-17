@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: m2thane
+name: Jochee
+github: M2tHane
+avatar: https://avatars.githubusercontent.com/u/83757644?v=4
+claimed: false

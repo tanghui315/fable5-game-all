@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--neon-vs-opus-gta--neon
+slug: solmara-sun-and-sirens
+kind: game
+status: published
+title:
+  zh: "Solmara: Sun & Sirens（Gemini 4 Neon 版 GTA 对决）"
+  en: "Solmara: Sun & Sirens (Gemini 4 Neon)"
+summary:
+  zh: "Gemini 4 Neon 经 6 阶段同题提示词（累计 4 小时 42 分钟、约 $56.9 API 折算）从零打造的 3D 开放城市犯罪动作游戏：驾驶、街头任务、昼夜交通与游戏内预告片模式。"
+  en: "Open-world 3D GTA-style browser crime game built by Gemini 4 Neon across six staged prompts (4h 42m, $56.9 API-equivalent) in a head-to-head showdown against Claude Opus 5.5."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/neon-vs-opus-gta
+  path: 06-trailer/neon
+play:
+  url: https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--neon-vs-opus-gta--neon/cover.webp
+genre: action
+tags:
+  - 3d
+  - open-world
+  - driving
+  - action
+  - threejs
+  - webgl
+  - model-duel
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gemini-neon-4
+  evidence: L3
+  evidence_notes: "README documents every stage prompt, duration (4h 42m + 28m bugfix), and API-equivalent cost ($56.9) for Gemini 4 Neon."
+generation:
+  prompt_url: https://github.com/KostiKoNeuro/neon-vs-opus-gta/tree/main/prompts
+  turns: 7
+  duration_min: 282
+  cost_usd: 56.9
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-14

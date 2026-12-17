@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: yamauchi-kaz--astra-6-3-games-rpg--web
+slug: lantern-of-the-stars
+kind: game
+status: published
+title:
+  zh: 星渡之灯 · Lantern of the Stars
+  en: Lantern of the Stars
+summary:
+  zh: "使用 GPT-6.3 Astra 打造的日式奇幻短篇浏览器 RPG：天空港町的灯塔在归航之夜熄灭，操控守灯人卢卡与光之精灵皮诺探索城镇、指令战斗并追寻白色羽翼，内置 7 首原创 BGM 与自动存档。"
+  en: "Short fantasy browser RPG made with GPT-6.3 Astra: when the lighthouse of a floating harbor town goes dark, guide keeper Luka and light spirit Pino through exploration and command battles with 7 original BGM tracks and auto-save."
+author: yamauchi-kaz
+repo:
+  url: https://github.com/Yamauchi-Kaz/astra-6-3-games-rpg
+play:
+  url: https://yamauchi-kaz.github.io/astra-6-3-games-rpg/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/yamauchi-kaz--astra-6-3-games-rpg--web/cover.webp
+  preview: media/yamauchi-kaz--astra-6-3-games-rpg--web/preview.webp
+genre: rpg
+tags:
+  - rpg
+  - adventure
+  - narrative
+  - music
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repo name (astra-6-3-games-rpg) and description explicitly state 'OpenAI 6.3 Astraで制作したゲーム'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-15

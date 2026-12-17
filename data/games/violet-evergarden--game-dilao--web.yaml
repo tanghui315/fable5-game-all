@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: violet-evergarden--game-dilao--web
+slug: abyss-dungeon
+kind: game
+status: published
+title:
+  zh: 深渊地牢 · Abyss Dungeon
+  en: Abyss Dungeon
+summary:
+  zh: "零外部图片、音频与字体文件的 H5 像素风 Roguelike 地牢游戏，由 DeepSeek V4.1 Flash（70.2% 任务）与 MiniMax M4 协作完成并公开完整 API 调用统计报告：Three.js 正交 WebGL 世界渲染、动态光照迷雾、连击与 Boss 战。"
+  en: "Zero-asset pixel Roguelike dungeon crawler rendered with Three.js orthographic WebGL and procedural audio, built via DeepSeek V4.1 Flash (70.2% of tasks) + MiniMax M4 with a full published token/task usage log."
+author: violet-evergarden
+repo:
+  url: https://github.com/violet-evergarden/game_dilao
+play:
+  url: https://violet-evergarden.github.io/game_dilao/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/violet-evergarden--game-dilao--web/cover.webp
+  preview: media/violet-evergarden--game-dilao--web/preview.webp
+genre: dungeon-crawler
+tags:
+  - pixel-art
+  - roguelike
+  - dungeon-crawler
+  - threejs
+  - webgl
+  - procedural
+  - webaudio
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: deepseek-4.1
+  evidence: L3
+  evidence_notes: "docs/model-usage-report.md records 1,429 actual DeepSeek-Flash API calls (70.2% of 47 tasks, 55.08 CNY) plus 168 MiniMax-M4 architecture/review calls."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/violet-evergarden/game_dilao/blob/main/docs/model-usage-report.md
+  notes: "DeepSeek-Flash handled 33/47 tasks (70.2%, ~55.08 CNY) alongside MiniMax-M4 for architecture & review (14/47 tasks, ~49.15 CNY)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-17

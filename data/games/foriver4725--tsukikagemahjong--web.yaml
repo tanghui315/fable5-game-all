@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: foriver4725--tsukikagemahjong--web
+slug: tsukikage-mahjong
+kind: game
+status: published
+title:
+  zh: 月影麻雀 · Tsukikage Mahjong
+  en: Tsukikage Mahjong
+summary:
+  zh: "使用 GPT-6.3 Astra 打造的零依赖日式立直麻将网页版：支持三麻/四麻、一局/东风/半庄赛制、三档难度 NPC、听牌余张提示与本地续盘，并提供单 HTML 离线版。"
+  en: "Full-featured browser Riichi Mahjong game built with GPT-6.3 Astra: supports 3-player and 4-player rules, tonpuusen/hanchan matches, three AI skill tiers, tenpai wait hints, and local save resume."
+author: foriver4725
+repo:
+  url: https://github.com/foriver4725/TsukikageMahjong
+  license: MIT
+play:
+  url: https://foriver4725.github.io/TsukikageMahjong/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/foriver4725--tsukikagemahjong--web/cover.webp
+  preview: media/foriver4725--tsukikagemahjong--web/preview.webp
+genre: strategy
+tags:
+  - strategy
+  - tabletop
+  - single-file
+  - mobile
+  - touch
+  - single-player
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repo description and README state 'GPT-6.3 Astra で試作させたブラウザ麻雀ゲーム'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-13

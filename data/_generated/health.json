@@ -1795,5 +1795,110 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://kevin11kaikai.github.io/liejing-tiga/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://violet-evergarden.github.io/game_dilao/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://yamauchi-kaz.github.io/astra-6-3-games-rpg/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://m2thane.github.io/space-cadet-pinball-astra/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rwrife.github.io/racing-game/?play": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mamesiva64.github.io/iron-dusk/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kaihuatang.github.io/MidnightTavern.game/?lang=en": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://foriver4725.github.io/TsukikageMahjong/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://bigal1486.github.io/solaris-pinball/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rezait00.github.io/port-solana/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rainxinss.github.io/vitreum/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/": {
+    "checked_at": "2026-12-17T05:50:28.515Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kaihuatang--midnighttavern-game--web
+slug: midnight-tavern
+kind: game
+status: published
+title:
+  zh: 零时酒馆 · Midnight Tavern
+  en: Midnight Tavern
+summary:
+  zh: "GPT-6.3 Astra 完成全部编程、3D 渲染与配乐的 3D 炉石酒馆战棋风单人自走棋卡牌游戏：在 79 号车站任选 4 位英雄招募随从、构建羁绊，与 7 名具备独立运营偏好的 AI 对手逐轮淘汰决胜，支持中英双语。"
+  en: "Single-player 3D auto-battler card game programmed, scored, and rendered by GPT-6.3 Astra: pick one of four heroes at Station 79, draft minions, and outlast seven adaptive AI rivals in English or Chinese."
+author: kaihuatang
+repo:
+  url: https://github.com/KaihuaTang/MidnightTavern.game
+play:
+  url: https://kaihuatang.github.io/MidnightTavern.game/?lang=en
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kaihuatang--midnighttavern-game--web/cover.webp
+  preview: media/kaihuatang--midnighttavern-game--web/preview.webp
+genre: card-battle
+tags:
+  - 3d
+  - card-battle
+  - strategy
+  - webgl
+  - webaudio
+  - single-player
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README Credits section explicitly attributes 'Programming, art, 3D, music and sound' to GPT-6.3-Astra."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-17
+  published_at: 2026-12-14

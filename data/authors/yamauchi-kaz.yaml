@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: yamauchi-kaz
+name: Kazunori Yamauchi
+github: Yamauchi-Kaz
+avatar: https://avatars.githubusercontent.com/u/56752625?v=4
+claimed: false

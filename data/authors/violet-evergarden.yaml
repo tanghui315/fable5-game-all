@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: violet-evergarden
+name: jaxzzz
+github: violet-evergarden
+avatar: https://avatars.githubusercontent.com/u/35618293?v=4
+claimed: false

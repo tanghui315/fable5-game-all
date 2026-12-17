@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: kevin11kaikai
+name: Kevin Soong
+github: Kevin11Kaikai
+avatar: https://avatars.githubusercontent.com/u/48342531?v=4
+claimed: false
