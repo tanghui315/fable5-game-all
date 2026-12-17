@@ -148,6 +148,11 @@
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-13T02:07:42Z"
   },
+  "doorlessai/explainer-video": {
+    "repo": "doorlessai/explainer-video",
+    "last_seen": "2026-12-17T09:56:05.521Z",
+    "pushed_at": "2026-12-17T09:20:45Z"
+  },
   "dr-jun/claude-statusline": {
     "repo": "dr-jun/claude-statusline",
     "last_seen": "2026-12-03T02:19:59.736Z",
@@ -502,8 +507,8 @@
   },
   "nexu-io/opengame": {
     "repo": "nexu-io/opengame",
-    "last_seen": "2026-12-16T14:33:20.241Z",
-    "pushed_at": "2026-12-16T14:15:12Z"
+    "last_seen": "2026-12-17T09:55:46.787Z",
+    "pushed_at": "2026-12-17T09:51:41Z"
   },
   "nickthelegend/hydra-minecraft": {
     "repo": "nickthelegend/hydra-minecraft",
