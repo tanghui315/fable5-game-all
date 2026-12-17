@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadData } from '@fable5/schema';
 import { resolveDataRoot } from '../lib/data-root.mjs';
-import { compareSlug, contenderMatchesModel, orderComparisonPair } from '../lib/models.mjs';
+import { compareSlug, contenderMatchesModel, isDuelLive, orderComparisonPair } from '../lib/models.mjs';
 
 const SITE = 'https://stubhall.com';
 const EXCLUDED_COLLECTION_TAGS = new Set(['fable', 'web']);
@@ -62,6 +62,8 @@ function maxDate(map, key, date) {
 
 function buildLastmodMap() {
   const { games, duels, generated } = loadData(resolveDataRoot());
+  const gamesById = new Map(games.map((g) => [g.id, g]));
+  const liveDuels = duels.filter((duel) => isDuelLive(duel, gamesById, generated.health));
   const map = new Map();
   const modelCounts = new Map();
   const modelDates = new Map();
@@ -116,7 +118,7 @@ function buildLastmodMap() {
     map.set('/receipts/', receiptsLatest);
     map.set('/zh/receipts/', receiptsLatest);
   }
-  for (const duel of duels) {
+  for (const duel of liveDuels) {
     if (duel.date > duelsLatest) duelsLatest = duel.date;
     map.set(`/duels/${duel.id}/`, duel.date);
     map.set(`/zh/duels/${duel.id}/`, duel.date);
@@ -139,7 +141,7 @@ function buildLastmodMap() {
   for (let i = 0; i < qualModels.length; i += 1) {
     for (let j = i + 1; j < qualModels.length; j += 1) {
       const [first, second] = orderComparisonPair(qualModels[i], qualModels[j]);
-      const shared = duels.filter(
+      const shared = liveDuels.filter(
         (d) =>
           d.contenders.some((c) => contenderMatchesModel(c.model, first.model)) &&
           d.contenders.some((c) => contenderMatchesModel(c.model, second.model)),

@@ -6,6 +6,7 @@ import { resolveDataRoot } from '../lib/data-root.mjs';
 import {
   compareSlug,
   contenderMatchesModel,
+  isDuelLive,
   modelDisplayName,
   modelVendor,
   orderComparisonPair,
@@ -187,9 +188,12 @@ export default function feedsIntegration() {
           .filter(([, count]) => count >= MIN_COLLECTION_GAMES)
           .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 
-        const sortedDuels = [...duels].sort(
-          (a, b) => b.date.localeCompare(a.date) || a.title.en.localeCompare(b.title.en, 'en'),
-        );
+        const gamesById = new Map(games.map((g) => [g.id, g]));
+        const sortedDuels = duels
+          .filter((duel) => isDuelLive(duel, gamesById, generated.health))
+          .sort(
+            (a, b) => b.date.localeCompare(a.date) || a.title.en.localeCompare(b.title.en, 'en'),
+          );
 
         const comparisons = [];
         for (let i = 0; i < qualifyingModels.length; i += 1) {

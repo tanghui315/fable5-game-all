@@ -13,7 +13,7 @@ import {
   type SponsorPlacement,
 } from '@fable5/schema';
 import { resolveDataRoot } from './data-root.mjs';
-import { compareSlug, contenderMatchesModel, orderComparisonPair } from './models.mjs';
+import { compareSlug, contenderMatchesModel, isDuelLive, orderComparisonPair } from './models.mjs';
 import { t, tagLabel, type Lang } from '../i18n';
 import { normalizeToolName } from './tools';
 
@@ -110,9 +110,10 @@ export function getSiteData(): SiteData {
     (a, b) =>
       b.date.localeCompare(a.date) || a.game.title.en.localeCompare(b.game.title.en, 'en'),
   );
-  const sortedDuels = [...duels].sort(
-    (a, b) => b.date.localeCompare(a.date) || a.title.en.localeCompare(b.title.en, 'en'),
-  );
+  const rawGamesById = new Map(games.map((game) => [game.id, game]));
+  const sortedDuels = duels
+    .filter((duel) => isDuelLive(duel, rawGamesById, generated.health))
+    .sort((a, b) => b.date.localeCompare(a.date) || a.title.en.localeCompare(b.title.en, 'en'));
   const duelsByGameId = new Map<string, Duel[]>();
   for (const duel of sortedDuels) {
     for (const contender of duel.contenders) {

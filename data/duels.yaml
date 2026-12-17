@@ -1011,45 +1011,6 @@
         zh: Google Antigravity 约 13 分钟完成，划分香料广场（A）与旅店庭院（B）双区域。
         en: Built in ~13 min in Google Antigravity with named Spice Square (A) and Han Courtyard (B) callouts.
 
-- id: survivors-like-duel
-  title:
-    zh: LOOPURR vs TAILBITE · 幸存者绕圈割草双模型对决
-    en: LOOPURR vs TAILBITE (Codex GPT-6.3 vs Claude Fable 5.2)
-  summary:
-    zh: 同一份幸存者类（Survivors-like）简报分别交给 OpenAI Codex（GPT-6.3 Astra）与 Anthropic Claude（Fable 5.2）自主立项实现：对比毛线猫绕圈抓灰尘与蟒蛇咬尾吞噬鬼魂两款完整可玩佳作。
-    en: One survivors-like brief given independently to OpenAI Codex (GPT-6.3 Astra) and Anthropic Claude (Fable 5.2) — compare a yarn-looping cat against a tail-biting serpent right in your browser.
-  prompt_summary:
-    zh: 基于相同幸存者动作简报自主构思题材并完整交付网页端游戏，同时适配键鼠与移动端触控，零安装零登录即开即玩。
-    en: Take a shared survivors-like brief from concept to finished browser game supporting desktop and touch controls with zero install or login.
-  repo_url: https://github.com/Jonghyun-An/ai-game-duel
-  author: jonghyun-an
-  date: "2026-12-16"
-  contenders:
-    - id: gpt-6-3-astra
-      model: GPT-6.3 Astra
-      game_id: jonghyun-an--ai-game-duel--loopurr
-      title:
-        zh: LOOPURR (GPT-6.3 Astra)
-        en: LOOPURR (GPT-6.3 Astra)
-      play_url: https://jonghyun-an.github.io/ai-game-duel/loopurr/
-      embeddable: true
-      repo_path: loopurr
-      note:
-        zh: OpenAI Codex（gpt-6.3-astra）出品：拖拽毛线划出闭合圆环一网打尽灰尘军团，带换装衣橱与每日挑战。
-        en: Built with GPT-6.3 Astra in Codex — loop yarn around dust swarms with a cat closet and daily challenge mode.
-    - id: fable-5-2
-      model: Claude Fable 5.2
-      game_id: jonghyun-an--ai-game-duel--tailbite
-      title:
-        zh: TAILBITE (Fable 5.2)
-        en: TAILBITE (Fable 5.2)
-      play_url: https://jonghyun-an.github.io/ai-game-duel/tailbite/
-      embeddable: true
-      repo_path: tailbite
-      note:
-        zh: Anthropic Claude（Fable 5.2）出品：控制灵蛇绕群鬼成环后咬尾触发大范围吞噬暴击与突变构筑。
-        en: Built with Claude Fable 5.2 — coil a serpent around spirit packs and bite your tail to trigger combo swallows and mutations.
-
 - id: neon-vs-opus-gta
   title:
     zh: 开放世界 GTA 犯罪都市 · Gemini 4 Neon vs Claude Opus 5.5

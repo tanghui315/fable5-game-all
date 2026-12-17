@@ -149,3 +149,20 @@ export function orderComparisonPair(rowA, rowB) {
   if (rowA.count !== rowB.count) return rowA.count > rowB.count ? [rowA, rowB] : [rowB, rowA];
   return rowA.model.localeCompare(rowB.model, 'en') <= 0 ? [rowA, rowB] : [rowB, rowA];
 }
+
+/**
+ * True when every contender in a duel points to a reachable URL and (if linked)
+ * a published, non-broken catalog game.
+ */
+export function isDuelLive(duel, gamesById, health) {
+  return duel.contenders.every((contender) => {
+    if (health[contender.play_url]?.status === 'broken') return false;
+    if (contender.game_id) {
+      const game = gamesById.get(contender.game_id);
+      if (game && (game.status !== 'published' || health[game.play.url]?.status === 'broken')) {
+        return false;
+      }
+    }
+    return true;
+  });
+}

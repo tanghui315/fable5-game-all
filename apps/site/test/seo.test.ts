@@ -13,6 +13,7 @@ import {
   receiptsPath,
   tagPath,
 } from '../src/i18n';
+import type { Duel, Game, HealthRecord } from '@fable5/schema';
 import {
   X_URL,
   allDuels,
@@ -27,7 +28,7 @@ import {
   receiptStats,
   similarGames,
 } from '../src/lib/data';
-import { contenderMatchesModel, modelDisplayName } from '../src/lib/models.mjs';
+import { contenderMatchesModel, isDuelLive, modelDisplayName } from '../src/lib/models.mjs';
 import {
   aboutJsonLd,
   collectionJsonLd,
@@ -304,6 +305,65 @@ describe('SEO helpers & JSON-LD', () => {
         expect(listedIds.has(view.game.id)).toBe(false);
       } else {
         expect(listedIds.has(view.game.id)).toBe(true);
+      }
+    }
+  });
+
+  it('excludes duels whose contender URLs or linked games are broken or archived', () => {
+    const baseDuel = {
+      id: 'sample-duel',
+      contenders: [
+        {
+          id: 'a',
+          model: 'GPT-6.3 Astra',
+          game_id: 'game-a',
+          play_url: 'https://example.com/a/',
+        },
+        {
+          id: 'b',
+          model: 'Claude Fable 5.2',
+          game_id: 'game-b',
+          play_url: 'https://example.com/b/',
+        },
+      ],
+    } as unknown as Duel;
+
+    const healthyGames = new Map<string, Pick<Game, 'status' | 'play'>>([
+      ['game-a', { status: 'published', play: { url: 'https://example.com/a/', embeddable: true } }],
+      ['game-b', { status: 'published', play: { url: 'https://example.com/b/', embeddable: true } }],
+    ]);
+    const okHealth: Record<string, Pick<HealthRecord, 'status'>> = {
+      'https://example.com/a/': { status: 'ok' },
+      'https://example.com/b/': { status: 'ok' },
+    };
+
+    expect(isDuelLive(baseDuel, healthyGames, okHealth)).toBe(true);
+    expect(
+      isDuelLive(baseDuel, healthyGames, {
+        ...okHealth,
+        'https://example.com/a/': { status: 'broken' },
+      }),
+    ).toBe(false);
+
+    const archivedGames = new Map(healthyGames);
+    archivedGames.set('game-b', {
+      status: 'archived',
+      play: { url: 'https://example.com/b/', embeddable: true },
+    });
+    expect(isDuelLive(baseDuel, archivedGames, okHealth)).toBe(false);
+
+    const data = getSiteData();
+    const gamesById = new Map(data.games.map((view) => [view.game.id, view]));
+    for (const duel of allDuels()) {
+      expect(duel.contenders.length).toBeGreaterThan(0);
+      for (const contender of duel.contenders) {
+        if (contender.game_id) {
+          const linked = gamesById.get(contender.game_id);
+          if (linked) {
+            expect(linked.game.status).toBe('published');
+            expect(linked.isBroken).toBe(false);
+          }
+        }
       }
     }
   });
