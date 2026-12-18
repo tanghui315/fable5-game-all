@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dmodel-ai--dmodel-ai-github-io--steering-characters
+slug: steering-characters-with-interpretability
+kind: demo
+status: published
+title:
+  zh: Steering Characters with Interpretability
+  en: Steering Characters with Interpretability
+summary:
+  zh: Fable 5.x 网页作品：Steering Characters with Interpretability
+  en: Fable 5.x 网页作品：Steering Characters with Interpretability
+author: dmodel-ai
+repo:
+  url: https://github.com/dmodel-ai/dmodel-ai.github.io
+  path: steering_characters
+play:
+  url: http://dmodel.ai/steering_characters/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/dmodel-ai--dmodel-ai-github-io--steering-characters/cover.webp
+genre: tech-demo
+tags:
+  - steering
+  - characters
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-18

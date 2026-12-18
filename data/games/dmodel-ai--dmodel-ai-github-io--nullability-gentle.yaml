@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dmodel-ai--dmodel-ai-github-io--nullability-gentle
+slug: inside-the-codebot-a-gentle-introduction-to-how-llms-underst
+kind: demo
+status: published
+title:
+  zh: "Inside the CodeBot: A Gentle Introduction to How LLMs Understand Nullability"
+  en: "Inside the CodeBot: A Gentle Introduction to How LLMs Understand Nullability"
+summary:
+  zh: "Fable 5.x 网页作品：Inside the CodeBot: A Gentle Introduction to How LLMs Understand Nullability"
+  en: "Fable 5.x 网页作品：Inside the CodeBot: A Gentle Introduction to How LLMs Understand Nullability"
+author: dmodel-ai
+repo:
+  url: https://github.com/dmodel-ai/dmodel-ai.github.io
+  path: nullability-gentle
+play:
+  url: http://dmodel.ai/nullability-gentle/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/dmodel-ai--dmodel-ai-github-io--nullability-gentle/cover.webp
+genre: tech-demo
+tags:
+  - nullability
+  - gentle
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/dmodel-ai/dmodel-ai.github.io/blob/main/nullability-gentle/blog_post.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-18

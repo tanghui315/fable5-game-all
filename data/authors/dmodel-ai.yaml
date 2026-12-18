@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: dmodel-ai
+name: dmodel-ai
+github: dmodel-ai
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/175088551?v=4
+claimed: false
