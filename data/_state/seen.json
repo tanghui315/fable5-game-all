@@ -143,6 +143,12 @@
     "pushed_at": null,
     "last_pr": 83
   },
+  "dmodel-ai/dmodel-ai.github.io": {
+    "repo": "dmodel-ai/dmodel-ai.github.io",
+    "last_seen": "2026-12-18T09:42:32.781Z",
+    "pushed_at": null,
+    "last_pr": 89
+  },
   "dndnoob/emberdeep": {
     "repo": "dndnoob/emberdeep",
     "last_seen": "2026-11-13T04:12:35Z",
@@ -306,6 +312,11 @@
     "repo": "grid2op/grid2op",
     "last_seen": "2026-11-18T11:50:44.708Z",
     "pushed_at": "2026-11-13T08:03:26Z"
+  },
+  "h-bole/vibe-coding-games": {
+    "repo": "h-bole/vibe-coding-games",
+    "last_seen": "2026-12-18T09:40:40.253Z",
+    "pushed_at": null
   },
   "harleycoops/math-to-manim": {
     "repo": "harleycoops/math-to-manim",
