@@ -7,15 +7,12 @@ title:
   zh: 黑海鳀鱼捕捞 · Hamsi
   en: Hamsi · Black Sea Fishing
 summary:
-  zh: 黑海沿岸 3D 渔船经营与捕捞模拟（Claude Sonnet 5.5 构建）：驾船出海通过声呐追踪鱼群、用围网收拢银鳞鳀鱼、顶住风暴返港售鱼并管理船只运营，完整支持手机触控（MIT 开源）。
-  en: "A 3D Black Sea fishing boat simulator built by Claude Sonnet 5.5: track fish schools on sonar, circle them with a purse seine net, brave coastal storms, and sell your catch at the pier (MIT)."
+  zh: 黑海沿岸 3D 渔船经营与捕捞模拟（Claude Sonnet 5.5 构建）：驾船出海通过声呐追踪鱼群、用围网收拢银鳞鳀鱼、顶住风暴返港售鱼并管理船只运营，完整支持手机触控。
+  en: "A 3D Black Sea fishing boat simulator built by Claude Sonnet 5.5: track fish schools on sonar, circle them with a purse seine net, brave coastal storms, and sell your catch at the pier."
 author: furkiozknn
-repo:
-  url: https://github.com/Furkiozknn/hamsi
-  license: MIT
 play:
-  url: https://furkiozknn.github.io/hamsi/
-  embeddable: true
+  url: https://furkiozknn.itch.io/hamsi
+  embeddable: false
   mirror_url: null
 media:
   cover: media/furkiozknn--hamsi--web/cover.webp
@@ -36,11 +33,10 @@ controls:
 mobile: true
 model:
   name: sonnet-5.5
-  evidence: L3
-  evidence_notes: "仓库 README 徽章明确标注 Built by Claude Sonnet 5.5，并公开 prompts/hamsi.md 提示词记录（L3）。"
+  evidence: L1
+  evidence_notes: "作者 GitHub 主页 README（https://github.com/Furkiozknn/Furkiozknn）在 Earlier games 列表中明确标注本作由 Claude Sonnet 5.5 构建并迁移至 itch.io（原提示词仓库已下线，降级为 L1）。"
 generation:
   tool: Claude Code
-  prompt_url: https://github.com/Furkiozknn/hamsi/blob/main/prompts/hamsi.md
   notes: "Claude Sonnet 5.5 打造的 30 天季节运营渔船模拟，内建 ?auto 自动驾驶验证脚本。"
 source:
   discovered_by: manual

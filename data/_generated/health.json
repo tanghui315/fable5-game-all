@@ -426,55 +426,6 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://furkiozknn.github.io/bogaz-vapuru/": {
-    "checked_at": "2026-12-18T10:38:34.182Z",
-    "status": "broken",
-    "http_status": 404,
-    "embeddable": true,
-    "consecutive_failures": 1
-  },
-  "https://furkiozknn.github.io/cay-ocagi/": {
-    "checked_at": "2026-12-18T10:38:34.182Z",
-    "status": "broken",
-    "http_status": 404,
-    "embeddable": true,
-    "consecutive_failures": 1
-  },
-  "https://furkiozknn.github.io/cini-ustasi/": {
-    "checked_at": "2026-12-18T10:38:34.182Z",
-    "status": "broken",
-    "http_status": 404,
-    "embeddable": true,
-    "consecutive_failures": 1
-  },
-  "https://furkiozknn.github.io/dolmus/": {
-    "checked_at": "2026-12-18T10:38:34.182Z",
-    "status": "broken",
-    "http_status": 404,
-    "embeddable": true,
-    "consecutive_failures": 1
-  },
-  "https://furkiozknn.github.io/hamsi/": {
-    "checked_at": "2026-12-18T10:38:34.182Z",
-    "status": "broken",
-    "http_status": 404,
-    "embeddable": true,
-    "consecutive_failures": 1
-  },
-  "https://furkiozknn.github.io/kirkpinar/": {
-    "checked_at": "2026-12-18T10:38:34.182Z",
-    "status": "broken",
-    "http_status": 404,
-    "embeddable": true,
-    "consecutive_failures": 1
-  },
-  "https://furkiozknn.github.io/simit-firini/": {
-    "checked_at": "2026-12-18T10:38:34.182Z",
-    "status": "broken",
-    "http_status": 404,
-    "embeddable": true,
-    "consecutive_failures": 1
-  },
   "https://gavilanbe.github.io/ceba/": {
     "checked_at": "2026-12-18T10:38:34.182Z",
     "status": "ok",
@@ -609,11 +560,12 @@
     "consecutive_failures": 0
   },
   "https://iantutunaru.itch.io/sushi-parade": {
-    "checked_at": "2026-12-18T10:38:34.182Z",
-    "status": "broken",
-    "http_status": 429,
-    "embeddable": true,
-    "consecutive_failures": 1
+    "checked_at": "2026-12-18T13:41:32.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
+    "consecutive_failures": 0
   },
   "https://vaquitas-de-bloque.vercel.app/": {
     "checked_at": "2026-12-18T10:38:34.182Z",
@@ -1940,6 +1892,62 @@
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://furkiozknn.itch.io/bogaz-vapuru": {
+    "checked_at": "2026-12-18T13:41:32.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
+    "consecutive_failures": 0
+  },
+  "https://furkiozknn.itch.io/cay-ocagi": {
+    "checked_at": "2026-12-18T13:41:32.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
+    "consecutive_failures": 0
+  },
+  "https://furkiozknn.itch.io/cini-ustasi": {
+    "checked_at": "2026-12-18T13:41:32.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
+    "consecutive_failures": 0
+  },
+  "https://furkiozknn.itch.io/dolmus": {
+    "checked_at": "2026-12-18T13:41:32.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
+    "consecutive_failures": 0
+  },
+  "https://furkiozknn.itch.io/hamsi": {
+    "checked_at": "2026-12-18T13:41:32.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
+    "consecutive_failures": 0
+  },
+  "https://furkiozknn.itch.io/kirkpinar": {
+    "checked_at": "2026-12-18T13:41:32.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
+    "consecutive_failures": 0
+  },
+  "https://furkiozknn.itch.io/simit-firini": {
+    "checked_at": "2026-12-18T13:41:32.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
     "consecutive_failures": 0
   }
 }

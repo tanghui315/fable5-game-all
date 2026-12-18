@@ -292,6 +292,16 @@ describe('validateData', () => {
       expect(calls).toEqual(['HEAD', 'GET']);
     });
 
+    it('treats HTTP 429 rate limiting as reachable while still failing 404', async () => {
+      const fetchRateLimited: typeof fetch = async () => new Response('', { status: 429 });
+      const okResult = await runFixture('valid', { online: true, fetchImpl: fetchRateLimited });
+      expect(okResult.ok).toBe(true);
+
+      const fetchNotFound: typeof fetch = async () => new Response('', { status: 404 });
+      const badResult = await runFixture('valid', { online: true, fetchImpl: fetchNotFound });
+      expect(badResult.ok).toBe(false);
+    });
+
     it('returns 3xx as reachable', async () => {
       const fetchRedirect: typeof fetch = async () => new Response('', { status: 302 });
       const result = await runFixture('valid', { online: true, fetchImpl: fetchRedirect });

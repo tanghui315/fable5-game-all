@@ -82,10 +82,21 @@ async function probeUrl(
       response = await request('GET');
     }
     if (response.status >= 200 && response.status < 400) return null;
+    if (response.status === 429) return null;
     return `play.url ${url} returned HTTP ${response.status}`;
   } catch (error) {
     const detail = error instanceof Error ? error.message : String(error);
     return `play.url ${url} unreachable: ${detail}`;
+  }
+}
+
+function rateLimitBucket(rawUrl: string): string {
+  try {
+    const host = new URL(rawUrl).hostname.toLowerCase();
+    if (host === 'itch.io' || host.endsWith('.itch.io')) return 'itch.io';
+    return host;
+  } catch {
+    return rawUrl;
   }
 }
 
@@ -320,11 +331,23 @@ export async function validateData(options: ValidateOptions = {}): Promise<Valid
       files.add(file);
       byUrl.set(game.play.url, files);
     }
-    const results = await Promise.all(
-      [...byUrl.entries()].map(async ([url, files]) => ({
-        files: [...files],
-        error: await probeUrl(url, fetchImpl, timeoutMs),
-      })),
+    const buckets = new Map<string, Array<[string, Set<string>]>>();
+    for (const entry of byUrl.entries()) {
+      const bucketKey = rateLimitBucket(entry[0]);
+      const list = buckets.get(bucketKey) ?? [];
+      list.push(entry);
+      buckets.set(bucketKey, list);
+    }
+    const results: Array<{ files: string[]; error: string | null }> = [];
+    await Promise.all(
+      [...buckets.values()].map(async (entries) => {
+        for (const [url, files] of entries) {
+          results.push({
+            files: [...files],
+            error: await probeUrl(url, fetchImpl, timeoutMs),
+          });
+        }
+      }),
     );
     for (const result of results) {
       if (result.error === null) continue;

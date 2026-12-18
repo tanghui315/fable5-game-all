@@ -7,15 +7,12 @@ title:
   zh: 伊斯坦布尔码头茶馆 · Çay Ocağı
   en: Çay Ocağı · Tea House Rush
 summary:
-  zh: 伊斯坦布尔海滨码头上的 3D 快节奏茶馆经营游戏（Claude Sonnet 5.5 构建）：煮红茶、烤芝麻面包圈、点单送餐、清理回收并应对高峰客流，全面适配手机触控与双指缩放（MIT 开源）。
-  en: "A fast-paced 3D Turkish tea house game on an Istanbul quay built by Claude Sonnet 5.5: brew tea, warm simit, serve tables, and juggle rush hours with full mobile touch controls (MIT)."
+  zh: 伊斯坦布尔海滨码头上的 3D 快节奏茶馆经营游戏（Claude Sonnet 5.5 构建）：煮红茶、烤芝麻面包圈、点单送餐、清理回收并应对高峰客流，全面适配手机触控与双指缩放。
+  en: "A fast-paced 3D Turkish tea house game on an Istanbul quay built by Claude Sonnet 5.5: brew tea, warm simit, serve tables, and juggle rush hours with full mobile touch controls."
 author: furkiozknn
-repo:
-  url: https://github.com/Furkiozknn/cay-ocagi
-  license: MIT
 play:
-  url: https://furkiozknn.github.io/cay-ocagi/
-  embeddable: true
+  url: https://furkiozknn.itch.io/cay-ocagi
+  embeddable: false
   mirror_url: null
 media:
   cover: media/furkiozknn--cay-ocagi--web/cover.webp
@@ -34,11 +31,10 @@ controls:
 mobile: true
 model:
   name: sonnet-5.5
-  evidence: L3
-  evidence_notes: "仓库 README 徽章标注 Built by Claude Sonnet 5.5，并公开 prompts/cay-ocagi.md 与 v2 迭代提示词（L3）。"
+  evidence: L1
+  evidence_notes: "作者 GitHub 主页 README（https://github.com/Furkiozknn/Furkiozknn）在 Earlier games 列表中明确标注本作由 Claude Sonnet 5.5 构建并迁移至 itch.io（原提示词仓库已下线，降级为 L1）。"
 generation:
   tool: Claude Code
-  prompt_url: https://github.com/Furkiozknn/cay-ocagi/blob/main/prompts/cay-ocagi.md
   notes: "支持点击拖拽、双指缩放与土耳其语/英语移动界面。"
 source:
   discovered_by: manual
