@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dmodel-ai--dmodel-ai-github-io--concept-erasure
+slug: discovering-concept-editing-algorithms-with-llm-agents
+kind: demo
+status: published
+title:
+  zh: Discovering Concept-Editing Algorithms With LLM Agents
+  en: Discovering Concept-Editing Algorithms With LLM Agents
+summary:
+  zh: Fable 5.x 网页作品：Discovering Concept-Editing Algorithms With LLM Agents
+  en: Fable 5.x 网页作品：Discovering Concept-Editing Algorithms With LLM Agents
+author: dmodel-ai
+repo:
+  url: https://github.com/dmodel-ai/dmodel-ai.github.io
+  path: concept-erasure
+play:
+  url: http://dmodel.ai/concept-erasure/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/dmodel-ai--dmodel-ai-github-io--concept-erasure/cover.webp
+genre: tech-demo
+tags:
+  - concept
+  - erasure
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/dmodel-ai/dmodel-ai.github.io/blob/main/concept-erasure/blog_post.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-18

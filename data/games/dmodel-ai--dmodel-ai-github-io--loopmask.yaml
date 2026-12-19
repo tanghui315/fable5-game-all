@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dmodel-ai--dmodel-ai-github-io--loopmask
+slug: loopmask-frontier-agents-find-a-better-algorithm-for-circuit
+kind: demo
+status: published
+title:
+  zh: "LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery"
+  en: "LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery"
+summary:
+  zh: "Fable 5.x 网页作品：LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery"
+  en: "Fable 5.x 网页作品：LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery"
+author: dmodel-ai
+repo:
+  url: https://github.com/dmodel-ai/dmodel-ai.github.io
+  path: loopmask
+play:
+  url: http://dmodel.ai/loopmask/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/dmodel-ai--dmodel-ai-github-io--loopmask/cover.webp
+genre: tech-demo
+tags:
+  - loopmask
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/dmodel-ai/dmodel-ai.github.io/blob/main/loopmask/blog_post.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-18

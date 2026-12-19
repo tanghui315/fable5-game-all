@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dmodel-ai--dmodel-ai-github-io--nullability
+slug: how-language-models-understand-nullability
+kind: demo
+status: published
+title:
+  zh: How Language Models Understand Nullability
+  en: How Language Models Understand Nullability
+summary:
+  zh: Fable 5.x 网页作品：How Language Models Understand Nullability
+  en: Fable 5.x 网页作品：How Language Models Understand Nullability
+author: dmodel-ai
+repo:
+  url: https://github.com/dmodel-ai/dmodel-ai.github.io
+  path: nullability
+play:
+  url: http://dmodel.ai/nullability/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/dmodel-ai--dmodel-ai-github-io--nullability/cover.webp
+genre: procedural-demo
+tags:
+  - nullability
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/dmodel-ai/dmodel-ai.github.io/blob/main/nullability-gentle/blog_post.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-18

@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dmodel-ai--dmodel-ai-github-io--blog
+slug: dmodel-blog
+kind: demo
+status: published
+title:
+  zh: dmodel blog
+  en: dmodel blog
+summary:
+  zh: Fable 5.x 网页作品：dmodel blog
+  en: Fable 5.x 网页作品：dmodel blog
+author: dmodel-ai
+repo:
+  url: https://github.com/dmodel-ai/dmodel-ai.github.io
+  path: blog
+play:
+  url: http://dmodel.ai/blog/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/dmodel-ai--dmodel-ai-github-io--blog/cover.webp
+genre: tech-demo
+tags:
+  - blog
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/dmodel-ai/dmodel-ai.github.io/blob/main/blog/blog.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-18
