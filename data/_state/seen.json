@@ -4,6 +4,11 @@
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-12T09:02:00Z"
   },
+  "18nelli18/modded-cycles": {
+    "repo": "18nelli18/modded-cycles",
+    "last_seen": "2026-12-19T09:24:17.347Z",
+    "pushed_at": "2026-10-28T21:13:38Z"
+  },
   "achraf921/boondocks": {
     "repo": "achraf921/boondocks",
     "last_seen": "2026-11-15T11:01:49.225Z",
@@ -256,6 +261,11 @@
     "pushed_at": "2026-11-11T19:31:49Z",
     "last_pr": 9
   },
+  "fbddcz/embodied-jev": {
+    "repo": "fbddcz/embodied-jev",
+    "last_seen": "2026-12-19T09:24:12.894Z",
+    "pushed_at": "2026-12-17T04:20:51Z"
+  },
   "fedifianto/shuttlestrike": {
     "repo": "fedifianto/shuttlestrike",
     "last_seen": "2026-11-13T04:12:35Z",
@@ -310,8 +320,8 @@
   },
   "grid2op/grid2op": {
     "repo": "grid2op/grid2op",
-    "last_seen": "2026-11-18T11:50:44.708Z",
-    "pushed_at": "2026-11-13T08:03:26Z"
+    "last_seen": "2026-12-19T09:24:44.981Z",
+    "pushed_at": "2026-12-16T14:29:19Z"
   },
   "h-bole/vibe-coding-games": {
     "repo": "h-bole/vibe-coding-games",
@@ -516,6 +526,11 @@
     "last_seen": "2026-11-25T12:53:31.452Z",
     "pushed_at": "2026-11-20T17:19:54Z"
   },
+  "nanmicoder/creator-dev-kit": {
+    "repo": "nanmicoder/creator-dev-kit",
+    "last_seen": "2026-12-19T09:24:32.582Z",
+    "pushed_at": "2026-09-18T12:34:59Z"
+  },
   "nexu-io/opengame": {
     "repo": "nexu-io/opengame",
     "last_seen": "2026-12-17T09:55:46.787Z",
@@ -552,6 +567,12 @@
     "repo": "noclipepe/red-clay-chase",
     "last_seen": "2026-12-05T14:48:01.322Z",
     "pushed_at": "2026-11-25T10:31:43Z"
+  },
+  "nosqlnull/chatgpt-sparkai": {
+    "repo": "nosqlnull/chatgpt-sparkai",
+    "last_seen": "2026-12-19T09:26:07.240Z",
+    "pushed_at": "2026-09-28T20:54:41Z",
+    "last_pr": 90
   },
   "nosqlnull/sparkai-chatgpt-aiweb": {
     "repo": "nosqlnull/sparkai-chatgpt-aiweb",
@@ -591,6 +612,11 @@
     "repo": "op7418/guizang-game-skill",
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-11T18:22:31Z"
+  },
+  "oprogramadorreal/optimus-claude": {
+    "repo": "oprogramadorreal/optimus-claude",
+    "last_seen": "2026-12-19T09:24:09.181Z",
+    "pushed_at": "2026-09-28T17:26:38Z"
   },
   "pandaemonium/psychedelia": {
     "repo": "pandaemonium/psychedelia",
