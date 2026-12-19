@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import type { Game } from '@fable5/schema';
-import { buildGameSearchKeywords, splitSearchTokens } from '../src/lib/search-keywords';
+import {
+  buildGameSearchKeywords,
+  rankFallbackResults,
+  splitSearchTokens,
+} from '../src/lib/search-keywords';
 
 const sampleMobaGame: Game = {
   id: 'kevintngo--starglade--web',
@@ -50,9 +54,55 @@ describe('search keywords & fallback helpers', () => {
     expect(keywords.toLowerCase()).toContain('model duel');
   });
 
-  it('splits multi-word queries cleanly into unique tokens of length >= 2', () => {
+  it('includes compact model aliases and author handles without leaking CJK into EN', () => {
+    const author = { id: 'kevin-t-ngo', github: 'kevintngo', x: 'kevintngo_x' };
+    const enKeywords = buildGameSearchKeywords(sampleMobaGame, 'en', author);
+    expect(enKeywords).not.toMatch(/[\u3400-\u9fff]/);
+    expect(enKeywords).toContain('gpt6.3');
+    expect(enKeywords).toContain('kevin-t-ngo');
+    expect(enKeywords).toContain('kevintngo');
+    expect(enKeywords).toContain('kevintngo_x');
+
+    const fableGame: Game = { ...sampleMobaGame, model: { name: 'fable-5.2', evidence: 'L3' } };
+    const zhKeywords = buildGameSearchKeywords(fableGame, 'zh', author);
+    expect(zhKeywords).toContain('fable5.2');
+    expect(zhKeywords).toContain('kevintngo');
+  });
+
+  it('splits multi-word and punctuation-joined queries cleanly into unique tokens of length >= 2', () => {
     expect(splitSearchTokens('  starglade   astra  a  starglade ')).toEqual(['starglade', 'astra']);
+    expect(splitSearchTokens('starglade,astra')).toEqual(['starglade', 'astra']);
+    expect(splitSearchTokens('starglade/fable-5.2')).toEqual(['starglade', 'fable-5.2']);
+    expect(splitSearchTokens('星林·fable')).toEqual(['星林', 'fable']);
     expect(splitSearchTokens('dota')).toEqual(['dota']);
     expect(splitSearchTokens('   ')).toEqual([]);
+  });
+
+  it('ranks OR-fallback results with IDF weighting regardless of word order', () => {
+    const makeItems = (prefix: string, count: number) =>
+      Array.from({ length: count }, (_, idx) => ({ id: `${prefix}-${idx}` }));
+
+    // Case 1: broad model token first (20 results), rare title token second (1 result).
+    const broadFirst = rankFallbackResults(
+      [makeItems('astra', 20), [{ id: 'starglade' }]],
+      12,
+    );
+    expect(broadFirst).toHaveLength(12);
+    expect(broadFirst[0]?.id).toBe('starglade');
+
+    // Case 2: 1 rare title token vs 2 broad tokens (50 results each) overlapping on unrelated games.
+    const overlap = makeItems('overlap', 50);
+    const rareVsDoubleBroad = rankFallbackResults(
+      [[{ id: 'starglade' }], overlap, overlap],
+      12,
+    );
+    expect(rareVsDoubleBroad[0]?.id).toBe('starglade');
+
+    // Case 3: deduplication and tie-breaking — matching two medium-rarity tokens outranks one.
+    const mediumA = [{ id: 'a-1' }, { id: 'shared' }, { id: 'a-2' }, { id: 'a-3' }];
+    const mediumB = [{ id: 'b-1' }, { id: 'b-2' }, { id: 'shared' }, { id: 'b-3' }];
+    const tied = rankFallbackResults([mediumA, mediumB], 12);
+    expect(tied[0]?.id).toBe('shared');
+    expect(tied.filter((item) => item.id === 'shared')).toHaveLength(1);
   });
 });

@@ -71,16 +71,28 @@ function appendUnique(
   tokens.push(trimmed);
 }
 
+export interface SearchAuthorHandles {
+  id?: string;
+  github?: string | null;
+  x?: string | null;
+}
+
 /**
  * Build deduplicated search keywords indexed inside detail pages for Pagefind:
- * canonical model aliases, localized tags, and genre/category synonyms.
+ * canonical model aliases, compact model IDs, author handles, localized tags,
+ * and genre/category synonyms.
  */
-export function buildGameSearchKeywords(game: Game, lang: Lang): string {
+export function buildGameSearchKeywords(
+  game: Game,
+  lang: Lang,
+  author?: SearchAuthorHandles | null,
+): string {
   const tokens: string[] = [];
   const seen = new Set<string>();
 
   const meta = getModelMeta(game.model.name);
   appendUnique(tokens, seen, game.model.name, lang);
+  appendUnique(tokens, seen, game.model.name.replace(/-/g, ''), lang);
   appendUnique(tokens, seen, modelDisplayName(game.model.name), lang);
   appendUnique(tokens, seen, modelShortName(game.model.name), lang);
   appendUnique(tokens, seen, modelVendor(game.model.name), lang);
@@ -88,6 +100,12 @@ export function buildGameSearchKeywords(game: Game, lang: Lang): string {
     for (const alias of meta.aliases) {
       appendUnique(tokens, seen, alias, lang);
     }
+  }
+
+  appendUnique(tokens, seen, game.author, lang);
+  if (author) {
+    appendUnique(tokens, seen, author.github, lang);
+    appendUnique(tokens, seen, author.x, lang);
   }
 
   appendUnique(tokens, seen, game.genre, lang);
@@ -128,13 +146,14 @@ export interface SearchCandidate {
 }
 
 /**
- * Split multi-word search queries into unique tokens (>= 2 chars) so fallback
- * OR searches can recover hits when an exact multi-term query misses.
+ * Split multi-word or punctuation-joined search queries into unique tokens
+ * (>= 2 chars) so fallback OR searches can recover hits when an exact
+ * multi-term query misses. Keeps `.` and `-` intact inside model IDs.
  */
 export function splitSearchTokens(query: string): string[] {
   const seen = new Set<string>();
   const tokens: string[] = [];
-  for (const raw of query.trim().split(/\s+/)) {
+  for (const raw of query.trim().split(/[\s,+/|·，、]+/)) {
     const clean = raw.trim();
     if (clean.length < 2) continue;
     const key = clean.toLowerCase();
@@ -143,4 +162,32 @@ export function splitSearchTokens(query: string): string[] {
     tokens.push(clean);
   }
   return tokens;
+}
+
+/**
+ * Rank OR-fallback candidates using IDF-style weighting so rare title tokens
+ * outrank broad model/tag tokens regardless of word order.
+ */
+export function rankFallbackResults<T extends { id?: string }>(
+  perTokenResults: readonly (readonly T[])[],
+  limit = 12,
+): T[] {
+  const scores = new Map<string, { result: T; score: number }>();
+  for (let i = 0; i < perTokenResults.length; i += 1) {
+    const tokenResults = perTokenResults[i] ?? [];
+    if (tokenResults.length === 0) continue;
+    const weight = 1 / Math.log2(tokenResults.length + 2);
+    for (let j = 0; j < tokenResults.length; j += 1) {
+      const res = tokenResults[j]!;
+      const key = res.id ?? `idx-${i}-${j}`;
+      const delta = weight + 1e-4 / (j + 1);
+      const existing = scores.get(key);
+      if (existing) existing.score += delta;
+      else scores.set(key, { result: res, score: delta });
+    }
+  }
+  return [...scores.values()]
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map((entry) => entry.result);
 }

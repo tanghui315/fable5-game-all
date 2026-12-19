@@ -161,6 +161,36 @@ describe('Pages Functions analytics', () => {
     expect(calls[1]?.params).toEqual(['2026-12-06', 'wukong', 'zh', 1]);
   });
 
+  it('records lang=zh play_start and open_external events for Chinese mobile and WeChat UAs', async () => {
+    const { db, calls } = createMockDb();
+    const now = new Date('2026-12-19T10:00:00Z');
+    const userAgents = [
+      'Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1',
+      'Mozilla/5.0 (Linux; Android 14; Pixel 8 Build/AP2A) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/131.0.0.0 Mobile Safari/537.36',
+      'Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.54',
+    ];
+
+    for (const [idx, ua] of userAgents.entries()) {
+      const event = idx % 2 === 0 ? 'play_start' : 'open_external';
+      const res = await handleEventPost(
+        postReq(
+          { event, game_id: 'kevintngo--starglade--web', lang: 'zh' },
+          { 'User-Agent': ua },
+        ),
+        { DB: db },
+        { cache: null, now },
+      );
+      expect(res.status).toBe(204);
+    }
+
+    expect(calls).toHaveLength(3);
+    expect(calls.map((c) => c.params)).toEqual([
+      ['2026-12-19', 'kevintngo--starglade--web', 'play_start', 'zh'],
+      ['2026-12-19', 'kevintngo--starglade--web', 'open_external', 'zh'],
+      ['2026-12-19', 'kevintngo--starglade--web', 'play_start', 'zh'],
+    ]);
+  });
+
   it('deduplicates repeated events within the edge cache window', async () => {
     const { db, calls } = createMockDb();
     const cache = createMemoryCache();

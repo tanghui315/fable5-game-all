@@ -43,7 +43,7 @@ function postEvent(payload: Record<string, unknown>): void {
 
 export function trackPlay(gameId: string, event: PlayEvent, lang: Lang): void {
   if (!gameId) return;
-  if (!claimSessionOnce(`stub:ev:${event}:${gameId}`)) return;
+  if (!claimSessionOnce(`stub:ev:${event}:${lang}:${gameId}`)) return;
   postEvent({ event, game_id: gameId, lang });
 }
 

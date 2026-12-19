@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
 import { trackSearch } from '../lib/analytics';
-import { splitSearchTokens } from '../lib/search-keywords';
+import { rankFallbackResults, splitSearchTokens } from '../lib/search-keywords';
 
 export type Lang = 'en' | 'zh';
 
@@ -114,21 +114,11 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
           const tokens = splitSearchTokens(trimmed);
           if (tokens.length >= 2) {
             const perToken = await Promise.all(tokens.map((token) => pagefind.search(token)));
-            const counts = new Map<string, { result: PagefindSearchResult; score: number }>();
-            for (let i = 0; i < perToken.length; i += 1) {
-              const tokenResults = perToken[i]?.results ?? [];
-              for (let j = 0; j < tokenResults.length; j += 1) {
-                const res = tokenResults[j]!;
-                const key = res.id ?? `idx-${i}-${j}`;
-                const existing = counts.get(key);
-                if (existing) existing.score += 1;
-                else counts.set(key, { result: res, score: 1 });
-              }
-            }
-            const ranked = [...counts.values()]
-              .sort((a, b) => b.score - a.score)
-              .slice(0, 12);
-            const loaded = await Promise.all(ranked.map((entry) => entry.result.data()));
+            const ranked = rankFallbackResults(
+              perToken.map((item) => item?.results ?? []),
+              12,
+            );
+            const loaded = await Promise.all(ranked.map((result) => result.data()));
             const seenUrls = new Set<string>();
             data = [];
             for (const item of loaded) {
@@ -150,10 +140,11 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
         const params = new URLSearchParams(window.location.search);
         params.set('q', trimmed);
         window.history.replaceState(null, '', `${window.location.pathname}?${params.toString()}`);
+        const trackedHits = exactHits > 0 ? exactHits : data.length;
         if (immediate) {
-          trackSearch(trimmed, exactHits, lang);
+          trackSearch(trimmed, trackedHits, lang);
         } else {
-          pendingTrackRef.current = { query: trimmed, hits: exactHits };
+          pendingTrackRef.current = { query: trimmed, hits: trackedHits };
           trackTimerRef.current = window.setTimeout(() => {
             flushTrack();
           }, 1000);
