@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ammosu--rimefall--web
+slug: rimefall
+kind: game
+status: published
+title:
+  zh: 霜落速滑 · Rimefall
+  en: Rimefall · Big-Mountain Freeride
+summary:
+  zh: 第一人称 3D 高山野雪双板/单板速降游戏（Three.js）：从 689 米落差的 Veyra 峰北坡俯冲选线、避石飞跳，与《尘迹速降》同日由 GPT-6.3 Astra 连续 6 小时零人工改写自主生成（MIT）。
+  en: "A first-person 3D big-mountain freeride ski and snowboard game down a 689m vertical face on Mount Veyra (Three.js), written unedited by GPT-6.3 Astra in one uninterrupted 6-hour Codex CLI run (MIT)."
+author: ammosu
+repo:
+  url: https://github.com/ammosu/rimefall
+  license: MIT
+play:
+  url: https://ammosu.github.io/rimefall/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ammosu--rimefall--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - first-person
+  - racing
+  - physics
+  - procedural
+  - webaudio
+  - gamepad
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - gamepad
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库 README 与 process/PROMPT.md、timing.txt 完整公开 GPT-6.3 Astra (Codex CLI ultra) 6 小时无人干预零改写构建记录（L3）。"
+generation:
+  tool: Codex CLI
+  prompt_url: https://github.com/ammosu/rimefall/blob/main/process/PROMPT.md
+  duration_min: 360
+  notes: "与 Dustwake 同日采用相同 6 小时自主流程完成，全部 3D 模型、贴图与音效纯代码生成。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-18

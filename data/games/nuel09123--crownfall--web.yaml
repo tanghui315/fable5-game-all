@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: nuel09123--crownfall--web
+slug: crownfall
+kind: game
+status: published
+title:
+  zh: 王冠陨落 · Crownfall 3D 国际象棋
+  en: Crownfall · 3D Battle Chess
+summary:
+  zh: Three.js + Blender 3D 国际象棋对战游戏（GPT-6.3 Astra 构建）：每次吃子触发动态战士近景交锋动画，提供 4 座战场、5 套棋盘主题、经典/活体棋子切换以及 3 档 AI 与双人同屏对战。
+  en: "A 3D browser chess game built with GPT-6.3 Astra, Three.js, and Blender assets: animated warrior capture duels, four arenas, five board themes, Living Army or Classic pieces, three AI opponents, and local pass-and-play."
+author: nuel09123
+repo:
+  url: https://github.com/nuel09123/Crownfall
+play:
+  url: https://nuel09123.github.io/Crownfall/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/nuel09123--crownfall--web/cover.webp
+genre: strategy
+tags:
+  - 3d
+  - threejs
+  - strategy
+  - animation
+  - multiplayer
+  - fantasy
+  - modeling
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库描述与 README 首行写明 Chess Game I Made With GPT Astra 6.3 + Three.js（L2）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-18

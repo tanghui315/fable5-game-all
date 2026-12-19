@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: kuberwastaken
+name: Kuber Mehta
+github: Kuberwastaken
+x: kuberwastaken
+website: https://kuber.studio/
+avatar: https://avatars.githubusercontent.com/u/97027230?v=4
+claimed: false

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: provascripts--melo-bench-gemini-4-neon--web
+slug: melo-physics-tree
+kind: demo
+status: published
+title:
+  zh: 弹性苹果树物理模拟 · Melo
+  en: Melo · Interactive Physics Tree
+summary:
+  zh: 基于 XPBD 关节物理打造的实时交互式苹果树模拟演示（Gemini 4 Neon Effort High 构建）：按真实木材体积与半径计算树枝弹性形变、重力惯性、碰撞及动物攀爬动态载荷。
+  en: "A real-time XPBD articulated physics demo of an apple tree built with Gemini 4 Neon (Effort High), modeling wood-volume mass, bending stiffness, collisions, and dynamic animal loads."
+author: provascripts
+repo:
+  url: https://github.com/provascripts/Melo-Bench-Gemini-4-Neon-Effort-High
+play:
+  url: https://provascripts.github.io/Melo-Bench-Gemini-4-Neon-Effort-High/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/provascripts--melo-bench-gemini-4-neon--web/cover.webp
+genre: experimental
+tags:
+  - physics
+  - simulation
+  - canvas
+  - procedural
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gemini-neon-4
+  evidence: L2
+  evidence_notes: "仓库命名 Melo-Bench-Gemini-4-Neon-Effort-High 及 README 明确标注为 Gemini 4 Neon Effort High 物理基准演示（L2）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-18

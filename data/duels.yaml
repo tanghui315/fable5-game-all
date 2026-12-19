@@ -1160,5 +1160,50 @@
         zh: 聚焦长江下游良渚文化，以单文件还原稻作治水、玉雕工坊与祭司家族十五年变迁。
         en: Single-file Liangzhu culture simulation exploring paddy rice, embankment works, and jade carving.
 
+- id: cyber-siege-3d-astra-vs-carbon
+  title:
+    zh: 赛博攻城 3D（GPT-6.3 Astra vs Gemini 4 Carbon）
+    en: Cyber Siege 3D (GPT-6.3 Astra vs Gemini 4 Carbon)
+  summary:
+    zh: 相同三轮提示词驱动 Three.js + cannon-es 物理破坏攻城战对比：OpenAI Codex 中的 GPT-6.3 Astra（55 分钟、3,008 行）正面对决 Google Antigravity 中的 Gemini 4 Carbon High（70 分钟、9,273 行）。
+    en: Three-round same-prompt Three.js + cannon-es 3D fortress destruction showdown between GPT-6.3 Astra in OpenAI Codex (55m, 3,008 lines) and Gemini 4 Carbon High in Google Antigravity (70m, 9,273 lines).
+  prompt_summary:
+    zh: 分三轮递增构建 3D 物理攻城游戏：第 1 轮实现可破坏要塞与三种炮弹，第 2 轮加入守卫 Boss 与子弹时间慢动作，第 3 轮挑战 500 块物理砖塔与十发齐射。
+    en: "Build a 3D physics siege game across three shared rounds: destructible fortresses with three shell types (R1), a Guardian boss with slow-motion time dilation (R2), and a 500-block tower with a 10-shell volley (R3)."
+  prompt_url: https://github.com/mitfleg/cyber-siege-3d-ai-battle/blob/main/prompts/PROMPT_R1.md
+  repo_url: https://github.com/mitfleg/cyber-siege-3d-ai-battle
+  author: mitfleg
+  date: "2026-12-18"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: mitfleg--cyber-siege-3d-ai-battle--astra
+      title:
+        zh: 赛博攻城 3D (GPT-6.3 Astra)
+        en: Cyber Siege 3D (GPT-6.3 Astra)
+      play_url: https://mitfleg.github.io/cyber-siege-3d-ai-battle/astra/
+      embeddable: true
+      repo_path: astra
+      turns: 3
+      duration_min: 55.3
+      note:
+        zh: OpenAI Codex 三轮耗时 55 分 17 秒、3,008 行代码，作者三轮评审 3:0 获胜。
+        en: Built in 55m 17s (3,008 lines) in OpenAI Codex; won 3-0 across all three author review rounds.
+    - id: gemini-4-carbon
+      model: Gemini 4 Carbon
+      game_id: mitfleg--cyber-siege-3d-ai-battle--carbon
+      title:
+        zh: 赛博攻城 3D (Gemini 4 Carbon)
+        en: Cyber Siege 3D (Gemini 4 Carbon)
+      play_url: https://mitfleg.github.io/cyber-siege-3d-ai-battle/carbon/
+      embeddable: true
+      repo_path: carbon
+      turns: 3
+      duration_min: 70
+      note:
+        zh: Google Antigravity 三轮耗时 70 分 01 秒、9,273 行代码，击中守卫侧翼反应堆可触发连锁引爆。
+        en: Built in 70m 01s (9,273 lines) in Google Antigravity; hitting the Guardian's side generator triggers a chain-reaction blast.
+
+
 
 

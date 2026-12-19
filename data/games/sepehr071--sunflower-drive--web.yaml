@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sepehr071--sunflower-drive--web
+slug: sunflower-drive
+kind: game
+status: published
+title:
+  zh: 向日葵公路 · Sunflower Drive
+  en: Sunflower Drive
+summary:
+  zh: 油画天空与细雨中的开放世界 Three.js 驾车漫游游戏：穿越无垠向日葵花海，作者以 GPT-6.3 Astra 在 20 分钟内零外部图像 API 纯代码生成，在 X 上收获超 5.2 万次浏览。
+  en: "An open-world Three.js driving game through sunlit sunflower fields with rain and a painted sky, built by GPT-6.3 Astra in 20 minutes with zero image APIs."
+author: sepehr071
+repo:
+  url: https://github.com/sepehr071/sunflower-drive
+play:
+  url: https://sepehr071.github.io/sunflower-drive/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sepehr071--sunflower-drive--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - driving
+  - open-world
+  - atmospheric
+  - procedural
+controls:
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "作者 X 帖子（https://x.com/looper_in_time/status/2131687745214914763）说明使用 GPT-6.3 Astra 耗时 20 分钟零图像 API 完成（L1）。"
+generation:
+  duration_min: 20
+  notes: "20 分钟纯代码生成，未调用任何图像生成 API。"
+source:
+  discovered_by: hn
+  discovered_at: 2026-12-19
+  published_at: 2026-12-12

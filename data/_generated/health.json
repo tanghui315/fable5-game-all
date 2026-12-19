@@ -1949,5 +1949,110 @@
     "embeddable": false,
     "note": "CSP frame-ancestors 'self'",
     "consecutive_failures": 0
+  },
+  "https://mitfleg.github.io/cyber-siege-3d-ai-battle/astra/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mitfleg.github.io/cyber-siege-3d-ai-battle/carbon/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ammosu.github.io/dustwake/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ammosu.github.io/rimefall/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://fangchenantek.github.io/signal-lost/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kuber.studio/silverilla-reloaded/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://nuel09123.github.io/Crownfall/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://wing0828.github.io/moonwake/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sepehr071.github.io/sunflower-drive/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://commandman4.github.io/my-ai-game/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kochapladi.github.io/sticker-siege/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://provascripts.github.io/Melo-Bench-Gemini-4-Neon-Effort-High/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://changfeng-guizang.op7418.chatgpt.site/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sudestada.firt.chatgpt.site/": {
+    "checked_at": "2026-12-19T06:47:12.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

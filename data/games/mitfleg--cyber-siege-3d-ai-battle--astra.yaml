@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mitfleg--cyber-siege-3d-ai-battle--astra
+slug: cyber-siege-3d-astra
+kind: game
+status: published
+title:
+  zh: 赛博攻城 3D (GPT-6.3 Astra)
+  en: Cyber Siege 3D (GPT-6.3 Astra)
+summary:
+  zh: 三轮同题对决中的 GPT-6.3 Astra 版本：使用 Three.js 与 cannon-es 构建可破坏 3D 要塞物理攻城战，支持三种炮弹切换、Boss 守卫慢动作激战与 500 方块十连齐射。
+  en: "The GPT-6.3 Astra contender in a 3-prompt Three.js + cannon-es 3D destruction duel: demolish fortresses with three shell types, battle a slow-motion Guardian boss, and fire 10-shell volleys into 500-block towers."
+author: mitfleg
+repo:
+  url: https://github.com/mitfleg/cyber-siege-3d-ai-battle
+  path: astra
+  license: MIT
+play:
+  url: https://mitfleg.github.io/cyber-siege-3d-ai-battle/astra/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mitfleg--cyber-siege-3d-ai-battle--astra/cover.webp
+  preview: media/mitfleg--cyber-siege-3d-ai-battle--astra/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - physics
+  - boss-fight
+  - model-duel
+  - single-player
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库公开 prompts/PROMPT_R1.md–R3.md 三轮原始提示词及各轮耗时（共 55 分 17 秒，3,008 行代码，L3）。"
+generation:
+  tool: OpenAI Codex
+  prompt_url: https://github.com/mitfleg/cyber-siege-3d-ai-battle/blob/main/prompts/PROMPT_R1.md
+  turns: 3
+  duration_min: 55.3
+  notes: "三轮同题迭代共耗时 55 分 17 秒、产出 3,008 行代码，占用不到 1% ChatGPT Pro 周额度。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-18

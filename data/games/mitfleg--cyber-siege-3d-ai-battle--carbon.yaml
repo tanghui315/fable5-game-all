@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mitfleg--cyber-siege-3d-ai-battle--carbon
+slug: cyber-siege-3d-carbon
+kind: game
+status: published
+title:
+  zh: 赛博攻城 3D (Gemini 4 Carbon)
+  en: Cyber Siege 3D (Gemini 4 Carbon)
+summary:
+  zh: 三轮同题对决中的 Gemini 4 Carbon High 版本：在 Google Antigravity 中基于 Three.js + cannon-es 打造的 3D 物理攻城游戏，包含三类炮弹、可连锁引爆侧翼反应堆的守卫 Boss 与 500 砖块关卡。
+  en: "The Gemini 4 Carbon High contender built in Google Antigravity from the same 3 prompts using Three.js + cannon-es: smash 3D fortresses, trigger chain-reaction generator blasts on the Guardian boss, and unleash 10-shell volleys."
+author: mitfleg
+repo:
+  url: https://github.com/mitfleg/cyber-siege-3d-ai-battle
+  path: carbon
+  license: MIT
+play:
+  url: https://mitfleg.github.io/cyber-siege-3d-ai-battle/carbon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mitfleg--cyber-siege-3d-ai-battle--carbon/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - physics
+  - boss-fight
+  - model-duel
+  - single-player
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: gemini-4
+  evidence: L3
+  evidence_notes: "仓库公开 prompts/PROMPT_R1.md–R3.md 三轮原始提示词及各轮耗时（共 70 分 01 秒，9,273 行代码，L3）。"
+generation:
+  tool: Google Antigravity
+  prompt_url: https://github.com/mitfleg/cyber-siege-3d-ai-battle/blob/main/prompts/PROMPT_R1.md
+  turns: 3
+  duration_min: 70
+  notes: "Google Antigravity 中 Gemini 4 Carbon High 三轮耗时 70 分 01 秒，共 9,273 行代码。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-18

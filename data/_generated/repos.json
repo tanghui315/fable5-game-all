@@ -1030,5 +1030,71 @@
     "last_commit": "2026-12-01T06:43:43Z",
     "alive": true,
     "checked_at": "2026-12-18T10:38:34.182Z"
+  },
+  "https://github.com/mitfleg/cyber-siege-3d-ai-battle": {
+    "stars": 0,
+    "last_commit": "2026-12-18T11:04:37Z",
+    "alive": true,
+    "checked_at": "2026-12-19T06:47:12.000Z"
+  },
+  "https://github.com/ammosu/dustwake": {
+    "stars": 1,
+    "last_commit": "2026-12-18T08:03:06Z",
+    "alive": true,
+    "checked_at": "2026-12-19T06:47:12.000Z"
+  },
+  "https://github.com/ammosu/rimefall": {
+    "stars": 0,
+    "last_commit": "2026-12-18T08:58:07Z",
+    "alive": true,
+    "checked_at": "2026-12-19T06:47:12.000Z"
+  },
+  "https://github.com/fangchenantek/signal-lost": {
+    "stars": 1,
+    "last_commit": "2026-12-17T18:01:54Z",
+    "alive": true,
+    "checked_at": "2026-12-19T06:47:12.000Z"
+  },
+  "https://github.com/Kuberwastaken/silverilla-reloaded": {
+    "stars": 0,
+    "last_commit": "2026-12-18T22:52:15Z",
+    "alive": true,
+    "checked_at": "2026-12-19T06:47:12.000Z"
+  },
+  "https://github.com/nuel09123/Crownfall": {
+    "stars": 0,
+    "last_commit": "2026-12-18T17:54:23Z",
+    "alive": true,
+    "checked_at": "2026-12-19T06:47:12.000Z"
+  },
+  "https://github.com/wing0828/moonwake": {
+    "stars": 0,
+    "last_commit": "2026-12-19T05:46:29Z",
+    "alive": true,
+    "checked_at": "2026-12-19T06:47:12.000Z"
+  },
+  "https://github.com/sepehr071/sunflower-drive": {
+    "stars": 5,
+    "last_commit": "2026-12-13T06:25:06Z",
+    "alive": true,
+    "checked_at": "2026-12-19T06:47:12.000Z"
+  },
+  "https://github.com/commandman4/my-ai-game": {
+    "stars": 0,
+    "last_commit": "2026-12-17T15:39:52Z",
+    "alive": true,
+    "checked_at": "2026-12-19T06:47:12.000Z"
+  },
+  "https://github.com/kochapladi/sticker-siege": {
+    "stars": 0,
+    "last_commit": "2026-12-18T15:31:20Z",
+    "alive": true,
+    "checked_at": "2026-12-19T06:47:12.000Z"
+  },
+  "https://github.com/provascripts/Melo-Bench-Gemini-4-Neon-Effort-High": {
+    "stars": 0,
+    "last_commit": "2026-12-18T21:27:30Z",
+    "alive": true,
+    "checked_at": "2026-12-19T06:47:12.000Z"
   }
 }

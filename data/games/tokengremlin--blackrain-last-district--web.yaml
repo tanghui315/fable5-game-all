@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tokengremlin--blackrain-last-district--web
+slug: blackrain-last-district
+kind: game
+status: published
+title:
+  zh: 黑雨：安魂曲 · BLACK RAIN | Requiem
+  en: BLACK RAIN | Requiem
+summary:
+  zh: 在 X 上爆火超 195 万次浏览的 Three.js 赛博雨夜 3D 动作游戏：GPT-6.3 Astra 通过 Blender Python 脚本自动生成 80 套 3D 网格资产，全程仅耗时 50 分钟并消耗 2% Pro 额度。
+  en: "A viral Three.js rain-drenched cyberpunk 3D browser game whose 80 Blender meshes were generated via Python scripts by GPT-6.3 Astra in 50 minutes using 2% of a Pro quota."
+author: tokengremlin
+play:
+  url: https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tokengremlin--blackrain-last-district--web/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - modeling
+  - atmospheric
+  - lighting
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "作者 X 帖子（https://x.com/TokenGremlin/status/2131546330287784256）公开披露 GPT-6.3 Astra + Blender Python 耗时 50 分钟制作（L1）。"
+generation:
+  tool: Blender Python + Codex
+  duration_min: 50
+  notes: "耗时 50 分钟、消耗 2% ChatGPT Pro 额度，自动生成 80 个 Blender 3D 网格。"
+source:
+  discovered_by: hn
+  discovered_at: 2026-12-19
+  published_at: 2026-12-12

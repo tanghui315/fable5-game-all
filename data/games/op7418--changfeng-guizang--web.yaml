@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: op7418--changfeng-guizang--web
+slug: changfeng-guizang
+kind: game
+status: published
+title:
+  zh: 长风 · 云海飞行
+  en: Changfeng · Cloud Sea Mech Flight
+summary:
+  zh: 3D 云海机甲飞行动作游戏：在层峦叠嶂与云海间驾驭机甲高速穿行与空战，由 GPT-6.3 Astra 在持续运行模式（Persistent Mode）下连续 6 小时构建完成，支持移动端触控。
+  en: "A 3D mech flight game soaring above mountain peaks and a sea of clouds, built by GPT-6.3 Astra during a 6-hour persistent-mode run with desktop and mobile touch support."
+author: op7418
+play:
+  url: https://changfeng-guizang.op7418.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/op7418--changfeng-guizang--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - flight
+  - arcade
+  - atmospheric
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "作者 歸藏 X 帖子（https://x.com/op7418/status/2132077646934888751）披露为 GPT-6.3 Astra 持续模式 6 小时构建成果（L1）。"
+generation:
+  duration_min: 360
+  notes: "GPT-6.3 Astra 6 小时 Persistent Mode 持续生成。"
+source:
+  discovered_by: hn
+  discovered_at: 2026-12-19
+  published_at: 2026-12-13

@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kochapladi--sticker-siege--web
+slug: sticker-siege
+kind: game
+status: published
+title:
+  zh: 贴纸攻防战 · Sticker Siege
+  en: Sticker Siege
+summary:
+  zh: 单文件 HTML + Three.js 打造的贴纸主题塔防攻防游戏（Claude Opus 5.5 构建）：支持开包收集贴纸、在笔记本页面上布置磁力护甲与胶水陷阱抵御墨水洪流与噩梦关卡，并支持 PWA 离线游玩。
+  en: "A single-file Three.js sticker-themed tower-defense game built with Claude Opus 5.5: crack booster packs, deploy magnet armor and glue traps across notebook pages to hold back ink floods and Nightmare stages, with PWA offline support."
+author: kochapladi
+repo:
+  url: https://github.com/kochapladi/sticker-siege
+play:
+  url: https://kochapladi.github.io/sticker-siege/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kochapladi--sticker-siege--web/cover.webp
+genre: strategy
+tags:
+  - 3d
+  - threejs
+  - tower-defense
+  - strategy
+  - single-file
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库描述注明基于 Opus 5.5 构建，根目录保留 CLAUDE.md 开发规范（L2）。"
+generation:
+  tool: Claude Code
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-18

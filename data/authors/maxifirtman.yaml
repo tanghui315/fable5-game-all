@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: maxifirtman
+name: Maximiliano Firtman
+github: null
+x: maxifirtman
+website: null
+avatar: https://unavatar.io/x/maxifirtman
+claimed: false

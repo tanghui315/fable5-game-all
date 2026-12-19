@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: fangchenantek--signal-lost--web
+slug: signal-lost
+kind: game
+status: published
+title:
+  zh: 深空失联 · Signal Lost
+  en: Signal Lost
+summary:
+  zh: 8.94 MB 单文件离线 3D 科幻第一人称射击游戏（Three.js + GPT-6.3 Astra）：在新地球号科研舰上迎战虫群解救同伴，内置 149 条中英双语语音、四档难度以及约 24 分钟 AI 自动通关观影模式（MIT）。
+  en: "An 8.94 MB single-file offline 3D sci-fi FPS aboard the vessel New Earth built with Three.js and GPT-6.3 Astra: features 149 bilingual English/Mandarin voice cues, campaign difficulties, and a 24-minute self-playing watch mode (MIT)."
+author: fangchenantek
+repo:
+  url: https://github.com/fangchenantek/signal-lost
+  license: MIT
+play:
+  url: https://fangchenantek.github.io/signal-lost/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/fangchenantek--signal-lost--web/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - fps
+  - first-person
+  - shooter
+  - single-file
+  - space
+  - webaudio
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库描述与源码/发布说明明确标注 Three.js + Codex / GPT-6.3 Astra 构建，提供完整单文件发行版（L2）。"
+generation:
+  tool: OpenAI Codex
+  notes: "8.94 MB 零外部依赖单文件 HTML，支持中英双语配音切换与自动观影通关。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-17
