@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: channel0114240-del--javis-revenue-blog--music
+slug: oddai-music-ai-generated-tracks-built-from-billboard-chart-a
+kind: demo
+status: published
+title:
+  zh: ODDAI Music — AI-generated tracks built from Billboard chart analysis
+  en: ODDAI Music — AI-generated tracks built from Billboard chart analysis
+summary:
+  zh: JAVIS Revenue Engine - Public Blog & Affiliate Content
+  en: JAVIS Revenue Engine - Public Blog & Affiliate Content
+author: channel0114240-del
+repo:
+  url: https://github.com/channel0114240-del/javis-revenue-blog
+  path: blog/music
+play:
+  url: https://channel0114240-del.github.io/javis-revenue-blog/blog/music/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/channel0114240-del--javis-revenue-blog--music/cover.webp
+genre: audio-demo
+tags:
+  - music
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-13
