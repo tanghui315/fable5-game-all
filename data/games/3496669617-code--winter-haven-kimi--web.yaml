@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: 3496669617-code--winter-haven-kimi--web
+slug: winter-haven-kimi-3-1
+kind: demo
+status: published
+title:
+  zh: 雪栖小镇 · Winter Haven (Kimi K3.1 Pro)
+  en: Winter Haven (Kimi K3.1 Pro)
+summary:
+  zh: 三模型同题冬日雪景微缩小镇中的 Kimi K3.1 Pro 版本：轻盈单文件 WebGL 2 场景，内置全景/湖畔/窗前视角、飘雪开关与 7 处微光惊喜彩蛋。
+  en: "The Kimi K3.1 Pro entry in the three-model Winter Haven snow-island diorama series: a lightweight single-file WebGL 2 scene with panorama/lakeside/window cameras, snowfall toggle, and 7 glowing surprises."
+author: 3496669617-code
+repo:
+  url: https://github.com/3496669617-code/winter-haven-kimi
+play:
+  url: https://3496669617-code.github.io/winter-haven-kimi/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/3496669617-code--winter-haven-kimi--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgl
+  - atmospheric
+  - lighting
+  - single-file
+  - model-duel
+  - mobile
+  - touch
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: kimi-3.1
+  evidence: L1
+  evidence_notes: "Repository name and description explicitly designate this static single-file build as the Kimi 3.1 Pro version (L1)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-19

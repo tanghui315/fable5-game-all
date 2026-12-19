@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: zihaomu
+name: ZihaoMu
+github: zihaomu
+x: null
+website: https://www.linkedin.com/in/zihao-mu-b1a601405/
+avatar: https://avatars.githubusercontent.com/u/16487352?v=4
+claimed: false

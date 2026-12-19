@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: workingyuanyuan
+name: YYuan
+github: workingyuanyuan
+x: null
+website: https://yuanaruru.com
+avatar: https://avatars.githubusercontent.com/u/297062655?v=4
+claimed: false

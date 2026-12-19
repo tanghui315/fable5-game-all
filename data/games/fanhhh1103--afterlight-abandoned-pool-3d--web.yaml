@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: fanhhh1103--afterlight-abandoned-pool-3d--web
+slug: afterlight-abandoned-pool-3d
+kind: demo
+status: published
+title:
+  zh: 余晖 · 废弃夕阳市政泳池 3D
+  en: "Afterlight: Abandoned Sunset Pool 3D"
+summary:
+  zh: 采用离线 C++17 五次反弹路径追踪全局光照与 Three.js WebGL 2 混合渲染的废弃法式市政泳池 3D 场景，支持第一人称漫游、实时开关 GI 与手电筒及一键导出 4K 截图（MIT）。
+  en: "An abandoned French municipal sunset pool and industrial filter corridor in the browser combining offline C++17 5-bounce path-traced GI with real-time Three.js WebGL 2 lighting, dynamic flashlight occlusion, and 4K snapshots (MIT)."
+author: fanhhh1103
+repo:
+  url: https://github.com/fanhhh1103/afterlight-abandoned-pool-3d
+  license: MIT
+play:
+  url: https://fanhhh1103.github.io/afterlight-abandoned-pool-3d/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/fanhhh1103--afterlight-abandoned-pool-3d--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - first-person
+  - atmospheric
+  - lighting
+  - shaders
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README and repository description state built with pure GPT-6.3 Astra (L1)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-18

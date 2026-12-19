@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: pickforddaniel0-hub--dust-runner--web
+slug: dust-runner
+kind: game
+status: published
+title:
+  zh: 沙丘疾驰 · Dust Runner
+  en: Dust Runner
+summary:
+  zh: 纯代码 Three.js 3D 沙漠越野驾驶游戏：具备实时车轮扬尘、沙地车辙、漂移氮气、沙丘飞跃镜头震动与 Web Audio 引擎音效，在沙漠中搜集 12 颗光柱水晶（MIT）。
+  en: "A pure-code Three.js 3D desert dune buggy driving game featuring real-time dust plumes, sand tire tracks, handbrake drifting, nitro jumps, 12 glowing crystals, and Web Audio engine synthesis (MIT)."
+author: pickforddaniel0-hub
+repo:
+  url: https://github.com/pickforddaniel0-hub/dust-runner
+  license: MIT
+play:
+  url: https://pickforddaniel0-hub.github.io/dust-runner/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/pickforddaniel0-hub--dust-runner--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - driving
+  - procedural
+  - webaudio
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L1
+  evidence_notes: "README states built with Claude Opus 5.5 in about 10 minutes before video polish (L1)."
+generation:
+  duration_min: 10
+  notes: "Initial playable prototype built with Claude Opus 5.5 in ~10 minutes, then polished."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-19

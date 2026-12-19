@@ -90,6 +90,13 @@ export const MODEL_CATALOG = {
     vendor: 'Google',
     aliases: ['gemini 3.8 flash', 'gemini 3.8', 'gemini-3.8'],
   },
+  'kimi-3.1': {
+    id: 'kimi-3.1',
+    displayName: 'Kimi K3.1 Pro',
+    shortName: 'Kimi 3.1',
+    vendor: 'Moonshot AI',
+    aliases: ['kimi k3.1 pro', 'kimi 3.1 pro', 'kimi k3.1', 'kimi 3.1', 'kimi-3.1', 'kimi-k3.1'],
+  },
 };
 
 function fallbackDisplayName(modelId) {

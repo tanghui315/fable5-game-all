@@ -1204,6 +1204,50 @@
         zh: Google Antigravity 三轮耗时 70 分 01 秒、9,273 行代码，击中守卫侧翼反应堆可触发连锁引爆。
         en: Built in 70m 01s (9,273 lines) in Google Antigravity; hitting the Guardian's side generator triggers a chain-reaction blast.
 
-
-
-
+- id: winter-haven-3models
+  title:
+    zh: 雪栖小镇 · Winter Haven（三模型 3D 冬日微缩场景对比）
+    en: Winter Haven (GPT-6.3 vs DeepSeek V4.1 vs Kimi K3.1)
+  summary:
+    zh: 同一主题单文件 3D 冬日雪景小镇横评：对比 GPT-6.3 Astra、DeepSeek V4.1 Flash 与 Kimi K3.1 Pro 在光影氛围、雪岛建模、交互彩蛋与界面美学上的差异。
+    en: Same-theme single-file 3D winter village diorama showdown comparing GPT-6.3 Astra, DeepSeek V4.1 Flash, and Kimi K3.1 Pro across lighting mood, modeling craft, clickable surprises, and UI polish.
+  prompt_summary:
+    zh: 用单文件 WebGL/Three.js 打造可交互的 3D 雪栖小镇，支持暮色/月夜/极光氛围切换、镜头视角漫游、飘雪效果与点击场景物件触发隐藏惊喜。
+    en: Build an interactive single-file WebGL/Three.js winter snow village with dusk, moonlight, and aurora lighting modes, camera presets, falling snow, and clickable scene surprises.
+  repo_url: https://github.com/3496669617-code/winter-haven-gpt
+  author: 3496669617-code
+  date: "2026-12-19"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: 3496669617-code--winter-haven-gpt--web
+      title:
+        zh: 雪栖小镇 (GPT-6.3 Astra)
+        en: Winter Haven (GPT-6.3 Astra)
+      play_url: https://3496669617-code.github.io/winter-haven-gpt/
+      embeddable: true
+      note:
+        zh: 冰面浮岛木屋与彩灯细节饱满，含音乐盒音效及 8 处可定位互动奇遇。
+        en: Floating icy island cabin with warm lights, music-box Web Audio, and 8 clickable surprises.
+    - id: deepseek-4-1
+      model: DeepSeek V4.1 Flash
+      game_id: 3496669617-code--winter-haven-deepseek--web
+      title:
+        zh: 雪栖小镇 (DeepSeek V4.1)
+        en: Winter Haven (DeepSeek V4.1)
+      play_url: https://3496669617-code.github.io/winter-haven-deepseek/
+      embeddable: true
+      note:
+        zh: 暖色调暮色雪岛构图优雅，内置 4 组镜头预设与许愿互动面板。
+        en: Warm dusk composition with floating peaks, four camera presets, and interactive wishes.
+    - id: kimi-k3-1
+      model: Kimi K3.1 Pro
+      game_id: 3496669617-code--winter-haven-kimi--web
+      title:
+        zh: 雪栖小镇 (Kimi K3.1 Pro)
+        en: Winter Haven (Kimi K3.1 Pro)
+      play_url: https://3496669617-code.github.io/winter-haven-kimi/
+      embeddable: true
+      note:
+        zh: 仅约 61 KB 的超轻量单文件 WebGL 2 场景，包含 7 处微光探索彩蛋。
+        en: Lightweight ~61 KB single-file WebGL 2 scene with 7 glowing exploration surprises.

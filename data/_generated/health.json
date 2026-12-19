@@ -2048,5 +2048,103 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://ammosu.github.io/off-at-ten/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://yuanaruru.com/the-ninth-shop/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://az9713.github.io/gpt-6.3-astra-persistent-mode-demo/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://zihaomu.github.io/sengit-one-prompt/play/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://fanhhh1103.github.io/afterlight-abandoned-pool-3d/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://fanhhh1103.github.io/kraken-tentacle-escape/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://fanhhh1103.github.io/star-cat-skatepark-remaster/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://detherionx.github.io/four-balloons/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://pickforddaniel0-hub.github.io/dust-runner/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://riviera-rush.vercel.app/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://3496669617-code.github.io/winter-haven-gpt/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://3496669617-code.github.io/winter-haven-deepseek/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://3496669617-code.github.io/winter-haven-kimi/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kumata4-del.github.io/anatomy-model-fable/": {
+    "checked_at": "2026-12-19T13:28:46.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

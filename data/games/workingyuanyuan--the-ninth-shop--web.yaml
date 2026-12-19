@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: workingyuanyuan--the-ninth-shop--web
+slug: the-ninth-shop
+kind: game
+status: published
+title:
+  zh: 第九间店 · The Ninth Shop
+  en: The Ninth Shop
+summary:
+  zh: 雨后夕阳东京街区第一人称悬疑探索游戏：基于 Three.js 体素光照探针、湿润路面镜射倒影、双耳空间音效与可选 WebGPU HDR 打造，含八间可进入店铺与分歧结局。
+  en: "A first-person mystery exploration game set in rain-soaked Tokyo at sunset, powered by Three.js voxel global illumination, wet-asphalt planar reflections, binaural Web Audio, and optional WebGPU HDR across eight enterable shops."
+author: workingyuanyuan
+repo:
+  url: https://github.com/workingyuanyuan/the-ninth-shop
+play:
+  url: https://yuanaruru.com/the-ninth-shop/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/workingyuanyuan--the-ninth-shop--web/cover.webp
+  preview: media/workingyuanyuan--the-ninth-shop--web/preview.webp
+genre: experimental
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - webgpu
+  - first-person
+  - atmospheric
+  - lighting
+  - webaudio
+  - sound-design
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "DEVELOPMENT.md links 7 iterative GPT-6.3 Astra commits documenting rendering, neighborhood expansion, branching endings, and spatial audio (L2)."
+generation:
+  turns: 7
+  notes: "Seven linked GPT-6.3 Astra development iterations documented in DEVELOPMENT.md."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-18

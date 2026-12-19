@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: az9713--gpt-6-3-astra-persistent-mode-demo--web
+slug: island-westbound
+kind: demo
+status: published
+title:
+  zh: 港岛西行 · Island Westbound
+  en: Island Westbound (North Point to Central)
+summary:
+  zh: 在浏览器中徒步走完香港岛北角至中环 5.176 公里街景：GPT-6.3 Astra 在 Codex Persistent 模式下单次提示词调度多代理耗时 179 分钟建成，完整公开提示词、开发日志与 API 等效成本。
+  en: "Walk 5.176 km from North Point to Central in a real-time Three.js reconstruction of Hong Kong Island built by GPT-6.3 Astra in 179 minutes under Codex Persistent mode, with published prompt, dev journal, and cost breakdown."
+author: az9713
+repo:
+  url: https://github.com/az9713/gpt-6.3-astra-persistent-mode-demo
+play:
+  url: https://az9713.github.io/gpt-6.3-astra-persistent-mode-demo/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/az9713--gpt-6-3-astra-persistent-mode-demo--web/cover.webp
+  preview: media/az9713--gpt-6-3-astra-persistent-mode-demo--web/preview.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - first-person
+  - open-world
+  - atmospheric
+  - lighting
+  - one-prompt
+  - webaudio
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "Public docs/prompt.txt, DEVELOPMENT-JOURNEY.html, 27 verification screenshots, 179-minute timing log, and $150.91 API-equivalent cost estimate (L3)."
+generation:
+  tool: OpenAI Codex
+  prompt_url: https://github.com/az9713/gpt-6.3-astra-persistent-mode-demo/blob/main/docs/prompt.txt
+  turns: 1
+  duration_min: 179
+  cost_usd: 150.91
+  notes: "One prompt in Codex Persistent mode using 1 lead agent and 3 parallel agents (~13% weekly subscription meter; $150.91 standard API equivalent)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-18

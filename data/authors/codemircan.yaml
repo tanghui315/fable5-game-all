@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: codemircan
+name: codemircan
+github: codemircan
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/131789484?v=4
+claimed: false

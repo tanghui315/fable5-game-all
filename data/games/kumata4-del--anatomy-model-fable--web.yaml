@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kumata4-del--anatomy-model-fable--web
+slug: anatomy-model-fable-5-2
+kind: demo
+status: published
+title:
+  zh: 3D 人体解剖图谱 (Fable 5.2)
+  en: 3D Human Anatomy Atlas (Fable 5.2)
+summary:
+  zh: 基于 BodyParts3D（CC BY 4.0）数据构建的离线浏览器 3D 人体解剖互动图谱：涵盖 1,724 个骨骼/肌肉/血管/内脏部位、截面切割、透视隐藏与名称/位置自测模式（MIT）。
+  en: "An interactive browser 3D human anatomy atlas built on BodyParts3D (CC BY 4.0) with 1,724 selectable bones, muscles, vessels, and organs, cross-section slicing, layer transparency, and quiz mode (MIT)."
+author: kumata4-del
+repo:
+  url: https://github.com/kumata4-del/anatomy-model-fable
+  license: MIT
+play:
+  url: https://kumata4-del.github.io/anatomy-model-fable/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kumata4-del--anatomy-model-fable--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgl
+  - modeling
+  - puzzle
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "Repository description designates this atlas as the Claude Fable 5.2 build (L1)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-18

@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: codemircan--my-gpt6-3-astra-demos--riviera-rush
+slug: riviera-rush
+kind: game
+status: published
+title:
+  zh: 蔚蓝海岸狂飙 · Riviera Rush
+  en: Riviera Rush
+summary:
+  zh: GPT-6.3 Astra 构建的 3D 海岸竞速街机游戏：可选 4 款跑车并改装涂装与尾翼，在海岸、山地与乡村三条赛道中漂移攒氮气挑战 7 名对手，支持桌面与触屏虚拟摇杆。
+  en: "A stylized 3D arcade racer built with GPT-6.3 Astra: pick from four customizable cars, race seven rivals across Coastal, Mountain, and Countryside tracks, drift for nitro, and play on desktop or mobile touch."
+author: codemircan
+repo:
+  url: https://github.com/codemircan/My-GPT6.3-Astra-Demos
+  path: riviera-rush
+play:
+  url: https://riviera-rush.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/codemircan--my-gpt6-3-astra-demos--riviera-rush/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - racing
+  - driving
+  - arcade
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "Repository README identifies all demos in My-GPT6.3-Astra-Demos as built with GPT-6.3 Astra (L1)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-17

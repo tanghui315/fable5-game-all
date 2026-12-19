@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: fanhhh1103--kraken-tentacle-escape--web
+slug: kraken-tentacle-escape
+kind: game
+status: published
+title:
+  zh: 海妖触手大逃亡 · Kraken Tentacle Escape
+  en: Kraken Tentacle Escape
+summary:
+  zh: Three.js 3D 无尽跑酷游戏：在剧烈扭动的海妖巨触上三道闪避、二段跳、滑铲穿过弹窗障碍并击碎护盾，巨大黄金海妖眼会实时倒映奔跑主角正面（MIT，附单文件离线版）。
+  en: "A 3D Three.js endless runner across a writhing Kraken tentacle featuring 3-lane dodging, double jumps, slides, booster rings, and a giant golden eye rendering a real-time reflection of the runner (MIT, offline single-file build included)."
+author: fanhhh1103
+repo:
+  url: https://github.com/fanhhh1103/kraken-tentacle-escape
+  license: MIT
+play:
+  url: https://fanhhh1103.github.io/kraken-tentacle-escape/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/fanhhh1103--kraken-tentacle-escape--web/cover.webp
+genre: runner
+tags:
+  - 3d
+  - threejs
+  - runner
+  - arcade
+  - shaders
+  - single-file
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README credits GPT-6.3 Astra & Three.js for the playable 3D runner (L1)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-16

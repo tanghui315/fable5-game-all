@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: 3496669617-code--winter-haven-deepseek--web
+slug: winter-haven-deepseek-4-1
+kind: demo
+status: published
+title:
+  zh: 雪栖小镇 · Winter Haven (DeepSeek V4.1)
+  en: Winter Haven (DeepSeek V4.1)
+summary:
+  zh: 三模型同题冬日雪景微缩小镇中的 DeepSeek V4.1 Flash 版本：包含浮空雪峰岛屿、暖黄暮色氛围、四组镜头机位切换与许愿交互体验。
+  en: "The DeepSeek V4.1 Flash entry in the three-model Winter Haven snow-island diorama series with floating snowy peaks, warm dusk mood, four camera presets, and interactive wishes."
+author: 3496669617-code
+repo:
+  url: https://github.com/3496669617-code/winter-haven-deepseek
+play:
+  url: https://3496669617-code.github.io/winter-haven-deepseek/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/3496669617-code--winter-haven-deepseek--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - atmospheric
+  - lighting
+  - single-file
+  - model-duel
+  - mobile
+  - touch
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: deepseek-4.1
+  evidence: L1
+  evidence_notes: "Repository name and description explicitly designate this static single-file build as the DeepSeek V4.1 Flash version (L1)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-19

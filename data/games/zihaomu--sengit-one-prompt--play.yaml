@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zihaomu--sengit-one-prompt--play
+slug: sengit-jakarta-rush
+kind: game
+status: published
+title:
+  zh: SENGIT · 雅加达疾驰
+  en: SENGIT - Jakarta Rush
+summary:
+  zh: 本地双卡 W7900D 运行 DeepSeek V4.1 Flash 1214（1M 上下文）单份中文设计简报生成的 Three.js 南雅加达傍晚街头竞速游戏，含 5 名 AI 对手、72+ 车流、漂移氮气、车损与涂装编辑（ISC）。
+  en: "A Three.js street racer set through dusk South Jakarta rush-hour traffic built from one Chinese design brief by locally hosted DeepSeek V4.1 Flash 1214 (1M context on dual W7900Ds), featuring 5 rivals, 72+ traffic vehicles, drift, nitro, damage, and a livery editor (ISC)."
+author: zihaomu
+repo:
+  url: https://github.com/zihaomu/sengit-one-prompt
+  license: ISC
+play:
+  url: https://zihaomu.github.io/sengit-one-prompt/play/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zihaomu--sengit-one-prompt--play/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - racing
+  - driving
+  - one-prompt
+  - single-player
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: deepseek-4.1
+  evidence: L3
+  evidence_notes: "Public experiment/prompt.zh.txt, original-game git tag, 72.95M token / 261 tool-call telemetry, and reproducible TP2 inference patch (L3)."
+generation:
+  tool: DeepSeek Harness
+  prompt_url: https://github.com/zihaomu/sengit-one-prompt/blob/main/experiment/prompt.zh.txt
+  turns: 1
+  duration_min: 153
+  notes: "Locally hosted DeepSeek V4.1 Flash 1214 (2x Radeon PRO W7900D, 1M context); 72.95M total tokens and 261 tool calls across 9,163s decode time."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-18

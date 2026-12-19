@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: fanhhh1103--star-cat-skatepark-remaster--web
+slug: star-cat-skatepark-remaster
+kind: demo
+status: published
+title:
+  zh: 星猫滑板公园重制对比 (Neon vs GPT-6.3)
+  en: Star-Cat Skatepark Remaster (Neon vs GPT-6.3)
+summary:
+  zh: 浏览器端实时分屏 3D 对比演示：左侧为 Gemini 4 Neon 从零构建的原版滑板公园，右侧为 GPT-6.3 Astra 在同一目录与相同晴空光照下耗时约 1 小时视觉重制后的效果（MIT）。
+  en: "An interactive Before / Split / After 3D skatepark comparison in Three.js pitting Gemini 4 Neon's original build against GPT-6.3 Astra's ~1-hour visual polish pass using the exact same sky and character asset (MIT)."
+author: fanhhh1103
+repo:
+  url: https://github.com/fanhhh1103/star-cat-skatepark-remaster
+  license: MIT
+play:
+  url: https://fanhhh1103.github.io/star-cat-skatepark-remaster/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/fanhhh1103--star-cat-skatepark-remaster--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - lighting
+  - model-duel
+  - shaders
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README documents the side-by-side comparison from Gemini 4 Neon to ~1-hour GPT-6.3 Astra polish pass (L1)."
+generation:
+  duration_min: 60
+  notes: "Approximately 1 hour of visual polish by GPT-6.3 Astra over the original Gemini 4 Neon project."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-19
+  published_at: 2026-12-16
