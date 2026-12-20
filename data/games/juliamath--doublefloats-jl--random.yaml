@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: juliamath--doublefloats-jl--random
+slug: random-numbers-doublefloats-jl
+kind: demo
+status: published
+title:
+  zh: Random numbers · DoubleFloats.jl
+  en: Random numbers · DoubleFloats.jl
+summary:
+  zh: math with more good bits
+  en: math with more good bits
+author: juliamath
+repo:
+  url: https://github.com/juliamath/doublefloats.jl
+  path: 2.0.0-alpha.1/random
+  license: MIT
+play:
+  url: https://juliamath.github.io/DoubleFloats.jl/2.0.0-alpha.1/random/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/juliamath--doublefloats-jl--random/cover.webp
+genre: procedural-demo
+tags:
+  - accuracy
+  - doubledouble
+  - extended-precision
+  - floating-point
+  - julia
+  - math
+  - performance
+  - precision
+  - random
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/juliamath/doublefloats.jl/blob/main/docs/src/random.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20

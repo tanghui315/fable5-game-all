@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: juliamath--doublefloats-jl--capabilities
+slug: scalar-operations-doublefloats-jl
+kind: demo
+status: published
+title:
+  zh: Scalar operations · DoubleFloats.jl
+  en: Scalar operations · DoubleFloats.jl
+summary:
+  zh: math with more good bits
+  en: math with more good bits
+author: juliamath
+repo:
+  url: https://github.com/juliamath/doublefloats.jl
+  path: 2.0.0-alpha.1/capabilities
+  license: MIT
+play:
+  url: https://juliamath.github.io/DoubleFloats.jl/2.0.0-alpha.1/capabilities/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/juliamath--doublefloats-jl--capabilities/cover.webp
+genre: procedural-demo
+tags:
+  - accuracy
+  - doubledouble
+  - extended-precision
+  - floating-point
+  - julia
+  - math
+  - performance
+  - precision
+  - capabilities
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/juliamath/doublefloats.jl/blob/main/docs/src/capabilities.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20

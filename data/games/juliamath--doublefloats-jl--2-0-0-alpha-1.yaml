@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: juliamath--doublefloats-jl--2-0-0-alpha-1
+slug: overview-doublefloats-jl
+kind: demo
+status: published
+title:
+  zh: Overview · DoubleFloats.jl
+  en: Overview · DoubleFloats.jl
+summary:
+  zh: math with more good bits
+  en: math with more good bits
+author: juliamath
+repo:
+  url: https://github.com/juliamath/doublefloats.jl
+  path: 2.0.0-alpha.1
+  license: MIT
+play:
+  url: https://juliamath.github.io/DoubleFloats.jl/2.0.0-alpha.1/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/juliamath--doublefloats-jl--2-0-0-alpha-1/cover.webp
+genre: procedural-demo
+tags:
+  - accuracy
+  - doubledouble
+  - extended-precision
+  - floating-point
+  - julia
+  - math
+  - performance
+  - precision
+  - alpha
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20
