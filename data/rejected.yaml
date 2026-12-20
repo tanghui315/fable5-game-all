@@ -332,3 +332,11 @@
 - repo: https://github.com/nosqlnull/chatgpt-sparkai
   reason: not-a-game
   date: 2026-12-20
+- repo: https://github.com/theolundqvist/frontier-games
+  reason: not-a-game
+  note: 聚合 890 款 AI 游戏/演示/短片的目录站，不是单个作品；已作为发现源使用。
+  date: 2026-12-20
+- repo: https://github.com/dmodel-ai/dmodel-ai.github.io
+  reason: not-a-game
+  note: AI 论文/研究博客，不是游戏。
+  date: 2026-12-20
