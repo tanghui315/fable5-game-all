@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: starknightt--paper-snow--web
+slug: paper-snow
+kind: game
+status: published
+title:
+  zh: Paper Snow
+  en: Paper Snow
+summary:
+  zh: 初雪后的早晨，在一座折纸小镇里散步、留下脚印，路过亮着暖灯的小屋和结冰的池塘。98KB 单文件，零素材，Fable 5.2 制作。
+  en: "Spend the morning after the first snow exploring a folded-paper town, leaving footprints past warm windows, picket fences and a frozen pond. A 98 KB single file with zero assets, made with Fable 5.2."
+author: starknightt
+repo:
+  url: https://github.com/starknightt/paper-snow
+play:
+  url: https://starknightt.github.io/paper-snow/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/starknightt--paper-snow--web/cover.webp
+genre: adventure
+tags:
+  - cozy
+  - snow
+  - papercraft
+  - single-file
+  - 3d
+  - exploration
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: 作者在发布中说明这是 98 KB、无图片/模型/音频文件的 Claude Fable 5.2 HTML 作品；仓库 README 公开了完整提示词与 build log（L1）。
+generation:
+  notes: 98 KB 单文件；零素材，全部模型/贴图/音效由代码生成。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20

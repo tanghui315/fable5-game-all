@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zhgarylu--everyday-game--wushu
+slug: ten-forms
+kind: game
+status: published
+title:
+  zh: 十形拳
+  en: Ten Forms
+summary:
+  zh: 一路从竹林小镇打进霓虹夜市，十种拳路随时切换，攒满气放全屏奥义。Fable 5.2 的「回声游戏厅」第 15 期。
+  en: "Fight from a bamboo town to a neon night market, switching between ten martial-arts styles on the fly and spending a full meter on screen-clearing ultimates. Chinese menus; entry 15 of the Everyday Game series."
+author: zhgarylu
+repo:
+  url: https://github.com/zhgarylu/everyday-game
+  path: wushu
+play:
+  url: https://zhgarylu.github.io/everyday-game/wushu/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zhgarylu--everyday-game--wushu/cover.webp
+genre: beat-em-up
+tags:
+  - beat-em-up
+  - martial-arts
+  - chinese
+  - arcade
+  - one-prompt
+controls:
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: 仓库 README 写明 18 个游戏全部由 Claude Fable 5.2 制作，人只负责出题和提意见（L1）。
+generation:
+  notes: 回声游戏厅第 15 期《十形拳》；六关、十种拳路、中文界面。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20

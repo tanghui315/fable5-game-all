@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: devteamdrew--geopin--web
+slug: geopin
+kind: game
+status: published
+title:
+  zh: GeoPin
+  en: GeoPin
+summary:
+  zh: 世界地图猜点游戏：给十座城市或国家各放一个图钉，越准越接近 10,000 满分；每天一轮，还能玩国家、城市和混合模式。
+  en: "A world-map guessing game: drop ten pins for cities and countries and get closer to a perfect 10,000. A new daily round, plus countries, cities and mixed modes."
+author: devteamdrew
+play:
+  url: https://playgeopin.netlify.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/devteamdrew--geopin--web/cover.webp
+genre: puzzle
+tags:
+  - geography
+  - map
+  - daily
+  - quiz
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: 作者 @devteamdrew 在发布帖中注明由 Claude Fable 5.2 制作（frontier-games 目录收录并引用原帖，L1）。
+generation:
+  notes: 每日一轮 + 国家/城市/混合模式；本地存档。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-20

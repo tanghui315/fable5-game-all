@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: gkapusta--advent-of-slop-08-learning-languages--web
+slug: ge-mig-sill
+kind: game
+status: published
+title:
+  zh: Ge mig sill!
+  en: Ge mig sill!
+summary:
+  zh: 帮驼鹿厨师 Älgot 准备瑞典圣诞晚餐：听他报出的食材，从桌上挑出来。一个学语言的圣诞小游戏，Claude Fable 5.2 + Claude Code 制作。
+  en: "Help Älgot the moose chef prepare a Swedish Christmas dinner. Listen for the ingredient he asks for and pick it from the table — a tiny language-learning advent game built by Claude Fable 5.2 in Claude Code."
+author: gkapusta
+repo:
+  url: https://github.com/gkapusta/advent-of-slop-08-learning-languages
+play:
+  url: https://gkapusta.github.io/advent-of-slop-08-learning-languages/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/gkapusta--advent-of-slop-08-learning-languages--web/cover.webp
+genre: puzzle
+tags:
+  - language-learning
+  - swedish
+  - christmas
+  - audio
+  - cozy
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: 仓库 README 写明 Model 为 Claude Fable 5.2、Agent 为 Claude Code（L1）。
+generation:
+  tool: Claude Code
+  notes: Advent of Slop 系列第 8 天作品；瑞典语食材听力小游戏。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20

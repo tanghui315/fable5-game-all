@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shioa2006-game--one-prompt-worlds--game3
+slug: emberdeep-the-lantern-keeper
+kind: game
+status: published
+title:
+  zh: Emberdeep：守灯人坑道
+  en: "Emberdeep: The Lantern Keeper"
+summary:
+  zh: 提着灯笼下矿洞，一路点亮火盆，直到最深处熔炉。ONE PROMPT WORLDS 03，俯视角动作 RPG，日文界面。
+  en: "Carry a lantern into a dark mine, light the braziers along the path and reach the furnace at the bottom. A top-down action RPG; entry 03 in ONE PROMPT WORLDS, with Japanese menus."
+author: shioa2006-game
+repo:
+  url: https://github.com/shioa2006-game/one_prompt_worlds
+  path: game3
+play:
+  url: https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game3/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shioa2006-game--one-prompt-worlds--game3/cover.webp
+genre: action
+tags:
+  - action-rpg
+  - dungeon
+  - lantern
+  - japanese
+  - one-prompt
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: ONE PROMPT WORLDS 的 README 作品表把本作（EMBERDEEP ― 燈守りの坑道）标注为 Claude Fable 5.2，人类只给最初的一个提示词（L1）。
+generation:
+  notes: 来自 ONE PROMPT WORLDS 的第 03 号作品《EMBERDEEP ― 燈守りの坑道》；俯视角动作 RPG。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20

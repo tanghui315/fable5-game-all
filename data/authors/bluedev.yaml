@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: bluedev
+name: BlueDev
+github: bluedev
+x: blueemi99
+website: null
+avatar: https://avatars.githubusercontent.com/u/7257683?v=4
+claimed: false

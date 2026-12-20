@@ -302,6 +302,24 @@ describe('validateData', () => {
       expect(badResult.ok).toBe(false);
     });
 
+    it('tolerates itch.io 404 from Cloudflare bot protection but not other 404s', async () => {
+      const rootDir = copyFixture('valid');
+      const gamesDir = path.join(rootDir, 'data', 'games');
+      const file = readdirSync(gamesDir)[0];
+      if (file === undefined) throw new Error('valid fixture has no game');
+      const gameFile = path.join(gamesDir, file);
+      writeFileSync(
+        gameFile,
+        readFileSync(gameFile, 'utf8').replace(
+          'https://wquguru.github.io/fable52-fps-repro/demos/04-fps/',
+          'https://tester.itch.io/demo',
+        ),
+      );
+      const fetchNotFound: typeof fetch = async () => new Response('', { status: 404 });
+      const result = await validateData({ rootDir, online: true, fetchImpl: fetchNotFound });
+      expect(result.ok).toBe(true);
+    });
+
     it('returns 3xx as reachable', async () => {
       const fetchRedirect: typeof fetch = async () => new Response('', { status: 302 });
       const result = await runFixture('valid', { online: true, fetchImpl: fetchRedirect });

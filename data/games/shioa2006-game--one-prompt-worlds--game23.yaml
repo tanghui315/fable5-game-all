@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shioa2006-game--one-prompt-worlds--game23
+slug: realmforge-i-town
+kind: game
+status: published
+title:
+  zh: Realmforge I：小镇
+  en: "Realmforge I: Town"
+summary:
+  zh: 从一小堆篝火开始，把营地长成城堡小镇；森林适合伐木屋，渔屋得靠河岸。ONE PROMPT WORLDS 的第 23 号作品，日文界面。
+  en: Grow a campfire settlement into a castle town. A forest suits a woodcutter, but a fishing hut needs a riverbank. Entry 23 in ONE PROMPT WORLDS, with Japanese menus.
+author: shioa2006-game
+repo:
+  url: https://github.com/shioa2006-game/one_prompt_worlds
+  path: game23
+play:
+  url: https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game23/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shioa2006-game--one-prompt-worlds--game23/cover.webp
+genre: simulation
+tags:
+  - city-builder
+  - strategy
+  - pixel-art
+  - japanese
+  - one-prompt
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: ONE PROMPT WORLDS 的 README 作品表把本作（REALMFORGE I — TOWN）标注为 Claude Fable 5.2，人类只给最初的一个提示词（L1）。
+generation:
+  notes: 来自 ONE PROMPT WORLDS 的第 23 号作品；同仓库还有多款 Fable 5.2 与 Opus 5.5 的一提示词小品。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20

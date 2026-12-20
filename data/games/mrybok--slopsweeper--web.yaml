@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mrybok--slopsweeper--web
+slug: websweeper
+kind: game
+status: published
+title:
+  zh: WebSweeper
+  en: WebSweeper
+summary:
+  zh: 扫雷遇上实时概率图：每翻一格都会显示待选格子的地雷概率，还能把自己的下一步和求解器的胜率对比。Claude Fable 5.2 在 Claude Code 里重写了代码、测试和文案。
+  en: "Minesweeper with a live probability map: every reveal shows the odds for the squares left, and you can compare your next move with the solver's. The rewrite, tests and copy were written by Claude Fable 5.2 in Claude Code."
+author: mrybok
+repo:
+  url: https://github.com/mrybok/SlopSweeper
+play:
+  url: https://mrybok.github.io/SlopSweeper/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mrybok--slopsweeper--web/cover.webp
+genre: puzzle
+tags:
+  - minesweeper
+  - puzzle
+  - probability
+  - single-page
+  - fable
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: README 写明本次重写的代码、测试、基准和文案都由 Anthropic 的 Claude Fable 5.2（high effort）在 Claude Code 中按作者方向完成（L2）。
+generation:
+  tool: Claude Code
+  notes: 实时概率图与求解器胜率对比；MIT 许可。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20
