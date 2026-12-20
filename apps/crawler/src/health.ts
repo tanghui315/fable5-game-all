@@ -58,6 +58,15 @@ function loadGames(rootDir: string): Game[] {
   return games;
 }
 
+function isBotProtectedHost(rawUrl: string): boolean {
+  try {
+    const host = new URL(rawUrl).hostname.toLowerCase();
+    return host === 'itch.io' || host.endsWith('.itch.io');
+  } catch {
+    return false;
+  }
+}
+
 async function checkUrl(
   url: string,
   fetchImpl: typeof globalThis.fetch,
@@ -126,7 +135,8 @@ export async function healthCheck(options: HealthOptions): Promise<HealthResult>
   for (const [url, urlGames] of byPlayUrl) {
     const result = await checkUrl(url, fetchImpl, timeoutMs, retryDelayMs);
     const reachable = result.status !== null && result.status >= 200 && result.status < 400;
-    const rateLimited = result.status === 429;
+    const blocked = result.status === 404 && isBotProtectedHost(url);
+    const rateLimited = result.status === 429 || blocked;
     const verdict = parseEmbeddable(result.headers);
     const previous = previousHealth[url];
     const previousCount = previousFailureCount(previous);
@@ -140,7 +150,9 @@ export async function healthCheck(options: HealthOptions): Promise<HealthResult>
         : 'broken';
     const embeddable = rateLimited ? (previous?.embeddable ?? verdict.embeddable) : verdict.embeddable;
     const note = rateLimited
-      ? 'rate-limited (HTTP 429)'
+      ? blocked
+        ? 'rate-limited (HTTP 404 from itch.io)'
+        : 'rate-limited (HTTP 429)'
       : embeddable
         ? undefined
         : verdict.reason;
@@ -154,7 +166,7 @@ export async function healthCheck(options: HealthOptions): Promise<HealthResult>
     } as HealthRecord;
     health[url] = record;
     if (rateLimited) {
-      log(`health: 429  ${url} (rate-limited; keeping ${status})`);
+      log(`health: ${result.status ?? 429}  ${url} (rate-limited; keeping ${status})`);
     } else {
       const statusText = result.status ?? result.error ?? 'unreachable';
       log(

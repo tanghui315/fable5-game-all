@@ -61,7 +61,7 @@ afterEach(() => {
 });
 
 describe('healthCheck', () => {
-  const playUrl = 'https://example.itch.io/demo';
+  const playUrl = 'https://example.com/demo';
 
   it('marks HTTP 200 reachable games as ok with zero failures', async () => {
     const root = createTempRoot(playUrl);
@@ -148,6 +148,23 @@ describe('healthCheck', () => {
     expect(result.health[playUrl]?.http_status).toBe(429);
     expect(result.health[playUrl]?.consecutive_failures).toBe(0);
     expect(result.health[playUrl]?.note).toBe('rate-limited (HTTP 429)');
+    expect(result.failures).toEqual([]);
+  });
+
+  it('treats itch.io 404 from bot protection as rate-limited, not broken', async () => {
+    const itchUrl = 'https://tester.itch.io/demo';
+    const root = createTempRoot(itchUrl);
+    const result = await healthCheck({
+      rootDir: root,
+      retryDelayMs: 0,
+      fetchImpl: async () => new Response('', { status: 404 }),
+      logger: () => {},
+    });
+
+    expect(result.health[itchUrl]?.status).toBe('unknown');
+    expect(result.health[itchUrl]?.http_status).toBe(404);
+    expect(result.health[itchUrl]?.consecutive_failures).toBe(0);
+    expect(result.health[itchUrl]?.note).toBe('rate-limited (HTTP 404 from itch.io)');
     expect(result.failures).toEqual([]);
   });
 });

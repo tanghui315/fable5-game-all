@@ -62,6 +62,16 @@ function formatBytes(bytes: number): string {
   return `${bytes} B`;
 }
 
+/** itch.io sits behind Cloudflare bot protection: CI runners see 404 or 429 instead of 200. */
+function isBotProtectedHost(rawUrl: string): boolean {
+  try {
+    const host = new URL(rawUrl).hostname.toLowerCase();
+    return host === 'itch.io' || host.endsWith('.itch.io');
+  } catch {
+    return false;
+  }
+}
+
 async function probeUrl(
   url: string,
   fetchImpl: typeof globalThis.fetch,
@@ -83,6 +93,8 @@ async function probeUrl(
     }
     if (response.status >= 200 && response.status < 400) return null;
     if (response.status === 429) return null;
+    // itch.io's anti-bot wall answers 404 to CI runners; a real 404 shows up in health checks.
+    if (response.status === 404 && isBotProtectedHost(url)) return null;
     return `play.url ${url} returned HTTP ${response.status}`;
   } catch (error) {
     const detail = error instanceof Error ? error.message : String(error);
