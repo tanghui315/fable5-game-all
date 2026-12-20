@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shioa2006-game--one-prompt-worlds--game2
+slug: a-garden-in-a-grain
+kind: game
+status: published
+title:
+  zh: 一粒庭院
+  en: A Garden in a Grain
+summary:
+  zh: 把水、种子、火和沙倒进玻璃瓶，在夜里调出平衡，让一座小花园发芽。ONE PROMPT WORLDS 02，日文界面。
+  en: "Pour water, seeds, fire and sand into a bottle and find the balance that lets a tiny garden bloom through the night. Entry 02 in ONE PROMPT WORLDS, with Japanese menus."
+author: shioa2006-game
+repo:
+  url: https://github.com/shioa2006-game/one_prompt_worlds
+  path: game2
+play:
+  url: https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game2/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shioa2006-game--one-prompt-worlds--game2/cover.webp
+genre: puzzle
+tags:
+  - sandbox
+  - puzzle
+  - cozy
+  - japanese
+  - one-prompt
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: ONE PROMPT WORLDS 的 README 作品表把本作（ひとつぶ庭園）标注为 Claude Fable 5.2，人类只给最初的一个提示词（L1）。
+generation:
+  notes: 来自 ONE PROMPT WORLDS 的第 02 号作品《ひとつぶ庭園》。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20

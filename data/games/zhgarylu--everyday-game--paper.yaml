@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zhgarylu--everyday-game--paper
+slug: paper-galaxy
+kind: game
+status: published
+title:
+  zh: 纸上星海
+  en: Paper Galaxy
+summary:
+  zh: 在立体书里展开纸上基地，三个阵营在荒原星球上抢晶片，推平对面主基地就赢。中文界面，Fable 5.2 的「回声游戏厅」第 18 期。
+  en: "Unfold a paper base inside a pop-up book and fight for crystals across a barren planet. Pick one of three factions and flatten the rival HQ. Chinese menus; entry 18 of the Everyday Game series, made with Fable 5.2."
+author: zhgarylu
+repo:
+  url: https://github.com/zhgarylu/everyday-game
+  path: paper
+play:
+  url: https://zhgarylu.github.io/everyday-game/paper/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zhgarylu--everyday-game--paper/cover.webp
+genre: strategy
+tags:
+  - rts
+  - strategy
+  - papercraft
+  - chinese
+  - one-prompt
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: 仓库 README 写明这里的 18 个游戏全部由 Claude Fable 5.2 制作，人只负责出题和提意见（L1）。
+generation:
+  notes: 回声游戏厅第 18 期《纸上星海》；三阵营即时战略；中文界面。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20

@@ -313,6 +313,11 @@
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-12T04:17:58Z"
   },
+  "gkapusta/advent-of-slop-08-learning-languages": {
+    "repo": "gkapusta/advent-of-slop-08-learning-languages",
+    "last_seen": "2026-12-20T06:03:19.072Z",
+    "pushed_at": "2026-12-08T08:02:30Z"
+  },
   "google-pytorch/torch_tpu": {
     "repo": "google-pytorch/torch_tpu",
     "last_seen": "2026-11-18T11:50:33.459Z",
@@ -409,6 +414,11 @@
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-12T02:40:49Z"
   },
+  "kevintngo/lumenwake": {
+    "repo": "kevintngo/lumenwake",
+    "last_seen": "2026-12-20T06:03:19.072Z",
+    "pushed_at": "2026-11-27T01:53:57Z"
+  },
   "kevinz917/superhuman-polytopia-bot": {
     "repo": "kevinz917/superhuman-polytopia-bot",
     "last_seen": "2026-11-22T11:30:33.266Z",
@@ -491,7 +501,7 @@
   },
   "modelbehavioryt/claude-ai-kart-racer": {
     "repo": "modelbehavioryt/claude-ai-kart-racer",
-    "last_seen": "2026-12-05T14:48:01.323Z",
+    "last_seen": "2026-12-20T06:03:19.072Z",
     "pushed_at": "2026-11-22T22:36:55Z"
   },
   "modelbehavioryt/claude-vs-chatgpt-ai-games": {
@@ -514,6 +524,11 @@
     "last_seen": "2026-11-21T11:10:06.813Z",
     "pushed_at": "2026-11-21T08:45:13Z",
     "last_pr": 57
+  },
+  "mrybok/slopsweeper": {
+    "repo": "mrybok/slopsweeper",
+    "last_seen": "2026-12-20T06:03:19.072Z",
+    "pushed_at": "2026-12-11T18:38:52Z"
   },
   "mythfinity/crash-quota-fable": {
     "repo": "mythfinity/crash-quota-fable",
@@ -696,14 +711,19 @@
   },
   "shioa2006-game/one_prompt_worlds": {
     "repo": "shioa2006-game/one_prompt_worlds",
-    "last_seen": "2026-12-05T14:48:01.323Z",
-    "pushed_at": "2026-12-05T01:04:37Z"
+    "last_seen": "2026-12-20T06:03:19.072Z",
+    "pushed_at": "2026-12-20T06:00:10Z"
   },
   "sq-cm/claude-template": {
     "repo": "sq-cm/claude-template",
     "last_seen": "2026-11-13T12:39:30.846Z",
     "pushed_at": "2026-11-13T11:18:53Z",
     "last_pr": 10
+  },
+  "starknightt/paper-snow": {
+    "repo": "starknightt/paper-snow",
+    "last_seen": "2026-12-20T06:03:19.072Z",
+    "pushed_at": "2026-12-06T18:27:59Z"
   },
   "starknightt/valley-ride": {
     "repo": "starknightt/valley-ride",
@@ -824,9 +844,8 @@
   },
   "zhgarylu/everyday-game": {
     "repo": "zhgarylu/everyday-game",
-    "last_seen": "2026-11-17T02:15:22.153Z",
-    "pushed_at": "2026-11-16T14:27:24Z",
-    "last_pr": 35
+    "last_seen": "2026-12-20T06:03:19.072Z",
+    "pushed_at": "2026-12-01T06:43:43Z"
   },
   "zhukunpenglinyutong/jetbrains-cc-gui": {
     "repo": "zhukunpenglinyutong/jetbrains-cc-gui",

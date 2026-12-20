@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zhgarylu--everyday-game--nian
+slug: fireworks-for-nian
+kind: game
+status: published
+title:
+  zh: 烟花炸年兽
+  en: Fireworks for Nian
+summary:
+  zh: 除夕夜在屋顶摆烟花炮阵，炸穿年兽二十五层鳞甲再把它本体炸跑；自动开火、拖动瞄准、捡铜钱升级。
+  en: "Set up firework batteries on the rooftops on New Year's Eve, blast through twenty-five layers of the Nian beast's scales and then its body. Auto-fire, drag to aim, collect coins to upgrade. Chinese menus."
+author: zhgarylu
+repo:
+  url: https://github.com/zhgarylu/everyday-game
+  path: nian
+play:
+  url: https://zhgarylu.github.io/everyday-game/nian/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zhgarylu--everyday-game--nian/cover.webp
+genre: arcade
+tags:
+  - fireworks
+  - new-year
+  - arcade
+  - chinese
+  - mouse
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: 仓库 README 写明 18 个游戏全部由 Claude Fable 5.2 制作，人只负责出题和提意见（L1）。
+generation:
+  notes: 回声游戏厅第 16 期《烟花炸年兽》；中文界面。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20

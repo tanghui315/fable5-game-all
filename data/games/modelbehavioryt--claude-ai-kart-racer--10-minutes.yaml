@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: modelbehavioryt--claude-ai-kart-racer--10-minutes
+slug: zoomie-dash-grand-prix
+kind: game
+status: published
+title:
+  zh: Zoomie Dash Grand Prix
+  en: Zoomie Dash Grand Prix
+summary:
+  zh: 同一卡丁车提示词的 10 分钟限时版：漂移攒气、七辆 AI 对手、三圈明亮赛道，音乐和音效全由代码生成。
+  en: "The 10-minute version of the same kart-racer prompt: drift to charge a boost, race seven AI rivals over a three-lap circuit, with music and sound made in code."
+author: modelbehavioryt
+repo:
+  url: https://github.com/modelbehavioryt/claude-ai-kart-racer
+  path: 10-minutes
+  license: MIT
+play:
+  url: https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/modelbehavioryt--claude-ai-kart-racer--10-minutes/cover.webp
+genre: racing
+tags:
+  - kart-racer
+  - racing
+  - 3d
+  - procedural
+  - music
+  - time-limit
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: README 写明 Claude Fable 5.2 在 Claude Code 里独立完成同一卡丁车提示词的三次限时版本，无人参与；本条目为 10 分钟版（L2）。
+generation:
+  duration_min: 10
+  notes: 同仓库另有 1 分钟版 Turbo Critters 和 1 小时版 Turbo Pals Grand Prix；本条目只收 10 分钟版。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: bluedev--turbo-stack--web
+slug: turbo-stack
+kind: game
+status: published
+title:
+  zh: Turbo Stack
+  en: Turbo Stack
+summary:
+  zh: 用一叠平面精灵拼出能在三维赛道里转弯的像素赛车：漂移蓄力、小喷、道具，雪地夜间赛道。Fable 5.2 制作。
+  en: "A pixel kart racer where every car is a stack of flat sprites turning through a real 3D track: drift to charge a mini-turbo, grab items and race a snowy night circuit. Made with Claude Fable 5.2."
+author: bluedev
+play:
+  url: https://turbo-stack-nine.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/bluedev--turbo-stack--web/cover.webp
+genre: racing
+tags:
+  - pixel-art
+  - kart-racer
+  - racing
+  - 3d
+  - drift
+  - procedural
+controls:
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: 作者 @blueemi99 在发布帖中注明由 Claude Fable 5.2 制作；frontier-games 目录收录并引用原帖（L1）。
+generation:
+  notes: 精灵堆叠伪 3D 赛车；雪地夜赛；道具与漂移小喷。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-20

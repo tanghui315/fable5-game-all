@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevin-t-ngo--lumenwake--web
+slug: lumenwake
+kind: game
+status: published
+title:
+  zh: Lumenwake
+  en: Lumenwake
+summary:
+  zh: 在飘浮群岛间接任务的动作 RPG，整个世界装进一个 HTML 文件：五种出身、三种职业，近战、远程和法器三套玩法。
+  en: "Take on contracts across a chain of floating islands in an action RPG that fits in a single HTML file: five origins, three classes and melee, ranged or focus-rod combat."
+author: kevin-t-ngo
+repo:
+  url: https://github.com/kevintngo/lumenwake
+play:
+  url: https://kevintngo.github.io/lumenwake/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevin-t-ngo--lumenwake--web/cover.webp
+genre: rpg
+tags:
+  - action-rpg
+  - single-file
+  - 3d
+  - floating-islands
+  - procedural
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: 作者 Kevin Ngo（@kevin_t_ngo）在发布说明中注明由 Claude Fable 5.2 制作；frontier-games 目录收录并引用原帖（L1）。
+generation:
+  notes: 单 HTML 文件；五出身 × 三职业；浮岛任务制动作 RPG。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20
