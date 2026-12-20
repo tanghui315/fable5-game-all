@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: danielmiessler--lifeos--lifeos
+slug: lifeos-the-ai-powered-life-operating-system
+kind: demo
+status: published
+title:
+  zh: LifeOS | The AI-powered Life Operating System
+  en: LifeOS | The AI-powered Life Operating System
+summary:
+  zh: ⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.
+  en: ⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.
+author: danielmiessler
+repo:
+  url: https://github.com/danielmiessler/lifeos
+  license: MIT
+play:
+  url: https://ourlifeos.ai/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/danielmiessler--lifeos--lifeos/cover.webp
+genre: procedural-demo
+tags:
+  - ai
+  - ai-harness
+  - augmentation
+  - coding
+  - humans
+  - intent-engineering
+  - lifeos
+  - personal-ai
+  - productivity
+  - demo
+controls:
+  - mouse
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/danielmiessler/lifeos/blob/main/LifeOS/install/skills/Fabric/Intents/SecurePrompt.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-20
