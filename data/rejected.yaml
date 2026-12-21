@@ -340,3 +340,6 @@
   reason: not-a-game
   note: AI 论文/研究博客，不是游戏。
   date: 2026-12-20
+- repo: https://github.com/danielmiessler/lifeos
+  reason: not-a-game
+  date: 2026-12-21
