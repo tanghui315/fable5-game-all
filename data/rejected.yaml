@@ -346,3 +346,7 @@
 - repo: https://github.com/juliamath/doublefloats.jl
   reason: not-a-game
   date: 2026-12-21
+- repo: https://github.com/twigpine/openclaude
+  reason: not-a-game
+  note: openclaude 是 AI 编程 CLI 工具，不是游戏。
+  date: 2026-12-21
