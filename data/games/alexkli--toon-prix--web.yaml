@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: alexkli--toon-prix--web
+slug: toon-prix
+kind: game
+status: published
+title:
+  zh: Toon Prix
+  en: Toon Prix
+summary:
+  zh: 选一名车手，开着卡通赛车跑完蜿蜒赛道的六轮锦标赛；代码、赛道、美术和音乐都在对话里生成，公开了全部提示词。
+  en: "Pick a driver and take a cartoon car through six rounds of a championship on winding circuits. All code, tracks, art and music were generated in conversation, and every prompt is published."
+author: alexkli
+repo:
+  url: https://github.com/alexkli/toon-prix
+play:
+  url: https://alexkli.github.io/toon-prix/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/alexkli--toon-prix--web/cover.webp
+genre: racing
+tags:
+  - racing
+  - kart
+  - cartoon
+  - championship
+  - 3d
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: 仓库 README 写明由 Claude Fable 5.2 生成全部代码/赛道/美术/音乐，全部提示词在 PROMPTS.md（L3）。
+generation:
+  prompt_url: https://github.com/alexkli/toon-prix/blob/main/PROMPTS.md
+  notes: 六轮锦标赛；设计反馈来自作者，代码与素材全部由对话生成。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ai-gamez-r-funz--escape-the-fable--web
+slug: escape-the-fable
+kind: game
+status: published
+title:
+  zh: Escape the Fable
+  en: Escape the Fable
+summary:
+  zh: 找钥匙、转表盘、撬保险箱：每次开局都会生成一间新的世纪中叶风格密室，在里头找线索逃出去。
+  en: Look for keys, turn the dials and crack a safe. Every attempt builds a new mid-century escape room around you to read and solve.
+author: ai-gamez-r-funz
+repo:
+  url: https://github.com/ai-gamez-r-funz/escape-the-fable
+play:
+  url: https://ai-gamez-r-funz.github.io/escape-the-fable/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ai-gamez-r-funz--escape-the-fable--web/cover.webp
+genre: puzzle
+tags:
+  - escape-room
+  - puzzle
+  - procedural
+  - mid-century
+  - 3d
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: 仓库 README 写明 Created using Claude Fable 5.2 model（L2）。
+generation:
+  notes: 每次生成的新密室；找钥匙、转表盘、开保险箱。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21

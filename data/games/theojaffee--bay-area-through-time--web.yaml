@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: theojaffee--bay-area-through-time--web
+slug: bay-area-through-time
+kind: demo
+status: published
+title:
+  zh: Bay Area Through Time
+  en: Bay Area Through Time
+summary:
+  zh: 把旧金山湾区地图拉近，沿着时间轴走过两个半世纪的城市与地貌变化。
+  en: Zoom into the San Francisco Bay Area and move through two and a half centuries of change on the map.
+author: theojaffee
+play:
+  url: https://bay.theojaffee.net/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/theojaffee--bay-area-through-time--web/cover.webp
+genre: simulation
+tags:
+  - history
+  - map
+  - interactive
+  - bay-area
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: 作者 @theojaffee 在发布帖中注明由 Claude Fable 5.2 制作（frontier-games 目录收录并引用原帖，L1）。
+generation:
+  notes: 交互式历史地图；时间轴从 1848 年推进至今，显示湾区人口与地貌变化。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-21

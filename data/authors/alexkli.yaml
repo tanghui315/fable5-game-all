@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: alexkli
+name: Alexander Klimetschek
+github: alexkli
+x: null
+website: https://example.com/
+avatar: https://avatars.githubusercontent.com/u/229022?v=4
+claimed: false

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shaunprice--soccer-3d--web
+slug: pocket-soccer-3d
+kind: game
+status: published
+title:
+  zh: Pocket Soccer 3D
+  en: Pocket Soccer 3D
+summary:
+  zh: 灯光下的七人制足球：裁判会吹越位、掏牌、判点球。
+  en: "Play seven a side under the floodlights. A referee keeps track of offsides, cards and penalties."
+author: shaunprice
+repo:
+  url: https://github.com/ShaunPrice/soccer-3d
+play:
+  url: https://shaunprice.github.io/soccer-3d/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shaunprice--soccer-3d--web/cover.webp
+genre: sports
+tags:
+  - soccer
+  - football
+  - sports
+  - 3d
+  - physics
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: 仓库 README 写明这是 Claude Fable 5.2 的测试，游戏由模型在一次对话中写成（L2）。
+generation:
+  notes: 七人制 3D 足球，带越位/出牌/点球判罚。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: arjunreddy91100
+name: Arjun
+github: arjunreddy91100
+x: null
+website: https://www.arjunreddy.dev
+avatar: https://avatars.githubusercontent.com/u/159104594?v=4
+claimed: false

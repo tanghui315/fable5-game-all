@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mikenevermiss--midnight-grid--web
+slug: midnight-grid
+kind: game
+status: published
+title:
+  zh: Midnight Grid
+  en: Midnight Grid
+summary:
+  zh: 在 64 个街区里穿行，撞飞路上的车辆，甩开警车，看看这箱油能撑多久。WASD 驾驶、空格手刹漂移、H 按喇叭。
+  en: Weave between sixty-four city blocks, crash into traffic and see how long you can shake the police. WASD to drive, Space to handbrake-drift, H to sound the horn.
+author: mikenevermiss
+play:
+  url: https://mikenevermiss.github.io/midnight-grid/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mikenevermiss--midnight-grid--web/cover.webp
+genre: driving
+tags:
+  - driving
+  - police-chase
+  - open-city
+  - 3d
+  - arcade
+controls:
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: 作者 @mikenevermiss 在发布帖中注明由 Claude Fable 5.2 制作（frontier-games 目录收录并引用原帖，L1）。
+generation:
+  notes: 64 街区、60 辆车、通缉星与电台；WASD/空格漂移/喇叭。
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-21

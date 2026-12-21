@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: bhoult--phone-games--rufus-crush
+slug: rufus-crush
+kind: game
+status: published
+title:
+  zh: Rufus Crush
+  en: Rufus Crush
+summary:
+  zh: 跟着黑色拉布拉多 Rufus 的冒险一路三消：每次三块，凑成一组把障碍清掉。
+  en: Match three pieces at a time through the adventures of a black Labrador named Rufus.
+author: bhoult
+repo:
+  url: https://github.com/bhoult/phone-games
+  path: rufus-crush
+play:
+  url: https://bhoult.github.io/phone-games/rufus-crush/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/bhoult--phone-games--rufus-crush/cover.webp
+genre: puzzle
+tags:
+  - match-3
+  - puzzle
+  - dogs
+  - phone
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: 仓库 README 写明该系列由 Claude Fable 5.2 制作（Made by Claude Fable 5.2）（L2）。
+generation:
+  notes: 面向手机的轻量三消。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21

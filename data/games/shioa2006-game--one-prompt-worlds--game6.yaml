@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shioa2006-game--one-prompt-worlds--game6
+slug: dont-look-at-the-haniwa
+kind: game
+status: published
+title:
+  zh: "别回头看埴轮"
+  en: "Don’t Look at the Haniwa"
+summary:
+  zh: 陶俑只在你背对它时移动：一边回头盯住它，一边把它从古坟引到祭坛上。ONE PROMPT WORLDS 06，第一人称视线地牢，日文界面。
+  en: The clay figure moves only when your back is turned. Lead it through an ancient tomb and onto its pedestal in a first-person gaze dungeon. Entry 06 in ONE PROMPT WORLDS, with Japanese menus.
+author: shioa2006-game
+repo:
+  url: https://github.com/shioa2006-game/one_prompt_worlds
+  path: game6
+play:
+  url: https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game6/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shioa2006-game--one-prompt-worlds--game6/cover.webp
+genre: puzzle
+tags:
+  - first-person
+  - puzzle
+  - stealth
+  - japanese
+  - one-prompt
+controls:
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: ONE PROMPT WORLDS 的 README 作品表把本作（うしろのハニワ）标注为 Claude Fable 5.2，人类只给最初的一个提示词（L1）。
+generation:
+  notes: 来自 ONE PROMPT WORLDS 的第 06 号作品《うしろのハニワ》。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21
