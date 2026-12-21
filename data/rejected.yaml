@@ -343,3 +343,6 @@
 - repo: https://github.com/danielmiessler/lifeos
   reason: not-a-game
   date: 2026-12-21
+- repo: https://github.com/juliamath/doublefloats.jl
+  reason: not-a-game
+  date: 2026-12-21
