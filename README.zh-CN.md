@@ -22,13 +22,13 @@
 <!-- catalog:start -->
 ## 精选入口与代表作品
 
-共收录 **311 款可玩网页游戏**（其中 **171 款**使用 **Fable 5.2**），来自 **194** 位作者——**139 款**公开了生成小票（提示词、轮数或 API 成本）。
+共收录 **326 款可玩网页游戏**（其中 **181 款**使用 **Fable 5.2**），来自 **202** 位作者——**146 款**公开了生成小票（提示词、轮数或 API 成本）。
 
 - **全部作品试玩**：[stubhall.com/zh/](https://stubhall.com/zh/)（[English](https://stubhall.com/)）
 - **同题多模型擂台**：[模型对比试玩与投票（27 组）](https://stubhall.com/zh/duels/)
-- **模型合集**：[fable-5.2（171）](https://stubhall.com/zh/m/fable-5.2/) · [gpt-6.3（69）](https://stubhall.com/zh/m/gpt-6.3/) · [opus-5.5（30）](https://stubhall.com/zh/m/opus-5.5/) · [deepseek-4.1（9）](https://stubhall.com/zh/m/deepseek-4.1/) · [gemini-neon-4（8）](https://stubhall.com/zh/m/gemini-neon-4/) · [sonnet-5.5（8）](https://stubhall.com/zh/m/sonnet-5.5/) · [gemini-4（5）](https://stubhall.com/zh/m/gemini-4/) · [gpt-6.2（5）](https://stubhall.com/zh/m/gpt-6.2/)
-- **成本与小票工坊**：[生成小票汇总与卡片生成器（139）](https://stubhall.com/zh/receipts/#maker)
-- **热门标签专题**：[3D（181）](https://stubhall.com/zh/t/3d/) · [Three.js（128）](https://stubhall.com/zh/t/threejs/) · [手机（94）](https://stubhall.com/zh/t/mobile/) · [触屏（69）](https://stubhall.com/zh/t/touch/) · [单文件（67）](https://stubhall.com/zh/t/single-file/) · [程序化（60）](https://stubhall.com/zh/t/procedural/) · [街机（57）](https://stubhall.com/zh/t/arcade/) · [模型对决（53）](https://stubhall.com/zh/t/model-duel/) · [WebGL（52）](https://stubhall.com/zh/t/webgl/) · [单人（48）](https://stubhall.com/zh/t/single-player/) · [Web Audio（43）](https://stubhall.com/zh/t/webaudio/) · [氛围（39）](https://stubhall.com/zh/t/atmospheric/)
+- **模型合集**：[fable-5.2（181）](https://stubhall.com/zh/m/fable-5.2/) · [gpt-6.3（68）](https://stubhall.com/zh/m/gpt-6.3/) · [opus-5.5（30）](https://stubhall.com/zh/m/opus-5.5/) · [sonnet-5.5（12）](https://stubhall.com/zh/m/sonnet-5.5/) · [deepseek-4.1（9）](https://stubhall.com/zh/m/deepseek-4.1/) · [gemini-neon-4（8）](https://stubhall.com/zh/m/gemini-neon-4/) · [gemini-4（5）](https://stubhall.com/zh/m/gemini-4/) · [gpt-6.2（5）](https://stubhall.com/zh/m/gpt-6.2/)
+- **成本与小票工坊**：[生成小票汇总与卡片生成器（146）](https://stubhall.com/zh/receipts/#maker)
+- **热门标签专题**：[3D（191）](https://stubhall.com/zh/t/3d/) · [Three.js（133）](https://stubhall.com/zh/t/threejs/) · [手机（99）](https://stubhall.com/zh/t/mobile/) · [触屏（72）](https://stubhall.com/zh/t/touch/) · [单文件（66）](https://stubhall.com/zh/t/single-file/) · [程序化（61）](https://stubhall.com/zh/t/procedural/) · [街机（57）](https://stubhall.com/zh/t/arcade/) · [模型对决（53）](https://stubhall.com/zh/t/model-duel/) · [WebGL（51）](https://stubhall.com/zh/t/webgl/) · [单人（48）](https://stubhall.com/zh/t/single-player/) · [Web Audio（43）](https://stubhall.com/zh/t/webaudio/) · [单提示词（41）](https://stubhall.com/zh/t/one-prompt/)
 - **订阅与 AI/数据接口**：[RSS 订阅](https://stubhall.com/zh/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | 作品 | 模型 | 简介 | 小票 / 源码 |
@@ -36,13 +36,13 @@
 | [SkyGlide · 奥林匹斯翼装飞行](https://stubhall.com/zh/g/skyglide/) | `gpt-6.3` | 基于 Three.js 打造的 3D 翼装飞行挑战游戏：从 2,918 米奥林匹斯山或 3,340 米 Kestrel… | 2★ · [源码](https://github.com/Joji228/SkyGlide) |
 | [PulseCore · 霓虹防线（GPT-6.3 Astra 版）](https://stubhall.com/zh/g/pulsecore-gpt-6-3/) | `gpt-6.3` | 由 ChatGPT Work (GPT-6.3 Astra) 基于相同单提示词零修改耗时 18 分 19 秒生成（1,425… | [提示词](https://github.com/mitfleg/pulsecore-ai-battle/blob/main/PROMPT.md) · [源码](https://github.com/mitfleg/pulsecore-ai-battle) |
 | [Midnight Shift · 东京午夜街头赛车（WebGPU / Three.js）](https://stubhall.com/zh/g/midnight-shift/) | `gpt-6.3` | 由 OpenAI Codex（GPT-6.2 Astra 与 GPT-6.3… | 2★ · [源码](https://github.com/zhenzhenliu-propel/midnight-shift) |
-| [Vesper — The Drowned Cathedral](https://stubhall.com/zh/g/vesper-drowned-cathedral/) | `gpt-6` | 沉没大教堂里的实时场景研究：等距视角、湿地面反射与手绘羽毛笔光标，点地面走动、拖拽旋转、滚轮缩放。作者用… | 2,837★ · [提示词](https://github.com/achimala/dream-loop#example) · [源码](https://github.com/achimala/dream-loop) |
-| [雾锁山门](https://stubhall.com/zh/g/wumen-gate/) | `fable-5.2` | 雪夜山门前的一场仙侠遭遇战：三段连招、格挡弹反、御剑与大招万剑归宗，打完小怪再迎战二阶段 Boss，带剧情和配音。 | 606★ · [源码](https://github.com/op7418/guizang-game-skill) |
-| [Cinderwatch · 烬守](https://stubhall.com/zh/g/cinderwatch/) | `fable-5.2` | 单文件 HTML 里的 3D 等距视角塔防：4 种三阶升级防御塔守卫五片战场的废墟烽火台，迎战 20 种怪物与每 5… | 600★ · [源码](https://github.com/kevintngo/cinderwatch) |
-| [Claude of Tanks · 3D 装甲坦克战](https://stubhall.com/zh/g/claude-of-tanks/) | `opus-5.5` | Three.js 与 Vite 打造的坦克世界风格 3D 装甲战斗模拟器：收录 316 辆载具、33 张可破坏战场与 16… | 585★ · [源码](https://github.com/Kevin-Liu-01/Claude-of-Tanks) |
-| [Papertrails · 纸境漫游](https://stubhall.com/zh/g/papertrails/) | `fable-5.2` | 随着脚步展开的无尽立体折纸世界：建筑物与山树会在你走近时像立体书一样弹出，昼夜交替之间在村庄与原野中漫步；Three.js… | 417★ · [源码](https://github.com/xikhar/papertrails) |
+| [Vesper — The Drowned Cathedral](https://stubhall.com/zh/g/vesper-drowned-cathedral/) | `gpt-6` | 沉没大教堂里的实时场景研究：等距视角、湿地面反射与手绘羽毛笔光标，点地面走动、拖拽旋转、滚轮缩放。作者用… | 2,845★ · [提示词](https://github.com/achimala/dream-loop#example) · [源码](https://github.com/achimala/dream-loop) |
+| [雾锁山门](https://stubhall.com/zh/g/wumen-gate/) | `fable-5.2` | 雪夜山门前的一场仙侠遭遇战：三段连招、格挡弹反、御剑与大招万剑归宗，打完小怪再迎战二阶段 Boss，带剧情和配音。 | 612★ · [源码](https://github.com/op7418/guizang-game-skill) |
+| [Cinderwatch · 烬守](https://stubhall.com/zh/g/cinderwatch/) | `fable-5.2` | 单文件 HTML 里的 3D 等距视角塔防：4 种三阶升级防御塔守卫五片战场的废墟烽火台，迎战 20 种怪物与每 5… | 603★ · [源码](https://github.com/kevintngo/cinderwatch) |
+| [Claude of Tanks · 3D 装甲坦克战](https://stubhall.com/zh/g/claude-of-tanks/) | `opus-5.5` | Three.js 与 Vite 打造的坦克世界风格 3D 装甲战斗模拟器：收录 316 辆载具、33 张可破坏战场与 16… | 587★ · [源码](https://github.com/Kevin-Liu-01/Claude-of-Tanks) |
+| [Papertrails · 纸境漫游](https://stubhall.com/zh/g/papertrails/) | `fable-5.2` | 随着脚步展开的无尽立体折纸世界：建筑物与山树会在你走近时像立体书一样弹出，昼夜交替之间在村庄与原野中漫步；Three.js… | 423★ · [源码](https://github.com/xikhar/papertrails) |
 | [丛林小径 · Jungle Trail](https://stubhall.com/zh/g/jungle-trail/) | `opus-5.5` | Three.js 零外部资源打造的第一人称雨林漫步体验：从林冠小径走向藤蔓缠绕的古代石砌遗迹与瀑布深潭，叶片、树皮、岩石纹理与… | 327★ · [提示词](https://github.com/StarKnightt/jungle-trail/blob/main/PROMPT.md) · [源码](https://github.com/StarKnightt/jungle-trail) |
-| [Uno com Escada](https://stubhall.com/zh/g/uno-com-escada/) | `fable-5.2` | 1996 年的菲亚特 Uno Mille，车顶绑着一架铝梯，在 Serra da Mata… | 204★ · [源码](https://github.com/viktorkav/uno-com-escada) |
+| [Uno com Escada](https://stubhall.com/zh/g/uno-com-escada/) | `fable-5.2` | 1996 年的菲亚特 Uno Mille，车顶绑着一架铝梯，在 Serra da Mata… | 206★ · [源码](https://github.com/viktorkav/uno-com-escada) |
 <!-- catalog:end -->
 
 ## 「在票根试玩」作者徽章

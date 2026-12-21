@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: arjunreddy91100--bumblebee-echo-garden--web
+slug: bumblebee-echo-garden
+kind: game
+status: published
+title:
+  zh: "Bumblebee：回声花园"
+  en: "Bumblebee: Echo Garden"
+summary:
+  zh: 跟着前几次飞行的幽灵穿过花园拱门；每场比赛都会在花园里留下新的痕迹。
+  en: Fly through garden gates alongside ghosts of your earlier runs. Each race leaves a mark on the garden itself.
+author: arjunreddy91100
+repo:
+  url: https://github.com/arjunreddy91100/bumblebee-echo-garden
+play:
+  url: https://arjunreddy91100.github.io/bumblebee-echo-garden/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/arjunreddy91100--bumblebee-echo-garden--web/cover.webp
+genre: racing
+tags:
+  - racing
+  - flying
+  - time-trial
+  - ghosts
+  - garden
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: 仓库 README 写明由 Claude Fable 5.2 在 Claude Code 中设计、编写和测试（L2）。
+generation:
+  tool: Claude Code
+  notes: 飞行竞速 + 幽灵回放；花园会记录每次飞行的痕迹。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21
