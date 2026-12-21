@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mikailr--gemstone-gacha-bakeoff--fable-2
+slug: table-culet-darkroom-fable
+kind: demo
+status: published
+title:
+  zh: Table & Culet · The Darkroom Series（Claude Fable 5.2 版）
+  en: Table & Culet — The Darkroom Series (Claude Fable 5.2)
+summary:
+  zh: "Claude Fable 5.2 在宝石开箱原型对决中的第二款：把开箱包装成印刷矿物学专著，沿齿孔撕下红色标签后宝石在相纸上显影并附带宝石学档案；格拉尔揭晓会把相纸变成发光纸页。"
+  en: "Claude Fable 5.2's second prototype in the gemstone pack-ripping bake-off: a printed mineralogy monograph where you tear a red tab down a perforation and the stone develops on a photographic plate beside a gemmological dossier, with a Grail reveal that turns the plate into luminous paper."
+author: mikailr
+repo:
+  url: https://github.com/MikailR/gemstone-gacha-bakeoff
+  path: fable-2
+play:
+  url: https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-2/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mikailr--gemstone-gacha-bakeoff--fable-2/cover.webp
+genre: simulation
+tags:
+  - model-duel
+  - one-prompt
+  - clicker
+  - simulation
+  - single-player
+  - mobile
+  - touch
+  - keyboard
+  - mouse
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "仓库 README 与 COMPARISON.md 按分支明确归属 Claude Fable 5.2（Claude Code）与 GPT-6.3 Astra 各三款，并公开 CREATIVE_BRIEF.md 原始简报与逐页评审记录（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/MikailR/gemstone-gacha-bakeoff/blob/main/CREATIVE_BRIEF.md
+  runs: 1
+  notes: "同题创意简报三种方向之一的编辑式矿物学与光学剧场；源码位于 fable-2 分支。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21
+  published_at: 2026-12-20

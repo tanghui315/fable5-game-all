@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mikailr--gemstone-gacha-bakeoff--astra-1
+slug: valcere-geneve-astra
+kind: demo
+status: published
+title:
+  zh: Valcère Genève · Geneva Reserve（GPT-6.3 Astra 版）
+  en: Valcère Genève — Geneva Reserve (GPT-6.3 Astra)
+summary:
+  zh: "GPT-6.3 Astra 在双模型宝石开箱原型对决中的第一款：以瑞士私人金库为灵感的深蓝与金色腕表盒式界面，展示 100 颗认证宝石的 Geneva Reserve 系列、五档稀有度卡片、$5,000 开箱与 85% 即时回购入口。"
+  en: "GPT-6.3 Astra's first prototype in the two-model gemstone pack-ripping bake-off: a navy-and-gold Swiss watch-case vault interface for the 100-stone Geneva Reserve series with $5,000 packs, 85% instant buyback and tier cards."
+author: mikailr
+repo:
+  url: https://github.com/MikailR/gemstone-gacha-bakeoff
+  path: astra-1
+play:
+  url: https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-1/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mikailr--gemstone-gacha-bakeoff--astra-1/cover.webp
+genre: simulation
+tags:
+  - model-duel
+  - one-prompt
+  - clicker
+  - simulation
+  - single-player
+  - mobile
+  - touch
+  - keyboard
+  - mouse
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库 README 与 COMPARISON.md 按分支明确归属 GPT-6.3 Astra（Codex）与 Claude Fable 5.2 各三款，并公开 CREATIVE_BRIEF.md 原始简报与逐页评审记录（L3）。"
+generation:
+  tool: Codex
+  prompt_url: https://github.com/MikailR/gemstone-gacha-bakeoff/blob/main/CREATIVE_BRIEF.md
+  runs: 1
+  notes: "同题创意简报三种方向之一的瑞士金库风格；源码位于 astra-1 分支，预览由主分支托管。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21
+  published_at: 2026-12-20

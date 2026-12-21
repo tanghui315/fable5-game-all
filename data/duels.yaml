@@ -1251,3 +1251,91 @@
       note:
         zh: 仅约 61 KB 的超轻量单文件 WebGL 2 场景，包含 7 处微光探索彩蛋。
         en: Lightweight ~61 KB single-file WebGL 2 scene with 7 glowing exploration surprises.
+
+- id: gemstone-gacha-bakeoff
+  title:
+    zh: 宝石开箱原型对决 · Gemstone Gacha Bake-off（GPT-6.3 Astra vs Claude Fable 5.2）
+    en: "Gemstone Gacha Bake-off: GPT-6.3 Astra vs Claude Fable 5.2"
+  summary:
+    zh: 同一份投资级彩色宝石开箱体验简报交给两款模型各产出三款高端 UI/UX 原型：GPT-6.3 Astra（Codex）与 Claude Fable 5.2（Claude Code）在瑞士金库、编辑式矿物学与双向交易所三种创意方向上两两对决，全部支持桌面与移动端并于 2026-12-20 逐页评审。
+    en: One investment-grade coloured-gemstone pack-ripping brief given to two models for three prototypes each, pairing GPT-6.3 Astra (Codex) against Claude Fable 5.2 (Claude Code) across Swiss vault, editorial mineralogy and two-sided exchange territories, all reviewed on desktop and mobile on 20 December 2026.
+  prompt_summary:
+    zh: 打造高端投资级宝石开箱网页原型：100 颗有限金库系列、触感式开箱与揭晓仪式、宝石学证书档案、80/15/4/1 稀有度与 $5,000 示例定价、85% 即时回购、寄存与流动性市场界面，明确标注示例数据。
+    en: Build a premium luxury pack-ripping web prototype for investment-grade gemstones — a finite 100-stone vault series, tactile opening ritual, gemological dossier, 80/15/4/1 rarity tiers at a $5,000 illustrative pack price, 85% buyback, deposit and liquidity marketplace UI, with illustrative sample data clearly labelled.
+  prompt_url: https://github.com/MikailR/gemstone-gacha-bakeoff/blob/main/CREATIVE_BRIEF.md
+  repo_url: https://github.com/MikailR/gemstone-gacha-bakeoff
+  author: mikailr
+  date: "2026-12-20"
+  contenders:
+    - id: astra-1
+      model: GPT-6.3 Astra
+      game_id: mikailr--gemstone-gacha-bakeoff--astra-1
+      title:
+        zh: Valcère Genève · Geneva Reserve（GPT-6.3 Astra）
+        en: Valcère Genève — Geneva Reserve (GPT-6.3 Astra)
+      play_url: https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-1/
+      embeddable: true
+      repo_path: astra-1
+      note:
+        zh: 深蓝与金色腕表盒风格，开箱集中在居中弹窗内，格拉尔揭晓缺少保留/回购操作。
+        en: Polished navy-and-gold watch-case look; opening happens inside a centred dialog and the Grail preview drops keep/buyback actions.
+    - id: fable-1
+      model: Claude Fable 5.2
+      game_id: mikailr--gemstone-gacha-bakeoff--fable-1
+      title:
+        zh: Arvène · Coffre Privé, Genève（Claude Fable 5.2）
+        en: Arvène — Coffre Privé, Genève (Claude Fable 5.2)
+      play_url: https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-1/
+      embeddable: true
+      repo_path: fable-1
+      note:
+        zh: 拉丝钛金属密封匣分三幕开启，配长按鎏金博物馆印章，仪式感最强。
+        en: "Most ambitious ritual: a brushed-titanium cassette opened in three acts plus a gilt press-and-hold museum seal."
+    - id: astra-2
+      model: GPT-6.3 Astra
+      game_id: mikailr--gemstone-gacha-bakeoff--astra-2
+      title:
+        zh: Orvène · Chromatic Reserve（GPT-6.3 Astra）
+        en: Orvène — Chromatic Reserve (GPT-6.3 Astra)
+      play_url: https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-2/
+      embeddable: true
+      repo_path: astra-2
+      note:
+        zh: 祖母绿主视觉与棱镜光效出众，但封印卡片与弹窗揭晓较常规，且每抽序列号相同。
+        en: Beautiful emerald hero with prismatic light and serif type, but the sealed card is flat and the dialog reveal is generic.
+    - id: fable-2
+      model: Claude Fable 5.2
+      game_id: mikailr--gemstone-gacha-bakeoff--fable-2
+      title:
+        zh: Table & Culet · The Darkroom Series（Claude Fable 5.2）
+        en: Table & Culet — The Darkroom Series (Claude Fable 5.2)
+      play_url: https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-2/
+      embeddable: true
+      repo_path: fable-2
+      note:
+        zh: 最具原创方向：沿齿孔撕开红色标签，宝石在相纸上显影并附宝石学档案。
+        en: "Most original direction: tear a red tab down a perforation and the stone develops on a photographic plate beside a dossier."
+    - id: astra-3
+      model: GPT-6.3 Astra
+      game_id: mikailr--gemstone-gacha-bakeoff--astra-3
+      title:
+        zh: Velorne · Geneva Reserve（GPT-6.3 Astra）
+        en: Velorne — Geneva Reserve (GPT-6.3 Astra)
+      play_url: https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-3/
+      embeddable: true
+      repo_path: astra-3
+      note:
+        zh: 酒红与金色双向交易所界面，$25,000 示例余额与系列账本、公会入口齐全。
+        en: Burgundy-and-gold two-sided exchange with a $25,000 sample balance, series ledger and syndicate navigation.
+    - id: fable-3
+      model: Claude Fable 5.2
+      game_id: mikailr--gemstone-gacha-bakeoff--fable-3
+      title:
+        zh: Maison Vauclair · Série I — The Hundred（Claude Fable 5.2）
+        en: Maison Vauclair — Série I · The Hundred (Claude Fable 5.2)
+      play_url: https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-3/
+      embeddable: true
+      repo_path: fable-3
+      note:
+        zh: 巴黎拍卖行风格密封藏品室，批次开箱、目录浏览、寄存与 85% 回购入口完整。
+        en: Parisian maison-style sealed room with lot opening, catalogue browsing, consignment and 85% buyback flows.

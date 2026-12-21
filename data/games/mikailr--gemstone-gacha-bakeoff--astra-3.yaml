@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mikailr--gemstone-gacha-bakeoff--astra-3
+slug: velorne-geneva-reserve-astra
+kind: demo
+status: published
+title:
+  zh: Velorne · Geneva Reserve（GPT-6.3 Astra 版）
+  en: Velorne — Geneva Reserve (GPT-6.3 Astra)
+summary:
+  zh: "GPT-6.3 Astra 在宝石开箱原型对决中的第三款：以双向收藏者交易所与金库公会为方向，酒红与金色视觉、$25,000 示例余额、开箱与格拉尔预览入口，以及系列账本与公会页面。"
+  en: "GPT-6.3 Astra's third prototype in the gemstone pack-ripping bake-off: a two-sided collector exchange and vault syndicate direction in burgundy and gold, with a $25,000 sample balance, pack opening, Grail preview, series ledger and syndicate views."
+author: mikailr
+repo:
+  url: https://github.com/MikailR/gemstone-gacha-bakeoff
+  path: astra-3
+play:
+  url: https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-3/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mikailr--gemstone-gacha-bakeoff--astra-3/cover.webp
+genre: simulation
+tags:
+  - model-duel
+  - one-prompt
+  - clicker
+  - simulation
+  - single-player
+  - mobile
+  - touch
+  - keyboard
+  - mouse
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库 README 与 COMPARISON.md 按分支明确归属 GPT-6.3 Astra（Codex）与 Claude Fable 5.2 各三款，并公开 CREATIVE_BRIEF.md 原始简报与逐页评审记录（L3）。"
+generation:
+  tool: Codex
+  prompt_url: https://github.com/MikailR/gemstone-gacha-bakeoff/blob/main/CREATIVE_BRIEF.md
+  runs: 1
+  notes: "同题创意简报三种方向之一的双向收藏者交易所与金库公会；源码位于 astra-3 分支。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21
+  published_at: 2026-12-20

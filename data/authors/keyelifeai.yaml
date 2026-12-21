@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: keyelifeai
+name: Keye
+github: keyelifeai
+x: keyelifeai
+website: null
+avatar: https://avatars.githubusercontent.com/u/109544876?v=4
+claimed: false

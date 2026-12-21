@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: keyelifeai--forbidden-city-3d--web
+slug: forbidden-city-3d
+kind: game
+status: published
+title:
+  zh: "紫禁城：尸变之夜 · Forbidden City"
+  en: "Forbidden City: Night of the Undead"
+summary:
+  zh: "8.70 MB 单文件离线可玩的 3D 动作冒险游戏：沿紫禁城午门至御花园的南北中轴线展开 8 个章节、26 个主线目标与 6 场限时守夜，含三档难度、本地存档、头目战与双结局；由 GPT-6.3 Astra 配合 Blender 5.2.1 与 Three.js 生成（MIT）。"
+  en: "An 8.70 MB single-file offline-playable 3D action-adventure set along the Forbidden City's imperial axis, with eight chapters, 26 objectives, six timed night-watch defenses, three difficulties, local saves, a boss wave and two endings, built with GPT-6.3 Astra, Blender 5.2.1 and Three.js (MIT)."
+author: keyelifeai
+repo:
+  url: https://github.com/keyelifeai/forbidden-city-3d
+  license: MIT
+play:
+  url: https://keyelifeai.github.io/forbidden-city-3d/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/keyelifeai--forbidden-city-3d--web/cover.webp
+  preview: media/keyelifeai--forbidden-city-3d--web/preview.webp
+genre: action
+tags:
+  - 3d
+  - threejs
+  - single-file
+  - action
+  - adventure
+  - third-person
+  - procedural
+  - boss-fight
+  - horror
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 明确写明由 GPT-6.3 Astra 多阶段编排、Blender 5.2.1 (bpy) 与 Three.js 构建（L1 作者自述）。"
+generation:
+  tool: Codex + Blender 5.2.1 bpy
+  notes: "GPT-6.3 Astra 多阶段管线生成 6 个 GLB、78 个网格与 26 段骨骼动画，经 v1.0 至 v1.2 三轮玩家手感迭代。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21
+  published_at: 2026-12-20

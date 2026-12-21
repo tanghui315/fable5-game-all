@@ -2321,5 +2321,75 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://ammosu.github.io/lowtrace/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://keyelifeai.github.io/forbidden-city-3d/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ixr230014.github.io/KeycapHero/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://bilgehanerdem.github.io/Aquaridive-the-game/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-1/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-2/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-3/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-1/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-2/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-3/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

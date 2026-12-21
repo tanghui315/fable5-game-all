@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ammosu--lowtrace--web
+slug: lowtrace
+kind: game
+status: published
+title:
+  zh: 低空翼行 · Lowtrace
+  en: Lowtrace · Wingsuit Terrain Flying
+summary:
+  zh: "第一人称 3D 翼装低空飞行游戏（Three.js）：从 Velune 雪峰跃下，在 2,910 米落差间贴近冰川、岩壁与草甸低飞得分，可选三条线路并完成开伞着陆；由 GPT-6.3 Astra 在 Codex CLI 连续 5 小时无人干预自主写就（MIT）。"
+  en: "A first-person 3D wingsuit terrain-flying game (Three.js): leap off Velune's snow lip, hug glaciers and meadows for proximity points across a 2,910-metre descent, choose among three lines, and flare for a clean landing, written autonomously by GPT-6.3 Astra in one uninterrupted five-hour Codex CLI session (MIT)."
+author: ammosu
+repo:
+  url: https://github.com/ammosu/lowtrace
+  license: MIT
+play:
+  url: https://ammosu.github.io/lowtrace/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ammosu--lowtrace--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - first-person
+  - flight
+  - racing
+  - physics
+  - procedural
+  - webaudio
+  - gamepad
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - gamepad
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库 README 与 process/PROMPT.md、timing.txt 完整记录 GPT-6.3 Astra（Codex CLI，ultra）于 2026-12-20 在单个会话连续 300 分钟无人干预完成开发（L3）。"
+generation:
+  tool: Codex CLI
+  prompt_url: https://github.com/ammosu/lowtrace/blob/main/process/PROMPT.md
+  duration_min: 300
+  runs: 1
+  notes: "2026-12-20 02:57–07:57（台北时间）单会话无人值守；山体、贴图、角色与音效全部由代码生成，附 Flight School、三条赛道与回放。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21
+  published_at: 2026-12-20

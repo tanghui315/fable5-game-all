@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: bilgehanerdem--aquaridive-the-game--web
+slug: aquadive
+kind: game
+status: published
+title:
+  zh: AquaDive · 深海潜水寻宝
+  en: AquaDive
+summary:
+  zh: "Three.js 3D 浏览器潜水游戏：由 8 岁设计者 Everest 构思、Claude Opus 5.5 构建，在阳光带至海沟五个深度带叉鱼、管理氧气、升级鱼枪与背包，把渔获带回水族馆换取金币并解锁极地海、海藻林与火山海域。"
+  en: "A Three.js 3D browser diving game designed by eight-year-old Everest and built with Claude Opus 5.5: spear fish across five ocean depth zones, manage oxygen, upgrade spear guns and bags, stock the aquarium for coins, and unlock the Arctic Sea, Kelp Forest and Volcano Sea."
+author: bilgehanerdem
+repo:
+  url: https://github.com/BilgehanErdem/Aquaridive-the-game
+play:
+  url: https://bilgehanerdem.github.io/Aquaridive-the-game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/bilgehanerdem--aquaridive-the-game--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - water
+  - single-file
+  - webaudio
+  - mobile
+  - touch
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库简介标注 'Everest's own build via Opus 5.5'，提交记录带 Co-Authored-By: Claude Opus 5.5 与 Claude-Session 链接（L2）。"
+generation:
+  tool: Claude Code
+  notes: "设计由 8 岁的 Everest 提出，Claude Opus 5.5 在 Claude Code 中实现；仓库另附初代 2D classic 版本。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21
+  published_at: 2026-12-20

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ixr230014--keycaphero--web
+slug: keycap-hero
+kind: game
+status: published
+title:
+  zh: Keycap Hero · 键帽吉他英雄
+  en: Keycap Hero
+summary:
+  zh: "由 Claude Opus 5.5 主导编写的浏览器六轨吉他节奏游戏：支持自动谱面生成、吉他六线谱（TAB）谱面、自定义键位编辑器与延迟校准，并可在同一链接内开启四人房间联机或与机器人离线练习。"
+  en: "A six-lane browser rhythm game built with Claude Opus 5.5: automatic charting, guitar tab support, a custom keybind editor and latency calibration, plus four-letter-code online rooms and offline bot practice."
+author: ixr230014
+repo:
+  url: https://github.com/ixr230014/KeycapHero
+play:
+  url: https://ixr230014.github.io/KeycapHero/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ixr230014--keycaphero--web/cover.webp
+  preview: media/ixr230014--keycaphero--web/preview.webp
+genre: arcade
+tags:
+  - music
+  - rhythm
+  - webaudio
+  - multiplayer
+  - single-player
+  - arcade
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库简介与 README 写明 Opus 5.5 vibe coded，提交记录带 Co-Authored-By: Claude Opus 5.5 与 Claude-Session 链接（L2）；后期细节提交另见 Sonnet 5.5 协作痕迹。"
+generation:
+  tool: Claude Code
+  notes: "主体由 Opus 5.5 生成；仓库源码按模块拆分并提供本地构建脚本与联机房间功能。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-21
+  published_at: 2026-12-18
