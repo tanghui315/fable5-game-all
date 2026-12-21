@@ -147,7 +147,9 @@ export async function healthCheck(options: HealthOptions): Promise<HealthResult>
         ? previous?.status === 'ok'
           ? 'ok'
           : 'unknown'
-        : 'broken';
+        : consecutive >= 2
+          ? 'broken'
+          : 'unknown';
     const embeddable = rateLimited ? (previous?.embeddable ?? verdict.embeddable) : verdict.embeddable;
     const note = rateLimited
       ? blocked

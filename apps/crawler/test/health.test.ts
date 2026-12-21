@@ -104,6 +104,21 @@ describe('healthCheck', () => {
     expect(result.failures[0]?.consecutiveFailures).toBe(2);
   });
 
+  it('does not hide a game on a single failed health check', async () => {
+    const root = createTempRoot(playUrl);
+    const result = await healthCheck({
+      rootDir: root,
+      retryDelayMs: 0,
+      fetchImpl: async () => new Response('', { status: 503 }),
+      logger: () => {},
+    });
+
+    expect(result.health[playUrl]?.status).toBe('unknown');
+    expect(result.health[playUrl]?.http_status).toBe(503);
+    expect(result.health[playUrl]?.consecutive_failures).toBe(1);
+    expect(result.failures).toEqual([]);
+  });
+
   it('retries GET on HTTP 429 and preserves previous ok status and embeddable', async () => {
     const root = createTempRoot(playUrl, {
       [playUrl]: {
