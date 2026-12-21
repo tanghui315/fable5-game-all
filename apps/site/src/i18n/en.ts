@@ -83,6 +83,7 @@ export const en = {
   'common.turns': '{turns} turns',
   'common.plays': '{count} plays',
   'common.playsOne': '{count} play',
+  'common.new': 'NEW',
   'common.playsLabel': 'Plays',
   'common.playsDetail': '{total} total ({weekly} this week)',
   'common.playsDetailTotalOnly': '{total} total',
@@ -106,6 +107,9 @@ export const en = {
 
   'home.allGames': 'All games',
   'home.featured': 'Featured',
+  'home.trendingPopular': 'Popular this week',
+  'home.trendingRising': 'Rising this week',
+  'home.trendingAll': 'See all →',
   'home.nowPlaying': 'Now playing',
   'home.seoTitle': 'Stub - Playable AI browser games (Fable 5.2, Opus 5.5, GPT-6.3 Astra) & receipts',
   'home.heading': 'Playable AI browser games',
