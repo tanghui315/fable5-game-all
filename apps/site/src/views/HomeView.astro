@@ -70,6 +70,22 @@ const modelFacets = buildModelFacets(games);
 const tagFacets = buildTagFacets(games, lang, tagLabel);
 const hasPopular = games.some((view) => view.popularScore > 0);
 const hasRising = games.some((view) => view.risingScore > 0);
+const popularTop = [...games]
+  .filter((view) => (view.popularity?.plays_7d ?? 0) >= 1)
+  .sort(
+    (a, b) =>
+      b.popularScore - a.popularScore ||
+      (b.popularity?.plays_7d ?? 0) - (a.popularity?.plays_7d ?? 0),
+  )
+  .slice(0, 5);
+const risingTop = [...games]
+  .filter((view) => view.risingScore > 0 && (view.popularity?.plays_7d ?? 0) >= 2)
+  .sort(
+    (a, b) =>
+      b.risingScore - a.risingScore ||
+      (b.popularity?.plays_7d ?? 0) - (a.popularity?.plays_7d ?? 0),
+  )
+  .slice(0, 5);
 const controlValues = ['keyboard', 'mouse', 'touch', 'gamepad'] as const;
 const filterStrings = {
   kindLabel: t(lang, 'filter.kindLabel'),
@@ -216,6 +232,63 @@ const filterStrings = {
             {t(lang, 'home.emptyAbout')}
           </a>
         </div>
+      </section>
+    )
+  }
+
+  {
+    (popularTop.length > 0 || risingTop.length > 0) && (
+      <section class="home-trending" aria-label={t(lang, 'home.trendingPopular')}>
+        {popularTop.length > 0 && (
+          <div class="home-trending-col">
+            <div class="home-trending-head">
+              <h2 class="home-trending-title">{t(lang, 'home.trendingPopular')}</h2>
+              <a class="home-trending-all" href={`${localePath(lang, '/')}?sort=popular`}>
+                {t(lang, 'home.trendingAll')}
+              </a>
+            </div>
+            <ol class="home-trending-list">
+              {popularTop.map((view, index) => (
+                <li>
+                  <a class="home-trending-row" href={localePath(lang, gamePath(view.game.slug))}>
+                    <span class="trend-rank">{index + 1}</span>
+                    <span class="trend-name">{gameTitle(view, lang)}</span>
+                    <span class="trend-plays">
+                      {t(lang, 'common.plays', {
+                        count: String(view.popularity?.plays_7d ?? 0),
+                      })}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </div>
+        )}
+        {risingTop.length > 0 && (
+          <div class="home-trending-col">
+            <div class="home-trending-head">
+              <h2 class="home-trending-title">{t(lang, 'home.trendingRising')}</h2>
+              <a class="home-trending-all" href={`${localePath(lang, '/')}?sort=rising`}>
+                {t(lang, 'home.trendingAll')}
+              </a>
+            </div>
+            <ol class="home-trending-list">
+              {risingTop.map((view, index) => (
+                <li>
+                  <a class="home-trending-row" href={localePath(lang, gamePath(view.game.slug))}>
+                    <span class="trend-rank">{index + 1}</span>
+                    <span class="trend-name">{gameTitle(view, lang)}</span>
+                    <span class="trend-plays">
+                      {t(lang, 'common.plays', {
+                        count: String(view.popularity?.plays_7d ?? 0),
+                      })}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </div>
+        )}
       </section>
     )
   }

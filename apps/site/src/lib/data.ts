@@ -205,13 +205,19 @@ export function hasCoverArt(view: GameView): boolean {
 /** The most slides the hero will rotate through. */
 export const HERO_SLIDE_LIMIT = 5;
 
-/** Games the hero may show: real cover art plus an animated preview. */
+/** A cover-only game still earns a hero slot while it is this fresh. */
+const FRESH_HERO_DAYS = 21;
+
+/** Games the hero may show: real cover art plus an animated preview, or a fresh cover. */
 function heroCandidates(): GameView[] {
+  const now = Date.now();
   return listedGames()
-    .filter(
-      (view) =>
-        view.game.kind === 'game' && hasCoverArt(view) && view.previewUrl !== null,
-    )
+    .filter((view) => {
+      if (view.game.kind !== 'game' || !hasCoverArt(view)) return false;
+      if (view.previewUrl !== null) return true;
+      const date = Date.parse(view.date);
+      return Number.isFinite(date) && now - date <= FRESH_HERO_DAYS * 86_400_000;
+    })
     .sort(byLatest);
 }
 

@@ -20,6 +20,7 @@ const playsLabel = showPlays
       count: formatCount(playsTotal, lang),
     })
   : null;
+const isNew = Number.isFinite(dateValue) && Date.now() - dateValue <= 3 * 86_400_000;
 ---
 
 <a
@@ -63,6 +64,7 @@ const playsLabel = showPlays
         />
       )
     }
+    {isNew && <span class="card-new">{t(lang, 'common.new')}</span>}
   </span>
   <span class="card-title">{title}</span>
   <span class="card-meta">

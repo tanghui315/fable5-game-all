@@ -439,6 +439,15 @@ export default function FilterBar({
             <option value="stars">{strings.stars}</option>
           </select>
         </label>
+
+        <button
+          type="button"
+          className="chip filter-mobile-chip"
+          aria-pressed={state.mobileOnly}
+          onClick={() => update({ mobileOnly: !state.mobileOnly })}
+        >
+          {strings.mobile}
+        </button>
       </div>
 
       {models.length > 0 && (

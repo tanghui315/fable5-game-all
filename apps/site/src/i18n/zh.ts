@@ -85,6 +85,7 @@ export const zh: Record<MessageKey, string> = {
   'common.turns': '{turns} 轮',
   'common.plays': '{count} 次游玩',
   'common.playsOne': '{count} 次游玩',
+  'common.new': '新',
   'common.playsLabel': '游玩',
   'common.playsDetail': '累计 {total} 次（本周 {weekly} 次）',
   'common.playsDetailTotalOnly': '累计 {total} 次',
@@ -108,6 +109,9 @@ export const zh: Record<MessageKey, string> = {
 
   'home.allGames': '全部作品',
   'home.featured': '精选',
+  'home.trendingPopular': '本周热门',
+  'home.trendingRising': '本周上升',
+  'home.trendingAll': '查看全部 →',
   'home.nowPlaying': '正在放映',
   'home.seoTitle': '票根 Stub - AI 网页游戏收录（Fable 5.2 / Opus 5.5 / GPT-6.3 Astra），打开即玩与生成小票',
   'home.heading': '可在线试玩的 AI 网页游戏',
