@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: likhith02--undelivered--web
+slug: undelivered
+kind: game
+status: published
+title:
+  zh: "Undelivered · 未寄出的七封信"
+  en: "Undelivered"
+summary:
+  zh: "Claude Opus 5.6 打造的 3D 平台冒险：在“未寄出信件办公室”当新邮差，从黄昏到日出穿越七关（树屋、灯塔、Marlow 街、夜市、天文台、风暴、清晨），跳跃、滑翔、冲刺与飞行送信；每关藏三枚印章，纸鹤可解锁新围巾。three.js 与 Web Audio 全程序生成，支持键鼠、手柄与手机，进度本地保存并带宽容模式。"
+  en: "Claude Opus 5.6's 3D platform adventure: as the new courier at the Office of Undelivered Letters, jump, glide, dash and fly through seven stages from golden hour to sunrise — Treehouse, Lighthouse, Marlow Street, Night Market, Observatory, Storm and Morning — delivering seven letters, with three hidden stamps per stage, paper cranes that unlock scarves, three.js and Web Audio generated in code, keyboard/mouse, gamepad and touch controls, saved progress and a Gentle mode."
+author: likhith02
+repo:
+  url: https://github.com/Likhith02/undelivered
+play:
+  url: https://likhith02.github.io/undelivered/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/likhith02--undelivered--web/cover.webp
+genre: adventure
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - platformer
+  - adventure
+  - webaudio
+  - music
+  - atmospheric
+  - single-player
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description states built entirely in code with three.js and Claude Opus 5.6; README credits a game by Likhith Kotha made with Claude."
+generation:
+  runs: 1
+  notes: "No model, texture or audio files: every island, person and cloud is built in code with three.js and all music and sound synthesized live with Web Audio; headless bot playtest in Chrome."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

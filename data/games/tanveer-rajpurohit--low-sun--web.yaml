@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tanveer-rajpurohit--low-sun--web
+slug: low-sun
+kind: game
+status: published
+title:
+  zh: "Low Sun · 油画喷气机空战"
+  en: "Low Sun"
+summary:
+  zh: "Claude Opus 5.6 在 Claude Code 中以单条提示词构建的油画风喷气机游戏：四张油画地图（Ember Isles 秋日群岛、Saltglass 盐峡谷、Hollow Fjord 极光峡湾、Cinder Coast 火山雨林）与三种玩法——自由飞行找五处地标、Slipstream 24 门幽灵计时赛、Sortie 四波空战；带 1990 年代飞行模拟座舱与雷达，支持键鼠、手柄与手机触控。"
+  en: "Claude Opus 5.6's painterly jet game built in Claude Code from one prompt: four oil-painting maps (Ember Isles at sunset, Saltglass flooded canyons, Hollow Fjord under an aurora, Cinder Coast volcano dusk) and three modes — free flight with five landmarks, 24-gate Slipstream ghost racing and four-wave Sortie dogfights — inside a 1990s flight-sim cockpit with radar and keyboard, mouse, gamepad or touch controls."
+author: tanveer-rajpurohit
+repo:
+  url: https://github.com/Tanveer-rajpurohit/low-sun
+play:
+  url: https://low-sun-game.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tanveer-rajpurohit--low-sun--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - flight
+  - shaders
+  - atmospheric
+  - single-player
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states built with Claude Opus 5.6 at medium effort in Claude Code from one prompt; publishes SPEC.md goals, DESIGN.md look, tests and the full how-it-was-made process."
+generation:
+  tool: "Claude Code"
+  runs: 1
+  notes: "One prompt and one scope question; research-first painterly shaders, eleven goals in SPEC.md, unit and browser tests, a fresh-agent review that found 15 fixed issues, then commits split by part."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

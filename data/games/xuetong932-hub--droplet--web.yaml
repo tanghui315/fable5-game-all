@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: xuetong932-hub--droplet--web
+slug: droplet
+kind: game
+status: published
+title:
+  zh: "The Droplet · 末日之战（《黑暗森林》同人 3D 太空游戏）"
+  en: "The Droplet — Doomsday Battle (The Dark Forest fan game)"
+summary:
+  zh: "致敬刘慈欣《黑暗森林》的同人 3D 太空游戏（页面底部明确标注）：由 Claude Opus 5.6 制作的单文件浏览器游戏，驾驶外星探测器“水滴”直线穿越 2,000 艘战舰组成的末日舰队；主菜单含 Play、Abilities、Archive、Watch the film 与中英文切换，画面全部由代码实时生成。"
+  en: "A fan-made 3D space game inspired by Liu Cixin's The Dark Forest, explicitly credited in the page footer: Claude Opus 5.6's single-file browser game has you fly an alien probe, the Droplet, straight through 2,000 warships in a doomsday battle. The menu offers Play, Abilities, Archive, Watch the film and an English/Chinese toggle, with all visuals generated in code."
+author: xuetong932-hub
+repo:
+  url: https://github.com/xuetong932-hub/droplet
+play:
+  url: https://xuetong932-hub.github.io/droplet/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/xuetong932-hub--droplet--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - space
+  - arcade
+  - single-file
+  - single-player
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Page footer states \"Made with Claude Opus 5.6 · Fan work inspired by The Dark Forest by Liu Cixin\"; page meta description and repository description also state made with Claude Opus 5.6."
+generation:
+  runs: 1
+  notes: "Single index.html about 1 MB with English and Chinese UI; fan work credited to Liu Cixin's The Dark Forest."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

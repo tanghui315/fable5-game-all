@@ -80,6 +80,9 @@ describe('SEO helpers & JSON-LD', () => {
     expect(modelDisplayName('gpt-6.3')).toBe('GPT-6.3 Astra');
     expect(modelDisplayName('fable-5.2')).toBe('Claude Fable 5.2');
     expect(modelDisplayName('opus-5.6')).toBe('Claude Opus 5.6');
+    expect(modelDisplayName('sonnet-5.6')).toBe('Claude Sonnet 5.6');
+    expect(contenderMatchesModel('Claude Sonnet 5.6', 'sonnet-5.6')).toBe(true);
+    expect(contenderMatchesModel('Claude Sonnet 5.6', 'sonnet-5.5')).toBe(false);
     expect(modelDisplayName('gemini-neon-4')).toBe('Gemini 4 Neon');
     expect(contenderMatchesModel('Claude Opus 5.6', 'opus-5.6')).toBe(true);
     expect(contenderMatchesModel('Claude Opus 5.6', 'opus-5.5')).toBe(false);

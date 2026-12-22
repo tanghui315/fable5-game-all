@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: cagrikacmaz
+name: "Cagri Kacmaz"
+github: cagrikacmaz
+x: null
+website: https://kamstudiodev.github.io/
+avatar: https://avatars.githubusercontent.com/u/19714227?v=4
+claimed: false

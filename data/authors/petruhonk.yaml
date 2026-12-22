@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: petruhonk
+name: "Petruhonk"
+github: petruhonk
+x: null
+website: https://petruhonk.com
+avatar: https://avatars.githubusercontent.com/u/372292824?v=4
+claimed: false

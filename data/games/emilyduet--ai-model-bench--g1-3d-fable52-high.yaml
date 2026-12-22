@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--ai-model-bench--g1-3d-fable52-high
+slug: neon-canyon-fable-5-2
+kind: game
+status: published
+title:
+  zh: "霓虹峡谷 · 3D 飞行游戏（Claude Fable 5.2）"
+  en: "Neon Canyon (Claude Fable 5.2)"
+summary:
+  zh: "EmilyDuet 同题三模型 3D 飞行游戏对决的 Claude Fable 5.2 高推理档版本：驾驶飞船在霓虹峡谷中躲避岩柱与激光门、收集能量球并按空格加速，含开始画面、分数、能量条、三条命、爆炸与镜头震动及 ?demo=1 自动演示；耗时 28 分 33 秒、930 行、165,597 输出 token。"
+  en: "Claude Fable 5.2's high-effort build from the same-prompt three-model Neon Canyon 3D flying game benchmark: steer a ship through a neon canyon dodging rock pillars and laser gates, collect glowing orbs and boost with Space, with start screen, score, energy bar, three lives, explosions, camera shake and a ?demo=1 autopilot; 28m 33s, 930 lines, 165,597 output tokens."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/ai-model-bench
+  path: projects/g1_3d/fable52_high
+play:
+  url: https://emilyduet.github.io/ai-model-bench/projects/g1_3d/fable52_high/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--ai-model-bench--g1-3d-fable52-high/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - arcade
+  - flight
+  - model-duel
+  - one-prompt
+  - single-file
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L3
+  evidence_notes: "Prompts/g1_3d.txt publishes the exact single-shot prompt; README and results publish per-run time, output tokens, line count and pass/fail notes for every model and effort."
+generation:
+  prompt_url: "https://github.com/emilyduet/ai-model-bench/blob/main/prompts/g1_3d.txt"
+  duration_min: 28.6
+  runs: 1
+  notes: "Same single-shot Three.js prompt for a neon canyon 3D flying game; model wrote a single index.html with vendored three.js r187 and was told not to run or test it before handing in."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

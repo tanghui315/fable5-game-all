@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tryagainfpv--infini-rally--web
+slug: infini-rally
+kind: game
+status: published
+title:
+  zh: "Infini-Rally · 开放世界拉力赛"
+  en: "Infini-Rally"
+summary:
+  zh: "Claude Opus 5.6 打造的开放世界赛璐珞风拉力游戏：3 公里见方地图约 47 公里道路（土路、柏油、环城高速与六条盘山公路）、六个村庄、废弃赛道与谷仓藏车；12 辆原创赛车各 6 套涂装、可变形损坏、Pacejka 轮胎模型与悬挂/胎压调校、街机与模拟两套手感，还带赛段编辑器、AI 车手、语音领航员、幽灵车与倒带，支持昼夜与雨天。"
+  en: "Claude Opus 5.6's open-world cel-shaded rally game: a 3 km square map with about 47 km of dirt, tarmac, ring highway and six switchback passes, six villages, an abandoned figure-8 speedway and hidden cars in barns; 12 original cars with six liveries each, crumple damage, a Pacejka tyre model, suspension and tyre-pressure tuning, arcade and sim handling, a stage editor, AI drivers, spoken co-driver, ghosts, rewind, day/night and rain. Single-player on GitHub Pages; keyboard, gamepad and touch controls."
+author: tryagainfpv
+repo:
+  url: https://github.com/tryagainfpv/infini-rally
+play:
+  url: https://tryagainfpv.github.io/infini-rally/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tryagainfpv--infini-rally--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - racing
+  - driving
+  - open-world
+  - physics
+  - sandbox
+  - single-player
+  - keyboard
+  - gamepad
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - gamepad
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description says \"a rally game in Opus 5.6\"; README mentions Claude artifacts hosting and the project structure."
+generation:
+  runs: 1
+  notes: "Single-player on GitHub Pages; multiplayer lobbies only work in the version hosted on claude.ai. Includes handling/race/lobby tests and a road-network audit."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

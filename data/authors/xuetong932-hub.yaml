@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: xuetong932-hub
+name: "Xue Tong"
+github: xuetong932-hub
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/336531949?v=4
+claimed: false

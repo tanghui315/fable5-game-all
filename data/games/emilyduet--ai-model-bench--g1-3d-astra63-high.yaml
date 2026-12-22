@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--ai-model-bench--g1-3d-astra63-high
+slug: neon-canyon-gpt-6-3-astra
+kind: game
+status: published
+title:
+  zh: "霓虹峡谷 · 3D 飞行游戏（GPT-6.3 Astra）"
+  en: "Neon Canyon (GPT-6.3 Astra)"
+summary:
+  zh: "EmilyDuet 同题三模型 3D 飞行游戏对决的 GPT-6.3 Astra 高推理档版本：以复古落日与高饱和霓虹峡谷呈现单文件 Three.js 飞行游戏，支持方向键/WASD、空格加速、激光门与能量球、三条命、分数与 ?demo=1 自动演示；耗时 10 分 53 秒、1,042 行、27,793 输出 token。"
+  en: "GPT-6.3 Astra's high-effort build from the same-prompt three-model Neon Canyon 3D flying game benchmark: a retro-sunset neon canyon rendered in single-file Three.js with arrow/WASD steering, Space boost, laser gates, energy orbs, three lives, score and a ?demo=1 autopilot; 10m 53s, 1,042 lines, 27,793 output tokens."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/ai-model-bench
+  path: projects/g1_3d/astra63_high
+play:
+  url: https://emilyduet.github.io/ai-model-bench/projects/g1_3d/astra63_high/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--ai-model-bench--g1-3d-astra63-high/cover.webp
+  preview: media/emilyduet--ai-model-bench--g1-3d-astra63-high/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - arcade
+  - flight
+  - model-duel
+  - one-prompt
+  - single-file
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "Prompts/g1_3d.txt publishes the exact single-shot prompt; README and results publish per-run time, output tokens, line count and pass/fail notes for every model and effort."
+generation:
+  prompt_url: "https://github.com/emilyduet/ai-model-bench/blob/main/prompts/g1_3d.txt"
+  duration_min: 10.9
+  runs: 1
+  notes: "Same single-shot Three.js prompt for a neon canyon 3D flying game; model wrote a single index.html with vendored three.js r187 and was told not to run or test it before handing in. Low/medium/max Astra variants are also in the repository."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

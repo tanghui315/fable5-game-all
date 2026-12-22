@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ololo-dev--jelly-tilt-sonnet-5-6--jelly-tilt-sonnet-5-6
+slug: dollop-and-the-tipping-hills
+kind: game
+status: published
+title:
+  zh: "Dollop and the Tipping Hills · 倾斜山丘（Claude Sonnet 5.6）"
+  en: "Dollop and the Tipping Hills (Claude Sonnet 5.6)"
+summary:
+  zh: "Jelly Tilt 同题四模型对决的 Claude Sonnet 5.6 版本：单次 ololo 会话（高推理档位）拿下四款中最高的 1242 分，七回合、12 关地图、本地排行榜、动态世界与音乐；倾斜山丘让果冻 Dollop 滚向旗帜并敲击地面跳跃。"
+  en: "Claude Sonnet 5.6's entry in the four-model Jelly Tilt benchmark, built in one ololo session at high effort (1242 judge points, the highest of the four): tilt the hills to roll Dollop the jelly blob to each flag and bump the ground to jump across 12 levels with a local leaderboard, living world and music."
+author: ololo-dev
+repo:
+  url: https://github.com/ololo-dev/jelly-tilt-sonnet-5-6
+play:
+  url: https://ololo-dev.github.io/jelly-tilt-sonnet-5-6/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ololo-dev--jelly-tilt-sonnet-5-6--jelly-tilt-sonnet-5-6/cover.webp
+genre: puzzle
+tags:
+  - puzzle
+  - physics
+  - model-duel
+  - one-prompt
+  - single-player
+  - mobile
+  - touch
+  - keyboard
+  - music
+controls:
+  - keyboard
+  - touch
+  - mouse
+mobile: true
+model:
+  name: sonnet-5.6
+  evidence: L1
+  evidence_notes: "README states built by Claude Sonnet 5.6 (high effort, in Claude Code) in one ololo session; session VHFQCM scored 1242 points, the highest of the four models."
+generation:
+  tool: "Claude Code"
+  runs: 1
+  notes: "ololo.dev session VHFQCM; seven timed rounds, twelve levels, leaderboard kept in local browser storage on GitHub Pages, living world and music; eight public drawing, animation and game-audio skills."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

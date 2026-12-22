@@ -13,6 +13,13 @@ export const MODEL_CATALOG = {
     vendor: 'Anthropic',
     aliases: ['claude fable 5.2', 'fable 5.2', 'fable-5.2', 'fable 5-2'],
   },
+  'sonnet-5.6': {
+    id: 'sonnet-5.6',
+    displayName: 'Claude Sonnet 5.6',
+    shortName: 'Sonnet 5.6',
+    vendor: 'Anthropic',
+    aliases: ['claude sonnet 5.6', 'sonnet 5.6', 'sonnet-5.6', 'sonnet 5-6', 'claude-sonnet-5-6'],
+  },
   'opus-5.6': {
     id: 'opus-5.6',
     displayName: 'Claude Opus 5.6',

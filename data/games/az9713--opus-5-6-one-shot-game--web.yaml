@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: az9713--opus-5-6-one-shot-game--web
+slug: tiltyard
+kind: game
+status: published
+title:
+  zh: "Tiltyard · 倾斜城堡 3v3 乱斗"
+  en: "Tiltyard"
+summary:
+  zh: "Claude Opus 5.6 单提示词完成的 3v3 城堡庭院乱斗：六种动物英雄（獾、熊、兔、狐、鼹鼠、蛙）各有重量与特技，双方站在对方一侧压翘圆形庭院，把不断长大的南瓜滚出对手边缘三次即胜；单文件 index.html 约 97 KB，含三名 AI 队友与对手、三张庭院与手机模拟触控。"
+  en: "Claude Opus 5.6's one-prompt 3v3 castle-yard brawler: six animal heroes (badger, bear, hare, fox, mole, frog) each with weight and a trick; stand on the rival side to tip the round yard and roll the growing pumpkin off their edge three times to win. A single ~97 KB index.html with bot teammates and rivals, three yards and touch controls."
+author: az9713
+repo:
+  url: https://github.com/az9713/opus-5.6-one-shot-game
+play:
+  url: https://az9713.github.io/opus-5.6-one-shot-game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/az9713--opus-5-6-one-shot-game--web/cover.webp
+  preview: media/az9713--opus-5-6-one-shot-game--web/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - arcade
+  - arena
+  - physics
+  - single-file
+  - one-prompt
+  - single-player
+  - keyboard
+  - mouse
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Published DEV-JOURNEY covers the one prompt (read Undertow, then create your own game), design, bot-match tuning, tests and remaining issues; README states Claude Opus 5.6 made it in Claude Code."
+generation:
+  tool: "Claude Code"
+  prompt_url: "https://az9713.github.io/opus-5.6-one-shot-game/DEV-JOURNEY.html"
+  runs: 1
+  notes: "One prompt with no later prompt changing the game; the model wrote rules, tuned with bot matches, played in a browser and fixed issues. Single file index.html loads three.js r128 from cdnjs."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: petruhonk--supra--web
+slug: supra
+kind: game
+status: published
+title:
+  zh: "SUPRA · 格鲁吉亚晚宴第一人称“射击”"
+  en: "SUPRA"
+summary:
+  zh: "Claude Opus 5.6 单次会话完成的格鲁吉亚晚宴第一人称“射击”游戏：灵感来自画家 Niko Pirosmani 酒馆画作，墙上饥饿的动物爬下来讨食，你扮演厨师用发射 khinkali 的绞肉机招待它们而不伤害它们；含十道菜、三处场景、菜品选择与无尽夜班，支持 WASD/空格/Shift、左右键与 1-4 切换四道料理，需桌面键鼠。"
+  en: "Claude Opus 5.6's first-person shooter about dinner where nobody dies, inspired by Niko Pirosmani's tavern paintings: hungry painted animals climb off the wall and the cook serves them with a meat grinder that fires khinkali, adjika, mtsvadi and khachapuri across ten courses, three places, a recipe choice between courses and endless Night service. Keyboard and mouse required."
+author: petruhonk
+repo:
+  url: https://github.com/petruhonk/supra
+  license: MIT
+play:
+  url: https://supra.games.petruhonk.com/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/petruhonk--supra--web/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - fps
+  - first-person
+  - shooter
+  - atmospheric
+  - single-player
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states everything was written in one session by Claude Opus 5.6 (three subagents of the same model did rules, levels and sound), publishes the verbatim prompt and how it was made; site sends CSP frame-ancestors none so it opens in a new tab."
+generation:
+  tool: "Claude Code"
+  runs: 1
+  notes: "Prompt quoted in README; art, figures, music, voices and video generated on a private GPU server with local models, food/weapons/sound effects made in code; MIT code and docs."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

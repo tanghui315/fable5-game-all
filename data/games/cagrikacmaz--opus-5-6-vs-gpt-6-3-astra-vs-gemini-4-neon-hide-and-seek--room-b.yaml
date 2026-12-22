@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: cagrikacmaz--opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek--room-b
+slug: hide-and-seek-room-b
+kind: game
+status: published
+title:
+  zh: "Room B · 海底观测舱（GPT-6.3 Astra）"
+  en: "Room B — Undersea Cabin (GPT-6.3 Astra)"
+summary:
+  zh: "Three Rooms, Three Keys 同题三模型对决的 GPT-6.3 Astra 房间：单文件 Three.js 海底观测舱，圆舷窗外游过鲸鱼，舱内有救生圈、木质收音机与仪表；实测人类 111.84 秒找到，Claude Opus 5.6 56.03 秒找到，Gemini 4 Neon 未找到。"
+  en: "GPT-6.3 Astra's room in the three-model hide-and-seek benchmark: a single-file Three.js undersea observation cabin with whales outside a round porthole, lifebuoys, a wooden radio and brass gauges hiding one golden key. Claude Opus 5.6 found it in 56.03 s, a human in 111.84 s, and Gemini 4 Neon missed it."
+author: cagrikacmaz
+repo:
+  url: https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek
+play:
+  url: https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/rooms/room-b/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/cagrikacmaz--opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek--room-b/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - puzzle
+  - model-duel
+  - one-prompt
+  - single-file
+  - single-player
+controls:
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README publishes the shared hider brief, per-room event logs, seeker reports and Grok referee verdicts; the room HTML is the model output unchanged."
+generation:
+  tool: "Codex"
+  prompt_url: "https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/blob/main/briefs/01-HIDER-BRIEF.md"
+  duration_min: 11
+  runs: 1
+  notes: "Built at high effort in Codex; handed in after about 11 minutes. Claude Opus 5.6 found the key in 56.03 s with its first click."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

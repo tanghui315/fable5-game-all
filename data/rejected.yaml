@@ -350,3 +350,27 @@
   reason: not-a-game
   note: openclaude 是 AI 编程 CLI 工具，不是游戏。
   date: 2026-12-21
+- repo: https://github.com/chloemflowers/awesome-games-hub
+  reason: not-a-game
+  note: AI 游戏目录聚合仓库，不是单个可玩游戏；已作为发现源参考。
+  date: 2026-12-22
+- repo: https://github.com/aigameshq/awesome-astra-games
+  reason: not-a-game
+  note: GPT-6.3 Astra 浏览器游戏目录站，不是单个作品。
+  date: 2026-12-22
+- repo: https://github.com/TripoGrowthLab/awesome-astra-6-3-games
+  reason: not-a-game
+  note: Astra 游戏合集目录，不是单个游戏。
+  date: 2026-12-22
+- repo: https://github.com/Mausertheking/ai-gamer-apps
+  reason: not-a-game
+  note: 同题对比的是帮助玩家的网页应用（Checkpoint / Respawn），不是可玩游戏。
+  date: 2026-12-22
+- repo: https://github.com/mattmkay/conductor-gesture-deck
+  reason: not-a-game
+  note: MediaPipe 摄像头手势控制面板，不是游戏。
+  date: 2026-12-22
+- repo: https://github.com/n0bl3z/bob-3d-test
+  reason: not-a-game
+  note: 盲测 3D 建模渲染对比（Bob），不是可玩游戏或互动 3D 演示。
+  date: 2026-12-22

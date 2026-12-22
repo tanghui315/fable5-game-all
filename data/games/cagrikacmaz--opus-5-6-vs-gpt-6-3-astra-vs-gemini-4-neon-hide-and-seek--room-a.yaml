@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: cagrikacmaz--opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek--room-a
+slug: hide-and-seek-room-a
+kind: game
+status: published
+title:
+  zh: "Room A · 金色会客厅（Claude Opus 5.6）"
+  en: "Room A — The Gold Salon (Claude Opus 5.6)"
+summary:
+  zh: "Three Rooms, Three Keys 同题三模型对决的 Claude Opus 5.6 房间：单文件 Three.js 金色花纹客厅，藏有一把金钥匙；人类需在 60 秒内、AI 浏览器代理需在 10 分钟内找到。实测人类 9.4 秒找到，Gemini 4 Neon 与 GPT-6.3 Astra 均未找到。"
+  en: "Claude Opus 5.6's room in the three-model hide-and-seek benchmark: a single-file Three.js gold-patterned sitting room with a fireplace, green armchair and bookcase hiding one golden key. A human found it in 9.4 s while Gemini 4 Neon and GPT-6.3 Astra both missed it in 10 minutes."
+author: cagrikacmaz
+repo:
+  url: https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek
+play:
+  url: https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/rooms/room-a/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/cagrikacmaz--opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek--room-a/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - puzzle
+  - model-duel
+  - one-prompt
+  - single-file
+  - single-player
+controls:
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README publishes the shared hider brief, per-room event logs, seeker reports and Grok referee verdicts; the room HTML is the model output unchanged."
+generation:
+  tool: "Claude Code"
+  prompt_url: "https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/blob/main/briefs/01-HIDER-BRIEF.md"
+  duration_min: 71
+  runs: 1
+  notes: "Built at high effort in Claude Code; handed in after about 71 minutes. Seeker runs: Opus 5.6 found room B in 56.03 s; human found room A in 9.4 s."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

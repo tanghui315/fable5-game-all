@@ -2482,5 +2482,139 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://ololo-dev.github.io/jelly-tilt-fable-5-2/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ololo-dev.github.io/jelly-tilt-opus-5-6/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ololo-dev.github.io/jelly-tilt-sonnet-5-6/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ololo-dev.github.io/jelly-tilt-gemini-4-neon/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/rooms/room-a/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/rooms/room-b/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/rooms/room-c/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/ai-model-bench/projects/g1_3d/fable52_high/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/ai-model-bench/projects/g1_3d/opus56_high/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/ai-model-bench/projects/g1_3d/astra63_high/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://az9713.github.io/opus-5.6-one-shot-game/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://low-sun-game.vercel.app/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://potkukelkka.timb.dev/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://supra.games.petruhonk.com/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0,
+    "note": "CSP frame-ancestors 'none'"
+  },
+  "https://likhith02.github.io/undelivered/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://bilgehanerdem.github.io/red-equinox/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tryagainfpv.github.io/infini-rally/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sanju3014.github.io/sanjay-city-life-2027/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://xuetong932-hub.github.io/droplet/": {
+    "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sanju3014--sanjay-city-life-2027--web
+slug: sanjay-city-life-2027
+kind: game
+status: published
+title:
+  zh: "Sanjay City Life · 班加罗尔开放世界"
+  en: "Sanjay City Life"
+summary:
+  zh: "Claude Opus 5.6 制作的 3D 班加罗尔开放世界浏览器游戏：以 MG Road / Church Street 风格街道为舞台，支持卡纳达语与英语；可步行与骑摩托、与茶摊老板交谈、送包裹、修光纤、赚卢比、吃东西恢复体力并保存进度，支持键盘与触控。"
+  en: "Claude Opus 5.6's 3D open-world browser game set on a Bengaluru MG Road and Church Street-style street in Kannada and English: walk and ride a motorcycle, talk to a tea stall owner, deliver parcels, repair a fiber line, earn rupees, eat to restore energy and save progress, with keyboard and touch controls."
+author: sanju3014
+repo:
+  url: https://github.com/sanju3014/sanjay-city-life-2027
+play:
+  url: https://sanju3014.github.io/sanjay-city-life-2027/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sanju3014--sanjay-city-life-2027--web/cover.webp
+genre: sandbox
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - open-world
+  - sandbox
+  - simulation
+  - single-player
+  - keyboard
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description and in-page meta state \"Made with Claude Opus 5.6\"; the embedded page meta describes the Bengaluru street game and its controls."
+generation:
+  runs: 1
+  notes: "Main index embeds the playable HTML; docs/index.html is the direct playable page; bilingual Kannada and English UI."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

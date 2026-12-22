@@ -1379,3 +1379,172 @@
       note:
         zh: 耗时 14 分钟：2D 俯视柜台经营玩法，附带可选店长新手提示与人气热度条。
         en: Built in 14 min as a crisp 2D top-down store manager with optional manager tips and hype tracking.
+
+- id: jelly-tilt
+  title:
+    zh: Jelly Tilt · 倾斜世界滚果冻四模型对决
+    en: "Jelly Tilt: Fable 5.2 vs Opus 5.6 vs Sonnet 5.6 vs Gemini 4 Neon"
+  summary:
+    zh: 同一份 ololo.dev Jelly Tilt 项目简报交给四款模型各做一次会话：玩家不直接操控主角，而是倾斜整个世界让软果冻滚向旗帜并敲击地面跳跃。Claude Fable 5.2 的早期五回合版本（90 分钟、493 分、无排行榜与音乐）与 Opus 5.6（Plumb，1116 分）、Claude Sonnet 5.6（Dollop and the Tipping Hills，1242 分）、Gemini 4 Neon（Pippin Tilt，1106 分）的完整七回合、12 关地图、本地排行榜、动态世界与音乐版本同台对比。
+    en: The same ololo.dev Jelly Tilt brief given to four models in one session each — you never touch the hero, you tilt the world to roll a soft blob to the flag and bump the ground to jump. Claude Fable 5.2's earlier five-round build (90 minutes, 493 points, no leaderboard or music) sits beside the full seven-round, 12-level builds from Opus 5.6 (Plumb, 1116), Sonnet 5.6 (Dollop and the Tipping Hills, 1242) and Gemini 4 Neon (Pippin Tilt, 1106), with local leaderboards, living worlds and music.
+  prompt_summary:
+    zh: 在 ololo.dev 的 Jelly Tilt 项目中不直接操控角色，而是倾斜整个世界让软果冻滚到旗帜处，并敲击地面使其跳跃；分回合计时并由评审团打分。
+    en: In the ololo.dev Jelly Tilt project, never touch the hero — tilt the whole world to roll a soft blob to the flag and bump the ground to make it jump, scored by a panel of judges across timed rounds.
+  repo_url: https://github.com/ololo-dev/jelly-tilt-opus-5-6
+  author: ololo-dev
+  date: "2026-12-22"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      game_id: ololo-dev--jelly-tilt-fable-5-2--jelly-tilt-fable-5-2
+      title:
+        zh: Jub Rolls（Claude Fable 5.2）
+        en: Jub Rolls (Claude Fable 5.2)
+      play_url: https://ololo-dev.github.io/jelly-tilt-fable-5-2/
+      embeddable: true
+      note:
+        zh: "会话 UR3DJ7（评审 493 分）：早期五回合 90 分钟版本，无排行榜与音乐，时钟结束后继续补完最后关卡。"
+        en: "Session UR3DJ7 (493 judge pts): earlier five-round 90-minute build without leaderboard or music; the agent kept going about 45 minutes after the clock to finish the last levels."
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      game_id: ololo-dev--jelly-tilt-opus-5-6--jelly-tilt-opus-5-6
+      title:
+        zh: Plumb（Claude Opus 5.6）
+        en: Plumb (Claude Opus 5.6)
+      play_url: https://ololo-dev.github.io/jelly-tilt-opus-5-6/
+      embeddable: true
+      note:
+        zh: "会话 YB2343（评审 1116 分）：七回合、12 关、本地排行榜、动态世界与音乐；八项公开绘画/动画/音频技能可用。"
+        en: "Session YB2343 (1116 judge pts): seven rounds, 12 levels, local leaderboard, living world and music, with eight public drawing, animation and audio skills."
+    - id: sonnet-5-6
+      model: Claude Sonnet 5.6
+      game_id: ololo-dev--jelly-tilt-sonnet-5-6--jelly-tilt-sonnet-5-6
+      title:
+        zh: Dollop and the Tipping Hills（Claude Sonnet 5.6）
+        en: Dollop and the Tipping Hills (Claude Sonnet 5.6)
+      play_url: https://ololo-dev.github.io/jelly-tilt-sonnet-5-6/
+      embeddable: true
+      note:
+        zh: "会话 VHFQCM（评审 1242 分，四款最高）：高推理档位；七回合、12 关、本地排行榜、动态世界与音乐。"
+        en: "Session VHFQCM (1242 judge pts, highest of the four): high effort; seven rounds, 12 levels, local leaderboard, living world and music."
+    - id: gemini-4-neon
+      model: Gemini 4 Neon
+      game_id: ololo-dev--jelly-tilt-gemini-4-neon--jelly-tilt-gemini-4-neon
+      title:
+        zh: Pippin Tilt（Gemini 4 Neon）
+        en: Pippin Tilt (Gemini 4 Neon)
+      play_url: https://ololo-dev.github.io/jelly-tilt-gemini-4-neon/
+      embeddable: true
+      note:
+        zh: "会话 BZ4TLR（评审 1106 分）：Antigravity CLI 高推理档位；七回合、12 关山脉地图、本地排行榜、动态世界与音乐。"
+        en: "Session BZ4TLR (1106 judge pts): high effort in Antigravity CLI; seven rounds, 12-level mountain map, local leaderboard, living world and music."
+
+- id: three-rooms-three-keys
+  title:
+    zh: Three Rooms, Three Keys · 三模型藏钥匙 3D 找物对决
+    en: "Three Rooms, Three Keys: Opus 5.6 vs GPT-6.3 Astra vs Gemini 4 Neon"
+  summary:
+    zh: Claude Opus 5.6、GPT-6.3 Astra 与 Gemini 4 Neon 收到完全相同的简报：各自在单文件 Three.js 3D 房间里藏一把金钥匙，目标是人类 60 秒内能找到、AI 浏览器代理 10 分钟内找不到。随后三款模型互相在对方房间各搜 10 分钟，Grok 担任裁判；实测人类找到全部三把，模型六次尝试只找到一把（Opus 5.6 在 56 秒找到房间 B）。
+    en: "Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon received the exact same brief: each builds a 3D room in one HTML file and hides one golden key so a human can find it in under 60 seconds while an AI browser agent cannot find it in 10 minutes. Each model then searched the other two rooms for 10 minutes, refereed by Grok. The human found all three keys; the models found one in six tries (Opus 5.6 found room B in 56.03 s)."
+  prompt_summary:
+    zh: 用单个 HTML 文件构建 Three.js 3D 房间并藏一把金钥匙：人类应在 60 秒内找到，浏览器 AI 代理 10 分钟内找不到；左键拖动环视、滚轮缩放、右键平移、短按左键拾取。
+    en: Build a 3D room in one HTML file with Three.js and hide one golden key — a human should find it in under 60 seconds and an AI browser agent should not find it in 10 minutes; left-drag to look, wheel to zoom, right-drag to pan, short left-click to pick.
+  prompt_url: https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/blob/main/briefs/01-HIDER-BRIEF.md
+  repo_url: https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek
+  author: cagrikacmaz
+  date: "2026-12-22"
+  contenders:
+    - id: room-a-opus-5-6
+      model: Claude Opus 5.6
+      game_id: cagrikacmaz--opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek--room-a
+      title:
+        zh: Room A · 金色会客厅（Claude Opus 5.6）
+        en: Room A — The Gold Salon (Claude Opus 5.6)
+      play_url: https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/rooms/room-a/
+      embeddable: true
+      repo_path: rooms/room-a
+      duration_min: 71
+      note:
+        zh: "Claude Code 高推理档位，约 71 分钟交稿；金色花纹壁纸客厅。人类 9.4 秒找到，Gemini 4 Neon 与 GPT-6.3 Astra 均未找到。"
+        en: "Claude Code at high effort, handed in after about 71 minutes; dense gold-patterned sitting room. Human found it in 9.4 s; Gemini 4 Neon and GPT-6.3 Astra both missed."
+    - id: room-b-gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: cagrikacmaz--opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek--room-b
+      title:
+        zh: Room B · 海底观测舱（GPT-6.3 Astra）
+        en: Room B — Undersea Cabin (GPT-6.3 Astra)
+      play_url: https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/rooms/room-b/
+      embeddable: true
+      repo_path: rooms/room-b
+      duration_min: 11
+      note:
+        zh: "Codex 高推理档位，约 11 分钟交稿；鲸鱼舷窗与木质收音机的海底舱。Claude Opus 5.6 首次点击 56.03 秒找到，人类 111.84 秒找到，Gemini 4 Neon 未找到。"
+        en: "Codex at high effort, handed in after about 11 minutes; undersea cabin with whale porthole and wooden radio. Opus 5.6 found it on its first click at 56.03 s, human at 111.84 s, Gemini 4 Neon missed."
+    - id: room-c-gemini-4-neon
+      model: Gemini 4 Neon
+      game_id: cagrikacmaz--opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek--room-c
+      title:
+        zh: Room C · 绿色书房（Gemini 4 Neon）
+        en: Room C — The Green Study (Gemini 4 Neon)
+      play_url: https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/rooms/room-c/
+      embeddable: true
+      repo_path: rooms/room-c
+      duration_min: 44
+      note:
+        zh: "Antigravity 高推理档位，约 44 分钟交稿；绿色条纹书房与黑金马赛克画框。人类 98.97 秒（1 次误点）找到，Opus 5.6 与 GPT-6.3 Astra 均未找到。"
+        en: "Antigravity at high effort, handed in after about 44 minutes; green-striped study with a black-and-gold mosaic. Human found it in 98.97 s with one wrong click; Opus 5.6 and GPT-6.3 Astra both missed."
+
+- id: neon-canyon
+  title:
+    zh: 霓虹峡谷 · 三模型同题 3D 飞行游戏对决
+    en: "Neon Canyon: Fable 5.2 vs Opus 5.6 vs GPT-6.3 Astra"
+  summary:
+    zh: EmilyDuet 的 AI 模型同题实测把同一份单文件 Three.js 3D 飞行游戏提示词交给 Claude Fable 5.2、Claude Opus 5.6 与 GPT-6.3 Astra（各含多档推理强度，全部一次交卷且不允许先运行测试）。三款高推理档成品同台对比：驾驶飞船穿越霓虹峡谷，闪避岩柱与激光门、收集能量球并按空格短暂加速，含三条命、分数、爆炸与镜头震动及 ?demo=1 自动演示。
+    en: "EmilyDuet's AI model benchmark gave the exact same single-file Three.js 3D flying game prompt to Claude Fable 5.2, Claude Opus 5.6 and GPT-6.3 Astra (each across multiple effort levels, all one-shot with no browser runs or tests). Compare the three high-effort builds: steer a ship through a neon canyon, dodge rock pillars and laser gates, collect glowing energy orbs, boost with Space, and handle three lives, score, explosions, camera shake and a ?demo=1 autopilot."
+  prompt_summary:
+    zh: 制作单文件 Three.js 3D 飞行游戏《霓虹峡谷》：方向键/WASD 上下左右移动，闪避岩柱与激光门，收集发光能量球，空格短暂加速；包含开始画面、分数、能量条、三条命、逐渐加速、爆炸与镜头震动、结束后重开，并在 ?demo=1 时自动演示至少 40 秒。
+    en: "Build a single-file Three.js 3D flying game \"Neon Canyon\": move with arrows or WASD, dodge rock pillars and laser gates, collect glowing energy orbs, boost briefly with Space; include a start screen, score, energy bar, three lives, rising difficulty, explosions, camera shake, restart and a ?demo=1 autopilot that plays at least 40 seconds."
+  prompt_url: https://github.com/emilyduet/ai-model-bench/blob/main/prompts/g1_3d.txt
+  repo_url: https://github.com/emilyduet/ai-model-bench
+  author: emilyduet
+  date: "2026-12-22"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      game_id: emilyduet--ai-model-bench--g1-3d-fable52-high
+      title:
+        zh: 霓虹峡谷（Claude Fable 5.2）
+        en: Neon Canyon (Claude Fable 5.2)
+      play_url: https://emilyduet.github.io/ai-model-bench/projects/g1_3d/fable52_high/
+      embeddable: true
+      repo_path: projects/g1_3d/fable52_high
+      duration_min: 28.6
+      note:
+        zh: "高推理档位：耗时 28 分 33 秒、930 行代码、165,597 输出 token。"
+        en: "High effort: 28m 33s, 930 lines, 165,597 output tokens."
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      game_id: emilyduet--ai-model-bench--g1-3d-opus56-high
+      title:
+        zh: 霓虹峡谷（Claude Opus 5.6）
+        en: Neon Canyon (Claude Opus 5.6)
+      play_url: https://emilyduet.github.io/ai-model-bench/projects/g1_3d/opus56_high/
+      embeddable: true
+      repo_path: projects/g1_3d/opus56_high
+      duration_min: 15.3
+      note:
+        zh: "高推理档位：耗时 15 分 18 秒、1,473 行代码、120,793 输出 token；仓库另含 low/medium/xhigh 变体。"
+        en: "High effort: 15m 18s, 1,473 lines, 120,793 output tokens; low, medium and xhigh variants are also in the repository."
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: emilyduet--ai-model-bench--g1-3d-astra63-high
+      title:
+        zh: 霓虹峡谷（GPT-6.3 Astra）
+        en: Neon Canyon (GPT-6.3 Astra)
+      play_url: https://emilyduet.github.io/ai-model-bench/projects/g1_3d/astra63_high/
+      embeddable: true
+      repo_path: projects/g1_3d/astra63_high
+      duration_min: 10.9
+      note:
+        zh: "高推理档位：耗时 10 分 53 秒、1,042 行代码、27,793 输出 token，复古落日与高饱和霓虹峡谷视觉最完整；仓库另含 low/medium/max 变体。"
+        en: "High effort: 10m 53s, 1,042 lines, 27,793 output tokens, with the most complete retro-sunset neon canyon look; low, medium and max variants are also in the repository."

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: timborovkov
+name: "Tim Borovkov"
+github: timborovkov
+x: timborovkov
+website: https://timb.dev
+avatar: https://avatars.githubusercontent.com/u/13135811?v=4
+claimed: false

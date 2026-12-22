@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: timborovkov--potkukelkka--web
+slug: potkukelkka
+kind: game
+status: published
+title:
+  zh: "Potkukelkka · 赫尔辛基圣诞集市雪橇"
+  en: "Potkukelkka"
+summary:
+  zh: "Claude Opus 5.6 仅凭几句短提示词写成的 3D 赫尔辛基圣诞集市游戏：在参议院广场骑踢雪橇（potkukelkka），把摊位上的包裹堆成摇摇欲坠的高塔并赶上离站的绿色电车；五班电车、单塔叠放 10/20/30 分递增，代码、3D 模型与 Web Audio 音乐全部由程序生成，支持键盘与手机拖动转向。"
+  en: "Claude Opus 5.6's 3D Helsinki Christmas market game written from a few short prompts: ride a kicksled around Senate Square, pile parcels from the stalls into a wobbling tower and get it onto the green tram before it leaves; five trams, stacking bonuses of 10/20/30 points, and all code, 3D models and Web Audio music generated in code, with keyboard and phone drag controls."
+author: timborovkov
+repo:
+  url: https://github.com/timborovkov/potkukelkka
+  license: MIT
+play:
+  url: https://potkukelkka.timb.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/timborovkov--potkukelkka--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - procedural
+  - webaudio
+  - music
+  - low-poly
+  - single-player
+  - keyboard
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - touch
+  - mouse
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README states the code, 3D models and sound were all written by Claude Opus 5.6 from a few short prompts by Tim Borovkov."
+generation:
+  tool: "Claude Code"
+  runs: 1
+  notes: "No image, model or audio files; everything is generated in code. MIT licensed; live version hosted on Railway, autopilot tests in tools/balance.mjs."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22
