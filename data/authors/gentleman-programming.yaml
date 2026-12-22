@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: gentleman-programming
+name: Gentleman Programming
+github: Gentleman-Programming
+x: null
+website: null
+avatar: https://github.com/Gentleman-Programming.png
+claimed: false

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: bigal1486--calibre-5-6--web
+slug: calibre-5-6
+kind: demo
+status: published
+title:
+  zh: Calibre 5.6 · 纯代码机械腕表
+  en: Calibre 5.6
+summary:
+  zh: "纯代码构建的可运转机械腕表 3D 演示（Three.js + Blender Python 脚本）：完整再现齿轮系、摆轮游丝与擒纵机构爆炸分解视图，并实时按当前时间走动，由 Claude Opus 5.6 设计、建模、布光与配乐（MIT）。"
+  en: "A working mechanical watch movement rendered entirely from code (Three.js + Blender Python scripts), complete with an exploded view of gears, balance spring, and escapement running on your live local time. Designed, modelled, lit, and scored by Claude Opus 5.6 (MIT)."
+author: bigal1486
+repo:
+  url: https://github.com/BigAL1486/calibre-5-6
+  license: MIT
+play:
+  url: https://bigal1486.github.io/calibre-5-6/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/bigal1486--calibre-5-6--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - modeling
+  - lighting
+  - materials
+  - blender
+  - simulation
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "Repository description and README explicitly state Claude Opus 5.6 designed, modelled, lit, filmed, and scored the watch (MIT)."
+generation:
+  tool: Claude Code
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

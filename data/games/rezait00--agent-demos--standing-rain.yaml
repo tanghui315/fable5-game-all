@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rezait00--agent-demos--standing-rain
+slug: standing-rain
+kind: game
+status: published
+title:
+  zh: 停雨钻井台 · Standing Rain
+  en: Standing Rain
+summary:
+  zh: "超写实单文件 FPS 射击游戏：置身风暴中的海上燃气钻井台，按住 Q 让满屏雨滴、闪电与巨浪瞬间悬停，子弹穿透雨幕钻出通道并迎战登台机械体；由 Claude Opus 5.6 四智能体团队耗时 48 分钟构建（L3）。"
+  en: "An ultra-realistic single-file FPS set on a storm-battered offshore gas rig: hold Q to freeze every raindrop, lightning bolt, and towering wave mid-air while firing bullets that tunnel through the rain against boarding machines. Built in 48 minutes by a four-agent Claude Opus 5.6 team (L3)."
+author: rezait00
+repo:
+  url: https://github.com/RezAIT00/agent-demos
+  path: prompts/standing-rain/generations/opus-5.6-claude-code-team
+play:
+  url: https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rezait00--agent-demos--standing-rain/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - fps
+  - shooter
+  - single-file
+  - lighting
+  - atmospheric
+  - shaders
+  - one-prompt
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "generation.json reports claude-opus-5-6 (Claude Code 2.1.354, 4-agent team, xhigh effort, 48 min) alongside full prompt.md."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/RezAIT00/agent-demos/blob/main/prompts/standing-rain/prompt.md
+  duration_min: 48
+  runs: 1
+  notes: "Built by 3 builder agents + 1 lead agent using Claude Opus 5.6 on 2026-12-21."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-21

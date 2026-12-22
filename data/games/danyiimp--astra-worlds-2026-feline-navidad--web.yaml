@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: danyiimp--astra-worlds-2026-feline-navidad--web
+slug: feline-navidad
+kind: game
+status: published
+title:
+  zh: 圣诞树保卫战 · Feline Navidad
+  en: Feline Navidad
+summary:
+  zh: "3D 圣诞喜剧防守游戏（Three.js）：你就是那棵圣诞树，调皮的橘猫 Newton 随时会飞扑上来抓落玻璃球装饰！左右闪避、摇晃甩猫、用手电筒引开它，守住三颗彩球；由 GPT-6.3 Astra 在 Codex 持续模式下完成四轮打磨（MIT）。"
+  en: "A festive 3D comedy defense game (Three.js): you play as the Christmas tree trying to keep Newton the cat off your glass baubles by dodging, shaking him loose, and luring him away with a flashlight. Built with GPT-6.3 Astra in Codex persistent mode (MIT)."
+author: danyiimp
+repo:
+  url: https://github.com/danyiimp/astra-worlds-2026-feline-navidad
+  license: MIT
+play:
+  url: https://danyiimp.github.io/astra-worlds-2026-feline-navidad/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/danyiimp--astra-worlds-2026-feline-navidad--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - arcade
+  - procedural
+  - lighting
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README and repository description credit GPT-6.3 Astra in Codex (persistent mode) for the OpenAI Astra Worlds challenge (MIT)."
+generation:
+  tool: Codex
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-20

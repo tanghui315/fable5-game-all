@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: danyiimp
+name: Daniil Malai
+github: danyiimp
+x: null
+website: null
+avatar: https://github.com/danyiimp.png
+claimed: false

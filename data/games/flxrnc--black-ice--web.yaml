@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: flxrnc--black-ice--web
+slug: black-ice
+kind: game
+status: published
+title:
+  zh: 黑冰极光 · Black Ice
+  en: Black Ice
+summary:
+  zh: "第一人称冬夜探索游戏（Three.js + Blender）：踏着北欧雪村与冰湖追随极光之狐，拭去护目镜积雪、滚雪球修好雪人、清扫冰面释放五盏冻灯，甚至能在雪地作画化作星空星座；由 Claude Opus 5.6 构建。"
+  en: "A first-person Nordic winter exploration game built with Three.js and Blender: follow a fox made of northern light across a snowy village and frozen lake, wipe snow from your goggles, roll a snowman's head, uncover five frozen lights, and draw constellations in the snow. Built with Claude Opus 5.6."
+author: flxrnc
+repo:
+  url: https://github.com/flxrnc/black-ice
+play:
+  url: https://flxrnc.github.io/black-ice/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/flxrnc--black-ice--web/cover.webp
+  preview: media/flxrnc--black-ice--web/preview.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - first-person
+  - atmospheric
+  - lighting
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "Title screen, repository description, and README explicitly attribute the build to Claude Opus 5.6 in Claude Code."
+generation:
+  tool: Claude Code
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-21

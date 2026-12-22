@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ammosu--rainline--web
+slug: rainline
+kind: game
+status: published
+title:
+  zh: 雨线拉力 · Rainline
+  en: Rainline
+summary:
+  zh: "第一人称雨夜森林拉力驾驶游戏（Three.js）：坐在车内透过雨刷与挡风玻璃雨滴驰骋湿滑山路，顶部附带路书领航提示；由 Claude Opus 5.6 在 Claude Code 中耗时约 13 分钟自主写就（MIT）。"
+  en: "A first-person rainy forest rally driving game built with Three.js: drive wet mountain stages from inside the cockpit behind working wipers and raindrop glass with live pace-note callouts, written by Claude Opus 5.6 in Claude Code in ~13 minutes (MIT)."
+author: ammosu
+repo:
+  url: https://github.com/ammosu/rainline
+  license: MIT
+play:
+  url: https://ammosu.github.io/rainline/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ammosu--rainline--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - racing
+  - driving
+  - first-person
+  - atmospheric
+  - gamepad
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - gamepad
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README and commit trailer (Co-Authored-By: Claude Opus 5.6) document a ~13-minute build in Claude Code on 2026-12-22 (MIT)."
+generation:
+  tool: Claude Code
+  duration_min: 13
+  runs: 1
+  notes: "Built in ~13 minutes from first file to playable rally prototype with keyboard, gamepad, and touch controls."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

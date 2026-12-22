@@ -1,18 +1,4 @@
 {
-  "https://remix.gg/g/brix-84": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://remix.gg/g/hoppy-meadow": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
   "https://3496669617-code.github.io/winter-haven-deepseek/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -34,7 +20,7 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://dream-loop-demo.anshu.dev/": {
+  "https://afterlight-piscine-des-ormes.openai.chatgpt.site/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -48,16 +34,22 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://wormholegaming.vercel.app/": {
+  "https://aidens-revenge.pages.dev/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
-    "embeddable": false,
-    "note": "X-Frame-Options: DENY",
+    "embeddable": true,
     "consecutive_failures": 0
   },
   "https://akcodez.github.io/night-dash/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://aldeahorizontecanal-arch.github.io/bocachica-memoria-del-agua/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
@@ -91,8 +83,22 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://ammosu.github.io/lowtrace/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://ammosu.github.io/off-at-ten/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ammosu.github.io/rainline/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
@@ -121,37 +127,7 @@
     "note": "X-Frame-Options: DENY",
     "consecutive_failures": 0
   },
-  "https://www.anxiangsir.com/wukong-tiger-engine/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://heat.pplx.app": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": false,
-    "note": "X-Frame-Options: DENY",
-    "consecutive_failures": 0
-  },
-  "https://fowllabs.com/fable-5-2/chairmageddon/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": false,
-    "note": "X-Frame-Options: DENY",
-    "consecutive_failures": 0
-  },
   "https://arjunreddy91100.github.io/bumblebee-echo-garden/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://afterlight-piscine-des-ormes.openai.chatgpt.site/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -179,13 +155,6 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://dead-air-tempest.vercel.app/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
   "https://az9713.github.io/gpt-6.3-astra-persistent-mode-demo/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -200,7 +169,22 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://banegas.dev/juegos/canicas-astra/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "X-Frame-Options: SAMEORIGIN",
+    "consecutive_failures": 0
+  },
   "https://basemazab.github.io/tuktuk/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://bay.theojaffee.net/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -221,8 +205,22 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://bigal1486.github.io/calibre-5-6/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://bigal1486.github.io/solaris-pinball/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://bilgehanerdem.github.io/Aquaridive-the-game/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
@@ -242,35 +240,22 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://remix.gg/g/survivors": {
+  "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://patch.gg/blendi/coloured-pencil": {
+  "https://blameless.petruha.ge/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
-    "embeddable": true,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'none'",
     "consecutive_failures": 0
   },
-  "https://patch.gg/blendi/oil-paint": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://patch.gg/blendi/patchwork-quilt": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://turbo-stack-nine.vercel.app/": {
+  "https://blog.silencestar.com/posts/tilt-labyrinth/play/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -284,7 +269,21 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://car-game-fable-5-test.vercel.app/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://carsonjan.github.io/project-aspera-playtest/hollow-sea/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://changfeng-guizang.op7418.chatgpt.site/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -312,14 +311,15 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://riviera-rush.vercel.app/": {
+  "https://claudeoflegends.com/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
-    "embeddable": true,
+    "embeddable": false,
+    "note": "X-Frame-Options: DENY",
     "consecutive_failures": 0
   },
-  "https://davinci-mechanics.vercel.app/": {
+  "https://clockwork-realm.vishalsharai.com/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -327,6 +327,35 @@
     "consecutive_failures": 0
   },
   "https://commandman4.github.io/my-ai-game/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://cot.kevinliu.studio/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "X-Frame-Options: SAMEORIGIN",
+    "consecutive_failures": 0
+  },
+  "https://cozybakery.vercel.app": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://cozylisbon.vercel.app": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://crashterra.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -368,12 +397,39 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://banegas.dev/juegos/canicas-astra/": {
+  "https://cxkki.github.io/looptown/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://danyiimp.github.io/astra-worlds-2026-feline-navidad/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://danyiimp.github.io/astra-worlds-2026-kowloon-1989/r3/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://davinci-mechanics.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
-    "embeddable": false,
-    "note": "X-Frame-Options: SAMEORIGIN",
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://dead-air-tempest.vercel.app/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
     "consecutive_failures": 0
   },
   "https://detherionx.github.io/four-balloons/": {
@@ -381,14 +437,6 @@
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://playgeopin.netlify.app/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": false,
-    "note": "X-Frame-Options: DENY",
     "consecutive_failures": 0
   },
   "https://dndnoob.github.io/EmberDeep/": {
@@ -405,6 +453,20 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://dread-and-district.netlify.app/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://dream-loop-demo.anshu.dev/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://drew879.github.io/raptor-race-fable/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -412,35 +474,14 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://kl-railcraft.vercel.app/": {
+  "https://dustfalls.netlify.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://monsoon-2099-chowkit.vercel.app": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://myvi-vice-kl.vercel.app": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://sekinchan-ghibli-wind.vercel.app": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://starrynightrider.com/": {
+  "https://echo-seven-seven.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -448,21 +489,7 @@
     "note": "X-Frame-Options: SAMEORIGIN",
     "consecutive_failures": 0
   },
-  "https://games.tslop.org/slopwater/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
   "https://eddizege.github.io/nightshift-fable/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://factory.bezenti.com/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -476,28 +503,14 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://dread-and-district.netlify.app/": {
+  "https://fable-rome.surge.sh/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://i-would-have-gotten-away-with-it.netlify.app/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://portals-endless-worlds.netlify.app/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://zombies.ethanplus.ai/": {
+  "https://factory.bezenti.com/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -546,15 +559,30 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://sanguo.finiyang.com/": {
+  "https://feed-backrooms.vercel.app": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://rivergame-kappa.vercel.app": {
+  "https://fighting-game-ignition.saito-931.workers.dev": {
     "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
+    "consecutive_failures": 0
+  },
+  "https://finderchangchang.github.io/cloud-stunt-3d/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://flxrnc.github.io/black-ice/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
@@ -565,6 +593,22 @@
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://fowllabs.com/fable-5-2/chairmageddon/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "X-Frame-Options: DENY",
+    "consecutive_failures": 0
+  },
+  "https://frontier.every.to/experiments/first-crush": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "X-Frame-Options: SAMEORIGIN",
     "consecutive_failures": 0
   },
   "https://furkiozknn.itch.io/bogaz-vapuru": {
@@ -623,6 +667,20 @@
     "note": "rate-limited (HTTP 404 from itch.io)",
     "consecutive_failures": 1
   },
+  "https://games.gradedprompts.com/cogspire/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://games.tslop.org/slopwater/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://gavilanbe.github.io/ceba/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -631,6 +689,20 @@
     "consecutive_failures": 0
   },
   "https://gavilanbe.github.io/makinamon-pulso/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://gentleman-programming.github.io/mate-o-muerte/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://giant-leap.vercel.app": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -665,42 +737,7 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://save-the-world-fable.vercel.app/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://cozybakery.vercel.app": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://cozylisbon.vercel.app": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://games.gradedprompts.com/cogspire/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
   "https://green-workshop.github.io/black-door/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://giant-leap.vercel.app": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -715,6 +752,21 @@
     "consecutive_failures": 0
   },
   "https://hashmatullahzaher.github.io/mazar-rawza-race/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://heat.pplx.app": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "X-Frame-Options: DENY",
+    "consecutive_failures": 0
+  },
+  "https://helicoptea.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -742,7 +794,7 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://crashterra.vercel.app/": {
+  "https://i-would-have-gotten-away-with-it.netlify.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -778,8 +830,8 @@
     "note": "CSP frame-ancestors 'self'",
     "consecutive_failures": 0
   },
-  "https://vaquitas-de-bloque.vercel.app/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
+  "https://ixr230014.github.io/KeycapHero/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
@@ -834,13 +886,6 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://finderchangchang.github.io/cloud-stunt-3d/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
   "https://jfhelin.github.io/a-very-fusion-christmas/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -869,14 +914,6 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://www.spawn.co/@j/orrow": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": false,
-    "note": "CSP frame-ancestors 'self'",
-    "consecutive_failures": 0
-  },
   "https://justintunev7.github.io/starlight-sleigh/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -885,21 +922,6 @@
     "consecutive_failures": 0
   },
   "https://kaihuatang.github.io/MidnightTavern.game/?lang=en": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://cot.kevinliu.studio/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": false,
-    "note": "X-Frame-Options: SAMEORIGIN",
-    "consecutive_failures": 0
-  },
-  "https://kevintngo.github.io/lumenwake/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -948,6 +970,13 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://kevintngo.github.io/lumenwake/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://kevintngo.github.io/pocketling/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -983,37 +1012,21 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://frontier.every.to/experiments/first-crush": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
+  "https://keyelifeai.github.io/forbidden-city-3d/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
     "status": "ok",
     "http_status": 200,
-    "embeddable": false,
-    "note": "X-Frame-Options: SAMEORIGIN",
+    "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://claudeoflegends.com/": {
+  "https://kl-railcraft.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
-    "embeddable": false,
-    "note": "X-Frame-Options: DENY",
+    "embeddable": true,
     "consecutive_failures": 0
   },
   "https://kochapladi.github.io/sticker-siege/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/2-diorama/carbon/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/2-diorama/fable/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1034,6 +1047,20 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/2-diorama/carbon/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/2-diorama/fable/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -1042,20 +1069,6 @@
     "consecutive_failures": 0
   },
   "https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/2-diorama/deepseek/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/2-diorama/sonnet/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1076,6 +1089,20 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/2-diorama/deepseek/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kostikoneuro.github.io/sonnet-5-5-vs-deepseek/2-diorama/sonnet/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://kuber.studio/silverilla-reloaded/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -1090,21 +1117,28 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://kyrob321.github.io/opus-5-6-vs-5-5/blockbuster-opus-5-5/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kyrob321.github.io/opus-5-6-vs-5-5/blockbuster-opus-5-6/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://last-return.sknol.com/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://lastwhisper9312-creator.github.io/astra-games/aftershock/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://feed-backrooms.vercel.app": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://aidens-revenge.pages.dev/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1118,14 +1152,14 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://loktar00.github.io/lanternfall/": {
+  "https://littlecity.io/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://loktar00.github.io/llm-test-pages/fable52-hang-glider/": {
+  "https://loktar00.github.io/lanternfall/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1139,7 +1173,7 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://lovemage.github.io/ai-threejs-blind-test/02_ramen/codex_astra_6_2/": {
+  "https://loktar00.github.io/llm-test-pages/fable52-hang-glider/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1153,6 +1187,13 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://lovemage.github.io/ai-threejs-blind-test/02_ramen/codex_astra_6_2/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://mamesiva64.github.io/iron-dusk/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -1160,20 +1201,11 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://www.spawn.co/@mattshumer/earth?room=local": {
+  "https://maple-run-fable.vercel.app": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
-    "embeddable": false,
-    "note": "CSP frame-ancestors 'self'",
-    "consecutive_failures": 0
-  },
-  "https://www.spawn.co/@mattshumer/voxel-engine": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": false,
-    "note": "CSP frame-ancestors 'self'",
+    "embeddable": true,
     "consecutive_failures": 0
   },
   "https://mausertheking.github.io/ai-rocket-battle/claude/": {
@@ -1190,15 +1222,57 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://sudestada.firt.chatgpt.site/": {
+  "https://maximusmaximus.github.io/ant-colony-gingerbread-mansion-sim/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://maximusmaximus.github.io/ant-colony-gingerbread-mansion-sim/": {
+  "https://maze.bbbit.cc/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-1/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-2/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-3/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-1/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-2/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-3/": {
+    "checked_at": "2026-12-21T13:17:20.000Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
@@ -1254,13 +1328,6 @@
     "consecutive_failures": 0
   },
   "https://mlseagentic-png.github.io/ashen-crown/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://turnkit-gules.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1323,14 +1390,7 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://helicoptea.vercel.app/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://omw-game.kimaki.dev/": {
+  "https://monsoon-2099-chowkit.vercel.app": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1344,49 +1404,7 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://blog.silencestar.com/posts/tilt-labyrinth/play/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://smashi.app/games/carmageddon/crash-quota-fable/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://smashi.app/games/cadillacs-and-dinosaurs/saltline-brawl-fable/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://maple-run-fable.vercel.app": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://www.aigameshare.com/games/animal-card-battle-game?play=1&mode=fullscreen": {
+  "https://myvi-vice-kl.vercel.app": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1400,7 +1418,7 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://noclipepe.pages.dev/rug/": {
+  "https://noclipepe.com/chase/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1414,7 +1432,7 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://noclipepe.com/chase/": {
+  "https://noclipepe.pages.dev/rug/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1429,13 +1447,6 @@
     "consecutive_failures": 0
   },
   "https://nuel09123.github.io/Crownfall/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://the-vast-horizon.vercel.app": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1470,14 +1481,14 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://ololo-dev.github.io/apex-lap-fable-5-2/": {
+  "https://ololo-dev.github.io/apex-lap-fable-5-2-blender/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://ololo-dev.github.io/apex-lap-fable-5-2-blender/": {
+  "https://ololo-dev.github.io/apex-lap-fable-5-2/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1498,6 +1509,13 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://omw-game.kimaki.dev/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://oofangoo.github.io/Meridian/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -1506,13 +1524,6 @@
     "consecutive_failures": 0
   },
   "https://oorbitproductivity-oss.github.io/horizon-run/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://changfeng-guizang.op7418.chatgpt.site/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1533,29 +1544,28 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://fable-rome.surge.sh/": {
+  "https://patch.gg/blendi/coloured-pencil": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://turbo-tails.vercel.app": {
+  "https://patch.gg/blendi/oil-paint": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://blameless.petruha.ge/": {
+  "https://patch.gg/blendi/patchwork-quilt": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
-    "embeddable": false,
-    "note": "CSP frame-ancestors 'none'",
+    "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://tennis.sixfingerpunch.com/": {
+  "https://patch.gg/games/rehan/ringfall": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1569,8 +1579,23 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://shubhu121.github.io/hitdude/play/": {
+  "https://playgeopin.netlify.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "X-Frame-Options: DENY",
+    "consecutive_failures": 0
+  },
+  "https://portals-endless-worlds.netlify.app/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://powder-line-six.vercel.app/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
@@ -1590,6 +1615,14 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://qiaomu.t5t6.com/irondusk-yard-7/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'none'",
+    "consecutive_failures": 0
+  },
   "https://rainxinss.github.io/vitreum/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -1597,14 +1630,56 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://patch.gg/games/rehan/ringfall": {
+  "https://remix.gg/g/brix-84": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://remix.gg/g/hoppy-meadow": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://remix.gg/g/survivors": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://rezait00.github.io/port-solana/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rikinshah787.github.io/the-pile/": {
+    "checked_at": "2026-12-22T03:07:33.248Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rivergame-kappa.vercel.app": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://riviera-rush.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1632,28 +1707,6 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://sael.net/demo/farewell-light/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://sael.net/siege/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://fighting-game-ignition.saito-931.workers.dev": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": false,
-    "note": "CSP frame-ancestors 'self'",
-    "consecutive_failures": 0
-  },
   "https://sabetts.github.io/fish_slop_deepseek1214/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -1668,6 +1721,27 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://sael.net/demo/farewell-light/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sael.net/siege/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sanguo.finiyang.com/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
   "https://sashatchersunov6-rgb.github.io/lisenok-game/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -1675,7 +1749,14 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://static-brine-key.vercel.app/": {
+  "https://save-the-world-fable.vercel.app/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sekinchan-ghibli-wind.vercel.app": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1766,7 +1847,14 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://vippi.vercel.app/": {
+  "https://shubhu121.github.io/hitdude/play/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://silicon-seduction.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1781,6 +1869,20 @@
     "consecutive_failures": 0
   },
   "https://sirmmo.github.io/opendorf/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://smashi.app/games/cadillacs-and-dinosaurs/saltline-brawl-fable/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://smashi.app/games/carmageddon/crash-quota-fable/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1822,14 +1924,14 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://splyen.github.io/star-cat/": {
+  "https://snowbrawl.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://littlecity.io/": {
+  "https://splyen.github.io/star-cat/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1878,14 +1980,22 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://last-return.sknol.com/": {
+  "https://starrynightrider.com/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "X-Frame-Options: SAMEORIGIN",
+    "consecutive_failures": 0
+  },
+  "https://static-brine-key.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://www.nightclub-driftspeed.xyz/": {
+  "https://sudestada.firt.chatgpt.site/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1893,13 +2003,6 @@
     "consecutive_failures": 0
   },
   "https://swagatamsarkar.github.io/prime-time-cricket/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://car-game-fable-5-test.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1927,7 +2030,7 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://tetriss22.github.io/harbor-gp/": {
+  "https://tennis.sixfingerpunch.com/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1935,6 +2038,13 @@
     "consecutive_failures": 0
   },
   "https://tetriss22.github.io/dead-summer/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tetriss22.github.io/harbor-gp/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1955,22 +2065,14 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://echo-seven-seven.vercel.app/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": false,
-    "note": "X-Frame-Options: SAMEORIGIN",
-    "consecutive_failures": 0
-  },
-  "https://themizeguy.github.io/fable-5.2-potatobench/": {
+  "https://the-vast-horizon.vercel.app": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://bay.theojaffee.net/": {
+  "https://themizeguy.github.io/fable-5.2-potatobench/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -1991,21 +2093,28 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/": {
+  "https://turbo-stack-nine.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://maze.bbbit.cc/": {
+  "https://turbo-tails.vercel.app": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://snowbrawl.vercel.app/": {
+  "https://turnkit-gules.vercel.app/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://vaquitas-de-bloque.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -2027,22 +2136,7 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://clockwork-realm.vishalsharai.com/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://qiaomu.t5t6.com/irondusk-yard-7/": {
-    "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": false,
-    "note": "CSP frame-ancestors 'none'",
-    "consecutive_failures": 0
-  },
-  "https://dustfalls.netlify.app/": {
+  "https://vippi.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -2063,11 +2157,12 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://yuanaruru.com/the-ninth-shop/": {
+  "https://wormholegaming.vercel.app/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
-    "embeddable": true,
+    "embeddable": false,
+    "note": "X-Frame-Options: DENY",
     "consecutive_failures": 0
   },
   "https://wquguru.github.io/fable52-fps-repro/demos/01-audio/": {
@@ -2098,6 +2193,65 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
+  "https://www.aigameshare.com/games/animal-card-battle-game?play=1&mode=fullscreen": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://www.anxiangsir.com/wukong-tiger-engine/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://www.nightclub-driftspeed.xyz/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://www.spawn.co/@j/orrow": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
+    "consecutive_failures": 0
+  },
+  "https://www.spawn.co/@mattshumer/earth?room=local": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
+    "consecutive_failures": 0
+  },
+  "https://www.spawn.co/@mattshumer/voxel-engine": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "note": "CSP frame-ancestors 'self'",
+    "consecutive_failures": 0
+  },
   "https://xfxf.github.io/dumbest-super-villains-game/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
@@ -2126,14 +2280,14 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://yamauchi-kaz.github.io/astra-6-3-games/": {
+  "https://yamauchi-kaz.github.io/astra-6-3-games-rpg/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://yamauchi-kaz.github.io/astra-6-3-games-rpg/": {
+  "https://yamauchi-kaz.github.io/astra-6-3-games/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -2154,7 +2308,7 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-carbon/": {
+  "https://yuanaruru.com/the-ninth-shop/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -2169,6 +2323,13 @@
     "consecutive_failures": 0
   },
   "https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-4/": {
+    "checked_at": "2026-12-21T11:58:23.671Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-carbon/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
     "status": "ok",
     "http_status": 200,
@@ -2315,78 +2476,8 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://silicon-seduction.vercel.app/": {
+  "https://zombies.ethanplus.ai/": {
     "checked_at": "2026-12-21T11:58:23.671Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://ammosu.github.io/lowtrace/": {
-    "checked_at": "2026-12-21T13:17:20.000Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://keyelifeai.github.io/forbidden-city-3d/": {
-    "checked_at": "2026-12-21T13:17:20.000Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://ixr230014.github.io/KeycapHero/": {
-    "checked_at": "2026-12-21T13:17:20.000Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://bilgehanerdem.github.io/Aquaridive-the-game/": {
-    "checked_at": "2026-12-21T13:17:20.000Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-1/": {
-    "checked_at": "2026-12-21T13:17:20.000Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-2/": {
-    "checked_at": "2026-12-21T13:17:20.000Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/astra-3/": {
-    "checked_at": "2026-12-21T13:17:20.000Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-1/": {
-    "checked_at": "2026-12-21T13:17:20.000Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-2/": {
-    "checked_at": "2026-12-21T13:17:20.000Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://mikailr.github.io/gemstone-gacha-bakeoff/previews/fable-3/": {
-    "checked_at": "2026-12-21T13:17:20.000Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,

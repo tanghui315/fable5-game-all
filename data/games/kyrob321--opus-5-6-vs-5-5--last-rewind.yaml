@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kyrob321--opus-5-6-vs-5-5--last-rewind
+slug: last-rewind-video
+kind: game
+status: published
+title:
+  zh: Last Rewind Video · 倒带录像店（Opus 5.6）
+  en: Last Rewind Video (Opus 5.6)
+summary:
+  zh: "同题模拟经营对决（Opus 5.6 版本，15 分钟构建）：在俄勒冈州经营全球最后一家录像带租赁店，顶住 7 天客流与唯一一台倒带机的压力，采用 3D 低多边形街景与明亮柜台 UI。"
+  en: "Opus 5.6's 15-minute entry for the 'last Blockbuster in Oregon' store-management prompt: run the final video rental shop for 7 days with a single rewinder, rendered in a colorful low-poly 3D storefront."
+author: kyrob321
+repo:
+  url: https://github.com/Kyrob321/opus-5-6-vs-5-5
+  path: blockbuster-opus-5-6
+play:
+  url: https://kyrob321.github.io/opus-5-6-vs-5-5/blockbuster-opus-5-6/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kyrob321--opus-5-6-vs-5-5--last-rewind/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - management
+  - simulation
+  - low-poly
+  - retro
+  - model-duel
+  - one-prompt
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Side-by-side Opus 5.6 vs Opus 5.5 benchmark page publishes the verbatim prompt, medium effort setting, and 15-minute build time."
+generation:
+  tool: Claude Code
+  prompt_url: https://kyrob321.github.io/opus-5-6-vs-5-5/
+  duration_min: 15
+  runs: 1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

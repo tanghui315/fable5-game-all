@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: gentleman-programming--mate-o-muerte--web
+slug: mate-o-muerte
+kind: game
+status: published
+title:
+  zh: 马黛茶之战 · Mate o Muerte
+  en: Mate o Muerte
+summary:
+  zh: "复古横版跑跳射击（Run & Gun）浏览器游戏：10 个关卡、双人本地合作、3 条生命与 Boss 战，零依赖 Canvas 2D + WebAudio；代码、设计与音乐由 Claude Opus 5.6 完成（108 张美术素材由 Codex CLI 生成，MIT）。"
+  en: "A retro side-scrolling run-and-gun browser game with 10 levels, 2-player local co-op, boss fights, and zero runtime dependencies (Canvas 2D + WebAudio). Code, design, and music were built with Claude Opus 5.6, with sprite art generated via Codex CLI (MIT)."
+author: gentleman-programming
+repo:
+  url: https://github.com/Gentleman-Programming/mate-o-muerte
+  license: MIT
+play:
+  url: https://gentleman-programming.github.io/mate-o-muerte/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/gentleman-programming--mate-o-muerte--web/cover.webp
+genre: shooter
+tags:
+  - arcade
+  - shooter
+  - platformer
+  - retro
+  - canvas
+  - webaudio
+  - multiplayer
+  - gamepad
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - gamepad
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "README credits Claude Opus 5.6 (via Gentle Shell) for code, design, and music, and Codex CLI for 108 generated sprite assets (MIT)."
+generation:
+  tool: Gentle Shell
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-21

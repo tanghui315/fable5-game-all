@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: cxkki--looptown--web
+slug: looptown
+kind: game
+status: published
+title:
+  zh: 环城漫游 · Looptown
+  en: Looptown
+summary:
+  zh: "开放世界 3D 传送枪沙盒游戏（Three.js）：整座城市卷曲包裹在圆筒内壁，街道在你头顶延伸；可荡绳穿梭、借车飙行，并用传送门前往甜品、蘑菇、素描与汽车居民五个异次元世界。由 Claude Opus 5.6 统筹构建（MIT）。"
+  en: "An open-world Three.js sandbox set inside a giant cylinder where streets curl overhead: swing on ropes, borrow cars or hoverboards, and fire a portal gun into five quirky dimensions (dessert, mushrooms, pencil sketch, and car citizens). Planned and integrated by Claude Opus 5.6 (MIT)."
+author: cxkki
+repo:
+  url: https://github.com/cxkki/looptown
+  license: MIT
+play:
+  url: https://cxkki.github.io/looptown/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/cxkki--looptown--web/cover.webp
+genre: sandbox
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - open-world
+  - sandbox
+  - physics
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "README explicitly states Claude Opus 5.6 in Claude Code planned, integrated, and tested the game (with Claude Sonnet 5.6 sub-agents)."
+generation:
+  tool: Claude Code
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-21

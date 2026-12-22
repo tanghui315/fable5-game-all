@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: aldeahorizontecanal-arch
+name: Aldea Horizonte
+github: aldeahorizontecanal-arch
+x: null
+website: null
+avatar: https://github.com/aldeahorizontecanal-arch.png
+claimed: false

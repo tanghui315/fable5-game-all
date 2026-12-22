@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kyrob321--opus-5-6-vs-5-5--last-blockbuster
+slug: the-last-blockbuster-opus
+kind: game
+status: published
+title:
+  zh: The Last Blockbuster · 最后录像店（Opus 5.5）
+  en: The Last Blockbuster (Opus 5.5)
+summary:
+  zh: "同题模拟经营对决（Opus 5.5 版本，14 分钟构建）：围绕俄勒冈最后一家录像店，管理货架租金、收银结账与人气热度，防止小店熄灯倒闭，附完整新手引导提示。"
+  en: "Opus 5.5's 14-minute entry for the 'last Blockbuster in Oregon' store-management prompt: rent tapes, ring up customers, build hype, and keep the lights on with optional manager tips."
+author: kyrob321
+repo:
+  url: https://github.com/Kyrob321/opus-5-6-vs-5-5
+  path: blockbuster-opus-5-5
+play:
+  url: https://kyrob321.github.io/opus-5-6-vs-5-5/blockbuster-opus-5-5/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kyrob321--opus-5-6-vs-5-5--last-blockbuster/cover.webp
+genre: simulation
+tags:
+  - management
+  - simulation
+  - retro
+  - model-duel
+  - one-prompt
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "Side-by-side Opus 5.6 vs Opus 5.5 benchmark page publishes the verbatim prompt, medium effort setting, and 14-minute build time."
+generation:
+  tool: Claude Code
+  prompt_url: https://kyrob321.github.io/opus-5-6-vs-5-5/
+  duration_min: 14
+  runs: 1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-22

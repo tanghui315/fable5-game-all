@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: signalshinobi--powder-line--web
+slug: powder-line
+kind: game
+status: published
+title:
+  zh: 粉雪速降 · Powder Line
+  en: Powder Line
+summary:
+  zh: "零外部素材的写实 3D 单板滑雪速降游戏（Three.js，总包仅 668 KB）：雪山、冷杉、岩石、雪崩与音效全部程序化生成；由 GPT-6.3 Astra 在 Codex 中经四轮提示词与 21 次视觉自审打磨完成（L3）。"
+  en: "A photorealistic zero-asset 3D downhill snowboarding game in just 668 KB (Three.js): every mountain peak, tree, rock, avalanche, and sound effect is generated in code. Written by GPT-6.3 Astra (Codex) across 4 documented prompts and 21 self-critique passes (~249 min, L3)."
+author: signalshinobi
+repo:
+  url: https://github.com/SignalShinobi/powder-line
+play:
+  url: https://powder-line-six.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/signalshinobi--powder-line--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - racing
+  - procedural
+  - terrain
+  - physics
+  - atmospheric
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "PROMPTS.md publishes all four verbatim prompts and session timings (~24 min + ~22 min + ~203 min = ~249 min) executed by GPT-6.3 Astra in Codex."
+generation:
+  tool: Codex
+  prompt_url: https://github.com/SignalShinobi/powder-line/blob/main/PROMPTS.md
+  duration_min: 249
+  runs: 4
+  notes: "GPT-6.3 Astra wrote the game in T3 Code; directed with Claude review notes across 21 self-critique passes."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-22
+  published_at: 2026-12-21

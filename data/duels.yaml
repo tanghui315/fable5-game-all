@@ -1339,3 +1339,43 @@
       note:
         zh: 巴黎拍卖行风格密封藏品室，批次开箱、目录浏览、寄存与 85% 回购入口完整。
         en: Parisian maison-style sealed room with lot opening, catalogue browsing, consignment and 85% buyback flows.
+
+- id: last-blockbuster-opus-5-6-vs-5-5
+  title:
+    zh: 最后一家录像店 · Claude Opus 5.6 vs Opus 5.5 同题对决
+    en: "The Last Blockbuster: Claude Opus 5.6 vs Opus 5.5"
+  summary:
+    zh: 同一份 30 分钟限时提示词交给 Claude Opus 5.6 与 Claude Opus 5.5（均为 Medium 推理档位）：独立实现“经营俄勒冈最后一家录像租赁店”，直观对比两代模型的 3D 场景与模拟经营完成度。
+    en: The exact same 30-minute prompt given to Claude Opus 5.6 and Claude Opus 5.5 (both at medium effort) to build a playable store-management game for the last video rental store in Oregon.
+  prompt_summary:
+    zh: 限时 30 分钟制作一款画质出色、玩法清晰的俄勒冈最后一家录像店模拟经营网页游戏，玩家需要管理店铺并吸引顾客光顾。
+    en: Build a high-quality, clear, playable store-management browser game for the last video rental store in Oregon in 30 minutes, focused on running the shop and drawing customers in.
+  prompt_url: https://kyrob321.github.io/opus-5-6-vs-5-5/
+  repo_url: https://github.com/Kyrob321/opus-5-6-vs-5-5
+  author: kyrob321
+  date: "2026-12-22"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      game_id: kyrob321--opus-5-6-vs-5-5--last-rewind
+      title:
+        zh: Last Rewind Video (Opus 5.6)
+        en: Last Rewind Video (Opus 5.6)
+      play_url: https://kyrob321.github.io/opus-5-6-vs-5-5/blockbuster-opus-5-6/
+      embeddable: true
+      repo_path: blockbuster-opus-5-6
+      note:
+        zh: 耗时 15 分钟：低多边形 3D 街景与明亮柜台 UI，围绕 7 天经营周期与单一倒带机展开。
+        en: Built in 15 min with a colorful low-poly 3D storefront, 7-day cycle, and single-rewinder bottleneck.
+    - id: opus-5-5
+      model: Claude Opus 5.5
+      game_id: kyrob321--opus-5-6-vs-5-5--last-blockbuster
+      title:
+        zh: The Last Blockbuster (Opus 5.5)
+        en: The Last Blockbuster (Opus 5.5)
+      play_url: https://kyrob321.github.io/opus-5-6-vs-5-5/blockbuster-opus-5-5/
+      embeddable: true
+      repo_path: blockbuster-opus-5-5
+      note:
+        zh: 耗时 14 分钟：2D 俯视柜台经营玩法，附带可选店长新手提示与人气热度条。
+        en: Built in 14 min as a crisp 2D top-down store manager with optional manager tips and hype tracking.

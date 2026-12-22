@@ -22,13 +22,13 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 <!-- catalog:start -->
 ## Browse & Featured Games
 
-**338 playable browser games** (**185** built with **Fable 5.2**) by **206** authors — **156** with published generation receipts (prompts, turns, or API cost).
+**351 playable browser games** (**185** built with **Fable 5.2**) by **213** authors — **169** with published generation receipts (prompts, turns, or API cost).
 
 - **Play all games**: [stubhall.com](https://stubhall.com/) ([中文版](https://stubhall.com/zh/))
-- **Model duels**: [Same-prompt AI game benchmarks & voting (28 duels)](https://stubhall.com/duels/)
-- **Model hubs**: [fable-5.2 (185)](https://stubhall.com/m/fable-5.2/) · [gpt-6.3 (74)](https://stubhall.com/m/gpt-6.3/) · [opus-5.5 (32)](https://stubhall.com/m/opus-5.5/) · [sonnet-5.5 (12)](https://stubhall.com/m/sonnet-5.5/) · [deepseek-4.1 (9)](https://stubhall.com/m/deepseek-4.1/) · [gemini-neon-4 (8)](https://stubhall.com/m/gemini-neon-4/) · [gemini-4 (5)](https://stubhall.com/m/gemini-4/) · [gpt-6.2 (5)](https://stubhall.com/m/gpt-6.2/)
-- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (156)](https://stubhall.com/receipts/#maker)
-- **Topic hubs**: [3D (195)](https://stubhall.com/t/3d/) · [Three.js (137)](https://stubhall.com/t/threejs/) · [Mobile (108)](https://stubhall.com/t/mobile/) · [Touch (82)](https://stubhall.com/t/touch/) · [Single file (69)](https://stubhall.com/t/single-file/) · [Procedural (63)](https://stubhall.com/t/procedural/) · [Arcade (59)](https://stubhall.com/t/arcade/) · [Model duel (59)](https://stubhall.com/t/model-duel/) · [Single-player (55)](https://stubhall.com/t/single-player/) · [WebGL (52)](https://stubhall.com/t/webgl/) · [One-prompt (47)](https://stubhall.com/t/one-prompt/) · [Web Audio (46)](https://stubhall.com/t/webaudio/)
+- **Model duels**: [Same-prompt AI game benchmarks & voting (29 duels)](https://stubhall.com/duels/)
+- **Model hubs**: [fable-5.2 (185)](https://stubhall.com/m/fable-5.2/) · [gpt-6.3 (78)](https://stubhall.com/m/gpt-6.3/) · [opus-5.5 (33)](https://stubhall.com/m/opus-5.5/) · [sonnet-5.5 (12)](https://stubhall.com/m/sonnet-5.5/) · [deepseek-4.1 (9)](https://stubhall.com/m/deepseek-4.1/) · [gemini-neon-4 (8)](https://stubhall.com/m/gemini-neon-4/) · [opus-5.6 (8)](https://stubhall.com/m/opus-5.6/) · [gemini-4 (5)](https://stubhall.com/m/gemini-4/) · [gpt-6.2 (5)](https://stubhall.com/m/gpt-6.2/)
+- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (169)](https://stubhall.com/receipts/#maker)
+- **Topic hubs**: [3D (206)](https://stubhall.com/t/3d/) · [Three.js (147)](https://stubhall.com/t/threejs/) · [Mobile (112)](https://stubhall.com/t/mobile/) · [Touch (86)](https://stubhall.com/t/touch/) · [Single file (70)](https://stubhall.com/t/single-file/) · [Procedural (66)](https://stubhall.com/t/procedural/) · [Arcade (61)](https://stubhall.com/t/arcade/) · [Model duel (61)](https://stubhall.com/t/model-duel/) · [Single-player (61)](https://stubhall.com/t/single-player/) · [WebGL (58)](https://stubhall.com/t/webgl/) · [One-prompt (50)](https://stubhall.com/t/one-prompt/) · [Web Audio (47)](https://stubhall.com/t/webaudio/)
 - **Feeds & AI/data endpoints**: [RSS](https://stubhall.com/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | Game | Model | Highlight | Receipt / Source |
@@ -41,8 +41,8 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 | [Cinderwatch](https://stubhall.com/g/cinderwatch/) | `fable-5.2` | A self-playing 3D isometric tower defense in a single HTML file: four upgradeable towers guard a ruined keep's… | 607★ · [Source](https://github.com/kevintngo/cinderwatch) |
 | [Claude of Tanks](https://stubhall.com/g/claude-of-tanks/) | `opus-5.5` | A World of Tanks-style 3D armored combat simulator built with Three.js and Vite: 316 vehicles, 33 destructible… | 587★ · [Source](https://github.com/Kevin-Liu-01/Claude-of-Tanks) |
 | [Papertrails](https://stubhall.com/g/papertrails/) | `fable-5.2` | An endless papercraft world built with Three.js where trees, roads and village buildings pop up like a… | 424★ · [Source](https://github.com/xikhar/papertrails) |
+| [Standing Rain](https://stubhall.com/g/standing-rain/) | `opus-5.6` | An ultra-realistic single-file FPS set on a storm-battered offshore gas rig: hold Q to freeze every raindrop… | 389★ · [Prompt](https://github.com/RezAIT00/agent-demos/blob/main/prompts/standing-rain/prompt.md) · [Source](https://github.com/RezAIT00/agent-demos) |
 | [Jungle Trail](https://stubhall.com/g/jungle-trail/) | `opus-5.5` | A first-person walk down a winding jungle trail to overgrown stone ruins and a waterfall in Three.js with zero… | 330★ · [Prompt](https://github.com/StarKnightt/jungle-trail/blob/main/PROMPT.md) · [Source](https://github.com/StarKnightt/jungle-trail) |
-| [Uno com Escada](https://stubhall.com/g/uno-com-escada/) | `fable-5.2` | A 1996 Fiat Uno Mille with an aluminium ladder strapped to the roof, lapping the Serra da Mata forest circuit… | 207★ · [Source](https://github.com/viktorkav/uno-com-escada) |
 <!-- catalog:end -->
 
 ## Add a "Play on Stub" badge
