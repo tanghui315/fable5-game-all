@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { trackPlay } from '../lib/analytics';
+import UpvoteButton, { type UpvoteButtonStrings } from './UpvoteButton';
 
 export type Lang = 'en' | 'zh';
 
@@ -27,6 +28,8 @@ export interface GamePlayerProps {
   playUrl: string;
   embeddable: boolean;
   controls: string[];
+  initialUpvotes?: number | undefined;
+  upvoteStrings?: (UpvoteButtonStrings & { postPlayHint: string }) | undefined;
 }
 
 export default function GamePlayer({
@@ -37,9 +40,12 @@ export default function GamePlayer({
   playUrl,
   embeddable,
   controls,
+  initialUpvotes = 0,
+  upvoteStrings,
 }: GamePlayerProps) {
   const [coarsePointer, setCoarsePointer] = useState(false);
   const [started, setStarted] = useState(false);
+  const [hasPlayed, setHasPlayed] = useState(false);
   const [mounted, setMounted] = useState(false);
   const stageRef = useRef<HTMLDivElement>(null);
   const startRef = useRef<HTMLButtonElement>(null);
@@ -66,6 +72,7 @@ export default function GamePlayer({
   const start = () => {
     if (unavailable || needsDesktop) return;
     trackPlay(gameId, 'play_start', lang);
+    setHasPlayed(true);
     setStarted(true);
     document.documentElement.dataset.theater = 'on';
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -125,7 +132,10 @@ export default function GamePlayer({
               href={playUrl}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackPlay(gameId, 'open_external', lang)}
+              onClick={() => {
+                setHasPlayed(true);
+                trackPlay(gameId, 'open_external', lang);
+              }}
             >
               {strings.open}
             </a>
@@ -135,12 +145,27 @@ export default function GamePlayer({
               href={playUrl}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackPlay(gameId, 'open_external', lang)}
+              onClick={() => {
+                setHasPlayed(true);
+                trackPlay(gameId, 'open_external', lang);
+              }}
             >
               {strings.openAnyway}
             </a>
           )}
         </div>
+        {hasPlayed && upvoteStrings && (
+          <div className="player-postplay">
+            <span className="player-postplay-hint">{upvoteStrings.postPlayHint}</span>
+            <UpvoteButton
+              gameId={gameId}
+              lang={lang}
+              initialCount={initialUpvotes}
+              strings={upvoteStrings}
+              variant="toolbar"
+            />
+          </div>
+        )}
       </div>
     );
   }
@@ -195,10 +220,32 @@ export default function GamePlayer({
           <button type="button" className="btn btn-on-dark" onClick={exit}>
             {strings.exit}
           </button>
+          {upvoteStrings && (
+            <UpvoteButton
+              gameId={gameId}
+              lang={lang}
+              initialCount={initialUpvotes}
+              strings={upvoteStrings}
+              variant="toolbar"
+            />
+          )}
           <span className="player-hint">{strings.escHint}</span>
           <span className="visually-hidden" aria-live="polite">
             {mounted ? strings.loaded : strings.loading}
           </span>
+        </div>
+      )}
+
+      {!started && hasPlayed && upvoteStrings && (
+        <div className="player-postplay">
+          <span className="player-postplay-hint">{upvoteStrings.postPlayHint}</span>
+          <UpvoteButton
+            gameId={gameId}
+            lang={lang}
+            initialCount={initialUpvotes}
+            strings={upvoteStrings}
+            variant="toolbar"
+          />
         </div>
       )}
     </div>

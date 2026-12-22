@@ -46,6 +46,9 @@ export interface DuelArenaStrings {
   voteHeading: string;
   voteAction: string;
   votedAction: string;
+  quickVote?: string | undefined;
+  quickVoted?: string | undefined;
+  afterPlayVoteHint?: string | undefined;
   votesUnit: string;
   totalVotes: string;
   voteRecorded: string;
@@ -69,6 +72,7 @@ export default function DuelArena({ lang, duels, strings }: DuelArenaProps) {
   );
   const [votesByDuel, setVotesByDuel] = useState<Record<string, Record<string, number>>>({});
   const [votedByDuel, setVotedByDuel] = useState<Record<string, string>>({});
+  const [playedByDuel, setPlayedByDuel] = useState<Record<string, boolean>>({});
   const [announcement, setAnnouncement] = useState('');
   const stageRefs = useRef<Record<string, HTMLDivElement | null>>({});
 
@@ -111,6 +115,7 @@ export default function DuelArena({ lang, duels, strings }: DuelArenaProps) {
       trackPlay(contender.gameId, 'play_start', lang);
     }
     setSelectedByDuel((prev) => ({ ...prev, [duelId]: contender.id }));
+    setPlayedByDuel((prev) => ({ ...prev, [duelId]: true }));
     setActivePlay({ duelId, contenderId: contender.id });
   };
 
@@ -309,6 +314,10 @@ export default function DuelArena({ lang, duels, strings }: DuelArenaProps) {
                           href={selected.playUrl}
                           target="_blank"
                           rel="noopener noreferrer"
+                          onClick={() => {
+                            setPlayedByDuel((prev) => ({ ...prev, [duel.id]: true }));
+                            if (selected.gameId) trackPlay(selected.gameId, 'open_external', lang);
+                          }}
                         >
                           {strings.openNewTab}
                         </a>
@@ -341,12 +350,31 @@ export default function DuelArena({ lang, duels, strings }: DuelArenaProps) {
                       </button>
                     </>
                   )}
+                  {strings.quickVote && strings.quickVoted && (
+                    <button
+                      type="button"
+                      className={`duel-quick-vote${votedId === selected.id ? ' is-voted' : ''}${
+                        playedByDuel[duel.id] && !votedId ? ' is-prompted' : ''
+                      }`}
+                      aria-pressed={votedId === selected.id}
+                      onClick={() => castVote(duel.id, selected)}
+                    >
+                      <span>
+                        {(votedId === selected.id ? strings.quickVoted : strings.quickVote).replace(
+                          '{model}',
+                          selected.model,
+                        )}
+                      </span>
+                      <span className="duel-quick-vote-count mono">{counts[selected.id] ?? 0}</span>
+                    </button>
+                  )}
                   <a
                     className="btn btn-ghost"
                     href={selected.playUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => {
+                      setPlayedByDuel((prev) => ({ ...prev, [duel.id]: true }));
                       if (selected.gameId) trackPlay(selected.gameId, 'open_external', lang);
                     }}
                   >
@@ -362,7 +390,12 @@ export default function DuelArena({ lang, duels, strings }: DuelArenaProps) {
 
               <div className="duel-votes">
                 <div className="duel-votes-head">
-                  <span className="duel-votes-label">{strings.voteHeading}</span>
+                  <span className="duel-votes-label">
+                    {strings.voteHeading}
+                    {playedByDuel[duel.id] && !votedId && strings.afterPlayVoteHint && (
+                      <span className="duel-votes-prompt"> · {strings.afterPlayVoteHint}</span>
+                    )}
+                  </span>
                   <span className="duel-votes-total mono">
                     {strings.totalVotes.replace('{count}', String(totalVotes))}
                   </span>

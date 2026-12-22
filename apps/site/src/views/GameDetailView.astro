@@ -74,6 +74,15 @@ const playerStrings = {
   needsDesktop: t(lang, 'player.needsDesktop'),
   openAnyway: t(lang, 'action.openAnyway'),
 };
+const upvoteStrings = {
+  label: t(lang, 'upvote.label'),
+  votedLabel: t(lang, 'upvote.voted'),
+  ariaLabel: t(lang, 'upvote.aria'),
+  statusAdded: t(lang, 'upvote.recorded'),
+  statusAlready: t(lang, 'upvote.already'),
+  postPlayHint: t(lang, 'upvote.postPlayHint'),
+};
+const initialUpvotes = view.popularity?.upvotes_total ?? 0;
 const ogImage =
   hasCoverArt(view) && view.coverUrl.startsWith('/media/')
     ? `/og/${game.slug}.jpg`
@@ -144,6 +153,8 @@ const playsSummary =
         playUrl={game.play.url}
         embeddable={view.embeddable}
         controls={game.controls}
+        initialUpvotes={initialUpvotes}
+        upvoteStrings={upvoteStrings}
       />
     )
   }
@@ -170,14 +181,8 @@ const playsSummary =
                 client:load
                 gameId={game.id}
                 lang={lang}
-                initialCount={view.popularity?.upvotes_total ?? 0}
-                strings={{
-                  label: t(lang, 'upvote.label'),
-                  votedLabel: t(lang, 'upvote.voted'),
-                  ariaLabel: t(lang, 'upvote.aria'),
-                  statusAdded: t(lang, 'upvote.recorded'),
-                  statusAlready: t(lang, 'upvote.already'),
-                }}
+                initialCount={initialUpvotes}
+                strings={upvoteStrings}
               />
             )}
             {primaryDuel && (

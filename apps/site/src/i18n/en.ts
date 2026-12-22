@@ -201,6 +201,7 @@ export const en = {
   'upvote.aria': 'Vote worth playing',
   'upvote.recorded': 'Vote recorded. Thanks!',
   'upvote.already': 'Already voted from this browser.',
+  'upvote.postPlayHint': 'Enjoyed playing? Give it a vote:',
 
   'author.description': 'Browser games made with AI models by {name}.',
   'author.games': 'Games',
@@ -405,6 +406,9 @@ export const en = {
   'duels.voteHeading': 'Community vote — which build plays better?',
   'duels.voteAction': 'Vote',
   'duels.votedAction': 'Voted',
+  'duels.quickVote': 'Vote {model}',
+  'duels.quickVoted': 'Voted {model}',
+  'duels.afterPlayVoteHint': 'Played this build? Cast your vote →',
   'duels.votesUnit': '{count} ({pct}%)',
   'duels.totalVotes': '{count} votes',
   'duels.voteRecorded': 'Recorded vote for {model}.',

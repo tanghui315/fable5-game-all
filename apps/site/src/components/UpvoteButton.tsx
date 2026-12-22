@@ -8,11 +8,20 @@ export interface UpvoteButtonStrings {
   statusAlready: string;
 }
 
+const SYNC_EVENT = 'stub:upvote-sync';
+
+interface UpvoteSyncDetail {
+  gameId: string;
+  count: number;
+  voted: boolean;
+}
+
 export interface UpvoteButtonProps {
   gameId: string;
   lang: 'en' | 'zh';
   initialCount: number;
   strings: UpvoteButtonStrings;
+  variant?: 'default' | 'toolbar' | undefined;
 }
 
 export default function UpvoteButton({
@@ -20,6 +29,7 @@ export default function UpvoteButton({
   lang,
   initialCount,
   strings,
+  variant = 'default',
 }: UpvoteButtonProps) {
   const [count, setCount] = useState(initialCount);
   const [voted, setVoted] = useState(false);
@@ -37,6 +47,14 @@ export default function UpvoteButton({
       // Storage may be blocked in private browsing.
     }
 
+    const onSync = (event: Event) => {
+      const detail = (event as CustomEvent<UpvoteSyncDetail>).detail;
+      if (!detail || detail.gameId !== gameId) return;
+      setCount(detail.count);
+      if (detail.voted) setVoted(true);
+    };
+    window.addEventListener(SYNC_EVENT, onSync);
+
     let cancelled = false;
     fetch(`/api/votes?game_id=${encodeURIComponent(gameId)}`)
       .then((res) => (res.ok ? res.json() : null))
@@ -48,6 +66,7 @@ export default function UpvoteButton({
       .catch(() => {});
     return () => {
       cancelled = true;
+      window.removeEventListener(SYNC_EVENT, onSync);
     };
   }, [gameId, storageKey]);
 
@@ -58,9 +77,15 @@ export default function UpvoteButton({
       return;
     }
 
+    const nextCount = count + 1;
     setPending(true);
     setVoted(true);
-    setCount((prev) => prev + 1);
+    setCount(nextCount);
+    window.dispatchEvent(
+      new CustomEvent<UpvoteSyncDetail>(SYNC_EVENT, {
+        detail: { gameId, count: nextCount, voted: true },
+      }),
+    );
     try {
       window.localStorage.setItem(storageKey, '1');
     } catch {
@@ -77,6 +102,11 @@ export default function UpvoteButton({
         const data = (await res.json()) as { count?: number; deduped?: boolean };
         if (typeof data.count === 'number') {
           setCount(data.count);
+          window.dispatchEvent(
+            new CustomEvent<UpvoteSyncDetail>(SYNC_EVENT, {
+              detail: { gameId, count: data.count, voted: true },
+            }),
+          );
         }
         setStatus(data.deduped ? strings.statusAlready : strings.statusAdded);
       } else {
@@ -93,7 +123,7 @@ export default function UpvoteButton({
     <div className="upvote-wrap" data-pagefind-ignore>
       <button
         type="button"
-        className="upvote-btn"
+        className={`upvote-btn${variant === 'toolbar' ? ' upvote-btn-toolbar' : ''}`}
         aria-pressed={voted}
         aria-label={`${strings.ariaLabel}: ${count}`}
         aria-describedby={hintId}

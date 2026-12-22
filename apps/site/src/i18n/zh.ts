@@ -201,6 +201,7 @@ export const zh: Record<MessageKey, string> = {
   'upvote.aria': '为这部作品点赞',
   'upvote.recorded': '已记录你的推荐，感谢支持！',
   'upvote.already': '当前浏览器已赞过该作品。',
+  'upvote.postPlayHint': '刚试玩过？觉得好玩点个赞：',
 
   'author.description': '{name} 用 AI 模型生成的网页游戏。',
   'author.games': '作品',
@@ -396,6 +397,9 @@ export const zh: Record<MessageKey, string> = {
   'duels.voteHeading': '社区投票（哪个模型成品更好玩？）',
   'duels.voteAction': '投一票',
   'duels.votedAction': '已投',
+  'duels.quickVote': '投给 {model}',
+  'duels.quickVoted': '已投 {model}',
+  'duels.afterPlayVoteHint': '试玩过了？顺手投一票 →',
   'duels.votesUnit': '{count} 票 ({pct}%)',
   'duels.totalVotes': '共 {count} 票',
   'duels.voteRecorded': '已投票给 {model}。',

@@ -546,6 +546,24 @@ html:not(.js) .filter-rail-arrow {
   margin-top: var(--space-4);
 }
 
+.player-postplay {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2) var(--space-3);
+  margin-top: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+}
+
+.player-postplay-hint {
+  color: var(--muted);
+  font-size: var(--text-13);
+}
+
 /* While dimmed, cap the stage so it and the controls below it fit in one
    viewport; the controls never overlay the game's own HUD. */
 html[data-theater="on"] .player-stage:not(:fullscreen) {
@@ -768,6 +786,25 @@ html[data-theater="on"] .player-controls {
 
 .upvote-btn[aria-pressed="true"] .upvote-icon {
   color: var(--signal);
+}
+
+.upvote-btn-toolbar {
+  min-block-size: 38px;
+  padding: 6px 14px;
+  border-color: rgba(237, 233, 225, 0.18);
+  background: rgba(237, 233, 225, 0.06);
+  color: var(--ink);
+}
+
+.upvote-btn-toolbar:hover {
+  border-color: rgba(237, 233, 225, 0.34);
+  background: rgba(237, 233, 225, 0.12);
+}
+
+.upvote-btn-toolbar[aria-pressed="true"] {
+  border-color: var(--signal);
+  background: rgba(140, 155, 255, 0.18);
+  color: var(--ink-bright);
 }
 
 .upvote-count {
@@ -1037,6 +1074,47 @@ html[data-theater="on"] .player-controls {
   font-size: var(--text-13);
 }
 
+.duel-quick-vote {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-block-size: 38px;
+  padding: 6px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: var(--text-13);
+  font-weight: 600;
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.duel-quick-vote:hover {
+  border-color: var(--ink);
+}
+
+.duel-quick-vote.is-prompted {
+  border-color: var(--signal);
+  background: rgba(140, 155, 255, 0.12);
+  color: var(--ink-bright);
+}
+
+.duel-quick-vote.is-voted {
+  border-color: var(--signal);
+  background: rgba(140, 155, 255, 0.2);
+  color: var(--ink-bright);
+}
+
+.duel-quick-vote-count {
+  padding-inline-start: 6px;
+  border-inline-start: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
 .duel-votes {
   margin-top: var(--space-4);
   padding-top: var(--space-4);
@@ -1054,6 +1132,11 @@ html[data-theater="on"] .player-controls {
 
 .duel-votes-label {
   color: var(--ink);
+  font-weight: 600;
+}
+
+.duel-votes-prompt {
+  color: var(--signal);
   font-weight: 600;
 }
 
