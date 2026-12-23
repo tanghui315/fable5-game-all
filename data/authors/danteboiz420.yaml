@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: danteboiz420
+name: "Florent Ademaj"
+github: DanteboIz420
+x: MaybeFlorent
+website: https://madebyoversight.com/
+avatar: https://avatars.githubusercontent.com/u/136165957?v=4
+claimed: false

@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: drcollect--bike-lisbon--web
+slug: bike-lisbon
+kind: game
+status: published
+title:
+  zh: "Bike Lisbon · 里斯本 3D 骑行与电车竞速"
+  en: "Bike Lisbon"
+summary:
+  zh: "Claude Opus 5.6 重建的里斯本真实街道与坡道 3D 骑行游戏：覆盖市中心与贝伦两大区域、44 个单车站点与 66 处地标画册，可与 28 路电车竞速，附完整构建配方。"
+  en: "Ride a share bike across real Lisbon streets and hills built by Claude Opus 5.6: explore Centre and Belem with 44 bike docks, 66 collectible sights, a race against Tram 28, and a published build recipe."
+author: drcollect
+repo:
+  url: https://github.com/drcollect/bike-lisbon
+  license: MIT
+play:
+  url: https://drcollect.github.io/bike-lisbon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/drcollect--bike-lisbon--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - open-world
+  - driving
+  - procedural
+  - mobile
+  - touch
+  - keyboard
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Published full build recipe at drcollect.github.io/bike-lisbon/recipe/ and RECIPE.md explaining how Claude Opus 5.6 built the city and game."
+generation:
+  prompt_url: https://drcollect.github.io/bike-lisbon/recipe/
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-23

@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emollick--times-table--web
+slug: times-table
+kind: game
+status: published
+title:
+  zh: "Times Table · 实时切换年代与玩法"
+  en: "Times Table"
+summary:
+  zh: "Ethan Mollick 使用 Claude Opus 5.6 打造的实验性游戏：游玩途中可随时切换年代与游戏类型，画面风格、音效与核心规则随之实时重塑。"
+  en: "Ethan Mollick's experimental Claude Opus 5.6 game where switching the year or genre mid-run transforms the graphics, audio, and rules on the fly."
+author: emollick
+play:
+  url: https://play-times-table.netlify.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emollick--times-table--web/cover.webp
+genre: experimental
+tags:
+  - arcade
+  - retro
+  - experimental
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Creator @emollick posted on X (status/2135099327836024869) showcasing Times Table built with Claude Opus 5.6."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

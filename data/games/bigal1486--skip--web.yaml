@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: bigal1486--skip--web
+slug: skip
+kind: game
+status: published
+title:
+  zh: "SKIP · 黄金时刻打水漂"
+  en: "SKIP"
+summary:
+  zh: "Claude Opus 5.6 单文件 HTML 打造的写实 WebGL2 打水漂游戏：零引擎零贴图零音频文件，拉蓄力、调石片倾角并卡准金区出手，GPU 实时模拟长短涟漪色散与山湖晚霞光影。"
+  en: "A single-file photoreal WebGL2 stone-skipping game built by Claude Opus 5.6 with zero engines or external assets: dial angle and power at golden hour across GPU-simulated mountain lake ripples."
+author: bigal1486
+repo:
+  url: https://github.com/BigAL1486/skip
+play:
+  url: https://bigal1486.github.io/skip/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/bigal1486--skip--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - webgl
+  - shaders
+  - water
+  - physics
+  - single-file
+  - atmospheric
+  - mobile
+  - mouse
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description states built with Claude Opus 5.6 in one HTML file."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

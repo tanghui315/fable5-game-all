@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: felixrieseberg--ruhrside--web
+slug: ruhrside
+kind: game
+status: published
+title:
+  zh: "Ruhrside · 鲁尔河畔开放世界沙盒"
+  en: "Ruhrside"
+summary:
+  zh: "Felix Rieseberg 使用 Claude Opus 5.6 打造的德国米尔海姆开放世界 3D 沙盒：可步行、驾车、乘船或飞行自由探索鲁尔河沿岸城镇与水域。"
+  en: "Felix Rieseberg's open-world 3D sandbox of Mulheim an der Ruhr built with Claude Opus 5.6: explore the city and river on foot, by car, by boat, or from the air."
+author: felixrieseberg
+play:
+  url: https://ruhrside.com/play/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/felixrieseberg--ruhrside--web/cover.webp
+genre: sandbox
+tags:
+  - 3d
+  - open-world
+  - sandbox
+  - driving
+  - flight
+  - water
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Creator @felixrieseberg posted on X (status/2135104418165211159) showcasing Ruhrside built with Claude Opus 5.6."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

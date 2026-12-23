@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: danluu--off-the-page--web
+slug: off-the-page
+kind: game
+status: published
+title:
+  zh: "Off the Page · 滑板绘出温哥华"
+  en: "Off the Page"
+summary:
+  zh: "Dan Luu 使用 Claude Opus 5.6 制作的创意 3D 滑板游戏：在温哥华市中心穿梭做特技，把铅笔手绘草图般的街道逐步上色并转化为真实立体城市。"
+  en: "Dan Luu's Claude Opus 5.6 skating game: carve through downtown Vancouver landing tricks that turn pencil-sketched streets into living 3D architecture."
+author: danluu
+play:
+  url: https://danluu.com/game/vancouver/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/danluu--off-the-page--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - arcade
+  - procedural
+  - atmospheric
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Creator @danluu posted on X (status/2135251978267840560) showcasing Off the Page built with Claude Opus 5.6."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

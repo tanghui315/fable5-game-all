@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: danteboiz420--tire-money--web
+slug: tire-money
+kind: game
+status: published
+title:
+  zh: "TIRE MONEY · 漫画风漂移烧胎"
+  en: "TIRE MONEY"
+summary:
+  zh: "Claude Opus 5.6 制作的漫画赛璐璐渲染 3D 漂移游戏：在环岛与集装箱堆场狂飙烧胎、甩出夸张彩色烟雾，磨光轮胎后换胎再战；支持键鼠、手柄与手机触控。"
+  en: "A comic-book cel-shaded 3D drift game built by Claude Opus 5.6: shred tires across roundabouts and a container yard with stylized smoke clouds, then buy fresh rubber. Supports keyboard, touch, and gamepad."
+author: danteboiz420
+repo:
+  url: https://github.com/DanteboIz420/tire-money
+  license: MIT
+play:
+  url: https://tire-money.vercel.app
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/danteboiz420--tire-money--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - racing
+  - driving
+  - physics
+  - mobile
+  - keyboard
+  - touch
+  - gamepad
+controls:
+  - keyboard
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description and README state Claude Opus 5.6 made this game for a YouTube video."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: samg-coder
+name: "Sam"
+github: SamG-Coder
+x: SamGCoder
+website: null
+avatar: https://avatars.githubusercontent.com/u/13449963?v=4
+claimed: false

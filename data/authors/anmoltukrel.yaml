@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: anmoltukrel
+name: "Anmol Tukrel"
+github: null
+x: anmoltukrel
+website: https://bikearoundnyc.com
+avatar: null
+claimed: false

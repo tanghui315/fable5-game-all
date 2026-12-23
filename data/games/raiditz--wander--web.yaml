@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: raiditz--wander--web
+slug: wander-earth
+kind: demo
+status: published
+title:
+  zh: "Wander · 3D 互动地球图集"
+  en: "Wander"
+summary:
+  zh: "Claude Sonnet 5.6 制作的交互式 GLSL 3D 摄影级地球仪：呈现昼夜明暗交界、城市灯火、云层海面反光与大气散射，点击任意国家即可展开图文展示，支持手机手势操作。"
+  en: "An interactive GLSL 3D photographic Earth atlas built with Claude Sonnet 5.6: spin across day/night shading, city lights, clouds, ocean glint, and atmosphere, then tap any country to explore it."
+author: raiditz
+repo:
+  url: https://github.com/raiditz/wander
+play:
+  url: https://wander-eul.pages.dev
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/raiditz--wander--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgl
+  - shaders
+  - space
+  - mobile
+  - mouse
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: sonnet-5.6
+  evidence: L1
+  evidence_notes: "Repository description states made with Claude Sonnet 5.6."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

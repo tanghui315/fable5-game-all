@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: poro--surf--web
+slug: surf
+kind: game
+status: published
+title:
+  zh: "Surf · 纯 WebGL2 程序化冲浪"
+  en: "Surf"
+summary:
+  zh: "Claude Opus 5.6 通过 Poroswarm 打造的零引擎零资源 WebGL2/GLSL 冲浪游戏：海浪、天空、峭壁、冲浪者与声音全部实时数学计算生成，支持卷浪穿梭、腾空旋转与手机触控。"
+  en: "A zero-engine, zero-asset WebGL2/GLSL surfing game built by Claude Opus 5.6 via Poroswarm: waves, cliffs, sky, surfer, and audio are all computed live in code with keyboard, mouse, and touch controls."
+author: poro
+repo:
+  url: https://github.com/poro/surf
+play:
+  url: https://surf-ruby.vercel.app
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/poro--surf--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - webgl
+  - shaders
+  - water
+  - physics
+  - mobile
+  - keyboard
+  - touch
+  - mouse
+controls:
+  - keyboard
+  - touch
+  - mouse
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description states built by Claude Opus 5.6 via Poroswarm."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

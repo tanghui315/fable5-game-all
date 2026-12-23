@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tselle--ef3-opus-5-6-xhigh--web
+slug: emberfall-opus-5-6
+kind: game
+status: published
+title:
+  zh: "Emberfall · 余烬之谷复古 RPG（Opus 5.6 xhigh）"
+  en: "Emberfall: The Emberwild Saga (Opus 5.6 xhigh)"
+summary:
+  zh: "1980 年代末“金盒”风格 6 人小队奇幻 RPG 的 Claude Opus 5.6（xhigh）版本：第一人称探索城镇地牢、大地图行军与 THAC0 回合制战术战斗，含 4 个手写冒险与 50 个程序化战役。"
+  en: "Claude Opus 5.6 (xhigh) build of a late-1980s Gold Box party fantasy RPG: first-person towns and dungeons, overland travel, and tactical turn-based combat across 4 handcrafted and 50 procedural adventures."
+author: tselle
+repo:
+  url: https://github.com/tselle/ef3-opus-5-6-xhigh
+  license: MIT
+play:
+  url: https://tselle.github.io/ef3-opus-5-6-xhigh/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tselle--ef3-opus-5-6-xhigh--web/cover.webp
+genre: rpg
+tags:
+  - rpg
+  - strategy
+  - retro
+  - first-person
+  - model-duel
+  - mobile
+  - keyboard
+  - mouse
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "Repository ef3-opus-5-6-xhigh is part of Trevor Selle's multi-model Emberfall comparison benchmark series."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

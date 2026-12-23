@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ololo-dev--jelly-tilt-opus-5-6-blender--web
+slug: lummock
+kind: game
+status: published
+title:
+  zh: "Lummock · 倾斜世界软胶球（Opus 5.6 + Blender）"
+  en: "Lummock (Jelly Tilt — Opus 5.6 + Blender)"
+summary:
+  zh: "Jelly Tilt 项目的 Claude Opus 5.6 高推理 + Blender 协同版：你无需直接操控主角，而是倾斜整个世界滚动软胶团并震动地面起跳，穿越 12 道关卡、分裂汇聚与机关。"
+  en: "The Claude Opus 5.6 (high effort) + Blender edition of Jelly Tilt: tilt the whole world to roll a soft blob to the flag and bump the ground to jump across 12 levels with splitting, obstacles, and music."
+author: ololo-dev
+repo:
+  url: https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender
+play:
+  url: https://ololo-dev.github.io/jelly-tilt-opus-5-6-blender/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ololo-dev--jelly-tilt-opus-5-6-blender--web/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - physics
+  - puzzle
+  - platformer
+  - mobile
+  - keyboard
+  - mouse
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "Repository name and README explicitly document Claude Opus 5.6 (high effort, Claude Code) with Blender building Lummock in one ololo session."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-23

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: satsuki-c6s--ai-3d-japan-scenery--itsukushima-sonnet56
+slug: itsukushima-sonnet-5-6
+kind: demo
+status: published
+title:
+  zh: "严岛神社 · 海上大鸟居（Sonnet 5.6）"
+  en: "Itsukushima Shrine (Sonnet 5.6)"
+summary:
+  zh: "日本绝景三模型同题 3D 评测中的 Claude Sonnet 5.6 成品：单文件 Three.js 还原涨潮时浮于海面的朱红大鸟居，打开自动环绕 40 秒并支持自由拖拽观察，附完整日文题干。"
+  en: "Claude Sonnet 5.6's single-file Three.js scene of Itsukushima Shrine's vermilion torii gate floating at high tide, built from a shared prompt alongside Opus 5.6 and Qwen4."
+author: satsuki-c6s
+repo:
+  url: https://github.com/satsuki-c6s/ai-3d-japan-scenery
+  license: MIT
+play:
+  url: https://satsuki-c6s.github.io/ai-3d-japan-scenery/itsukushima-sonnet56.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/satsuki-c6s--ai-3d-japan-scenery--itsukushima-sonnet56/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - water
+  - single-file
+  - one-prompt
+  - model-duel
+  - mobile
+  - mouse
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: sonnet-5.6
+  evidence: L3
+  evidence_notes: "Published shared prompt (prompt-itsukushima.txt) and unmodified single-file HTML output from Claude Sonnet 5.6."
+generation:
+  prompt_url: https://github.com/satsuki-c6s/ai-3d-japan-scenery/blob/main/prompt-itsukushima.txt
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

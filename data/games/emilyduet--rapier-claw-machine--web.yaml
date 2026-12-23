@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--rapier-claw-machine--web
+slug: street-food-claw
+kind: game
+status: published
+title:
+  zh: "小吃夹夹乐 · 3D 物理娃娃机"
+  en: "Street-Food Claw Machine"
+summary:
+  zh: "EmilyDuet 用 Claude Opus 5.6 + Rapier + Tone.js + Three.js 打造的 3D 台湾小吃玩偶夹娃娃机：爪子采用真实旋转关节与恒定扭矩马达，能否夹起全由刚体物理决定。"
+  en: "A 3D claw machine stocked with seven Taiwanese street-food plushies, built by EmilyDuet with Claude Opus 5.6, Rapier torque-limited revolute joints, Tone.js, and Three.js."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/rapier-claw-machine
+play:
+  url: https://emilyduet.github.io/rapier-claw-machine/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--rapier-claw-machine--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - physics
+  - arcade
+  - webaudio
+  - mobile
+  - touch
+  - mouse
+  - keyboard
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Published prompt.txt and build notes in emilyduet/rapier-claw-machine stating built with Claude Opus 5.6."
+generation:
+  prompt_url: https://github.com/emilyduet/rapier-claw-machine/blob/main/prompt.txt
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

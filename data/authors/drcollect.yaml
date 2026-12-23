@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: drcollect
+name: "drcollect"
+github: drcollect
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/246160519?v=4
+claimed: false

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: anmoltukrel--bike-around-nyc--web
+slug: bike-around-nyc
+kind: game
+status: published
+title:
+  zh: "Bike Around NYC · 曼哈顿 3D 骑行"
+  en: "Bike Around NYC"
+summary:
+  zh: "由 100 多个 Claude Opus 5.6 子代理协作生成的 3D 曼哈顿骑行体验：基于真实 OpenStreetMap 街景与 670 多个共享单车站点程序化重建纽约街道，支持手机触控与键鼠漫游。"
+  en: "A 3D Manhattan cycling experience synthesized by over 100 Claude Opus 5.6 sub-agents from real OpenStreetMap data, featuring 670+ bike docks and smooth desktop or mobile play."
+author: anmoltukrel
+play:
+  url: https://bikearoundnyc.com
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/anmoltukrel--bike-around-nyc--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - driving
+  - open-world
+  - procedural
+  - mobile
+  - touch
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Creator @anmoltukrel posted on X detailing how 100+ Claude Opus 5.6 agents built Manhattan from OpenStreetMap data."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

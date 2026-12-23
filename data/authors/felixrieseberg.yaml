@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: felixrieseberg
+name: "Felix Rieseberg"
+github: felixrieseberg
+x: felixrieseberg
+website: https://www.felixrieseberg.com
+avatar: https://avatars.githubusercontent.com/u/1426799?v=4
+claimed: false

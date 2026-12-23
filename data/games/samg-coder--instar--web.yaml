@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: samg-coder--instar--web
+slug: instar
+kind: game
+status: published
+title:
+  zh: "INSTAR · 落叶层昆虫帝国 RTS"
+  en: "INSTAR: Kingdoms of the Leaf Litter"
+summary:
+  zh: "用 Rust + WebAssembly + WebGPU 与 WebRTC 实现的浏览器端即时战略游戏：统率四个昆虫阵营经历四次蜕变时代，包含 19 种兵种、21 种建筑与 63 项研究，支持最多 8 人联机或单人对抗。"
+  en: "A forest-floor insect real-time strategy game built in Rust, WebAssembly, and WebGPU with browser-to-browser WebRTC multiplayer: four colonies, four ages, 19 creatures, 21 buildings, and 63 studies."
+author: samg-coder
+repo:
+  url: https://github.com/SamG-Coder/instar
+  license: MIT
+play:
+  url: https://samg-coder.github.io/instar/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/samg-coder--instar--web/cover.webp
+genre: strategy
+tags:
+  - 3d
+  - webgpu
+  - wasm
+  - strategy
+  - multiplayer
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Featured in awesome-opus-5.6 linking @SamGCoder's X launch post (status/2135236432642048454) describing INSTAR built with Claude Opus 5.6."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

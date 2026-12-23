@@ -22,13 +22,13 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 <!-- catalog:start -->
 ## Browse & Featured Games
 
-**370 playable browser games** (**187** built with **Fable 5.2**) by **222** authors — **183** with published generation receipts (prompts, turns, or API cost).
+**389 playable browser games** (**187** built with **Fable 5.2**) by **238** authors — **186** with published generation receipts (prompts, turns, or API cost).
 
 - **Play all games**: [stubhall.com](https://stubhall.com/) ([中文版](https://stubhall.com/zh/))
-- **Model duels**: [Same-prompt AI game benchmarks & voting (32 duels)](https://stubhall.com/duels/)
-- **Model hubs**: [fable-5.2 (187)](https://stubhall.com/m/fable-5.2/) · [gpt-6.3 (80)](https://stubhall.com/m/gpt-6.3/) · [opus-5.5 (33)](https://stubhall.com/m/opus-5.5/) · [opus-5.6 (20)](https://stubhall.com/m/opus-5.6/) · [sonnet-5.5 (12)](https://stubhall.com/m/sonnet-5.5/) · [gemini-neon-4 (10)](https://stubhall.com/m/gemini-neon-4/) · [deepseek-4.1 (9)](https://stubhall.com/m/deepseek-4.1/) · [gemini-4 (5)](https://stubhall.com/m/gemini-4/) · [gpt-6.2 (5)](https://stubhall.com/m/gpt-6.2/)
-- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (183)](https://stubhall.com/receipts/#maker)
-- **Topic hubs**: [3D (221)](https://stubhall.com/t/3d/) · [Three.js (162)](https://stubhall.com/t/threejs/) · [Mobile (122)](https://stubhall.com/t/mobile/) · [Touch (97)](https://stubhall.com/t/touch/) · [Single-player (80)](https://stubhall.com/t/single-player/) · [Single file (78)](https://stubhall.com/t/single-file/) · [WebGL (73)](https://stubhall.com/t/webgl/) · [Model duel (71)](https://stubhall.com/t/model-duel/) · [Procedural (67)](https://stubhall.com/t/procedural/) · [Arcade (66)](https://stubhall.com/t/arcade/) · [One-prompt (61)](https://stubhall.com/t/one-prompt/) · [Web Audio (49)](https://stubhall.com/t/webaudio/)
+- **Model duels**: [Same-prompt AI game benchmarks & voting (35 duels)](https://stubhall.com/duels/)
+- **Model hubs**: [fable-5.2 (187)](https://stubhall.com/m/fable-5.2/) · [gpt-6.3 (82)](https://stubhall.com/m/gpt-6.3/) · [opus-5.6 (39)](https://stubhall.com/m/opus-5.6/) · [opus-5.5 (33)](https://stubhall.com/m/opus-5.5/) · [gemini-neon-4 (10)](https://stubhall.com/m/gemini-neon-4/) · [deepseek-4.1 (9)](https://stubhall.com/m/deepseek-4.1/) · [sonnet-5.5 (8)](https://stubhall.com/m/sonnet-5.5/) · [gemini-4 (5)](https://stubhall.com/m/gemini-4/) · [gpt-6.2 (5)](https://stubhall.com/m/gpt-6.2/) · [sonnet-5.6 (5)](https://stubhall.com/m/sonnet-5.6/)
+- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (186)](https://stubhall.com/receipts/#maker)
+- **Topic hubs**: [3D (235)](https://stubhall.com/t/3d/) · [Three.js (163)](https://stubhall.com/t/threejs/) · [Mobile (131)](https://stubhall.com/t/mobile/) · [Touch (108)](https://stubhall.com/t/touch/) · [Single file (82)](https://stubhall.com/t/single-file/) · [Single-player (80)](https://stubhall.com/t/single-player/) · [WebGL (78)](https://stubhall.com/t/webgl/) · [Model duel (77)](https://stubhall.com/t/model-duel/) · [Arcade (70)](https://stubhall.com/t/arcade/) · [Procedural (70)](https://stubhall.com/t/procedural/) · [One-prompt (64)](https://stubhall.com/t/one-prompt/) · [Atmospheric (54)](https://stubhall.com/t/atmospheric/)
 - **Feeds & AI/data endpoints**: [RSS](https://stubhall.com/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | Game | Model | Highlight | Receipt / Source |

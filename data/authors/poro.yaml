@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: poro
+name: "Mark Ollila"
+github: poro
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/732360?v=4
+claimed: false

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: snooptyx--overdeep--web
+slug: overdeep
+kind: game
+status: published
+title:
+  zh: "OVERDEEP · 异星浮海修复冒险"
+  en: "OVERDEEP"
+summary:
+  zh: "Claude Opus 5.6 构建的科幻氛围 3D 冒险游戏：置身异星荒原之上，修复那台将整片海洋悬停在高空中的古老机器。"
+  en: "A sci-fi atmospheric 3D adventure built with Claude Opus 5.6: repair the ancient machine holding an ocean suspended in the sky above an alien world."
+author: snooptyx
+play:
+  url: https://playoverdeep.pages.dev
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/snooptyx--overdeep--web/cover.webp
+genre: rpg
+tags:
+  - 3d
+  - atmospheric
+  - space
+  - water
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Creator @SnooptyX posted on X (status/2135407715656909009) showcasing OVERDEEP built with Claude Opus 5.6."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

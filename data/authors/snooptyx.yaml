@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: snooptyx
+name: "SnooptyX"
+github: null
+x: SnooptyX
+website: https://playoverdeep.pages.dev
+avatar: null
+claimed: false

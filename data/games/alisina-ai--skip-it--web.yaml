@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: alisina-ai--skip-it--web
+slug: skip-it
+kind: game
+status: published
+title:
+  zh: "Skip It · 彩绘河畔打水漂"
+  en: "Skip It"
+summary:
+  zh: "GPT-6.3 Astra 制作的彩绘风河流打水漂休闲游戏：包含 16 种不同扁平度、重量与旋转手感的收集石子（含 4 枚稀有石），支持在线全球榜单与触屏操作。"
+  en: "A relaxing painted-river stone-skimming game built with GPT-6.3 Astra, featuring 16 collectible stones with distinct physics, 4 rare unlocks, touch play, and a global leaderboard."
+author: alisina-ai
+repo:
+  url: https://github.com/Alisina-ai/skip-it
+  license: MIT
+play:
+  url: https://skip-it-beige.vercel.app
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/alisina-ai--skip-it--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - physics
+  - water
+  - mobile
+  - mouse
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "Repository description states built with GPT-6.3 Astra on GMI Cloud."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

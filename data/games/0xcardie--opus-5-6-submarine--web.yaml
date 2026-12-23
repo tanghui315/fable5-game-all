@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: 0xcardie--opus-5-6-submarine--web
+slug: silent-killer
+kind: game
+status: published
+title:
+  zh: "Silent Killer · 二战潜艇模拟"
+  en: "Silent Killer"
+summary:
+  zh: "Claude Opus 5.6 纯代码生成的二战潜艇模拟游戏：全部模型、贴图与音效皆由程序实时合成，包含五场历史任务，在护航舰警戒下潜航、使用潜望镜瞄准并击沉目标。"
+  en: "A WWII submarine command simulation generated entirely in code by Claude Opus 5.6 with zero external assets: command five historical missions, sneak past escorts, and strike targets from the periscope."
+author: 0xcardie
+repo:
+  url: https://github.com/0xCardiE/opus-5.6-submarine
+play:
+  url: https://0xcardie.github.io/opus-5.6-submarine/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/0xcardie--opus-5-6-submarine--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - webgl
+  - simulation
+  - strategy
+  - water
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description and README state Claude Opus 5.6 created all models, textures, and sounds in code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

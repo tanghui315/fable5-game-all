@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: jarvis-xy
+name: "Jarvis"
+github: jarvis-xy
+x: jarvis11x
+website: https://jarvis11x.space
+avatar: https://avatars.githubusercontent.com/u/142796346?v=4
+claimed: false

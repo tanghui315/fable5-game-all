@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sam1983aing--opus-5-6-vs-astra-6-3--cloudbreak
+slug: cloudbreak-mtb
+kind: demo
+status: published
+title:
+  zh: "Cloudbreak · 雨后山地车速降（GPT-6.3 Astra）"
+  en: "Cloudbreak (GPT-6.3 Astra MTB Hero)"
+summary:
+  zh: "Opus 5.6 vs GPT-6.3 Astra 同题 3D 山地车对决中的 GPT-6.3 Astra 成品：同一份“雨后无尽下坡”创意下独立实现的实时 3D 骑行演示，附完整源码与提示词。"
+  en: "GPT-6.3 Astra's entry in the same-prompt 3D mountain bike duel against Claude Opus 5.6: an independent take on an endless post-rain downhill ride with published source and prompts."
+author: sam1983aing
+repo:
+  url: https://github.com/Sam1983Aing/opus-5-6-vs-astra-6-3
+  path: heroes/cloudbreak
+play:
+  url: https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/heroes/cloudbreak/outputs/Cloudbreak.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sam1983aing--opus-5-6-vs-astra-6-3--cloudbreak/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - racing
+  - atmospheric
+  - model-duel
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "Published starter prompt and every follow-up prompt on the detail sheet alongside full source code."
+generation:
+  prompt_url: https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/#starter
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

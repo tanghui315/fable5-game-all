@@ -630,46 +630,6 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://furkiozknn.itch.io/bogaz-vapuru": {
-    "checked_at": "2026-12-22T11:45:09.796Z",
-    "status": "unknown",
-    "http_status": 404,
-    "embeddable": true,
-    "note": "rate-limited (HTTP 404 from itch.io)",
-    "consecutive_failures": 1
-  },
-  "https://furkiozknn.itch.io/cay-ocagi": {
-    "checked_at": "2026-12-22T11:45:09.796Z",
-    "status": "unknown",
-    "http_status": 404,
-    "embeddable": true,
-    "note": "rate-limited (HTTP 404 from itch.io)",
-    "consecutive_failures": 1
-  },
-  "https://furkiozknn.itch.io/cini-ustasi": {
-    "checked_at": "2026-12-22T11:45:09.796Z",
-    "status": "unknown",
-    "http_status": 404,
-    "embeddable": true,
-    "note": "rate-limited (HTTP 404 from itch.io)",
-    "consecutive_failures": 1
-  },
-  "https://furkiozknn.itch.io/dolmus": {
-    "checked_at": "2026-12-22T11:45:09.796Z",
-    "status": "unknown",
-    "http_status": 404,
-    "embeddable": true,
-    "note": "rate-limited (HTTP 404 from itch.io)",
-    "consecutive_failures": 1
-  },
-  "https://furkiozknn.itch.io/hamsi": {
-    "checked_at": "2026-12-22T11:45:09.796Z",
-    "status": "unknown",
-    "http_status": 404,
-    "embeddable": true,
-    "note": "rate-limited (HTTP 404 from itch.io)",
-    "consecutive_failures": 1
-  },
   "https://furkiozknn.itch.io/kirkpinar": {
     "checked_at": "2026-12-22T11:45:09.796Z",
     "status": "ok",
@@ -677,14 +637,6 @@
     "embeddable": false,
     "note": "CSP frame-ancestors 'self'",
     "consecutive_failures": 0
-  },
-  "https://furkiozknn.itch.io/simit-firini": {
-    "checked_at": "2026-12-22T11:45:09.796Z",
-    "status": "unknown",
-    "http_status": 404,
-    "embeddable": true,
-    "note": "rate-limited (HTTP 404 from itch.io)",
-    "consecutive_failures": 1
   },
   "https://gavilanbe.github.io/ceba/": {
     "checked_at": "2026-12-22T11:45:09.796Z",
@@ -2612,6 +2564,188 @@
   },
   "https://xuetong932-hub.github.io/droplet/": {
     "checked_at": "2026-12-22T13:24:24.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://bikearoundnyc.com": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tire-money.vercel.app": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://drcollect.github.io/bike-lisbon/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://0xcardie.github.io/opus-5.6-submarine/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://bigal1486.github.io/skip/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://surf-ruby.vercel.app": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://samg-coder.github.io/instar/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://danluu.com/game/vancouver/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ruhrside.com/play/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://play-times-table.netlify.app/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://playoverdeep.pages.dev": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ololo-dev.github.io/jelly-tilt-opus-5-6-blender/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rapier-pinball/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rapier-claw-machine/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://jarvis-xy.github.io/pelican-bike/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/heroes/petrichor/Petrichor.html": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/heroes/cloudbreak/outputs/Cloudbreak.html": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tselle.github.io/ef3-opus-5-6-xhigh/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tselle.github.io/ef3-sonnet-5-6-max/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://satsuki-c6s.github.io/ai-3d-japan-scenery/itsukushima-opus56.html": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://satsuki-c6s.github.io/ai-3d-japan-scenery/itsukushima-sonnet56.html": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://satsuki-c6s.github.io/ai-3d-japan-scenery/itsukushima-qwen4.html": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://luoyue-cn.github.io/ai-victoria-harbour/": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://wander-eul.pages.dev": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://skip-it-beige.vercel.app": {
+    "checked_at": "2026-12-23T02:32:47.725Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,

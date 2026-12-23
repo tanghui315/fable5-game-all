@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tselle--ef3-sonnet-5-6-max--web
+slug: emberfall-sonnet-5-6
+kind: game
+status: published
+title:
+  zh: "Emberfall · 余烬之谷复古 RPG（Sonnet 5.6 max）"
+  en: "Emberfall: The Emberwild Saga (Sonnet 5.6 max)"
+summary:
+  zh: "1980 年代末“金盒”风格 6 人小队奇幻 RPG 的 Claude Sonnet 5.6（max）版本：零构建纯静态网页，包含第一人称城镇地下城、手绘风荒野地图与等距棋盘回合制战术战斗。"
+  en: "Claude Sonnet 5.6 (max) build of a late-1980s Gold Box party fantasy RPG: zero-build static web app featuring first-person towns and dungeons, painted wilderness map, and isometric turn-based combat."
+author: tselle
+repo:
+  url: https://github.com/tselle/ef3-sonnet-5-6-max
+  license: MIT
+play:
+  url: https://tselle.github.io/ef3-sonnet-5-6-max/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tselle--ef3-sonnet-5-6-max--web/cover.webp
+genre: rpg
+tags:
+  - rpg
+  - strategy
+  - retro
+  - first-person
+  - model-duel
+  - mobile
+  - keyboard
+  - mouse
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: sonnet-5.6
+  evidence: L2
+  evidence_notes: "Repository ef3-sonnet-5-6-max is part of Trevor Selle's multi-model Emberfall comparison benchmark series."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

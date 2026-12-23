@@ -1548,3 +1548,129 @@
       note:
         zh: "高推理档位：耗时 10 分 53 秒、1,042 行代码、27,793 输出 token，复古落日与高饱和霓虹峡谷视觉最完整；仓库另含 low/medium/max 变体。"
         en: "High effort: 10m 53s, 1,042 lines, 27,793 output tokens, with the most complete retro-sunset neon canyon look; low, medium and max variants are also in the repository."
+
+- id: petrichor-vs-cloudbreak-mtb
+  title:
+    zh: 雨后山地车速降 · Opus 5.6 vs GPT-6.3 Astra
+    en: "Post-Rain Downhill MTB: Opus 5.6 vs GPT-6.3 Astra"
+  summary:
+    zh: 围绕同一创意“雨后无尽山地车下坡”，由 Claude Opus 5.6 与 GPT-6.3 Astra 分别独立构建的实时 3D 交互成品 Petrichor 与 Cloudbreak，公开完整源码、起始提示词与后续迭代指令。
+    en: "Two real-time 3D mountain bike interactive demos built from the same idea — an endless downhill ride right after the rain — by Claude Opus 5.6 (Petrichor) and GPT-6.3 Astra (Cloudbreak), with full source and prompts."
+  prompt_summary:
+    zh: 打造一个实时 3D 山地车下坡体验：雨刚停，林道湿滑，无尽下坡骑行，兼顾光影氛围、材质质感与沉浸式视角。
+    en: "Build a real-time 3D mountain bike hero: an endless downhill ride right after the rain with rich atmosphere, wet terrain materials, and immersive camera presentation."
+  prompt_url: https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/#starter
+  repo_url: https://github.com/Sam1983Aing/opus-5-6-vs-astra-6-3
+  author: sam1983aing
+  date: "2026-12-23"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      game_id: sam1983aing--opus-5-6-vs-astra-6-3--petrichor
+      title:
+        zh: Petrichor（Claude Opus 5.6）
+        en: Petrichor (Claude Opus 5.6)
+      play_url: https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/heroes/petrichor/Petrichor.html
+      embeddable: true
+      repo_path: heroes/petrichor
+      note:
+        zh: "湿地反光、林雾层次与镜头节奏偏写实电影感。"
+        en: "Realistic wet-trail reflections, forest mist, and cinematic camera framing."
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: sam1983aing--opus-5-6-vs-astra-6-3--cloudbreak
+      title:
+        zh: Cloudbreak（GPT-6.3 Astra）
+        en: Cloudbreak (GPT-6.3 Astra)
+      play_url: https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/heroes/cloudbreak/outputs/Cloudbreak.html
+      embeddable: true
+      repo_path: heroes/cloudbreak
+      note:
+        zh: "云层透光与赛道开阔感更强，与 Petrichor 风格鲜明对照。"
+        en: "Brighter sky breaks and open-ridge sightlines contrasting Petrichor's moody canopy."
+
+- id: emberfall-opus-5-6-vs-sonnet-5-6
+  title:
+    zh: 余烬之谷复古 RPG · Opus 5.6 vs Sonnet 5.6
+    en: "Emberfall Gold-Box RPG: Opus 5.6 vs Sonnet 5.6"
+  summary:
+    zh: Trevor Selle 将同一款 1980 年代末“金盒”风格 6 人小队奇幻 RPG 需求交给 Claude Opus 5.6（xhigh）与 Claude Sonnet 5.6（max）独立实现，均可零构建直接在浏览器试玩城镇、地牢与回合制战术战斗。
+    en: "Trevor Selle benchmarked Claude Opus 5.6 (xhigh) against Claude Sonnet 5.6 (max) on the same late-1980s Gold Box party RPG spec — both zero-build browser games featuring first-person exploration and turn-based combat."
+  prompt_summary:
+    zh: 打造一款致敬 1980 年代末金盒 RPG 的浏览器奇幻游戏：支持 6 人小队、第一人称城镇与地下城探索、野外地图旅行与回合制战术战斗。
+    en: "Build a single-player late-1980s Gold Box style fantasy RPG for the browser with up to six heroes, first-person towns and dungeons, overland map travel, and turn-based tactical combat."
+  repo_url: https://github.com/tselle/ef3-opus-5-6-xhigh
+  author: tselle
+  date: "2026-12-23"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      game_id: tselle--ef3-opus-5-6-xhigh--web
+      title:
+        zh: Emberfall（Claude Opus 5.6 xhigh）
+        en: Emberfall (Claude Opus 5.6 xhigh)
+      play_url: https://tselle.github.io/ef3-opus-5-6-xhigh/
+      embeddable: true
+      note:
+        zh: "采用 THAC0 与法术记忆规则，内置 4 个手写冒险与 50 个程序化战役。"
+        en: "Classic THAC0 and memorized-spell rules with 4 handcrafted and 50 procedural adventures."
+    - id: sonnet-5-6
+      model: Claude Sonnet 5.6
+      game_id: tselle--ef3-sonnet-5-6-max--web
+      title:
+        zh: Emberfall（Claude Sonnet 5.6 max）
+        en: Emberfall (Claude Sonnet 5.6 max)
+      play_url: https://tselle.github.io/ef3-sonnet-5-6-max/
+      embeddable: true
+      note:
+        zh: "手绘风野外地图与等距棋盘战斗，支持桌面端与 iPad/iPhone Safari。"
+        en: "Painted wilderness map and isometric tactical combat board for desktop and Safari mobile."
+
+- id: itsukushima-shrine-3d
+  title:
+    zh: 严岛神社大鸟居 · 三模型同题 3D 对决
+    en: "Itsukushima Shrine 3D: Opus 5.6 vs Sonnet 5.6 vs Qwen4"
+  summary:
+    zh: satsuki-c6s 用完全相同的单文件 Three.js 题干测试 Claude Opus 5.6、Claude Sonnet 5.6 与 Qwen4-35B-A3B，还原涨潮时浮于海面的朱红大鸟居；打开即自动环绕 40 秒，并支持拖拽自由观赏。
+    en: "satsuki-c6s gave the exact same single-file Three.js prompt to Claude Opus 5.6, Claude Sonnet 5.6, and Qwen4-35B-A3B to build Itsukushima Shrine's floating vermilion torii gate at high tide."
+  prompt_summary:
+    zh: 用单个 HTML 文件和 Three.js（CDN importmap）构建涨潮时浮于海面的严岛神社朱红大鸟居 3D 场景，打开自动 40 秒环绕并支持拖拽。
+    en: "Build Itsukushima Shrine's vermilion torii gate floating on the high tide in a single HTML file using Three.js via CDN importmap, with a 40-second auto-orbit and drag controls."
+  prompt_url: https://github.com/satsuki-c6s/ai-3d-japan-scenery/blob/main/prompt-itsukushima.txt
+  repo_url: https://github.com/satsuki-c6s/ai-3d-japan-scenery
+  author: satsuki-c6s
+  date: "2026-12-23"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      game_id: satsuki-c6s--ai-3d-japan-scenery--itsukushima-opus56
+      title:
+        zh: 严岛神社（Claude Opus 5.6）
+        en: Itsukushima Shrine (Claude Opus 5.6)
+      play_url: https://satsuki-c6s.github.io/ai-3d-japan-scenery/itsukushima-opus56.html
+      embeddable: true
+      note:
+        zh: "模型直接输出的原版单文件 index.html，未作任何人工改动。"
+        en: "Unmodified single-file HTML output directly returned by Claude Opus 5.6."
+    - id: sonnet-5-6
+      model: Claude Sonnet 5.6
+      game_id: satsuki-c6s--ai-3d-japan-scenery--itsukushima-sonnet56
+      title:
+        zh: 严岛神社（Claude Sonnet 5.6）
+        en: Itsukushima Shrine (Claude Sonnet 5.6)
+      play_url: https://satsuki-c6s.github.io/ai-3d-japan-scenery/itsukushima-sonnet56.html
+      embeddable: true
+      note:
+        zh: "同题 Sonnet 5.6 原版单文件输出，便于对比水面与建筑细节。"
+        en: "Unmodified single-file HTML output from Claude Sonnet 5.6 for direct water and architecture comparison."
+    - id: qwen4-35b
+      model: Qwen4-35B-A3B
+      title:
+        zh: 严岛神社（Qwen4-35B-A3B）
+        en: Itsukushima Shrine (Qwen4-35B-A3B)
+      play_url: https://satsuki-c6s.github.io/ai-3d-japan-scenery/itsukushima-qwen4.html
+      embeddable: true
+      note:
+        zh: "开源权重模型 Qwen4-35B-A3B 的同题输出对照。"
+        en: "Open-weights Qwen4-35B-A3B baseline output on the exact same prompt."
+

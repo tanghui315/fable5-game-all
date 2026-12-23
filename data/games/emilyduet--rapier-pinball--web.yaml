@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--rapier-pinball--web
+slug: night-market-pinball
+kind: game
+status: published
+title:
+  zh: "夜市弹珠台 · 3D Rapier 物理弹珠"
+  en: "Night-Market Pinball"
+summary:
+  zh: "EmilyDuet 用 Claude Opus 5.6 + Rapier + Tone.js + Three.js 制作的 3D 台湾夜市弹珠台：下拉蓄力弹射，每根钉子都会奏音，点亮七盏灯触发 300 颗弹珠雨大奖，附设备性能测试页。"
+  en: "A 3D Taiwanese night-market pinball game built by EmilyDuet with Claude Opus 5.6, Rapier physics, Tone.js audio, and Three.js: musical pegs, double-score lanes, and a 300-ball jackpot shower."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/rapier-pinball
+play:
+  url: https://emilyduet.github.io/rapier-pinball/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--rapier-pinball--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - physics
+  - pinball
+  - webaudio
+  - mobile
+  - touch
+  - mouse
+  - keyboard
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Published prompt.txt and build notes in emilyduet/rapier-pinball stating built with Claude Opus 5.6."
+generation:
+  prompt_url: https://github.com/emilyduet/rapier-pinball/blob/main/prompt.txt
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22
