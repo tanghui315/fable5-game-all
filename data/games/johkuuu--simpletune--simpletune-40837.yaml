@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: johkuuu--simpletune--simpletune-40837
+slug: beta-simpletune-beamng
+kind: game
+status: published
+title:
+  zh: Beta - SimpleTune | BeamNG
+  en: Beta - SimpleTune | BeamNG
+summary:
+  zh: "BeamNG.drive mod: engine swaps and simple tuning in one in-game window. Vibe coded with Claude Fable 5.2."
+  en: "BeamNG.drive mod: engine swaps and simple tuning in one in-game window. Vibe coded with Claude Fable 5.2."
+author: johkuuu
+repo:
+  url: https://github.com/johkuuu/simpletune
+  path: resources/simpletune.40837
+  license: MIT
+play:
+  url: https://www.beamng.com/resources/simpletune.40837/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/johkuuu--simpletune--simpletune-40837/cover.webp
+genre: audio-demo
+tags:
+  - beamng
+  - beamng-drive
+  - beamng-mod
+  - car-tuning
+  - engine-swap
+  - game-mod
+  - imgui
+  - lua
+  - vibe-coding
+  - simpletune
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: "README/描述引用：BeamNG.drive mod: engine swaps and simple tuning in one in-game window. Vibe coded with Claude Fable 5.2. | Claude Fable 5.2** (`claude-fable-5-2`) by Anthropic, working in Claude Code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
