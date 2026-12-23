@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: omarali4321--opus-vs-astra--astra-snowball-game
+slug: snowball-game-astra-6-3
+kind: game
+status: published
+title:
+  zh: "Snowball Showdown 雪球对决 · GPT-6.3 Astra 版本"
+  en: "Snowball Showdown (GPT-6.3 Astra)"
+summary:
+  zh: "GPT-6.3 Astra 在 15 分 17 秒内完成的同题雪球游戏：彩色雪人从雪地探头并投掷雪球，点击瞄准发射、空格或右键下蹲，支持击中空中雪球拦截、分数、生命、暂停与重开。"
+  en: "GPT-6.3 Astra snowball fight built in 15m17s: colourful snowmen pop up and throw back while you aim and fire, duck with Space or right click, and intercept snowballs mid-air, with scoring, lives, pause and restart."
+author: omarali4321
+repo:
+  url: https://github.com/Omarali4321/opus-vs-astra
+  path: astra
+play:
+  url: https://omarali4321.github.io/opus-vs-astra/astra/snowball-game.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/omarali4321--opus-vs-astra--astra-snowball-game/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - snow
+  - winter
+  - arcade
+  - shooter
+  - model-duel
+  - one-prompt
+  - single-file
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README publishes the verbatim Prompt 2 and the 15m17s build time alongside the unedited single-file HTML from GPT-6.3 Astra."
+generation:
+  prompt_url: https://github.com/Omarali4321/opus-vs-astra#prompt-2-snowball-game
+  duration_min: 15.3
+  runs: 1
+  notes: "One attempt at extra-high effort; exact prompt, file and time published by the author."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-23

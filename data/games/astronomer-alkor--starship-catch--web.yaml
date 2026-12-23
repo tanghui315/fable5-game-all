@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: astronomer-alkor--starship-catch--web
+slug: starship-catch
+kind: game
+status: published
+title:
+  zh: "Starship Catch · 筷子夹星舰着陆挑战"
+  en: "Starship Catch"
+summary:
+  zh: "Claude Opus 5.6 打造的 3D 浏览器着陆游戏：操控从三公里高空肚皮朝下坠落的星舰，点燃发动机翻转姿态，在六种天气、十种故障与夜间塔架灯光中稳稳落入发射塔机械臂之间，并与自动驾驶成绩对比。"
+  en: "A 3D browser landing game written by Claude Opus 5.6: steer a belly-down Starship falling from three kilometres, light the engines to flip upright, and settle between the launch tower arms through six weather modes, ten malfunctions and night-lit catches, then compare your flight with the autopilot."
+author: astronomer-alkor
+repo:
+  url: https://github.com/astronomer-alkor/starship-catch
+  license: MIT
+play:
+  url: https://astronomer-alkor.github.io/starship-catch/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/astronomer-alkor--starship-catch--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - webgl
+  - physics
+  - simulation
+  - space
+  - flight
+  - mobile
+  - touch
+  - keyboard
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states it was written by Claude Opus 5.6 with one prompt per stage and links the published prompt folder; it also reports a 996/1000 autopilot catch benchmark against 915/1000 for Opus 5.5."
+generation:
+  prompt_url: https://github.com/astronomer-alkor/starship-catch/tree/main/prompts
+  notes: "Built from staged Russian prompts, with a 1000-flight fault benchmark comparing Opus 5.6 against Opus 5.5."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-23

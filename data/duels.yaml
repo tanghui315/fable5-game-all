@@ -1674,3 +1674,87 @@
         zh: "开源权重模型 Qwen4-35B-A3B 的同题输出对照。"
         en: "Open-weights Qwen4-35B-A3B baseline output on the exact same prompt."
 
+- id: snow-globe-opus-5-6-vs-gpt-6-3
+  title:
+    zh: "雪景球 · Claude Opus 5.6 vs GPT-6.3 Astra"
+    en: "Snow Globe: Claude Opus 5.6 vs GPT-6.3 Astra"
+  summary:
+    zh: Omarali 把同一份单文件 Three.js 雪景球提示词同时交给 Claude Opus 5.6 与 GPT-6.3 Astra，各一次 extra-high 尝试并公开原始 HTML；Opus 走暗调电影感微缩雪屋，Astra 走明亮蓝调玻璃球，拖动均可摇晃雪花。
+    en: "Omarali gave the exact same single-file Three.js snow globe prompt to Claude Opus 5.6 and GPT-6.3 Astra for one extra-high attempt each, publishing both unedited HTML files: Opus built a moody miniature cabin scene while Astra rendered a bright blue glass globe, both with drag-to-shake snow."
+  prompt_summary:
+    zh: "用单个 index.html 与 Three.js 制作一只漂亮的 3D 雪景球：玻璃球内有亮灯小屋、圣诞树与飘雪，拖动时球体晃动、雪花旋转；允许 CDN 加载 Three.js。"
+    en: "Build a beautiful 3D snow globe in a single index.html using Three.js: a tiny house with glowing windows, a Christmas tree and falling snow inside real-looking glass, shaking and swirling when dragged, with Three.js allowed from a CDN."
+  prompt_url: https://github.com/Omarali4321/opus-vs-astra#prompt-1-snow-globe
+  repo_url: https://github.com/Omarali4321/opus-vs-astra
+  author: omarali4321
+  date: "2026-12-23"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      game_id: omarali4321--opus-vs-astra--opus-snow-globe
+      title:
+        zh: 雪景球（Claude Opus 5.6）
+        en: Snow Globe (Claude Opus 5.6)
+      play_url: https://omarali4321.github.io/opus-vs-astra/opus/snow-globe.html
+      embeddable: true
+      repo_path: opus
+      duration_min: 22.7
+      note:
+        zh: "22 分 43 秒完成，暗调房间里的暖光木屋与彩灯树，景深光斑层次更浓。"
+        en: "Built in 22m43s with a warm cabin and colourful tree inside a dark-room bokeh atmosphere."
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: omarali4321--opus-vs-astra--astra-snow-globe
+      title:
+        zh: 雪景球（GPT-6.3 Astra）
+        en: Snow Globe (GPT-6.3 Astra)
+      play_url: https://omarali4321.github.io/opus-vs-astra/astra/snow-globe.html
+      embeddable: true
+      repo_path: astra
+      duration_min: 17.4
+      note:
+        zh: "17 分 22 秒完成，蓝调明亮棚拍质感，雪人、礼物与金色底座更丰富。"
+        en: "Built in 17m22s with a bright studio-blue look and a fuller scene of snowman, gifts and gold base."
+
+- id: snowball-game-opus-5-6-vs-gpt-6-3
+  title:
+    zh: "雪球大战 · Claude Opus 5.6 vs GPT-6.3 Astra"
+    en: "Snowball Fight: Claude Opus 5.6 vs GPT-6.3 Astra"
+  summary:
+    zh: Omarali 用同一份可玩雪球游戏提示词让 Claude Opus 5.6 与 GPT-6.3 Astra 各自一次生成单文件 Three.js 成品：都有瞄准投掷、计分、生命与重开，但视觉与操作手感迥异。
+    en: "Omarali gave the exact same playable snowball-fight prompt to Claude Opus 5.6 and GPT-6.3 Astra for one single-file Three.js build each: both include aiming, scoring, lives and restart, but with sharply different visuals and handling."
+  prompt_summary:
+    zh: "制作可玩的单文件雪球大战：鼠标瞄准投掷雪球攻击会躲藏、移动和反击的雪人，包含分数、生命、音效、重开按钮并随时间变难。"
+    en: "Make a playable single-file snowball fight: aim and throw snowballs with the mouse at snowmen that hide, move and throw back, with score, lives, sound, restart button and escalating difficulty."
+  prompt_url: https://github.com/Omarali4321/opus-vs-astra#prompt-2-snowball-game
+  repo_url: https://github.com/Omarali4321/opus-vs-astra
+  author: omarali4321
+  date: "2026-12-23"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      game_id: omarali4321--opus-vs-astra--opus-snowball-game
+      title:
+        zh: Snowbrawl（Claude Opus 5.6）
+        en: Snowbrawl (Claude Opus 5.6)
+      play_url: https://omarali4321.github.io/opus-vs-astra/opus/snowball-game.html
+      embeddable: true
+      repo_path: opus
+      duration_min: 21.5
+      note:
+        zh: "21 分 27 秒完成，卡通 3D 雪地场景与红蓝礼物掩体，原版需键盘或右键下蹲。"
+        en: "Built in 21m27s with a cartoon 3D snowfield and gift-box cover; the original needs keyboard or right click to duck."
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: omarali4321--opus-vs-astra--astra-snowball-game
+      title:
+        zh: Snowball Showdown（GPT-6.3 Astra）
+        en: Snowball Showdown (GPT-6.3 Astra)
+      play_url: https://omarali4321.github.io/opus-vs-astra/astra/snowball-game.html
+      embeddable: true
+      repo_path: astra
+      duration_min: 15.3
+      note:
+        zh: "15 分 17 秒完成，明亮 2.5D 卡通雪人与瞄准准星，支持点击投掷和空中拦截。"
+        en: "Built in 15m17s with bright 2.5D snowmen and a crosshair, supporting click-to-throw and mid-air blocks."
+

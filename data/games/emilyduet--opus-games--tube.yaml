@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-games--tube
+slug: color-tube-sort
+kind: game
+status: published
+title:
+  zh: "彩色試管 · 倒水分色"
+  en: "Color Tube Sort"
+summary:
+  zh: "Claude Opus 5.6（high）制作的彩色试管倒水分色解谜：把试管顶层的彩色液体倒进同色或空管中，直到每支试管只剩一种颜色。"
+  en: "A Claude Opus 5.6 (high) liquid-sorting puzzle: pour the top layer of coloured water between test tubes until every tube holds a single colour."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-games
+  path: games/tube
+play:
+  url: https://emilyduet.github.io/opus-games/games/tube/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-games--tube/cover.webp
+genre: puzzle
+tags:
+  - 2d
+  - canvas
+  - puzzle
+  - sorting
+  - water
+  - logic
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository README publishes the per-game prompt, build time, self-check count and line count; all 20 mini games were built with Claude Opus 5.6 at high effort."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/emilyduet/opus-games/tree/main/prompts
+  duration_min: 19.4
+  runs: 1
+  notes: "Built with Claude Opus 5.6 at high effort; README reports 7 self-checks and 631 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

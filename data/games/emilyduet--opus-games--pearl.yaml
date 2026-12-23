@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-games--pearl
+slug: pearl-doubling-run
+kind: game
+status: published
+title:
+  zh: "一顆珍珠變一億 · 數字門倍增"
+  en: "Pearl Doubling Run"
+summary:
+  zh: "Claude Opus 5.6（high）制作的 3D 数字门倍增跑酷：控制一颗珍珠在轨道上收集数字门，让数值一路翻倍冲向一亿。"
+  en: "A Claude Opus 5.6 (high) 3D number-gate runner: roll a single pearl down a track, collect doubling gates and scale its value toward one hundred million."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-games
+  path: games/pearl
+play:
+  url: https://emilyduet.github.io/opus-games/games/pearl/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-games--pearl/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - runner
+  - numbers
+  - upgrade
+  - casual
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository README publishes the per-game prompt, build time, self-check count and line count; all 20 mini games were built with Claude Opus 5.6 at high effort."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/emilyduet/opus-games/tree/main/prompts
+  duration_min: 22.4
+  runs: 1
+  notes: "Built with Claude Opus 5.6 at high effort; README reports 5 self-checks and 487 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

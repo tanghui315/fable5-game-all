@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-games--screw
+slug: board-unscrew-puzzle
+kind: game
+status: published
+title:
+  zh: "木板拆螺絲 · 拆螺絲解謎"
+  en: "Board Unscrew Puzzle"
+summary:
+  zh: "Claude Opus 5.6（high）制作的 3D 拆螺丝解谜：旋转木屋木板、按顺序拆下彩色螺丝，解开层层固定的机关结构。"
+  en: "A Claude Opus 5.6 (high) 3D screw-removal puzzle: unscrew colour-matched bolts in the right order to free layered wooden boards and dismantle a little house."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-games
+  path: games/screw
+play:
+  url: https://emilyduet.github.io/opus-games/games/screw/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-games--screw/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - puzzle
+  - screws
+  - logic
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository README publishes the per-game prompt, build time, self-check count and line count; all 20 mini games were built with Claude Opus 5.6 at high effort."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/emilyduet/opus-games/tree/main/prompts
+  duration_min: 22.9
+  runs: 1
+  notes: "Built with Claude Opus 5.6 at high effort; README reports 21 self-checks and 836 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

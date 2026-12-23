@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-games--boba
+slug: bubble-tea-toss
+kind: game
+status: published
+title:
+  zh: "珍奶丟給你 · 丟東西給路人"
+  en: "Bubble Tea Toss"
+summary:
+  zh: "Claude Opus 5.6（high）制作的 3D 丢珍奶小游戏：瞄准街上的路人，把一杯杯珍珠奶茶抛出去，命中不同顾客获得分数与趣味反应。"
+  en: "A Claude Opus 5.6 (high) 3D tossing arcade game: aim at passersby on the street and lob cups of bubble tea for playful reactions and points."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-games
+  path: games/boba
+play:
+  url: https://emilyduet.github.io/opus-games/games/boba/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-games--boba/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - bubble-tea
+  - throwing
+  - arcade
+  - casual
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository README publishes the per-game prompt, build time, self-check count and line count; all 20 mini games were built with Claude Opus 5.6 at high effort."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/emilyduet/opus-games/tree/main/prompts
+  duration_min: 35.4
+  runs: 1
+  notes: "Built with Claude Opus 5.6 at high effort; README reports 14 self-checks and 1066 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

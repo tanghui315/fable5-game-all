@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-games--pancake
+slug: pancake-stack
+kind: game
+status: published
+title:
+  zh: "鬆餅疊疊樂 · 料理手感"
+  en: "Pancake Stack"
+summary:
+  zh: "Claude Opus 5.6（high）制作的 3D 松饼叠叠乐：掌握翻面时机与手感，把松饼一层层叠高，体验热乎乎的料理小挑战。"
+  en: "A Claude Opus 5.6 (high) 3D pancake-stacking game: time your flips and feel the griddle rhythm as you pile pancake after pancake into a tall warm stack."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-games
+  path: games/pancake
+play:
+  url: https://emilyduet.github.io/opus-games/games/pancake/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-games--pancake/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - cooking
+  - stacking
+  - physics
+  - casual
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository README publishes the per-game prompt, build time, self-check count and line count; all 20 mini games were built with Claude Opus 5.6 at high effort."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/emilyduet/opus-games/tree/main/prompts
+  duration_min: 24.4
+  runs: 1
+  notes: "Built with Claude Opus 5.6 at high effort; README reports 11 self-checks and 718 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

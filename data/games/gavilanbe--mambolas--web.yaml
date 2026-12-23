@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: gavilanbe--mambolas--web
+slug: mambolas
+kind: game
+status: published
+title:
+  zh: "Mámbolas · 硬币决定的像素 JRPG"
+  en: "Mámbolas: La moneda de canto"
+summary:
+  zh: "Claude Opus 5.6 制作的 Game Boy Advance 风格像素 JRPG：三位三十岁好友用一枚五杜罗硬币决定一切，直到某夜硬币立了起来；240×160 单文件、零依赖，包含探索、对话、回合战斗与五章西班牙语剧情，支持键盘、手柄与触屏。"
+  en: "A pixel-art JRPG in the style of a Game Boy Advance classic, made with Claude Opus 5.6: three thirty-something friends let a five-duro coin decide everything until one night it lands on its edge. A 240x160 zero-dependency single-file game with exploration, dialogue, turn-based battles, multiple chapters and keyboard, gamepad and touch controls."
+author: gavilanbe
+repo:
+  url: https://github.com/gavilanbe/mambolas
+play:
+  url: https://gavilanbe.github.io/mambolas/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/gavilanbe--mambolas--web/cover.webp
+genre: rpg
+tags:
+  - rpg
+  - pixel-art
+  - retro
+  - jrpg
+  - single-file
+  - story
+  - gamepad
+  - mobile
+  - touch
+  - keyboard
+controls:
+  - keyboard
+  - gamepad
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description explicitly states the game was made with Claude Opus 5.6; LEEME.md confirms the single-file browser build and controls."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

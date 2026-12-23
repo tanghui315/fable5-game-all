@@ -2743,5 +2743,201 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://astronomer-alkor.github.io/starship-catch/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/apt/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/arrow/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/block/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/boba/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/bus/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/door/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/draw/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/fishing/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/hamster/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/hole/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/pancake/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/pearl/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/pudding/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/screw/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/shop/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/soup/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/sushi/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/tang/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/tower/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-games/games/tube/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://gavilanbe.github.io/mambolas/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kali-si.github.io/rescue-at-dawn/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://omarali4321.github.io/opus-vs-astra/astra/snow-globe.html": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://omarali4321.github.io/opus-vs-astra/astra/snowball-game.html": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://omarali4321.github.io/opus-vs-astra/opus/snow-globe.html": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://omarali4321.github.io/opus-vs-astra/opus/snowball-game.html": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://endless-winter-kappa.vercel.app/": {
+    "checked_at": "2026-12-23T13:24:50.262Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

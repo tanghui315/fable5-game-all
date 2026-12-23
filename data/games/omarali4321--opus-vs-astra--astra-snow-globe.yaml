@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: omarali4321--opus-vs-astra--astra-snow-globe
+slug: snow-globe-astra-6-3
+kind: demo
+status: published
+title:
+  zh: "雪景球 · GPT-6.3 Astra 版本"
+  en: "Snow Globe (GPT-6.3 Astra)"
+summary:
+  zh: "GPT-6.3 Astra 在同题雪景球对决中的版本，17 分 22 秒完成：明亮蓝调玻璃球内置雪顶木屋、暖黄窗灯、圣诞树、雪人和礼物盒，拖拽即可晃动球体并让雪花旋转飘落。"
+  en: "GPT-6.3 Astra side of the same-prompt snow globe duel, completed in 17m22s: a bright blue glass globe holding a snow-covered cabin, glowing windows, a decorated tree, snowman and gifts, with drag-to-shake snow and camera parallax."
+author: omarali4321
+repo:
+  url: https://github.com/Omarali4321/opus-vs-astra
+  path: astra
+play:
+  url: https://omarali4321.github.io/opus-vs-astra/astra/snow-globe.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/omarali4321--opus-vs-astra--astra-snow-globe/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - atmospheric
+  - snow
+  - holiday
+  - model-duel
+  - one-prompt
+  - single-file
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README publishes the verbatim Prompt 1 and the 17m22s build time alongside the unedited single-file HTML from GPT-6.3 Astra."
+generation:
+  prompt_url: https://github.com/Omarali4321/opus-vs-astra#prompt-1-snow-globe
+  duration_min: 17.4
+  runs: 1
+  notes: "One attempt at extra-high effort; exact prompt, file and time published by the author."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-23

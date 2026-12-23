@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-games--tower
+slug: lighthouse-defense-snow
+kind: game
+status: published
+title:
+  zh: "雪夜守燈塔 · 雪夜塔防"
+  en: "Lighthouse Defense"
+summary:
+  zh: "Claude Opus 5.6（high）制作的 3D 雪夜塔防：在漫天飞雪的孤岛上布置防线，保护灯塔不受一波波来敌侵袭。"
+  en: "A Claude Opus 5.6 (high) 3D snow-night tower defense: fortify a lonely island lighthouse and hold off wave after wave of approaching threats in falling snow."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-games
+  path: games/tower
+play:
+  url: https://emilyduet.github.io/opus-games/games/tower/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-games--tower/cover.webp
+genre: strategy
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - tower-defense
+  - snow
+  - night
+  - strategy
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository README publishes the per-game prompt, build time, self-check count and line count; all 20 mini games were built with Claude Opus 5.6 at high effort."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/emilyduet/opus-games/tree/main/prompts
+  duration_min: 22.6
+  runs: 1
+  notes: "Built with Claude Opus 5.6 at high effort; README reports 11 self-checks and 678 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

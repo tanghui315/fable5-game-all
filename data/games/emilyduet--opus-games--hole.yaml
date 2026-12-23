@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-games--hole
+slug: black-hole-night-market
+kind: game
+status: published
+title:
+  zh: "黑洞吃夜市 · 黑洞吞吞吞"
+  en: "Black Hole Night Market"
+summary:
+  zh: "Claude Opus 5.6（high）制作的 3D 霓虹夜市黑洞吞噬游戏：操控不断变大的黑洞在热闹夜市里吞下摊位、招牌与行人，体验霓虹街景中的解压成长。"
+  en: "A Claude Opus 5.6 (high) 3D neon night-market swallowing game: guide a growing black hole through a lively Taiwanese street market, absorbing stalls, signs and crowds in a colourful arcade spree."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-games
+  path: games/hole
+play:
+  url: https://emilyduet.github.io/opus-games/games/hole/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-games--hole/cover.webp
+  preview: media/emilyduet--opus-games--hole/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - neon
+  - night-market
+  - arcade
+  - casual
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository README publishes the per-game prompt, build time, self-check count and line count; all 20 mini games were built with Claude Opus 5.6 at high effort."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/emilyduet/opus-games/tree/main/prompts
+  duration_min: 24.4
+  runs: 1
+  notes: "Built with Claude Opus 5.6 at high effort; README reports 19 self-checks and 701 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

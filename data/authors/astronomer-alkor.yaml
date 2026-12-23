@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: astronomer-alkor
+name: "Aliaksei Karatynski"
+github: astronomer-alkor
+x: null
+website: https://alkorlabs.com
+avatar: https://avatars.githubusercontent.com/u/34944864?v=4
+claimed: false

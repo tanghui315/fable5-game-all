@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kali-si--rescue-at-dawn--web
+slug: rescue-at-dawn
+kind: game
+status: published
+title:
+  zh: "Rescue at Dawn · 黎明救援"
+  en: "Rescue at Dawn"
+summary:
+  zh: "Claude Opus 5.6 在从未运行或看过画面的情况下写出的单页动作平台游戏，随后由 Claude Sonnet 5.6 加入测试、玩法说明、暂停、长夜与练习模式并减轻镜头震动；全程序绘制与合成音效，无外部素材或网络请求，穿越立体城市屋顶营救五名幸存者。"
+  en: "A one-page action platformer first written blind by Claude Opus 5.6, then updated by Claude Sonnet 5.6 with testing, a how-to-play and pause screen, Long Night and Practice modes, and gentler screen shake. Everything is drawn and synthesised in code with no external assets or network requests as you rescue five survivors across a rain-soaked city."
+author: kali-si
+repo:
+  url: https://github.com/Kali-SI/rescue-at-dawn
+play:
+  url: https://kali-si.github.io/rescue-at-dawn/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kali-si--rescue-at-dawn--web/cover.webp
+genre: platformer
+tags:
+  - platformer
+  - action
+  - single-file
+  - code-only
+  - retro
+  - keyboard
+  - boss-fight
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README documents that the first versions were written blind by Claude Opus 5.6 and the current v3 was updated by Claude Sonnet 5.6 with testing and new modes."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

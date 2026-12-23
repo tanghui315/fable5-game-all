@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: omarali4321--opus-vs-astra--opus-snowball-game
+slug: snowball-showdown-opus-5-6
+kind: game
+status: published
+title:
+  zh: "Snowbrawl 雪球大战 · Claude Opus 5.6 版本"
+  en: "Snowbrawl (Claude Opus 5.6)"
+summary:
+  zh: "Claude Opus 5.6 在 21 分 27 秒内完成的雪球大战 3D 游戏：用鼠标瞄准并投掷雪球，击中会躲藏、移动和反击的雪人；含分数、生命、音效、重开按钮与逐波提升难度，原版需要键盘或右键下蹲。"
+  en: "Claude Opus 5.6 snowball fight built in 21m27s: aim and throw snowballs with the mouse at snowmen that hide, move and throw back, with scoring, lives, sound, restart and escalating difficulty. The original build needs a keyboard or right click to duck."
+author: omarali4321
+repo:
+  url: https://github.com/Omarali4321/opus-vs-astra
+  path: opus
+play:
+  url: https://omarali4321.github.io/opus-vs-astra/opus/snowball-game.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/omarali4321--opus-vs-astra--opus-snowball-game/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - snow
+  - winter
+  - arcade
+  - shooter
+  - model-duel
+  - one-prompt
+  - single-file
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README publishes the verbatim Prompt 2 and the 21m27s build time alongside the unedited single-file HTML from Claude Opus 5.6."
+generation:
+  prompt_url: https://github.com/Omarali4321/opus-vs-astra#prompt-2-snowball-game
+  duration_min: 21.5
+  runs: 1
+  notes: "One attempt at extra-high effort; exact prompt, file and time published by the author."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-23

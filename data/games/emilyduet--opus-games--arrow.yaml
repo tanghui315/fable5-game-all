@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-games--arrow
+slug: arrow-escape-puzzle
+kind: game
+status: published
+title:
+  zh: "箭頭逃出去 · 方向解謎"
+  en: "Arrow Escape: Direction Puzzle"
+summary:
+  zh: "Claude Opus 5.6（high）制作的箭头解谜游戏：按方向点击箭头，为它们让出逃出棋盘的路径，逐步拆解层层相扣的路线。"
+  en: "A Claude Opus 5.6 (high) arrow puzzle: tap directional arrows to clear their escape paths off the board and untangle layered routes one move at a time."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-games
+  path: games/arrow
+play:
+  url: https://emilyduet.github.io/opus-games/games/arrow/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-games--arrow/cover.webp
+genre: puzzle
+tags:
+  - puzzle
+  - logic
+  - arrows
+  - casual
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository README publishes the per-game prompt, build time, self-check count and line count; all 20 mini games were built with Claude Opus 5.6 at high effort."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/emilyduet/opus-games/tree/main/prompts
+  duration_min: 18.1
+  runs: 1
+  notes: "Built with Claude Opus 5.6 at high effort; README reports 7 self-checks and 482 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

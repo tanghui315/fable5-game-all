@@ -1536,5 +1536,41 @@
     "last_commit": "2026-12-18T09:42:49Z",
     "alive": true,
     "checked_at": "2026-12-23T11:37:49.291Z"
+  },
+  "https://github.com/astronomer-alkor/starship-catch": {
+    "stars": 0,
+    "last_commit": "2026-12-23T07:18:19Z",
+    "alive": true,
+    "checked_at": "2026-12-23T13:24:50.262Z"
+  },
+  "https://github.com/poro/endless-winter": {
+    "stars": 1,
+    "last_commit": "2026-12-23T05:05:29Z",
+    "alive": true,
+    "checked_at": "2026-12-23T13:24:50.262Z"
+  },
+  "https://github.com/gavilanbe/mambolas": {
+    "stars": 0,
+    "last_commit": "2026-12-22T19:44:25Z",
+    "alive": true,
+    "checked_at": "2026-12-23T13:24:50.262Z"
+  },
+  "https://github.com/Kali-SI/rescue-at-dawn": {
+    "stars": 0,
+    "last_commit": "2026-12-23T10:51:45Z",
+    "alive": true,
+    "checked_at": "2026-12-23T13:24:50.262Z"
+  },
+  "https://github.com/Omarali4321/opus-vs-astra": {
+    "stars": 0,
+    "last_commit": "2026-12-23T08:27:26Z",
+    "alive": true,
+    "checked_at": "2026-12-23T13:24:50.262Z"
+  },
+  "https://github.com/emilyduet/opus-games": {
+    "stars": 0,
+    "last_commit": "2026-12-23T13:17:08Z",
+    "alive": true,
+    "checked_at": "2026-12-23T13:24:50.262Z"
   }
 }

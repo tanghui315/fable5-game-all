@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-games--draw
+slug: draw-it-to-life
+kind: game
+status: published
+title:
+  zh: "畫什麼變什麼 · 一筆畫物理"
+  en: "Draw It to Life"
+summary:
+  zh: "Claude Opus 5.6（high）制作的 2D 一笔画物理小游戏：在纸上自由画线，让画出的形状拥有物理碰撞，引导小球穿过关卡抵达终点。"
+  en: "A Claude Opus 5.6 (high) 2D drawing physics game: sketch lines on paper and turn each stroke into solid geometry to guide a rolling ball through clever puzzles."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-games
+  path: games/draw
+play:
+  url: https://emilyduet.github.io/opus-games/games/draw/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-games--draw/cover.webp
+genre: puzzle
+tags:
+  - 2d
+  - canvas
+  - drawing
+  - physics
+  - puzzle
+  - sandbox
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository README publishes the per-game prompt, build time, self-check count and line count; all 20 mini games were built with Claude Opus 5.6 at high effort."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/emilyduet/opus-games/tree/main/prompts
+  duration_min: 33.3
+  runs: 1
+  notes: "Built with Claude Opus 5.6 at high effort; README reports 12 self-checks and 960 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22

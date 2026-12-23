@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-games--block
+slug: block-fill-puzzle
+kind: game
+status: published
+title:
+  zh: "方塊塞滿滿 · 方塊消除"
+  en: "Block Fill: Puzzle Board"
+summary:
+  zh: "Claude Opus 5.6（high）制作的方块消除解谜小游戏：把不同形状的彩色方块拖入棋盘、填满整行消除得分，界面清爽、节奏轻快。"
+  en: "A Claude Opus 5.6 (high) block puzzle mini game: drag colourful polyomino pieces onto the board, complete rows to clear them and chase a clean, easygoing high score."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-games
+  path: games/block
+play:
+  url: https://emilyduet.github.io/opus-games/games/block/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-games--block/cover.webp
+genre: puzzle
+tags:
+  - puzzle
+  - block
+  - logic
+  - casual
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository README publishes the per-game prompt, build time, self-check count and line count; all 20 mini games were built with Claude Opus 5.6 at high effort."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/emilyduet/opus-games/tree/main/prompts
+  duration_min: 27.3
+  runs: 1
+  notes: "Built with Claude Opus 5.6 at high effort; README reports 6 self-checks and 633 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-23
+  published_at: 2026-12-22
