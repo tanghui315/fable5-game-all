@@ -1,7 +1,8 @@
 # 首页封面轮换（按顺序播放）。
-# 这里只放「常驻」的几张；其余位置每次构建自动补上最新、且有动图的条目，
+# 这里只放「常驻」的几张；其余位置每次构建自动补上最新、且优先有动图 / 擂台 / L3 的条目，
 # 所以新增游戏不需要改这个文件就会进轮播。
 # 只放已上架、有封面的条目；带动图的会动，没有动图的停在封面上。
+- az9713--opus-5-6-one-shot-game--web
+- emilyduet--ai-model-bench--g1-3d-astra63-high
+- anmoltukrel--bike-around-nyc--web
 - joji228--skyglide--web
-- mitfleg--pulsecore-ai-battle--gpt-6-3-astra
-- zhenzhenliu-propel--midnight-shift--web

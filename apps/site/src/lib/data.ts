@@ -208,7 +208,12 @@ export const HERO_SLIDE_LIMIT = 5;
 /** A cover-only game still earns a hero slot while it is this fresh. */
 const FRESH_HERO_DAYS = 21;
 
-/** Games the hero may show: real cover art plus an animated preview, or a fresh cover. */
+/**
+ * Games the hero may show: real cover art plus an animated preview, or a fresh cover.
+ * Auto-fill order prefers animated previews first, then newest date, then duel/L3
+ * entries, then title tie-break. Explicit entries in `data/featured.yaml` keep
+ * their curated order regardless of preview presence.
+ */
 function heroCandidates(): GameView[] {
   const now = Date.now();
   return listedGames()
@@ -218,7 +223,19 @@ function heroCandidates(): GameView[] {
       const date = Date.parse(view.date);
       return Number.isFinite(date) && now - date <= FRESH_HERO_DAYS * 86_400_000;
     })
-    .sort(byLatest);
+    .sort((a, b) => {
+      const aAnimated = a.previewUrl !== null ? 1 : 0;
+      const bAnimated = b.previewUrl !== null ? 1 : 0;
+      if (aAnimated !== bAnimated) return bAnimated - aAnimated;
+      const dateDiff = b.date.localeCompare(a.date);
+      if (dateDiff !== 0) return dateDiff;
+      const aSignal =
+        duelsForGame(a.game.id).length > 0 || a.game.model.evidence === 'L3' ? 1 : 0;
+      const bSignal =
+        duelsForGame(b.game.id).length > 0 || b.game.model.evidence === 'L3' ? 1 : 0;
+      if (aSignal !== bSignal) return bSignal - aSignal;
+      return byLatest(a, b);
+    });
 }
 
 /**
