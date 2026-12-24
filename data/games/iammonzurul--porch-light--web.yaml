@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: iammonzurul--porch-light--web
+slug: porch-light
+kind: game
+status: published
+title:
+  zh: "Porch Light · 雪夜归途（Sonnet 5.6）"
+  en: "Porch Light (Claude Sonnet 5.6)"
+summary:
+  zh: "Monzurul Haque 用同一份提示词交给 Claude Sonnet 5.6 独自完成的 3D 浏览器驾驶游戏：深夜暴风雪中开车回家，路面有黑冰、吹雪和其他车辆，要像真实汽车一样抓地又打滑，安全抵达比开快得分更高；支持键盘、触屏与 ?demo=1 自动演示。"
+  en: "Claude Sonnet 5.6's build of the same one-prompt 3D browser driving game: get home at night through a snowstorm with black ice, blowing snow and traffic, where a safe drive beats a fast one, with keyboard, touch and a ?demo=1 autopilot."
+author: iammonzurul
+repo:
+  url: https://github.com/iamMonzurul/porch-light
+play:
+  url: https://iammonzurul.github.io/porch-light/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/iammonzurul--porch-light--web/cover.webp
+genre: driving
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - driving
+  - atmospheric
+  - model-duel
+  - one-prompt
+  - mobile
+  - touch
+  - keyboard
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: sonnet-5.6
+  evidence: L1
+  evidence_notes: "README states Claude Sonnet 5.6 built the game on its own from the quoted one-paragraph prompt; Claude Opus 5.6 received the same prompt for the paired build."
+generation:
+  runs: 1
+  notes: "One prompt quoted in the README; built on its own by Claude Sonnet 5.6 with no further edits to the game code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-24

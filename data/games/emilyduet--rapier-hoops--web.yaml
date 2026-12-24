@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--rapier-hoops--web
+slug: arcade-hoops
+kind: game
+status: published
+title:
+  zh: "骑楼投篮机 · 3D 雨夜街机"
+  en: "Arcade Hoops"
+summary:
+  zh: "EmilyDuet 用 Claude Opus 5.6 + Rapier + Tone.js + Three.js 制作的 3D 雨夜骑楼投篮机：上滑投篮，连续进球最高 5 倍，最后 15 秒打雷且篮框左右移动；篮网由 50 个刚体用绳索和弹簧连接，球穿过会真实撑开。"
+  en: "A rainy-night Taiwanese arcade basketball machine built by EmilyDuet with Claude Opus 5.6, Rapier, Tone.js and Three.js: flick up to shoot, chain baskets for up to 5x, and survive a moving hoop in the last 15 seconds, with a 50-body rope-and-spring net."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/rapier-hoops
+play:
+  url: https://emilyduet.github.io/rapier-hoops/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--rapier-hoops--web/cover.webp
+  preview: media/emilyduet--rapier-hoops--web/preview.webp
+genre: sports
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - physics
+  - arcade
+  - webaudio
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states the game was made with Claude Opus 5.6 and publishes prompt.txt, build time and test notes in emilyduet/rapier-hoops."
+generation:
+  prompt_url: "https://github.com/emilyduet/rapier-hoops/blob/main/prompt.txt"
+  duration_min: 44.8
+  runs: 1
+  notes: "Built with Claude Opus 5.6 in 44m48s; README reports 125,921 output tokens and 370 lines of game code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-22

@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--rapier-tea-truck--web
+slug: tea-mountain-truck
+kind: game
+status: published
+title:
+  zh: "茶山小货车 · 3D 物理载货下山"
+  en: "Tea Mountain Truck"
+summary:
+  zh: "EmilyDuet 用 Claude Opus 5.6 + Rapier + Tone.js + Three.js 制作的 3D 物理小游戏：驾驶蓝色小货车沿雾气弥漫的台湾茶山下山，车上 16 箱茶叶没有绑牢，要经过石子路、会下沉的木桥、坑洞和跳台，尽量把更多茶箱送到山下。"
+  en: "A 3D physics mini game built by EmilyDuet with Claude Opus 5.6, Rapier, Tone.js and Three.js: drive a little blue truck down a misty Taiwanese tea mountain with 16 loose crates in the back, crossing gravel, a sagging plank bridge, potholes and a jump ramp to deliver as many crates as possible."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/rapier-tea-truck
+play:
+  url: https://emilyduet.github.io/rapier-tea-truck/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--rapier-tea-truck--web/cover.webp
+genre: driving
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - physics
+  - driving
+  - webaudio
+  - mobile
+  - touch
+  - mouse
+  - keyboard
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states the game was made with Claude Opus 5.6 and publishes prompt.txt, build time and test notes in emilyduet/rapier-tea-truck."
+generation:
+  prompt_url: "https://github.com/emilyduet/rapier-tea-truck/blob/main/prompt.txt"
+  duration_min: 34.4
+  runs: 1
+  notes: "Built with Claude Opus 5.6 in 34m22s; README reports 147,036 output tokens and 424 lines of game code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-22

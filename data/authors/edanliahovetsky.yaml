@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: edanliahovetsky
+name: "Edan Liahovetsky"
+github: edanliahovetsky
+x: null
+website: "https://edanliahovetsky.github.io/"
+avatar: "https://avatars.githubusercontent.com/u/102874323?v=4"
+claimed: false

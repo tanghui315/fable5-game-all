@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--rapier-rooftop-golf--web
+slug: rooftop-golf
+kind: game
+status: published
+title:
+  zh: "屋顶迷你高尔夫 · 3D 物理六洞"
+  en: "Rooftop Mini Golf"
+summary:
+  zh: "EmilyDuet 用 Claude Opus 5.6 + Rapier + Tone.js + Three.js 打造的台湾老公寓屋顶六洞迷你高尔夫：有盆栽、铁皮浪板、旋转抽风机、晒衣场、水桶盖和水塔溜滑梯，往后拉瞄准，放开击球。"
+  en: "A six-hole mini golf course on Taiwanese apartment rooftops, built by EmilyDuet with Claude Opus 5.6, Rapier, Tone.js and Three.js: putt past potted plants, corrugated iron, a spinning vent, laundry lines, bouncy barrel lids and a water-tower slide."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/rapier-rooftop-golf
+play:
+  url: https://emilyduet.github.io/rapier-rooftop-golf/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--rapier-rooftop-golf--web/cover.webp
+genre: sports
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - physics
+  - puzzle
+  - webaudio
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states the game was made with Claude Opus 5.6 and publishes prompt.txt, build time and test notes in emilyduet/rapier-rooftop-golf."
+generation:
+  prompt_url: "https://github.com/emilyduet/rapier-rooftop-golf/blob/main/prompt.txt"
+  duration_min: 42.0
+  runs: 1
+  notes: "Built with Claude Opus 5.6 in 41m57s; README reports 176,286 output tokens and 502 lines of game code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-22

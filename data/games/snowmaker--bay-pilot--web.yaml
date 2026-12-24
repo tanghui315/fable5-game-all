@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: snowmaker--bay-pilot--web
+slug: bay-pilot
+kind: game
+status: published
+title:
+  zh: "Bay Pilot · 金门海峡引航员"
+  en: "Bay Pilot"
+summary:
+  zh: "Jared Friedman（Snowmaker）用 GPT-6.3 Astra 打造的免费浏览器 3D 航海游戏：驾驶 1970 年代虚构集装箱船 Pacific Lark，在雾中穿过金门大桥、回旋水域与海湾大桥；五段航程分别教学修正时机、浮标规则、潮流与拖船、潮汐过桥，Three.js WebGPU 并回退 WebGL2，另有手机单拇指模式。"
+  en: "A free 3D browser game built with GPT-6.3 Astra by Jared Friedman: steer the fictional 1970 container ship Pacific Lark under the Golden Gate, around a turning basin and under the Bay Bridge through five voyages that teach real seamanship, with a dedicated phone mode."
+author: snowmaker
+repo:
+  url: https://github.com/snowmaker/bay-pilot
+  license: MIT
+play:
+  url: https://cargoshipcaptain.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/snowmaker--bay-pilot--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - webgpu
+  - simulation
+  - atmospheric
+  - mobile
+  - touch
+  - mouse
+  - keyboard
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README documents Model: gpt-6.3-astra (Astra 6.3 Persistent mode, OpenAI Codex harness) over 6 prompt turns and publishes prompts/history."
+generation:
+  prompt_url: "https://github.com/snowmaker/bay-pilot/tree/main/prompts/history"
+  turns: 6
+  notes: "Built with GPT-6.3 Astra in Astra's Persistent mode over 6 prompt turns, including a phone mode and fidelity overhaul."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-23

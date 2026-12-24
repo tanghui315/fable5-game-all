@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: devolopereph
+name: "devolopereph"
+github: devolopereph
+x: null
+website: null
+avatar: "https://avatars.githubusercontent.com/u/187996815?v=4"
+claimed: false

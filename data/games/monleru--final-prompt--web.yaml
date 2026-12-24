@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: monleru--final-prompt--web
+slug: final-prompt
+kind: game
+status: published
+title:
+  zh: "Final Prompt · OPUS 对 ASTRA"
+  en: "Final Prompt"
+summary:
+  zh: "Claude Opus 5.6 在 Claude Code 中完成的 3D 浏览器格斗游戏：燃烧的武僧 OPUS 对战装甲机器 ASTRA，背景半是火焰半是机械的半脸雕像；三局两胜、三个关卡、训练模式，每位角色五种连招、超必杀与两种终结技，支持键盘、鼠标与手机触控。"
+  en: "A one-on-one 3D browser fighting game built by Claude Opus 5.6 in Claude Code: OPUS, a burning monk, faces ASTRA, an armoured machine, in front of a half-flame, half-machine statue; best of three rounds, three levels, five combos, a super and two finishers per fighter, plus phone touch controls."
+author: monleru
+repo:
+  url: https://github.com/monleru/final-prompt
+play:
+  url: https://opus-vs-astra.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/monleru--final-prompt--web/cover.webp
+genre: fighting
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - atmospheric
+  - single-player
+  - mobile
+  - touch
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states the game, Blender scripts, sounds, tests and trailer were written by Claude Opus 5.6 on 23 December 2026 and publishes model time, token counts and API-equivalent cost."
+generation:
+  tool: "Claude Code"
+  duration_min: 157.0
+  runs: 1
+  notes: "Model time 2h37m for the game (2h59m with the trailer); 1.1M tokens written, 87M total tokens, about $62 at API list prices."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-23

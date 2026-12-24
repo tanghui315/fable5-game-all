@@ -1572,5 +1572,131 @@
     "last_commit": "2026-12-18T09:42:49Z",
     "alive": true,
     "checked_at": "2026-12-24T11:40:27.116Z"
+  },
+  "https://github.com/emilyduet/rapier-tea-truck": {
+    "stars": 0,
+    "last_commit": "2026-12-24T11:06:30Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/emilyduet/rapier-container-stack": {
+    "stars": 0,
+    "last_commit": "2026-12-24T10:59:30Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/emilyduet/rapier-ring-toss": {
+    "stars": 0,
+    "last_commit": "2026-12-24T10:51:39Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/emilyduet/rapier-hoops": {
+    "stars": 0,
+    "last_commit": "2026-12-24T10:44:42Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/emilyduet/rapier-rooftop-golf": {
+    "stars": 0,
+    "last_commit": "2026-12-24T10:37:37Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/emilyduet/rapier-mahjong-bowling": {
+    "stars": 0,
+    "last_commit": "2026-12-24T10:30:44Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/emilyduet/rapier-wrecking-ball": {
+    "stars": 0,
+    "last_commit": "2026-12-24T10:23:06Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/emilyduet/rapier-wood-tower": {
+    "stars": 0,
+    "last_commit": "2026-12-24T10:16:07Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/emilyduet/rapier-domino-music": {
+    "stars": 0,
+    "last_commit": "2026-12-24T10:09:10Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/snowmaker/bay-pilot": {
+    "stars": 0,
+    "last_commit": "2026-12-23T20:01:44Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/snowmaker/under-the-street": {
+    "stars": 0,
+    "last_commit": "2026-12-23T20:05:06Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/snowmaker/recycling-sorter": {
+    "stars": 0,
+    "last_commit": "2026-12-23T20:01:11Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/snowmaker/cargo-crane-operator": {
+    "stars": 0,
+    "last_commit": "2026-12-23T20:01:04Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/snowmaker/road-zipper": {
+    "stars": 0,
+    "last_commit": "2026-12-23T20:00:56Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/iamMonzurul/porch-light": {
+    "stars": 0,
+    "last_commit": "2026-12-24T02:05:34Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/iamMonzurul/leave-the-porch-light-on": {
+    "stars": 0,
+    "last_commit": "2026-12-24T02:05:31Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/devolopereph/88-keys": {
+    "stars": 0,
+    "last_commit": "2026-12-24T08:33:14Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/monleru/final-prompt": {
+    "stars": 0,
+    "last_commit": "2026-12-23T04:33:59Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/UESTC-NAD/llm-scene-arena": {
+    "stars": 0,
+    "last_commit": "2026-12-21T03:02:04Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/Ligerian-labs/opus-vs-astra": {
+    "stars": 0,
+    "last_commit": "2026-12-23T15:32:42Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
+  },
+  "https://github.com/edanliahovetsky/opus-5-6-beforecore-2027-robot": {
+    "stars": 1,
+    "last_commit": "2026-12-22T23:21:07Z",
+    "alive": true,
+    "checked_at": "2026-12-24T13:25:00.000Z"
   }
 }

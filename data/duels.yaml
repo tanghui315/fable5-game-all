@@ -1758,3 +1758,151 @@
         zh: "15 分 17 秒完成，明亮 2.5D 卡通雪人与瞄准准星，支持点击投掷和空中拦截。"
         en: "Built in 15m17s with bright 2.5D snowmen and a crosshair, supporting click-to-throw and mid-air blocks."
 
+
+- id: porch-light-sonnet-vs-opus
+  title:
+    zh: "Porch Light · 雪夜归途：Claude Sonnet 5.6 vs Opus 5.6"
+    en: "Snowstorm Drive Home: Claude Sonnet 5.6 vs Claude Opus 5.6"
+  summary:
+    zh: "Monzurul Haque 把同一份 3D 雪夜驾驶提示词分别交给 Claude Sonnet 5.6 和 Claude Opus 5.6，各自独立做出一款浏览器游戏：都要在暴风雪中安全开车回家，Sonnet 强调真实轮胎抓地与打滑，Opus 让键盘转向自动循路更稳。"
+    en: "Monzurul Haque gave the same 3D snowstorm drive-home prompt to Claude Sonnet 5.6 and Claude Opus 5.6 independently: both browser games must survive black ice, blowing snow and traffic, with Sonnet focusing on tyre grip and Opus adding road-following steering."
+  prompt_summary:
+    zh: "做一个 3D 游戏，让我在夜晚暴风雪中开车回家，看起来很棒、相当写实；加入黑冰、吹雪、其他车辆、接近真实的抓地与打滑，安全驾驶比开快得分更高，全部用代码实现。"
+    en: "Build a 3D game about driving home at night through a snowstorm that looks awesome and pretty realistic, with black ice, blowing snow, other traffic, car grip and slides, and a score where a safe drive beats a fast one, all made in code."
+  prompt_url: https://github.com/iamMonzurul/porch-light#how-it-was-made
+  repo_url: https://github.com/iamMonzurul/porch-light
+  author: iammonzurul
+  date: "2026-12-24"
+  contenders:
+    - id: sonnet-5-6
+      model: Claude Sonnet 5.6
+      title:
+        zh: "Porch Light（Claude Sonnet 5.6）"
+        en: "Porch Light (Claude Sonnet 5.6)"
+      play_url: https://iammonzurul.github.io/porch-light/
+      embeddable: true
+      game_id: iammonzurul--porch-light--web
+      repo_path: .
+      note:
+        zh: "Claude Sonnet 5.6 独立一次完成，方向控制受轮胎抓地上限约束，?demo=1 可看自动驾驶。"
+        en: "Built solo by Claude Sonnet 5.6; steering is capped roughly by tyre grip, and ?demo=1 shows an autopilot drive."
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "Leave the Porch Light On（Claude Opus 5.6）"
+        en: "Leave the Porch Light On (Claude Opus 5.6)"
+      play_url: https://iammonzurul.github.io/leave-the-porch-light-on/
+      embeddable: true
+      game_id: iammonzurul--leave-the-porch-light-on--web
+      repo_path: .
+      note:
+        zh: "Claude Opus 5.6 版本，键盘转向会自动跟随道路，中文标题意为“为我把门廊灯留着”。"
+        en: "Claude Opus 5.6's version adds self-following steering, especially noticeable on keyboard."
+
+- id: after-the-rain-astra-vs-opus-5-5
+  title:
+    zh: "雨夜街景 · GPT-6.3 Astra vs Claude Opus 5.5"
+    en: "After the Rain: GPT-6.3 Astra vs Claude Opus 5.5"
+  summary:
+    zh: "UESTC-NAD 的 LLM Scene Arena 第一轮把同一份 10 秒雨夜街道动画提示词交给两款模型，各自输出单文件 Three.js 场景：全部几何、材质、霓虹招牌与雨地反射都由代码生成，不含任何图片、贴图、模型或字体文件。"
+    en: "Round 1 of UESTC-NAD's LLM Scene Arena gave the same 10-second rainy night street prompt to two models, each producing a single-file three.js scene with every building, neon sign and wet-road reflection generated in code and no image, texture, model or font assets."
+  prompt_summary:
+    zh: "用单个自包含 HTML 与 Three.js 渲染 10 秒动画：雨后夜晚城市街道，1.6 米视高以约 15 米匀速前推镜头并带轻微手持晃动，两侧 3–5 层老楼与三分之一亮灯的窗户，至少四块粉/青/橙/紫霓虹招牌，街尾隐入薄雾。"
+    en: "Render a 10-second animation in one self-contained HTML file with three.js: a city street at night just after rain, a 1.6 m eye-level camera dollying forward about 15 m with a light handheld sway, old 3–5 storey buildings with about one third of windows lit, neon signs in four specified colours and mist at the far end."
+  prompt_url: https://github.com/UESTC-NAD/llm-scene-arena/blob/main/rounds/round-01-after-the-rain/PROMPT.md
+  repo_url: https://github.com/UESTC-NAD/llm-scene-arena
+  author: uestc-nad
+  date: "2026-12-21"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      title:
+        zh: "After the Rain（GPT-6.3 Astra）"
+        en: "After the Rain (GPT-6.3 Astra)"
+      play_url: https://uestc-nad.github.io/llm-scene-arena/rounds/round-01-after-the-rain/chatgpt-astra-6.3/
+      embeddable: true
+      game_id: uestc-nad--llm-scene-arena--astra-6-3
+      repo_path: rounds/round-01-after-the-rain/chatgpt-astra-6.3
+      note:
+        zh: "招牌文字清晰、店铺陈设更密，雨夜路面霓虹倒影层次丰富。"
+        en: "Crisp neon lettering and denser shopfronts with layered reflections across the wet road."
+    - id: opus-5-5
+      model: Claude Opus 5.5
+      title:
+        zh: "After the Rain（Claude Opus 5.5）"
+        en: "After the Rain (Claude Opus 5.5)"
+      play_url: https://uestc-nad.github.io/llm-scene-arena/rounds/round-01-after-the-rain/claude-opus-5-5/
+      embeddable: true
+      game_id: uestc-nad--llm-scene-arena--opus-5-5
+      repo_path: rounds/round-01-after-the-rain/claude-opus-5-5
+      note:
+        zh: "整体更朦胧柔和，粉紫霓虹光晕和湿路面长倒影更突出。"
+        en: "Softer misty look with strong magenta-violet neon glow and long reflections on the road."
+
+- id: la-loire-sans-bruit-opus-vs-astra
+  title:
+    zh: "La Loire sans bruit · Claude Opus 5.6 vs GPT-6.3 Astra"
+    en: "La Loire sans bruit: Claude Opus 5.6 vs GPT-6.3 Astra"
+  summary:
+    zh: "Ligerian Labs 把同一份法语 3D 探索游戏简报交给 Claude Opus 5.6 与 GPT-6.3 Astra，各完成原版与视觉修订版两轮：玩家在失去声音的卢瓦尔河上驾船寻回六个声音，可并排对比原版与修订版的画面、氛围与完成时间。"
+    en: "Ligerian Labs gave the same French 3D exploration brief to Claude Opus 5.6 and GPT-6.3 Astra across an original round and a visual-revision round: sail the Loire as it recovers six missing sounds, comparing both models' original and revised builds."
+  prompt_summary:
+    zh: "制作约十五分钟的法语 3D 浏览器探索游戏：清晨卢瓦尔河失去所有声音，玩家驾驶平底帆船 toue 在浓雾中顺流而下，探访六个各有地标与观察/聆听谜题的地点，找回六个声音、驱散雾气并叠加音乐，无战斗无计时，全部画面与声音由代码生成。"
+    en: "Build a roughly fifteen-minute French 3D browser exploration game: the Loire has lost every sound, so sail a flat-bottomed toue through thick fog past six landmark locations with observation or listening puzzles, recovering six sounds that lift the mist and layer the music, with no combat, timer or objectives and everything generated in code."
+  prompt_url: https://github.com/Ligerian-labs/opus-vs-astra/blob/main/briefs/02-loire.txt
+  repo_url: https://github.com/Ligerian-labs/opus-vs-astra
+  author: ligerian-labs
+  date: "2026-12-23"
+  contenders:
+    - id: opus-5-6-original
+      model: Claude Opus 5.6
+      title:
+        zh: "La Loire sans bruit 原版（Opus 5.6）"
+        en: "La Loire sans bruit Original (Claude Opus 5.6)"
+      play_url: https://ligerian-labs.github.io/opus-vs-astra/games/opus-v1/
+      embeddable: true
+      game_id: ligerian-labs--opus-vs-astra--opus-v1
+      repo_path: games/opus-v1
+      duration_min: 296
+      note:
+        zh: "原版耗时 4 小时 56 分、992,040 输出 token，清晨薄雾氛围克制。"
+        en: "Original run took 4h56m and 992,040 output tokens with restrained dawn mist."
+    - id: gpt-6-3-astra-original
+      model: GPT-6.3 Astra
+      title:
+        zh: "La Loire sans bruit 原版（GPT-6.3 Astra）"
+        en: "La Loire sans bruit Original (GPT-6.3 Astra)"
+      play_url: https://ligerian-labs.github.io/opus-vs-astra/games/astra-v1/
+      embeddable: true
+      game_id: ligerian-labs--opus-vs-astra--astra-v1
+      repo_path: games/astra-v1
+      duration_min: 47
+      note:
+        zh: "原版耗时 47 分、70,000 输出 token，暖色晨光与帆船远景更明亮。"
+        en: "Original run took 47m and 70,000 output tokens with a brighter warm sunrise and sailboat vista."
+    - id: opus-5-6-revision
+      model: Claude Opus 5.6
+      title:
+        zh: "La Loire sans bruit 视觉修订版（Opus 5.6）"
+        en: "La Loire sans bruit Visual Revision (Claude Opus 5.6)"
+      play_url: https://ligerian-labs.github.io/opus-vs-astra/games/opus-v2/
+      embeddable: true
+      game_id: ligerian-labs--opus-vs-astra--opus-v2
+      repo_path: games/opus-v2
+      duration_min: 556
+      note:
+        zh: "视觉修订追加 9 小时 16 分、1,943,192 输出 token，保留谜题并改进氛围。"
+        en: "Visual revision added 9h16m and 1,943,192 output tokens while keeping puzzles and navigation."
+    - id: gpt-6-3-astra-revision
+      model: GPT-6.3 Astra
+      title:
+        zh: "La Loire sans bruit 视觉修订版（GPT-6.3 Astra）"
+        en: "La Loire sans bruit Visual Revision (GPT-6.3 Astra)"
+      play_url: https://ligerian-labs.github.io/opus-vs-astra/games/astra-v2/
+      embeddable: true
+      game_id: ligerian-labs--opus-vs-astra--astra-v2
+      repo_path: games/astra-v2
+      duration_min: 52
+      note:
+        zh: "视觉修订追加 52 分、50,767 输出 token，晚霞云层、睡莲与芦苇更细腻。"
+        en: "Visual revision added 52m and 50,767 output tokens, adding layered sunset clouds, lilies and reeds."

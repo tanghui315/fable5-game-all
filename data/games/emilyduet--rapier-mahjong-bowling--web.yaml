@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--rapier-mahjong-bowling--web
+slug: mahjong-bowling
+kind: game
+status: published
+title:
+  zh: "麻将保龄球 · 3D 物理全倒挑战"
+  en: "Mahjong Bowling"
+summary:
+  zh: "EmilyDuet 用 Claude Opus 5.6 + Rapier + Tone.js + Three.js 制作的麻将保龄球：十张麻将牌当球瓶，上滑丢球并滑出弧线让球真的转弯，倒下的牌凑成对子或顺子还能加分，共打五局。"
+  en: "Bowling with ten standing mahjong tiles as pins, built by EmilyDuet with Claude Opus 5.6, Rapier, Tone.js and Three.js: swipe up to throw, curve your swipe for a real hook, and score bonuses for pairs and runs across five frames."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/rapier-mahjong-bowling
+play:
+  url: https://emilyduet.github.io/rapier-mahjong-bowling/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--rapier-mahjong-bowling--web/cover.webp
+genre: sports
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - physics
+  - arcade
+  - webaudio
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states the game was made with Claude Opus 5.6 and publishes prompt.txt, build time and test notes in emilyduet/rapier-mahjong-bowling."
+generation:
+  prompt_url: "https://github.com/emilyduet/rapier-mahjong-bowling/blob/main/prompt.txt"
+  duration_min: 36.1
+  runs: 1
+  notes: "Built with Claude Opus 5.6 in 36m08s; README reports 119,750 output tokens and 340 lines of game code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-22

@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: snowmaker--recycling-sorter--web
+slug: recycling-sorter
+kind: game
+status: published
+title:
+  zh: "Recycling Sorter · 旧金山码头分拣线"
+  en: "Recycling Sorter"
+summary:
+  zh: "Jared Friedman（Snowmaker）用 GPT-6.3 Astra 打造的温馨 3D 分拣游戏：在旧金山 Pier 96 回收码头的手工分拣线上，把易拉罐、瓶子、纸箱、薯片袋、电池等送进五辆正确的推车，别让它们掉进垃圾滑道；老手 Lupe 会提示新品类，所有画面与音效都由 three.js、canvas 和 WebAudio 代码生成。"
+  en: "A cozy 3D sorting game built with GPT-6.3 Astra: work the hand-sort line at a San Francisco recycling pier, send about 80 kinds of cans, bottles, boxes and batteries to five carts before the landfill chute, guided by veteran sorter Lupe, with all visuals and audio generated in code."
+author: snowmaker
+repo:
+  url: https://github.com/snowmaker/recycling-sorter
+  license: MIT
+play:
+  url: https://recyclingsorter.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/snowmaker--recycling-sorter--web/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - threejs
+  - canvas
+  - webaudio
+  - puzzle
+  - mobile
+  - touch
+  - mouse
+  - keyboard
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README documents Model: gpt-6.3-astra (Astra 6.3 OpenAI Codex harness, persistent mode) over 8 prompt turns and publishes prompts/history."
+generation:
+  prompt_url: "https://github.com/snowmaker/recycling-sorter/tree/main/prompts/history"
+  turns: 8
+  notes: "Built with GPT-6.3 Astra in persistent mode over 8 prompt turns, including a mobile pass."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-23

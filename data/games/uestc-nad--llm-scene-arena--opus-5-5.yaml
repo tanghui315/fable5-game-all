@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: uestc-nad--llm-scene-arena--opus-5-5
+slug: after-the-rain-opus-5-5
+kind: demo
+status: published
+title:
+  zh: "雨夜街景（Claude Opus 5.5）"
+  en: "After the Rain (Claude Opus 5.5)"
+summary:
+  zh: "UESTC-NAD 的 LLM Scene Arena 第一轮同题 Three.js 场景对比：使用同一份 10 秒雨夜街道提示词、无任何图片/贴图/模型/字体素材，全部几何与着色器由代码生成；该版本为 Claude Opus 5.5 独立生成并在 AIHubMix Cloud 运行、自行查看截图迭代。"
+  en: "Claude Opus 5.5's three.js scene for LLM Scene Arena Round 1: a 10-second 3D city street at night just after the rain, with a 15 m camera dolly, glowing wet-road reflections, neon lettering, lit windows and drifting mist, all in one self-contained HTML file with no assets."
+author: uestc-nad
+repo:
+  url: https://github.com/UESTC-NAD/llm-scene-arena
+  path: rounds/round-01-after-the-rain/claude-opus-5-5
+play:
+  url: https://uestc-nad.github.io/llm-scene-arena/rounds/round-01-after-the-rain/claude-opus-5-5/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/uestc-nad--llm-scene-arena--opus-5-5/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - shaders
+  - lighting
+  - model-duel
+  - one-prompt
+  - single-file
+  - animation
+  - atmospheric
+controls: []
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "README lists Round 1 models as ChatGPT Astra 6.3 and Claude Opus 5.5, publishes PROMPT.md and hosts each model's unchanged single index.html."
+generation:
+  prompt_url: "https://github.com/UESTC-NAD/llm-scene-arena/blob/main/rounds/round-01-after-the-rain/PROMPT.md"
+  runs: 1
+  notes: "Same prompt for both models; each model reviewed its own screenshots and kept fixing until satisfied."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-21

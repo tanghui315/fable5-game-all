@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: devolopereph--88-keys--web
+slug: 88-keys
+kind: game
+status: published
+title:
+  zh: "88 Keys · 用钢琴走完地球简史"
+  en: "88 Keys"
+summary:
+  zh: "Claude Opus 5.6 根据一条提示词制作的 Three.js 钢琴游戏：你是一根手指，在 88 个琴键上跳跃，每个八度对应地球的一个时代——火、水、巨兽、人类、机器、未来与终结；共七个时代、九段短片和约五分钟流程，落点自动对齐节拍，所有画面与音乐均由着色器和代码生成，支持 14 种语言与手机点击。"
+  en: "A three.js game made by Claude Opus 5.6 from one prompt: you are a finger leaping across 88 piano keys, each octave an age of Earth from fire and water to the future and the end, with seven ages, nine short films, beat-locked synthesized music and 14 languages."
+author: devolopereph
+repo:
+  url: https://github.com/devolopereph/88-keys
+play:
+  url: https://devolopereph.github.io/88-keys/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/devolopereph--88-keys--web/cover.webp
+genre: experimental
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - shaders
+  - procedural
+  - music
+  - webaudio
+  - one-prompt
+  - mobile
+  - touch
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README and page metadata state the game was made entirely by Claude Opus 5.6 from one prompt, with a second prompt adding languages and phone support."
+generation:
+  runs: 2
+  notes: "Two prompts total: the first created the game; the second added 14 languages and phone support. No models, textures or samples are loaded."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-24

@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--rapier-wood-tower--web
+slug: wood-block-tower
+kind: game
+status: published
+title:
+  zh: "抽一根就好 · 3D 物理叠叠乐"
+  en: "Wood Block Tower"
+summary:
+  zh: "EmilyDuet 用 Claude Opus 5.6 + Rapier + Tone.js + Three.js 制作的手机与桌面 3D 叠叠乐：先敲敲看哪根木头松了，用弹簧慢慢拉出再拖到塔顶放好；54 根木头都是真实刚体，塔越歪分数倍率越高，倒了会慢动作重播。"
+  en: "A wooden block-stacking tower game for phone and desktop, built by EmilyDuet with Claude Opus 5.6, Rapier, Tone.js and Three.js: tap to feel which of the 54 rigid-body blocks is loose, pull it out with a spring and stack it on top for bigger multipliers and a slow-motion collapse replay."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/rapier-wood-tower
+play:
+  url: https://emilyduet.github.io/rapier-wood-tower/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--rapier-wood-tower--web/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - physics
+  - puzzle
+  - webaudio
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states the game was made with Claude Opus 5.6 and publishes prompt.txt, build time and test notes in emilyduet/rapier-wood-tower."
+generation:
+  prompt_url: "https://github.com/emilyduet/rapier-wood-tower/blob/main/prompt.txt"
+  duration_min: 50.2
+  runs: 1
+  notes: "Built with Claude Opus 5.6 in 50m10s; README reports 133,343 output tokens and 404 lines of game code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-22

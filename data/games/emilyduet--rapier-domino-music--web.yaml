@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--rapier-domino-music--web
+slug: domino-composer
+kind: game
+status: published
+title:
+  zh: "骨牌作曲家 · 3D 物理音乐机关"
+  en: "Domino Composer"
+summary:
+  zh: "EmilyDuet 用 Claude Opus 5.6 + Rapier + Tone.js + Three.js 打造的 3D 音乐骨牌游戏：画一条线，骨牌就沿线圈站起，按下“推！”后一片撞一片并奏出旋律，画得越高音越高；含小钟、水车、弹珠台、礼物盒四种机关，6 关加自由创作。"
+  en: "A 3D musical domino game built by EmilyDuet with Claude Opus 5.6, Rapier, Tone.js and Three.js: draw a line, watch dominoes stand along it, then push to trigger a chain reaction that plays your melody across six levels and a free-play mode with four contraptions."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/rapier-domino-music
+play:
+  url: https://emilyduet.github.io/rapier-domino-music/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--rapier-domino-music--web/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - physics
+  - puzzle
+  - music
+  - webaudio
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states the game was made with Claude Opus 5.6 and publishes prompt.txt, build time and test notes in emilyduet/rapier-domino-music."
+generation:
+  prompt_url: "https://github.com/emilyduet/rapier-domino-music/blob/main/prompt.txt"
+  duration_min: 44.5
+  runs: 1
+  notes: "Built with Claude Opus 5.6 in 44m29s; README reports 169,973 output tokens and 408 lines of game code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-22

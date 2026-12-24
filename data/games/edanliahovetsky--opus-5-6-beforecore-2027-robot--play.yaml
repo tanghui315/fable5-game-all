@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: edanliahovetsky--opus-5-6-beforecore-2027-robot--play
+slug: beforecore-2027-robot
+kind: game
+status: published
+title:
+  zh: "OPUS · BeforeCore 2027 机器人 3v3 对抗"
+  en: "OPUS: BeforeCore 2027 Robot Match"
+summary:
+  zh: "Edan Liahovetsky 让 Claude Opus 5.6 在一天内完成 CAD 设计、渲染与代码实现的虚构 FRC 机器人 OPUS，并做成可直接游玩的 3v3 浏览器对抗游戏：可选单人/3v3、辅助或全手动驾驶、红蓝联盟与自动程序，打一场 2 分 30 秒的比赛或进入练习场。"
+  en: "A playable 3v3 browser match built from Claude Opus 5.6's full CAD design of OPUS, an FRC robot for the mock BeforeCore 2027 game with foam footballs: choose solo or 3v3, assisted or full driving, Red or Blue alliance and auto routines, then play a 2:30 match or practice."
+author: edanliahovetsky
+repo:
+  url: https://github.com/edanliahovetsky/opus-5-6-beforecore-2027-robot
+  path: web/play
+play:
+  url: https://edanliahovetsky.github.io/opus-5-6-beforecore-2027-robot/play/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/edanliahovetsky--opus-5-6-beforecore-2027-robot--play/cover.webp
+genre: sports
+tags:
+  - 3d
+  - webgl
+  - simulation
+  - single-player
+  - keyboard
+  - mouse
+  - gamepad
+controls:
+  - keyboard
+  - mouse
+  - gamepad
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states Claude Opus 5.6 researched, designed, drew, checked and rendered the robot in a day; the public report publishes every message, source and token count, and the playable match is an approximation from the CAD."
+generation:
+  tool: "Claude Opus 5.6"
+  prompt_url: "https://edanliahovetsky.github.io/opus-5-6-beforecore-2027-robot/how/index.html"
+  runs: 1
+  notes: "Full robot design, film and playable match produced by Claude Opus 5.6 in one day; CAD parameters drive the game approximations."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-22

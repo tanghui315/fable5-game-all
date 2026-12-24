@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: snowmaker
+name: "Jared Friedman"
+github: snowmaker
+x: null
+website: "https://howthebayworks.com"
+avatar: "https://avatars.githubusercontent.com/u/177051?v=4"
+claimed: false

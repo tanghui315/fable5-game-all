@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--rapier-wrecking-ball--web
+slug: toy-town-wrecking-ball
+kind: game
+status: published
+title:
+  zh: "大铁球拆楼 · 3D 物理拆迁"
+  en: "Wrecking Ball"
+summary:
+  zh: "EmilyDuet 用 Claude Opus 5.6 + Rapier + Tone.js + Three.js 打造的 3D 拆迁小游戏：操控带九节链条的吊车摆动大铁球，把红色旧楼一块块撞垮，同时不能碰到绿色小屋；砖块、楼板和玻璃都是真实刚体，共六关。"
+  en: "A 3D demolition mini game built by EmilyDuet with Claude Opus 5.6, Rapier, Tone.js and Three.js: swing a wrecking ball on a real nine-link chain to knock down toy buildings without touching the little green house, across six levels of rigid-body bricks, slabs and glass."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/rapier-wrecking-ball
+play:
+  url: https://emilyduet.github.io/rapier-wrecking-ball/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--rapier-wrecking-ball--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - physics
+  - arcade
+  - webaudio
+  - mobile
+  - touch
+  - mouse
+  - keyboard
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states the game was made with Claude Opus 5.6 and publishes prompt.txt, build time and test notes in emilyduet/rapier-wrecking-ball."
+generation:
+  prompt_url: "https://github.com/emilyduet/rapier-wrecking-ball/blob/main/prompt.txt"
+  duration_min: 48.2
+  runs: 1
+  notes: "Built with Claude Opus 5.6 in 48m12s; README reports 120,467 output tokens and 354 lines of game code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-22

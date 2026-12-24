@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: snowmaker--cargo-crane-operator--web
+slug: cargo-crane-operator
+kind: game
+status: published
+title:
+  zh: "Cargo Ship Crane Operator · 奥克兰港岸桥司机"
+  en: "Cargo Ship Crane Operator"
+summary:
+  zh: "Jared Friedman（Snowmaker）用 GPT-6.3 Astra 打造的 3D 港口模拟游戏：坐在奥克兰港岸桥玻璃地板驾驶室中控制小车与起升，吊着 40 英尺集装箱在 30 厘米误差内轻放到定位销上；货物挂在绳索上会摆动，要提前刹车控制钟摆，共五班从清晨到夜晚的作业，手机有简化触控模式。"
+  en: "A 3D crane simulator built with GPT-6.3 Astra: sit in the glass-floored cab of an Oakland ship-to-shore crane, manage the swinging load of 40-foot containers and set each box within 30 cm of its mark across five dawn-to-night jobs, with an assisted phone mode."
+author: snowmaker
+repo:
+  url: https://github.com/snowmaker/cargo-crane-operator
+play:
+  url: https://cargocraneoperator.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/snowmaker--cargo-crane-operator--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - simulation
+  - mobile
+  - touch
+  - mouse
+  - keyboard
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README documents Model: GPT-6.3 Astra (Persistent mode) over 8 prompt turns and publishes prompts/history and the original 2D prototype."
+generation:
+  prompt_url: "https://github.com/snowmaker/cargo-crane-operator/tree/main/prompts/history"
+  turns: 8
+  notes: "Built with GPT-6.3 Astra in one long persistent session over 8 prompt turns."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-23

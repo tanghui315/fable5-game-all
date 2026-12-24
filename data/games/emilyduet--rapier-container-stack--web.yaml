@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--rapier-container-stack--web
+slug: container-stack
+kind: game
+status: published
+title:
+  zh: "货柜叠叠船 · 3D 物理叠箱"
+  en: "Container Stack"
+summary:
+  zh: "EmilyDuet 用 Claude Opus 5.6 + Rapier + Tone.js + Three.js 制作的 3D 物理叠箱游戏：在黄昏港口点一下放开货柜，叠到真实漂浮且会倾斜的船上；连续完美可让浮筒充气稳住船身，还要扛过渡轮掀起的浪，每个货柜加入一层音乐。"
+  en: "A 3D physics stacking game built by EmilyDuet with Claude Opus 5.6, Rapier, Tone.js and Three.js: tap to drop shipping containers onto a boat that really floats and tilts, chain perfect drops to inflate the stabilisers, survive the ferry wake and add a music layer with every container."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/rapier-container-stack
+play:
+  url: https://emilyduet.github.io/rapier-container-stack/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--rapier-container-stack--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - physics
+  - arcade
+  - webaudio
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states the game was made with Claude Opus 5.6 and publishes prompt.txt, build time and test notes in emilyduet/rapier-container-stack."
+generation:
+  prompt_url: "https://github.com/emilyduet/rapier-container-stack/blob/main/prompt.txt"
+  duration_min: 47.9
+  runs: 1
+  notes: "Built with Claude Opus 5.6 in 47m52s; README reports 143,263 output tokens and 405 lines of game code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-22

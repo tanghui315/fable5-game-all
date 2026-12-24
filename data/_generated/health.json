@@ -2939,5 +2939,180 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rapier-tea-truck/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rapier-container-stack/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rapier-ring-toss/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rapier-hoops/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rapier-rooftop-golf/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rapier-mahjong-bowling/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rapier-wrecking-ball/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rapier-wood-tower/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rapier-domino-music/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://cargoshipcaptain.com/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://underthestreetsf.com/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://recyclingsorter.com/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://cargocraneoperator.com/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sfroadzipper.com/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://iammonzurul.github.io/porch-light/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://iammonzurul.github.io/leave-the-porch-light-on/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://devolopereph.github.io/88-keys/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://opus-vs-astra.vercel.app/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://uestc-nad.github.io/llm-scene-arena/rounds/round-01-after-the-rain/chatgpt-astra-6.3/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://uestc-nad.github.io/llm-scene-arena/rounds/round-01-after-the-rain/claude-opus-5-5/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ligerian-labs.github.io/opus-vs-astra/games/opus-v1/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ligerian-labs.github.io/opus-vs-astra/games/astra-v1/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ligerian-labs.github.io/opus-vs-astra/games/opus-v2/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ligerian-labs.github.io/opus-vs-astra/games/astra-v2/": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://edanliahovetsky.github.io/opus-5-6-beforecore-2027-robot/play/index.html": {
+    "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

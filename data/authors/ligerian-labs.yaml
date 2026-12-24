@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: ligerian-labs
+name: "Ligerian Labs"
+github: Ligerian-labs
+x: "ligerianlabs"
+website: "https://ligerianlabs.fr"
+avatar: "https://avatars.githubusercontent.com/u/260176607?v=4"
+claimed: false

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: snowmaker--under-the-street--web
+slug: under-the-street
+kind: game
+status: published
+title:
+  zh: "Under the Street · 旧金山地下管线挖掘"
+  en: "Under the Street"
+summary:
+  zh: "Jared Friedman（Snowmaker）用 GPT-6.3 Astra 打造的实时 3D 挖掘游戏：坐上小型挖掘机驾驶室，用四个液压关节挖出达标沟槽又不能碰裂燃气管；完工后 X 光视图打开街道，展示水管、蓄水池与淘金热沉船，包含五个街区、无尽夜班与挖掘机牛仔竞技。"
+  en: "A real-time 3D browser game built with GPT-6.3 Astra: pilot a mini excavator's four hydraulic joints to dig a trench to grade without cracking the gas main, then open an X-ray view of pipes, cisterns and Gold Rush ships beneath five San Francisco neighborhoods."
+author: snowmaker
+repo:
+  url: https://github.com/snowmaker/under-the-street
+  license: MIT
+play:
+  url: https://underthestreetsf.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/snowmaker--under-the-street--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - simulation
+  - single-file
+  - atmospheric
+controls:
+  - keyboard
+  - gamepad
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README documents Model: Astra 6.3 (gpt-6.3-astra) over 7 prompt turns and publishes prompts/history and the self-contained web/index.html."
+generation:
+  prompt_url: "https://github.com/snowmaker/under-the-street/tree/main/prompts/history"
+  turns: 7
+  notes: "Built with GPT-6.3 Astra over 7 prompt turns; the whole game ships as one self-contained index.html."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-23

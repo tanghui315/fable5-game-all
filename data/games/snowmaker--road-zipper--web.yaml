@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: snowmaker--road-zipper--web
+slug: road-zipper
+kind: game
+status: published
+title:
+  zh: "Road Zipper · 金门大桥移栏车"
+  en: "Road Zipper"
+summary:
+  zh: "Jared Friedman（Snowmaker）用 GPT-6.3 Astra 打造的 3D 驾驶游戏：驾驶金门大桥上的黄色移栏车，把 3,517 块铰接混凝土护栏逐块抬起、平移一条车道再放下，同时两侧车流不断经过；三分钟计时挑战之外还有无计时的 Zen drive 与拍照模式。"
+  en: "A 3D driving game built with GPT-6.3 Astra: drive the yellow Road Zipper truck across the Golden Gate Bridge, lifting 3,517 hinged concrete blocks one lane over while traffic streams past on both sides, with a three-minute challenge and a no-timer Zen drive."
+author: snowmaker
+repo:
+  url: https://github.com/snowmaker/road-zipper
+  license: MIT
+play:
+  url: https://sfroadzipper.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/snowmaker--road-zipper--web/cover.webp
+genre: driving
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - driving
+  - simulation
+  - mobile
+  - touch
+  - keyboard
+  - gamepad
+controls:
+  - keyboard
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README documents Model: gpt-6.3-astra (Astra Persistent mode) over 6 prompt turns and publishes prompts/history."
+generation:
+  prompt_url: "https://github.com/snowmaker/road-zipper/tree/main/prompts/history"
+  turns: 6
+  notes: "Built with GPT-6.3 Astra over 6 prompt turns; touch controls and photo mode included."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-24
+  published_at: 2026-12-23
