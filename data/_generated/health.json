@@ -1,11 +1,4 @@
 {
-  "https://0xcardie.github.io/opus-5.6-submarine/": {
-    "checked_at": "2026-12-24T11:40:27.116Z",
-    "status": "unknown",
-    "http_status": 404,
-    "embeddable": true,
-    "consecutive_failures": 1
-  },
   "https://remix.gg/g/brix-84": {
     "checked_at": "2026-12-24T11:40:27.116Z",
     "status": "ok",
@@ -2096,13 +2089,6 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://rainxinss.github.io/vitreum/": {
-    "checked_at": "2026-12-24T11:40:27.116Z",
-    "status": "broken",
-    "http_status": 404,
-    "embeddable": true,
-    "consecutive_failures": 2
-  },
   "https://patch.gg/games/rehan/ringfall": {
     "checked_at": "2026-12-24T11:40:27.116Z",
     "status": "ok",
@@ -3110,6 +3096,13 @@
   },
   "https://edanliahovetsky.github.io/opus-5-6-beforecore-2027-robot/play/index.html": {
     "checked_at": "2026-12-24T13:25:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sillent-killer.cardie.games/": {
+    "checked_at": "2026-12-24T14:17:50.049Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
