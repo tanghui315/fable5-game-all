@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: floooh--llm-knight-test--web
+slug: sokol-knight
+kind: demo
+status: published
+title:
+  zh: "Sokol Knight · 全代码生成 3D 骑士动画"
+  en: "Sokol Knight"
+summary:
+  zh: "基于 Sokol 头文件与 WebAssembly 的 3D 角色动画技术演示：没有任何素材文件，骑士的网格与动画全部由代码生成；作者说明它由 Claude Opus 5.6 在 Claude Code 中半自动完成、并经人工在结构层面调整，另有带调试 UI 与角色设计器的版本。"
+  en: "A 3D character-animation tech demo running on Sokol headers and WebAssembly: there are no asset files, and the knight's meshes and animations are generated entirely in code. Semi-vibe-coded via Claude Opus 5.6 in Claude Code with human nudging on structure; a debug-UI and character-designer build is also available."
+author: floooh
+repo:
+  url: https://github.com/floooh/llm-knight-test
+  license: Unlicense
+play:
+  url: https://floooh.github.io/llm-knight-test/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/floooh--llm-knight-test--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgl
+  - wasm
+  - animation
+  - procedural
+  - modeling
+  - lighting
+controls:
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README states the demo is semi-vibe-coded via Opus 5.6 and Claude Code, with human nudging and tweaking at the structural and architectural level."
+generation:
+  notes: "WebAssembly build of a Sokol 3D animation test: 351 KB WASM (138 KB gzipped) plus 25 KB JS; no asset files, all meshes and animations generated in code; UI/character-designer build also published."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-23

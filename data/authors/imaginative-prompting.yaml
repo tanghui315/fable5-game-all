@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: imaginative-prompting
+name: Imaginative Prompting
+github: Imaginative-Prompting
+website: https://imaginativeprompting.com
+avatar: https://avatars.githubusercontent.com/u/337144060?v=4
+claimed: false

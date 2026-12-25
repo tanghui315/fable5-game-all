@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: ukslim
+name: ukslim
+github: ukslim
+website: https://john.hartnup.uk
+avatar: https://avatars.githubusercontent.com/u/923002?v=4
+claimed: false

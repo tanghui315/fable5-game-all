@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: imaginative-prompting--opus-5-6-tests--times-square-astra
+slug: times-square-gpt-6-3-astra
+kind: demo
+status: published
+title:
+  zh: "时代广场 3D 重建（GPT-6.3 Astra）"
+  en: "Times Square in a Browser (GPT-6.3 Astra)"
+summary:
+  zh: "Imaginative Prompting 三模型五题对决的 Times Square 回合：GPT-6.3 Astra 与另外两个模型收到同一提示词，用 1 小时 02 分写出可在浏览器中步行、开车的时代广场，真实街区、建筑、招牌与屏幕按真实位置和尺寸摆放；该回合评委把它排在三位之首。页面禁止 iframe 内嵌，请在新窗口打开。"
+  en: "The Times Square round of Imaginative Prompting's three-model, five-prompt test: GPT-6.3 Astra got the same prompt as the other two models and spent 1h 02m coding a live Times Square you can walk and drive around, with real streets, buildings, signs and screens in their real places and sizes. Judges ranked this Times Square first of the three. The page blocks iframes, so it opens in a new tab."
+author: imaginative-prompting
+repo:
+  url: https://github.com/Imaginative-Prompting/opus-5-6-tests
+  path: times-square/gpt-6.3-astra
+  license: MIT
+play:
+  url: https://imaginativeprompting.com/tests/opus-5-6/times-square/astra/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/imaginative-prompting--opus-5-6-tests--times-square-astra/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgl
+  - procedural
+  - shaders
+  - one-prompt
+  - model-duel
+  - exploration
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "Site and repository publish the shared prompt, per-model working times and the source each model left; same five prompts given to Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon."
+generation:
+  prompt_url: https://github.com/Imaginative-Prompting/opus-5-6-tests/tree/main/times-square
+  duration_min: 62
+  runs: 1
+  notes: "Same Times Square prompt for all three models; code-drawn scene, no video generator or footage. The host page sends X-Frame-Options: DENY and CSP frame-ancestors 'none', so embeddable is false."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-22

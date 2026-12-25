@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ukslim--eigengrau--web
+slug: eigengrau
+kind: demo
+status: published
+title:
+  zh: "EIGENGRAU · 无尽迷幻生成演示"
+  en: "EIGENGRAU"
+summary:
+  zh: "一场没有尽头的迷幻生成演示：鲸鱼、教堂、分形、跳舞的猫与现场合成的音乐，全部在你按下任意键后由浏览器实时计算、即兴生长。空格切到下一幕、S 换风格、W 扭曲、P 存明信片、N 换新宇宙、F 全屏、M 静音；含强闪光与快速运动。作者把它当作一次实验：把一段小而大胆的提示词与充分自由交给 Claude Opus 5.6 会得到什么。"
+  en: "An endless psychedelic demo that makes itself up as it goes: whales, cathedrals, fractals, dancing cats and live music, all computed in your browser after you click or press any key. Space jumps to the next shot, S changes style, W warps, P saves a postcard, N starts a new universe, F goes fullscreen and M mutes; contains flashing light and rapid motion. The author frames it as an experiment in what Claude Opus 5.6 does with a small, ambitious prompt and free rein."
+author: ukslim
+repo:
+  url: https://github.com/ukslim/eigengrau
+  license: Unlicense
+play:
+  url: https://john.hartnup.uk/eigengrau/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ukslim--eigengrau--web/cover.webp
+genre: experimental
+tags:
+  - webgl
+  - webgl2
+  - shaders
+  - procedural-generation
+  - webaudio
+  - music
+  - keyboard
+  - mouse
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "README states it is an experiment with Claude Opus 5.6, quotes the original brief and links a ten-minute making-of; repository ships the TypeScript/WebGL2 source."
+generation:
+  notes: "Endless generative WebGL2 demo with live audio and postcard export; flashing-light warning. Built with Vite and TypeScript, no JS framework."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-23

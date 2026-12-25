@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: grantbrick--sauga-mile--web
+slug: sauga-mile
+kind: game
+status: published
+title:
+  zh: "Sauga Mile: Beat the Architect · 午夜一英里街赛"
+  en: "Sauga Mile: Beat the Architect"
+summary:
+  zh: "午夜一点，加拿大密西沙加 Burnhamthorpe 路真实的一英里街道：驾驶三辆可选赛车，用程序化墨线/赛璐珞着色、合成器配乐与 OpenStreetMap 建筑轮廓，在迎面车流、横街事件和道具之间冲刺，挑战 29.00 秒的对手目标。单文件约 1.4 MB 的 Three.js 街机赛车，由 Claude Opus 5.6 在两个 Claude Code 会话中完成并附带引擎内 30 秒预告片。"
+  en: "One real mile of Burnhamthorpe Road in Mississauga at 1 a.m.: drive three selectable cars through procedural ink-line cel shading, synthesized synthwave audio and OpenStreetMap building footprints, weaving through oncoming traffic, cross-street events and power-ups toward a 29.00-second rival time. A single-file ~1.4 MB Three.js arcade racer built in two Claude Code sessions with Claude Opus 5.6, complete with an in-engine 30-second trailer."
+author: grantbrick
+repo:
+  url: https://github.com/GrantBrick/sauga-mile
+  license: MIT
+play:
+  url: https://komkov.ca/sauga-mile/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/grantbrick--sauga-mile--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - racing
+  - driving
+  - arcade
+  - single-file
+  - shaders
+  - webaudio
+  - keyboard
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README states the game and its trailer were built in two Claude Code sessions with Opus 5.6 and audited for mobile memory with Antigravity and Codex."
+generation:
+  tool: claude-code
+  notes: "Single 1.4 MB HTML bundle with procedural ink/cel shaders, OSM footprints, synthesized engine audio and an in-engine 30-second trailer; 3 cars, traffic, cross-street events, power-ups and rival target time."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

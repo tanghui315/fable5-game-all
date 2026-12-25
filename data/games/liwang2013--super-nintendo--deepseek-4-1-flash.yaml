@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: liwang2013--super-nintendo--deepseek-4-1-flash
+slug: super-nintendo-deepseek-4-1
+kind: game
+status: published
+title:
+  zh: "程序化 3D 主题世界 · 超级任天堂世界（DeepSeek V4.1 Flash 1017，非官方粉丝概念）"
+  en: "Procedural Theme World: Super Nintendo World (DeepSeek V4.1 Flash 1017, unofficial fan concept)"
+summary:
+  zh: "六模型同题 3D 主题公园对决中 DeepSeek V4.1 Flash 1017 的单文件成品：58 KB / 1,707 行，带中文界面的程序化主题公园生成器与金币、钥匙、堡垒小游戏，可在编辑器里实时改地形、分区、主题、灯光和镜头；three.js r160 从 CDN 加载，已知金币数量滑杆打开时显示 NaN。非官方粉丝概念，与任天堂、环球无关。"
+  en: "DeepSeek V4.1 Flash 1017's single-file build from a six-model same-prompt 3D theme park duel: a 58 KB / 1,707-line procedural park generator with a Chinese interface, live terrain, zone, theme, light and camera editor and the coin, key and fortress mini-game. Loads three.js r160 from a CDN; its coin-count slider is known to read NaN on open. Unofficial fan concept, not affiliated with Nintendo or Universal."
+author: liwang2013
+repo:
+  url: https://github.com/liwang2013/super-nintendo
+  path: deepseek-v4.1-flash-1017.html
+play:
+  url: https://liwang2013.github.io/super-nintendo/deepseek-v4.1-flash-1017.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/liwang2013--super-nintendo--deepseek-4-1-flash/cover.webp
+genre: sandbox
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - procedural-generation
+  - sandbox
+  - single-file
+  - one-prompt
+  - model-duel
+  - platformer
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: deepseek-4.1
+  evidence: L3
+  evidence_notes: "README publishes prompt.md, the shared brief, per-model file size and line count, and every model output as generated (only filenames changed)."
+generation:
+  prompt_url: https://github.com/liwang2013/super-nintendo/blob/main/prompt.md
+  runs: 1
+  notes: "Same prompt across six models. DeepSeek V4.1 Flash 1017 build: 58.0 KB, 1,707 lines, three.js r160 from CDN, Chinese UI."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

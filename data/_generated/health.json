@@ -3275,5 +3275,194 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://ammosu.github.io/opus56-whalefall-ship/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ammosu.github.io/opus56-paddy-season/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ammosu.github.io/opus56-last-mower/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/sing-in-tune/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mieruko.github.io/thinking-levels/last-light/low/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mieruko.github.io/thinking-levels/last-light/max/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://thetokendesk.github.io/3d-games/games/gnome-wrecker.html": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://thetokendesk.github.io/3d-games/games/wake-rush.html": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://thetokendesk.github.io/3d-games/games/bloomblade.html": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://thetokendesk.github.io/3d-games/games/skybreaker.html": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://liwang2013.github.io/super-nintendo/claude-opus-5.6.html": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://liwang2013.github.io/super-nintendo/claude-sonnet-5.6.html": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://liwang2013.github.io/super-nintendo/deepseek-v4.1-flash-1017.html": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://liwang2013.github.io/super-nintendo/gemini-4-neon.html": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://liwang2013.github.io/super-nintendo/muse-spark-1.3.html": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://floooh.github.io/llm-knight-test/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://remcoconsten.github.io/GutterFunk/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://starknightt.github.io/nine-lives-home/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://komkov.ca/sauga-mile/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://arminkhaleghirod.github.io/firing-order-3d/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://john.hartnup.uk/eigengrau/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://imaginativeprompting.com/tests/opus-5-6/times-square/opus/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://imaginativeprompting.com/tests/opus-5-6/times-square/astra/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://imaginativeprompting.com/tests/opus-5-6/times-square/gemini/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://olliwn.github.io/joulu26/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tomreilly.dev/out-on-a-limb/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tomreilly.dev/deep-dive/": {
+    "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

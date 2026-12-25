@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: arminkhaleghirod--firing-order-3d--web
+slug: firing-order-3d
+kind: demo
+status: published
+title:
+  zh: "Firing Order 3D · 浏览器引擎模拟器"
+  en: "Firing Order 3D"
+summary:
+  zh: "在浏览器里用真实零件拼一台引擎：选凸轮、排气歧管与点火顺序，听它发火、调校、上路，再看哪里先撑不住。没有任何音频采样，声音来自每秒 96,000 次对每个气缸燃气与管路压力波的实时模拟；由 Claude Opus 5.6 按作者提示与反馈写成，灵感来自 Meenic 的终端程序 Firing Order。"
+  en: "Build an engine from real parts in your browser: pick cams, headers and firing order, hear it run, tune it, drive it and find out what breaks first. There are no audio samples — every sound is computed live by simulating gas in each cylinder and pressure waves in every pipe 96,000 times a second. Code written by Claude Opus 5.6 from the author's prompts and feedback, inspired by Meenic's terminal Firing Order."
+author: arminkhaleghirod
+repo:
+  url: https://github.com/arminkhaleghirod/firing-order-3d
+  license: MIT
+play:
+  url: https://arminkhaleghirod.github.io/firing-order-3d/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/arminkhaleghirod--firing-order-3d--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - wasm
+  - webaudio
+  - simulation
+  - physics
+  - sound-design
+  - procedural
+  - mouse
+  - keyboard
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README states the code was written by Claude Opus 5.6 from the author's prompts and feedback."
+generation:
+  notes: "Browser 3D engine builder and dyno toy: real engine parts, live simulated cylinder/pressure-wave audio with no samples, tune-and-drive loop; based on Meenic/firing-order (terminal C++ sim)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

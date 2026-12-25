@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: thetokendesk--3d-games--wake-rush
+slug: wake-rush
+kind: game
+status: published
+title:
+  zh: "Wake Rush · 动力艇竞速"
+  en: "Wake Rush"
+summary:
+  zh: "The Token Desk 四模型同题 3D 游戏对决中 GPT-6.3 Astra（max 推理，Codex，35 分钟）的作品：三条赛道的动力艇竞速，与五名对手缠斗两圈，靠浮标间滑行、尾流与空中桶滚加速，还能和自己的幽灵船再赛一场；本作无音效，支持键盘与触屏。"
+  en: "GPT-6.3 Astra's build (max effort in Codex, 35 minutes) from The Token Desk's same-prompt four-model 3D game duel: powerboat racing across three courses against five rivals over two laps, using buoy gates, slipstream, ramps and mid-air barrel rolls to boost, then racing your own ghost; this build has no sound and supports keyboard and touch."
+author: thetokendesk
+repo:
+  url: https://github.com/thetokendesk/3d-games
+  path: games/wake-rush.html
+play:
+  url: https://thetokendesk.github.io/3d-games/games/wake-rush.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/thetokendesk--3d-games--wake-rush/cover.webp
+  preview: media/thetokendesk--3d-games--wake-rush/preview.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - single-file
+  - one-prompt
+  - model-duel
+  - racing
+  - water
+  - arcade
+  - keyboard
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README publishes the exact 40-minute, one-try prompt and shared rules, each model's effort and tool, build times, and the unmodified HTML outputs (one link line added)."
+generation:
+  prompt_url: https://github.com/thetokendesk/3d-games#the-prompt
+  tool: codex
+  duration_min: 35
+  runs: 1
+  notes: "Same single-file prompt for four models, 40-minute limit, one try each, no follow-up messages; three.js r170 from jsDelivr. GPT-6.3 Astra max effort; no sound in this build."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

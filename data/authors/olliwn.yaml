@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: olliwn
+name: Olliwn
+github: Olliwn
+website: null
+avatar: https://avatars.githubusercontent.com/u/116078531?v=4
+claimed: false

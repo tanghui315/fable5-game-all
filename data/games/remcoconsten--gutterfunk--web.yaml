@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: remcoconsten--gutterfunk--web
+slug: gutterfunk
+kind: game
+status: published
+title:
+  zh: "Gutter Funk · 圣诞保龄球"
+  en: "Gutter Funk"
+summary:
+  zh: "一张圣诞贺卡里藏着的物理保龄球游戏：五条球道、cannon-es 真实物理与一把横在球道上的椅子。拖球对准、加旋转、蓄力投出，角落开关可把贺卡切回正常球馆；支持鼠标与手机触屏，由 Claude Opus 5.6 编写代码。"
+  en: "A Christmas card with a physics bowling game hidden inside: five lanes, cannon-es physics and one chair in the way. Drag the ball, add curve and hold for power to throw; a corner switch turns the card back into a bowling alley. Supports mouse and phone touch; code by Claude Opus 5.6."
+author: remcoconsten
+repo:
+  url: https://github.com/RemcoConsten/GutterFunk
+play:
+  url: https://remcoconsten.github.io/GutterFunk/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/remcoconsten--gutterfunk--web/cover.webp
+genre: sports
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - physics
+  - casual
+  - single-player
+  - mouse
+  - touch
+  - mobile
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README states: \"A game by Remco Consten. Code by Claude Opus 5.6, which has never held a bowling ball.\""
+generation:
+  notes: "Five-lane three.js + cannon-es bowling game with a Christmas-card opening and a chair obstacle; mouse, touch and installable-PWA builds."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-22

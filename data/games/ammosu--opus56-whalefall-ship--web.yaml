@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ammosu--opus56-whalefall-ship--web
+slug: whalefall-ship
+kind: game
+status: published
+title:
+  zh: "鯨骸礁"
+  en: "Whale-fall Shipwreck"
+summary:
+  zh: "潛入墜在珊瑚礁上的巨大星艦殘骸：沿艦身下潛，在頭燈、閃燈與推進器之間權衡光線和噪音，尋回艦員留下的四支控制棒，喚醒艦艏反應核，再決定讓巨艦重新啟動，或把電留給這片礁。燈光與聲音會引來深海生物，Claude Opus 5.6 以 three.js 寫成的第一人稱深海探索遊戲。"
+  en: "Dive into a colossal starship wreck lying on a coral reef: descend the hull balancing headlamp, flares and thrusters against noise, recover the four control rods the crew left behind, wake the reactor in the bow and decide whether to restart the ship or leave the power to the reef. Light and sound attract deep-sea creatures in this first-person three.js exploration game written by Claude Opus 5.6."
+author: ammosu
+repo:
+  url: https://github.com/ammosu/opus56-whalefall-ship
+play:
+  url: https://ammosu.github.io/opus56-whalefall-ship/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ammosu--opus56-whalefall-ship--web/cover.webp
+genre: adventure
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - exploration
+  - water
+  - atmospheric
+  - single-player
+  - keyboard
+  - mouse
+  - gamepad
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - gamepad
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description and README state the game was written in three.js by Claude Opus 5.6."
+generation:
+  notes: "First-person deep-sea dive with a guided first run; light/noise awareness, photo mode, keyboard/mouse, gamepad and touch controls."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

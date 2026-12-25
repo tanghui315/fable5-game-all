@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: thom-reilly--opus-demos--out-on-a-limb
+slug: out-on-a-limb
+kind: game
+status: published
+title:
+  zh: "Out on a Limb · 橡树上的松鼠"
+  en: "Out on a Limb"
+summary:
+  zh: "住在橡树洞里的松鼠，要去林间取回十一颗橡子：在两棵橡树之间跳跃、保持在高处、连跳得分，摔下去就结束这一趟；可切到飞鸟或步行的人类，也有白天、雾天与月夜。WASD 奔跑、Shift 冲刺、空格跳跃、鼠标环顾，支持触屏；由 Claude Opus 5.6 制作的代码绘图 3D 作品（three.js，木材取自一部开源代码动画）。"
+  en: "A squirrel living in an oak hollow must fetch eleven acorns from the wood: leap tree to tree, stay high, chain jumps for points and avoid a long fall. Switch to bird or human mode and play by day, in fog or by moonlight. WASD runs, Shift sprints, Space leaps, the mouse looks, with touch controls on phones; a code-drawn 3D piece made with Claude Opus 5.6 (three.js, with wood from an open-source code-made film)."
+author: thom-reilly
+repo:
+  url: https://github.com/thom-reilly/opus-demos
+  path: out-on-a-limb
+  license: MIT
+play:
+  url: https://tomreilly.dev/out-on-a-limb/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/thom-reilly--opus-demos--out-on-a-limb/cover.webp
+genre: platformer
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - exploration
+  - atmospheric
+  - procedural
+  - keyboard
+  - mouse
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description and demos page state these 3D and physics demos were built by Claude Opus 5.6; source code and agent prompts are published per demo."
+generation:
+  notes: "Three playable species modes, weather/time variants, eleven acorns and score chaining; three.js, code-drawn except credited wood asset from an open-source code-made film."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-23

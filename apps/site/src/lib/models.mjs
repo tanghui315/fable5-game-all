@@ -111,6 +111,13 @@ export const MODEL_CATALOG = {
     vendor: 'Moonshot AI',
     aliases: ['kimi k3.1 pro', 'kimi 3.1 pro', 'kimi k3.1', 'kimi 3.1', 'kimi-3.1', 'kimi-k3.1'],
   },
+  'muse-spark-1.3': {
+    id: 'muse-spark-1.3',
+    displayName: 'Muse Spark 1.3',
+    shortName: 'Muse Spark 1.3',
+    vendor: 'Meta',
+    aliases: ['muse spark 1.3', 'muse-spark-1.3', 'muse spark', 'muse-spark'],
+  },
 };
 
 function fallbackDisplayName(modelId) {

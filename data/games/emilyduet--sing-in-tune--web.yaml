@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--sing-in-tune--web
+slug: sing-in-tune
+kind: game
+status: published
+title:
+  zh: "唱準一點"
+  en: "Sing in Tune"
+summary:
+  zh: "吉他和烏克麗麗調音器，加上一個「你唱多高、紙飛機就飛多高」的練唱遊戲：麥克風只在裝置端以手寫音高偵測與諧波模型分析，紙飛機跟著你的音高在 3D 五線譜穿環；內含 7 首公有領域老歌，先量你的音域再整首移調，最後畫出哪些音偏高或偏低。Claude Opus 5.6 製作的 three.js 音樂遊戲。"
+  en: "A guitar and ukulele tuner plus a pitch-training game where a paper plane flies at the pitch you sing, threading rings on a 3D staff. On-device hand-written pitch detection and a harmonic model keep audio local; seven public-domain songs transpose to your range and chart the notes you sang sharp or flat. A three.js music game made by Claude Opus 5.6."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/sing-in-tune
+  license: CC-BY-NC-4.0
+play:
+  url: https://emilyduet.github.io/sing-in-tune/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--sing-in-tune--web/cover.webp
+genre: music
+tags:
+  - webaudio
+  - music
+  - threejs
+  - webgl
+  - mobile
+  - touch
+  - single-file
+controls:
+  - touch
+  - mouse
+  - keyboard
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository description and README state the page was made by Claude Opus 5.6; prompt.txt, design-notes.md and the unmodified index.html are published in the repository."
+generation:
+  prompt_url: https://github.com/emilyduet/sing-in-tune/blob/main/prompt.txt
+  notes: "Guitar/ukulele tuner plus pitch-training game; hand-written pitch detector (MPM candidates + harmonic model), auto transpose, latency alignment, seven public-domain songs; audio never leaves the device."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: remcoconsten
+name: Remco Consten
+github: RemcoConsten
+website: null
+avatar: https://avatars.githubusercontent.com/u/35838427?v=4
+claimed: false

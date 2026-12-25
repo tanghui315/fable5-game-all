@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: starknightt--nine-lives-home--web
+slug: nine-lives-home
+kind: game
+status: published
+title:
+  zh: "Nine Lives Home · 九命回家"
+  en: "Nine Lives Home"
+summary:
+  zh: "搬家那天，橘猫在最后一只纸箱里睡着，箱子从卡车上掉了下来——它要穿过整座城市走回家。五关、五个首领、十五只隐藏纸箱与一个结局，约十五分钟；全程无文字叙事，像素画、动画与每一个音符都由代码生成，单文件 index.html。由 Claude Opus 5.6 在 Claude Code 中按公开的 PROMPT.md 制作。"
+  en: "On moving day the orange cat is asleep in the last cardboard box, the box falls off the truck, and the cat has to cross a whole city to get home. Five levels, five bosses, fifteen hidden cardboard boxes and an ending in about fifteen minutes, with no words in the story; every pixel, animation and note is generated in code in one index.html. Built by Claude Opus 5.6 in Claude Code from the published PROMPT.md."
+author: starknightt
+repo:
+  url: https://github.com/StarKnightt/nine-lives-home
+  license: MIT
+play:
+  url: https://starknightt.github.io/nine-lives-home/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/starknightt--nine-lives-home--web/cover.webp
+genre: platformer
+tags:
+  - pixel-art
+  - platformer
+  - boss-fight
+  - single-file
+  - procedural
+  - atmospheric
+  - cozy
+  - keyboard
+  - gamepad
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - gamepad
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states Claude Opus 5.6 built it in Claude Code from the brief in PROMPT.md; the full prompt and the single-file game output are published in the repository."
+generation:
+  prompt_url: https://github.com/StarKnightt/nine-lives-home/blob/main/PROMPT.md
+  tool: claude-code
+  runs: 1
+  notes: "Pixel-art platformer with nine bell lives, five bosses, fifteen hidden boxes that alter the ending and per-browser saved progress; all art and audio generated in code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

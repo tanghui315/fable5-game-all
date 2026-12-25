@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: thetokendesk
+name: The Token Desk
+github: thetokendesk
+website: https://thetokendesk.github.io/3d-games/
+avatar: https://avatars.githubusercontent.com/u/353394016?v=4
+claimed: false

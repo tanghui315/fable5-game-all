@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: liwang2013--super-nintendo--muse-spark-1-3
+slug: super-nintendo-muse-spark-1-3
+kind: game
+status: published
+title:
+  zh: "程序化 3D 主题世界 · 超级任天堂世界（Muse Spark 1.3，非官方粉丝概念）"
+  en: "Procedural Theme World: Super Nintendo World (Muse Spark 1.3, unofficial fan concept)"
+summary:
+  zh: "六模型同题 3D 主题公园对决中 Meta Muse Spark 1.3 的单文件成品：578.8 KB / 4,101 行，可离线运行，含程序化多层主题公园、实时编辑器与金币、钥匙、堡垒小游戏；three.js r170，已知熔岩与丛林主题会切到夜晚且画面偏暗。非官方粉丝概念，与任天堂、环球无关。"
+  en: "Meta Muse Spark 1.3's single-file build from a six-model same-prompt 3D theme park duel: a 578.8 KB / 4,101-line procedural park generator with live editor and the coin, key and fortress mini-game, working offline with three.js r170. Its lava and jungle themes are known to switch to night and look very dark. Unofficial fan concept, not affiliated with Nintendo or Universal."
+author: liwang2013
+repo:
+  url: https://github.com/liwang2013/super-nintendo
+  path: muse-spark-1.3.html
+play:
+  url: https://liwang2013.github.io/super-nintendo/muse-spark-1.3.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/liwang2013--super-nintendo--muse-spark-1-3/cover.webp
+genre: sandbox
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - procedural-generation
+  - sandbox
+  - single-file
+  - one-prompt
+  - model-duel
+  - platformer
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: muse-spark-1.3
+  evidence: L3
+  evidence_notes: "README publishes prompt.md, the shared brief, per-model file size and line count, and every model output as generated (only filenames changed)."
+generation:
+  prompt_url: https://github.com/liwang2013/super-nintendo/blob/main/prompt.md
+  runs: 1
+  notes: "Same prompt across six models. Muse Spark 1.3 (Meta) build: 578.8 KB, 4,101 lines, three.js r170, works offline."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

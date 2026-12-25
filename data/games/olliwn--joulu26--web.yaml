@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: olliwn--joulu26--web
+slug: joulu26
+kind: game
+status: published
+title:
+  zh: "Korvatunturi · 圣诞老人的雪橇"
+  en: "Korvatunturi · Santa's Sleigh"
+summary:
+  zh: "驾驶或飞行一支四只驯鹿拉的雪橇，穿过微缩 3D 拉普兰：精灵在 Korvatunturi 玩具厂装礼物，每趟从村里出发，跟着灯笼与金色箭头依次到 Rovaniemi、Sodankylä、Kemijärvi 完成 3、4、5 次投递。WASD/方向键驾驶、空格起飞、Shift 加速、E 投递，支持触屏；作者称这是「Astra 6.3 的 2026 圣诞游戏」。"
+  en: "Drive or fly a team of four reindeer across a miniature 3D Lapland: elves load presents at the Korvatunturi toy factory, and each trip starts in the village before following lanterns and a gold arrow to Rovaniemi, Sodankylä and Kemijärvi for three, four and five deliveries. WASD or arrows drive, Space climbs, Shift boosts, E delivers, with touch controls on phones; the author calls it a 2026 Christmas game à la Astra 6.3."
+author: olliwn
+repo:
+  url: https://github.com/Olliwn/joulu26
+play:
+  url: https://olliwn.github.io/joulu26/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/olliwn--joulu26--web/cover.webp
+genre: adventure
+tags:
+  - 3d
+  - webgl
+  - webgl2
+  - flight
+  - driving
+  - snow
+  - casual
+  - keyboard
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "Repository description calls the project \"joulupeli 26 a la Astra 6.3\"; README credits Astra (GPT-6.3)."
+generation:
+  notes: "Three delivery runs across a fictional miniature Lapland in WebGL 2; presents, lanterns and gold arrow route, touch thumbstick and on-screen Fly/Land/Boost/Deliver buttons."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

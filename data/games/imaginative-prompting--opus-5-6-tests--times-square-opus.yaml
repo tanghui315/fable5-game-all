@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: imaginative-prompting--opus-5-6-tests--times-square-opus
+slug: times-square-opus-5-6
+kind: demo
+status: published
+title:
+  zh: "时代广场 3D 重建（Claude Opus 5.6）"
+  en: "Times Square in a Browser (Claude Opus 5.6)"
+summary:
+  zh: "Imaginative Prompting 三模型五题对决的 Times Square 回合：Claude Opus 5.6 收到「尽可能一比一复刻纽约时代广场并实时运行」的同一提示词，花 3 小时 51 分用代码搭出可步行、可开车、带真实车流与人流的街道场景。该页面发送 X-Frame-Options: DENY 与 frame-ancestors 'none'，无法内嵌，请在新窗口打开。"
+  en: "The Times Square round of Imaginative Prompting's three-model, five-prompt test: Claude Opus 5.6 received the same prompt to recreate Times Square as close to one-to-one as possible and run live in a browser, and spent 3h 51m coding a street scene you can walk and drive with traffic and foot traffic. The page sends X-Frame-Options: DENY and frame-ancestors 'none', so it cannot be embedded and opens in a new tab."
+author: imaginative-prompting
+repo:
+  url: https://github.com/Imaginative-Prompting/opus-5-6-tests
+  path: times-square/opus
+  license: MIT
+play:
+  url: https://imaginativeprompting.com/tests/opus-5-6/times-square/opus/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/imaginative-prompting--opus-5-6-tests--times-square-opus/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgl
+  - procedural
+  - shaders
+  - one-prompt
+  - model-duel
+  - exploration
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Site and repository publish the shared prompt, per-model working times and the source each model left; same five prompts given to Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon."
+generation:
+  prompt_url: https://github.com/Imaginative-Prompting/opus-5-6-tests/tree/main/times-square
+  duration_min: 231
+  runs: 1
+  notes: "Same Times Square prompt for all three models; code-drawn scene, no video generator or footage. The host page sends X-Frame-Options: DENY and CSP frame-ancestors 'none', so embeddable is false."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-22

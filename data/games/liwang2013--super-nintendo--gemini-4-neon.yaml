@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: liwang2013--super-nintendo--gemini-4-neon
+slug: super-nintendo-gemini-4-neon
+kind: game
+status: published
+title:
+  zh: "程序化 3D 主题世界 · 超级任天堂世界（Gemini 4 Neon，非官方粉丝概念）"
+  en: "Procedural Theme World: Super Nintendo World (Gemini 4 Neon, unofficial fan concept)"
+summary:
+  zh: "六模型同题 3D 主题公园对决中 Gemini 4 Neon 的单文件成品：164.6 KB / 4,214 行的程序化主题公园生成器，含多层地形、主题切换、实时编辑器与金币、钥匙、堡垒小游戏；three.js r170 从 CDN 加载。非官方粉丝概念，与任天堂、环球无关。"
+  en: "Gemini 4 Neon's single-file build from a six-model same-prompt 3D theme park duel: a 164.6 KB / 4,214-line procedural park generator with multi-level terrain, theme switching, a live editor and the coin, key and fortress mini-game. Loads three.js r170 from a CDN. Unofficial fan concept, not affiliated with Nintendo or Universal."
+author: liwang2013
+repo:
+  url: https://github.com/liwang2013/super-nintendo
+  path: gemini-4-neon.html
+play:
+  url: https://liwang2013.github.io/super-nintendo/gemini-4-neon.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/liwang2013--super-nintendo--gemini-4-neon/cover.webp
+genre: sandbox
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - procedural-generation
+  - sandbox
+  - single-file
+  - one-prompt
+  - model-duel
+  - platformer
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gemini-neon-4
+  evidence: L3
+  evidence_notes: "README publishes prompt.md, the shared brief, per-model file size and line count, and every model output as generated (only filenames changed)."
+generation:
+  prompt_url: https://github.com/liwang2013/super-nintendo/blob/main/prompt.md
+  runs: 1
+  notes: "Same prompt across six models. Gemini 4 Neon build: 164.6 KB, 4,214 lines, three.js r170 from CDN."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: imaginative-prompting--opus-5-6-tests--times-square-gemini
+slug: times-square-gemini-4-neon
+kind: demo
+status: published
+title:
+  zh: "时代广场 3D 重建（Gemini 4 Neon）"
+  en: "Times Square in a Browser (Gemini 4 Neon)"
+summary:
+  zh: "Imaginative Prompting 三模型五题对决的 Times Square 回合：Gemini 4 Neon 仅用 39 分钟便完成同一提示词的浏览器时代广场——可步行、开车、带车流人流与天气的实时街区；页面发送 X-Frame-Options: DENY 与 frame-ancestors 'none'，无法内嵌，请在新窗口打开。"
+  en: "The Times Square round of Imaginative Prompting's three-model, five-prompt test: Gemini 4 Neon finished the same browser Times Square prompt in just 39 minutes, delivering a live neighborhood you can walk and drive with traffic, pedestrians and weather. The page sends X-Frame-Options: DENY and frame-ancestors 'none', so it opens in a new tab."
+author: imaginative-prompting
+repo:
+  url: https://github.com/Imaginative-Prompting/opus-5-6-tests
+  path: times-square/gemini-4-neon
+  license: MIT
+play:
+  url: https://imaginativeprompting.com/tests/opus-5-6/times-square/gemini/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/imaginative-prompting--opus-5-6-tests--times-square-gemini/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgl
+  - procedural
+  - shaders
+  - one-prompt
+  - model-duel
+  - exploration
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gemini-neon-4
+  evidence: L3
+  evidence_notes: "Site and repository publish the shared prompt, per-model working times and the source each model left; same five prompts given to Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon."
+generation:
+  prompt_url: https://github.com/Imaginative-Prompting/opus-5-6-tests/tree/main/times-square
+  duration_min: 39
+  runs: 1
+  notes: "Same Times Square prompt for all three models; code-drawn scene, no video generator or footage. The host page sends X-Frame-Options: DENY and CSP frame-ancestors 'none', so embeddable is false."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-22

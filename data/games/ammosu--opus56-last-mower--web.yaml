@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ammosu--opus56-last-mower--web
+slug: last-mower
+kind: game
+status: published
+title:
+  zh: "最後一台除草機"
+  en: "The Last Mower"
+summary:
+  zh: "森林贏了兩百年，被吞沒的台灣城市只剩一台小機器人還在上班：中樞每天派工「清除植被」，但割或不割會改變水分、溫度、塵土、蟲鳥與植被，也改變結局。全模擬的草地、自由割草模式與相片模式，Claude Opus 5.6 以 three.js 寫成，支援鍵鼠、手把與觸控。"
+  en: "Two hundred years after the forest won, one small robot is still on the clock in a Taiwanese city swallowed by trees: headquarters orders the vegetation cleared every day, but mowing or sparing it shifts water, temperature, dust, insects and the ending. A fully simulated lawn with free-mow and photo modes, written in three.js by Claude Opus 5.6 with keyboard/mouse, gamepad and touch controls."
+author: ammosu
+repo:
+  url: https://github.com/ammosu/opus56-last-mower
+play:
+  url: https://ammosu.github.io/opus56-last-mower/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ammosu--opus56-last-mower--web/cover.webp
+genre: adventure
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - exploration
+  - simulation
+  - procedural
+  - atmospheric
+  - single-player
+  - keyboard
+  - mouse
+  - gamepad
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - gamepad
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description and README state the game was written in three.js by Claude Opus 5.6."
+generation:
+  notes: "Ecological mowing adventure with simulated 0.2 m grass cells, moisture/temperature/dust feedback, guided first run, autosave, free-mow and photo modes."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

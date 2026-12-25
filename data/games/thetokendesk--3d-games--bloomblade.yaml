@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: thetokendesk--3d-games--bloomblade
+slug: bloomblade
+kind: game
+status: published
+title:
+  zh: "Bloomblade · 斩暗生花"
+  en: "Bloomblade"
+summary:
+  zh: "The Token Desk 四模型同题 3D 游戏对决中 Claude Sonnet 5.6（max 推理，Claude Code，27 分钟）的作品：在一颗小小星球上冲刺斩击暗影怪「gloomling」，冲刺中无敌、斩到目标就不耗次数，连续冲刺把连击续下去，让每倒下的一只都化成花，撑过 15 波后可进入无尽模式。"
+  en: "Claude Sonnet 5.6's build (max effort in Claude Code, 27 minutes) from The Token Desk's same-prompt four-model 3D game duel: dash-slash the gloomlings on a tiny planet, where a dash that cuts something is free, you cannot be hurt mid-dash and every fallen foe leaves flowers. Survive 15 waves, pick a blessing, then keep blooming in endless mode."
+author: thetokendesk
+repo:
+  url: https://github.com/thetokendesk/3d-games
+  path: games/bloomblade.html
+play:
+  url: https://thetokendesk.github.io/3d-games/games/bloomblade.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/thetokendesk--3d-games--bloomblade/cover.webp
+genre: action
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - single-file
+  - one-prompt
+  - model-duel
+  - arcade
+  - action
+  - keyboard
+  - mouse
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: sonnet-5.6
+  evidence: L3
+  evidence_notes: "README publishes the exact 40-minute, one-try prompt and shared rules, each model's effort and tool, build times, and the unmodified HTML outputs (one link line added)."
+generation:
+  prompt_url: https://github.com/thetokendesk/3d-games#the-prompt
+  tool: claude-code
+  duration_min: 27
+  runs: 1
+  notes: "Same single-file prompt for four models, 40-minute limit, one try each, no follow-up messages; three.js r170 from jsDelivr. Sonnet 5.6 max effort."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

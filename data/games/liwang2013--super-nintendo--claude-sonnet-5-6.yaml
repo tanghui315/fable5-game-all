@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: liwang2013--super-nintendo--claude-sonnet-5-6
+slug: super-nintendo-sonnet-5-6
+kind: game
+status: published
+title:
+  zh: "程序化 3D 主题世界 · 超级任天堂世界（Claude Sonnet 5.6，非官方粉丝概念）"
+  en: "Procedural Theme World: Super Nintendo World (Sonnet 5.6, unofficial fan concept)"
+summary:
+  zh: "六模型同题 3D 主题公园对决中 Claude Sonnet 5.6 的单文件成品：25 KB / 224 行的轻量版程序化主题公园生成器，可改地形、分区、主题、灯光与镜头并试玩金币、钥匙与堡垒小游戏；three.js r128 从 CDN 加载，已知 Regenerate 按钮被面板边缘裁切。非官方粉丝概念，与任天堂、环球无关。"
+  en: "Claude Sonnet 5.6's single-file build from a six-model same-prompt 3D theme park duel: a lean 25 KB / 224-line procedural park generator with live terrain, zone, theme, light and camera controls plus the coin, key and fortress mini-game. Loads three.js r128 from a CDN; the Regenerate button is known to be clipped by the panel edge. Unofficial fan concept, not affiliated with Nintendo or Universal."
+author: liwang2013
+repo:
+  url: https://github.com/liwang2013/super-nintendo
+  path: claude-sonnet-5.6.html
+play:
+  url: https://liwang2013.github.io/super-nintendo/claude-sonnet-5.6.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/liwang2013--super-nintendo--claude-sonnet-5-6/cover.webp
+genre: sandbox
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - procedural-generation
+  - sandbox
+  - single-file
+  - one-prompt
+  - model-duel
+  - platformer
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: sonnet-5.6
+  evidence: L3
+  evidence_notes: "README publishes prompt.md, the shared brief, per-model file size and line count, and every model output as generated (only filenames changed)."
+generation:
+  prompt_url: https://github.com/liwang2013/super-nintendo/blob/main/prompt.md
+  runs: 1
+  notes: "Same prompt across six models. Sonnet 5.6 build: 25.0 KB, 224 lines, three.js r128 from CDN."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

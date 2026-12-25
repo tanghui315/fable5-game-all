@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mieruko--thinking-levels--last-light-max
+slug: last-light-max
+kind: game
+status: published
+title:
+  zh: "Last Light · 守灯塔（Max 档）"
+  en: "Last Light (Opus 5.6 Max)"
+summary:
+  zh: "Claude Opus 5.6 用同一提示词在 Max 思考档做的《Last Light》版本：暴风雨中守灯塔，转动光束引导船只避开礁石、带回港湾，七个夜晚一夜比一夜凶险。Max 档耗时 1 小时 49 分（中途触发用量上限，被告知继续后完成），仓库公开提示词与两版原始成品。"
+  en: "The max-effort build of Last Light, made from the same prompt by Claude Opus 5.6: keep a lighthouse through seven nights of storm, turn the light to lead ships past the rocks and bring them home. The Max run took 1 hour 49 minutes (pausing at a usage limit, then continuing); the prompt and both original builds are published."
+author: mieruko
+repo:
+  url: https://github.com/Mieruko/thinking-levels
+  path: last-light/max
+play:
+  url: https://mieruko.github.io/thinking-levels/last-light/max/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mieruko--thinking-levels--last-light-max/cover.webp
+genre: action
+tags:
+  - 3d
+  - single-file
+  - atmospheric
+  - one-prompt
+  - model-duel
+  - single-player
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README states one AI (Claude Opus 5.6) made the same game at two thinking levels, with the full prompt, per-level build times and both game folders published as written (one save-namespacing line added)."
+generation:
+  prompt_url: https://github.com/Mieruko/thinking-levels#the-prompt
+  tool: claude-code
+  duration_min: 109
+  runs: 1
+  notes: "Max thinking level, one run: about 1 hour 49 minutes excluding a usage-limit pause; the model was told only \"Continue.\""
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

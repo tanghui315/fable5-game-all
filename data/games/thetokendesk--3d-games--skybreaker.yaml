@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: thetokendesk--3d-games--skybreaker
+slug: skybreaker
+kind: game
+status: published
+title:
+  zh: "Skybreaker: Aether Drift · 以太漂移"
+  en: "Skybreaker: Aether Drift"
+summary:
+  zh: "The Token Desk 四模型同题 3D 游戏对决中 Gemini 4 Carbon（high 推理，Antigravity，17 分钟）的作品：驾驶高速悬停截击机掠过以太海面，借古老城垣跳台腾空穿金环加速，用桶滚撞击破盾，自动开火加虫群齐射，撑过五波并挑战首领 Eclipse Leviathan。"
+  en: "Gemini 4 Carbon's build (high effort in Antigravity, 17 minutes) from The Token Desk's same-prompt four-model 3D game duel: fly a high-speed hover-interceptor over shimmering aether waves, vault citadel ramps through golden boost rings, barrel-roll to break shields, auto-fire with swarm salvos, and survive five waves to face the Eclipse Leviathan."
+author: thetokendesk
+repo:
+  url: https://github.com/thetokendesk/3d-games
+  path: games/skybreaker.html
+play:
+  url: https://thetokendesk.github.io/3d-games/games/skybreaker.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/thetokendesk--3d-games--skybreaker/cover.webp
+  preview: media/thetokendesk--3d-games--skybreaker/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - single-file
+  - one-prompt
+  - model-duel
+  - arcade
+  - shooter
+  - flight
+  - boss-fight
+  - keyboard
+  - mouse
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gemini-4
+  evidence: L3
+  evidence_notes: "README publishes the exact 40-minute, one-try prompt and shared rules, each model's effort and tool, build times, and the unmodified HTML outputs (one link line added)."
+generation:
+  prompt_url: https://github.com/thetokendesk/3d-games#the-prompt
+  tool: antigravity
+  duration_min: 17
+  runs: 1
+  notes: "Same single-file prompt for four models, 40-minute limit, one try each; three.js r170 from jsDelivr. Gemini 4 Carbon high effort; its run stopped at 17 minutes when the plan quota ran out just after saving."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

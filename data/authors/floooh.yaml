@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: floooh
+name: floooh
+github: floooh
+website: https://floooh.github.io/
+avatar: https://avatars.githubusercontent.com/u/1699414?v=4
+claimed: false

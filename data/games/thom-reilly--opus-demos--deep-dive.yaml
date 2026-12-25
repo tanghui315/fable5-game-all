@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: thom-reilly--opus-demos--deep-dive
+slug: deep-dive
+kind: game
+status: published
+title:
+  zh: "Deep Dive · 深海潜艇"
+  en: "Deep Dive"
+summary:
+  zh: "约四分钟的潜艇小游戏：潜航员驾驶一艘黄色小潜艇下到黑暗海沟，追踪五个来自海底的信号，找回失联多年的考察队留下的日志，并看清下面到底是什么。鼠标指向转向、按住鼠标或 W 推进、Shift 加速、空格声呐；手机可在任意处拖动。由 Claude Opus 5.6 制作的 three.js 代码绘图 3D 游戏，建议戴耳机。"
+  en: "A roughly four-minute submarine game: pilot a small yellow submarine into a dark trench, track five signals from the bottom and find out what happened to the crew that disappeared years ago. Point to steer, hold the mouse or W for thrust, Shift to boost and Space for sonar; on a phone drag anywhere. A code-drawn three.js 3D game made with Claude Opus 5.6, best with sound."
+author: thom-reilly
+repo:
+  url: https://github.com/thom-reilly/opus-demos
+  path: submarine
+  license: MIT
+play:
+  url: https://tomreilly.dev/deep-dive/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/thom-reilly--opus-demos--deep-dive/cover.webp
+genre: adventure
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - water
+  - atmospheric
+  - webaudio
+  - exploration
+  - mouse
+  - keyboard
+  - touch
+  - mobile
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description and demos page state these 3D and physics demos were built by Claude Opus 5.6; source code and agent prompts are published per demo."
+generation:
+  notes: "Three-minute submarine exploration game with sonar, boost, five signals and logs; three.js, all drawn by code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-23

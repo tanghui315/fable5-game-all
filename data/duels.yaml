@@ -1977,3 +1977,255 @@
       embeddable: true
       game_id: poyrazavsever--opus-5-6-vs-astra-6-3--kuzey-astra
       repo_path: 3-oyun/astra-6.3/son
+
+- id: last-light-thinking-levels
+  title:
+    zh: "Last Light · 守灯塔（Claude Opus 5.6 Low vs Max 思考档）"
+    en: "Last Light: Claude Opus 5.6 Low vs Max Thinking"
+  summary:
+    zh: "同一个 AI（Claude Opus 5.6）用同一份提示词《Last Light》在 Low 与 Max 两个思考档位各做一版 3D 灯塔守夜游戏：Low 档 15 分钟交卷，Max 档耗时 1 小时 49 分（中途触及用量上限，只被告知「继续」）。两版都在浏览器直接可玩，仓库公开完整提示词、耗时与原始代码。"
+    en: "The same AI, Claude Opus 5.6, worked from the same Last Light prompt at two thinking levels: the Low build was finished in 15 minutes and the Max build took 1 hour 49 minutes (pausing at a usage limit and told only \"Continue\"). Both browser games, the full prompt and build times are published."
+  prompt_summary:
+    zh: "制作完整 3D 浏览器游戏《Last Light》：你是暴风雨中的灯塔看守，转动灯光引导船只避开礁石、驶入港湾；每晚风暴加剧；要有趣、好看、有声音，全部原创且由代码生成，放进一个文件夹并保证双击 index.html 就能运行。"
+    en: "Make a complete 3D browser game called \"Last Light\": you are a lighthouse keeper in a storm, turning the light to guide ships past the rocks and into the harbor, with the storm worsening each night. It should be fun, look beautiful, have sound, be entirely original and code-made, live in one folder and run when index.html is opened."
+  prompt_url: https://github.com/Mieruko/thinking-levels#the-prompt
+  repo_url: https://github.com/Mieruko/thinking-levels
+  author: mieruko
+  date: "2026-12-25"
+  contenders:
+    - id: opus-5-6-low
+      model: Claude Opus 5.6
+      title:
+        zh: "Last Light（Low 档）"
+        en: "Last Light (Low)"
+      play_url: https://mieruko.github.io/thinking-levels/last-light/low/
+      embeddable: true
+      game_id: mieruko--thinking-levels--last-light-low
+      repo_path: last-light/low
+      duration_min: 15
+      note:
+        zh: "Low 思考档，一次运行，15 分钟完成。"
+        en: "Low thinking level, one run, finished in 15 minutes."
+    - id: opus-5-6-max
+      model: Claude Opus 5.6
+      title:
+        zh: "Last Light（Max 档）"
+        en: "Last Light (Max)"
+      play_url: https://mieruko.github.io/thinking-levels/last-light/max/
+      embeddable: true
+      game_id: mieruko--thinking-levels--last-light-max
+      repo_path: last-light/max
+      duration_min: 109
+      note:
+        zh: "Max 思考档，1 小时 49 分（不含用量上限等待），期间只收到一句「继续」。"
+        en: "Max thinking level, 1 hour 49 minutes excluding a usage-limit pause, with only \"Continue.\" as guidance."
+
+- id: four-ais-one-prompt-3d-games
+  title:
+    zh: "四款 AI 同一提示词：四款 3D 浏览器游戏"
+    en: "Four AIs, One Prompt: Four 3D Browser Games"
+  summary:
+    zh: "The Token Desk 把同一份 40 分钟单文件提示词交给四款模型，各一次、无追问、无联网，只允许从 jsDelivr 引入 three.js r170：Claude Opus 5.6 做了开拖车甩铁球碾压花园地精的 Gnome Wrecker，GPT-6.3 Astra 做了动力艇竞速 Wake Rush，Claude Sonnet 5.6 做了冲刺斩暗的 Bloomblade，Gemini 4 Carbon 做了悬停截击机 Skybreaker。"
+    en: "The Token Desk gave one 40-minute, single-file prompt to four models — one try each, no follow-ups, no web access, only three.js r170 from jsDelivr: Claude Opus 5.6 made Gnome Wrecker (a tow truck and wrecking ball versus garden gnomes), GPT-6.3 Astra made the powerboat racer Wake Rush, Claude Sonnet 5.6 made the dash-slashing Bloomblade, and Gemini 4 Carbon made the hover-interceptor arena Skybreaker."
+  prompt_summary:
+    zh: "在 40 分钟内用一份 HTML 文件做出最好玩的 3D 浏览器游戏，只允许通过 jsDelivr 使用 three.js 一个库，不得使用任何其他外部文件、图片或库，保存为 game.html；全程离线、不得搜索网页或提问，完成后用截图与按键测试检查再交卷。"
+    en: "Make the most fun 3D browser game you can in one HTML file within 40 minutes, using only three.js from jsDelivr as the single allowed library and no other external files, images or libraries. Save it as game.html, work offline with no web search or questions, and check it with screenshots and key-press playtesting before finishing."
+  prompt_url: https://github.com/thetokendesk/3d-games#the-prompt
+  repo_url: https://github.com/thetokendesk/3d-games
+  author: thetokendesk
+  date: "2026-12-24"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "Gnome Wrecker（Opus 5.6）"
+        en: "Gnome Wrecker (Opus 5.6)"
+      play_url: https://thetokendesk.github.io/3d-games/games/gnome-wrecker.html
+      embeddable: true
+      game_id: thetokendesk--3d-games--gnome-wrecker
+      repo_path: games/gnome-wrecker.html
+      duration_min: 37
+      note:
+        zh: "Claude Opus 5.6，max 推理，Claude Code，37 分钟。"
+        en: "Claude Opus 5.6, max effort, in Claude Code, 37 minutes."
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      title:
+        zh: "Wake Rush（GPT-6.3 Astra）"
+        en: "Wake Rush (GPT-6.3 Astra)"
+      play_url: https://thetokendesk.github.io/3d-games/games/wake-rush.html
+      embeddable: true
+      game_id: thetokendesk--3d-games--wake-rush
+      repo_path: games/wake-rush.html
+      duration_min: 35
+      note:
+        zh: "GPT-6.3 Astra，max 推理，Codex，35 分钟；此版本没有音效。"
+        en: "GPT-6.3 Astra, max effort, in Codex, 35 minutes; this build has no sound."
+    - id: sonnet-5-6
+      model: Claude Sonnet 5.6
+      title:
+        zh: "Bloomblade（Sonnet 5.6）"
+        en: "Bloomblade (Sonnet 5.6)"
+      play_url: https://thetokendesk.github.io/3d-games/games/bloomblade.html
+      embeddable: true
+      game_id: thetokendesk--3d-games--bloomblade
+      repo_path: games/bloomblade.html
+      duration_min: 27
+      note:
+        zh: "Claude Sonnet 5.6，max 推理，Claude Code，27 分钟。"
+        en: "Claude Sonnet 5.6, max effort, in Claude Code, 27 minutes."
+    - id: gemini-4-carbon
+      model: Gemini 4 Carbon
+      title:
+        zh: "Skybreaker: Aether Drift（Gemini 4 Carbon）"
+        en: "Skybreaker: Aether Drift (Gemini 4 Carbon)"
+      play_url: https://thetokendesk.github.io/3d-games/games/skybreaker.html
+      embeddable: true
+      game_id: thetokendesk--3d-games--skybreaker
+      repo_path: games/skybreaker.html
+      duration_min: 17
+      note:
+        zh: "Gemini 4 Carbon，high 推理，Antigravity，17 分钟；计划配额耗尽时刚保存完成品。"
+        en: "Gemini 4 Carbon, high effort, in Antigravity, 17 minutes; its plan quota ran out just after it saved the finished game."
+
+- id: super-nintendo-theme-parks
+  title:
+    zh: "超级任天堂世界 · 六模型同题程序化 3D 主题公园（非官方粉丝概念）"
+    en: "Procedural Theme World: Six Models, One Prompt (Super Nintendo World, unofficial fan concept)"
+  summary:
+    zh: "六款模型收到同一份提示词：在单个 HTML 文件里生成可用实时编辑器修改、还可游玩金币与三把钥匙小游戏的程序化 3D 主题公园，含水管入口、明亮城堡、黑暗堡垒、半球雪峰与丛林。Claude Opus 5.6、Claude Sonnet 5.6、DeepSeek V4.1 Flash 1017、Gemini 4 Neon、Gemini Helium 与 Muse Spark 1.3 的六个版本并排可玩。非官方粉丝概念，与任天堂、环球无关；Gemini Helium 未给出数字版本号，仅列入对决不单列游戏条目。"
+    en: "Six models received the same prompt: build a single-file procedural 3D theme park generator with a live editor and a playable coin-and-three-keys mini-game, including a pipe entrance, bright castle, dark fortress, domed snow peak and jungle. Compare Claude Opus 5.6, Claude Sonnet 5.6, DeepSeek V4.1 Flash 1017, Gemini 4 Neon, Gemini Helium and Muse Spark 1.3 side by side in the browser. Unofficial fan concept, not affiliated with Nintendo or Universal; Gemini Helium has no numeric version, so it is listed in the duel only."
+  prompt_summary:
+    zh: "制作名为 \"Procedural 3D Theme World Generator: Super Nintendo World Edition\" 的网页应用：生成封闭的多层公园，含水管入口、明亮城堡、黑暗堡垒、半球雪峰和丛林；几何体、材质、贴图与动画全部由代码生成；提供可实时编辑地形、关卡、分区、主题、灯光和镜头的编辑器；内置金币、三把钥匙与解锁堡垒的小游戏，任意重新生成后仍可通关；同一 seed 复现同一座公园，目标 45+ FPS，并要求模型自测。"
+    en: "Build a web app called \"Procedural 3D Theme World Generator: Super Nintendo World Edition\": an enclosed multi-level park with a pipe entrance, bright castle, dark fortress, domed peak and jungle, with geometry, materials, textures and animation generated in code; a live editor for terrain, level design, zones, theme, light and camera; a small playable game with coins, three keys and a fortress unlock that stays completable after regeneration; same seed reproduces the same park, 45+ FPS target and model self-testing."
+  prompt_url: https://github.com/liwang2013/super-nintendo/blob/main/prompt.md
+  repo_url: https://github.com/liwang2013/super-nintendo
+  author: liwang2013
+  date: "2026-12-25"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "Claude Opus 5.6 版主题公园"
+        en: "Theme Park (Claude Opus 5.6)"
+      play_url: https://liwang2013.github.io/super-nintendo/claude-opus-5.6.html
+      embeddable: true
+      game_id: liwang2013--super-nintendo--claude-opus-5-6
+      repo_path: claude-opus-5.6.html
+      note:
+        zh: "861.7 KB、4,851 行，three.js r188，可离线；默认打开即进入对应主题。"
+        en: "861.7 KB, 4,851 lines, three.js r188, works offline; opens straight into its theme."
+    - id: sonnet-5-6
+      model: Claude Sonnet 5.6
+      title:
+        zh: "Claude Sonnet 5.6 版主题公园"
+        en: "Theme Park (Claude Sonnet 5.6)"
+      play_url: https://liwang2013.github.io/super-nintendo/claude-sonnet-5.6.html
+      embeddable: true
+      game_id: liwang2013--super-nintendo--claude-sonnet-5-6
+      repo_path: claude-sonnet-5.6.html
+      note:
+        zh: "25.0 KB、224 行，three.js r128 从 CDN 加载；Regenerate 按钮被面板裁切。"
+        en: "25.0 KB, 224 lines, three.js r128 from CDN; the Regenerate button is clipped by the panel."
+    - id: deepseek-4-1
+      model: DeepSeek V4.1 Flash 1017
+      title:
+        zh: "DeepSeek V4.1 Flash 1017 版主题公园"
+        en: "Theme Park (DeepSeek V4.1 Flash 1017)"
+      play_url: https://liwang2013.github.io/super-nintendo/deepseek-v4.1-flash-1017.html
+      embeddable: true
+      game_id: liwang2013--super-nintendo--deepseek-4-1-flash
+      repo_path: deepseek-v4.1-flash-1017.html
+      note:
+        zh: "58.0 KB、1,707 行，three.js r160 从 CDN 加载；中文界面，金币数量滑杆初始显示 NaN。"
+        en: "58.0 KB, 1,707 lines, three.js r160 from CDN; Chinese UI, coin-count slider reads NaN on open."
+    - id: gemini-neon-4
+      model: Gemini 4 Neon
+      title:
+        zh: "Gemini 4 Neon 版主题公园"
+        en: "Theme Park (Gemini 4 Neon)"
+      play_url: https://liwang2013.github.io/super-nintendo/gemini-4-neon.html
+      embeddable: true
+      game_id: liwang2013--super-nintendo--gemini-4-neon
+      repo_path: gemini-4-neon.html
+      note:
+        zh: "164.6 KB、4,214 行，three.js r170 从 CDN 加载。"
+        en: "164.6 KB, 4,214 lines, three.js r170 from CDN."
+    - id: gemini-helium
+      model: Gemini Helium
+      title:
+        zh: "Gemini Helium 版主题公园"
+        en: "Theme Park (Gemini Helium)"
+      play_url: https://liwang2013.github.io/super-nintendo/gemini-helium.html
+      embeddable: true
+      repo_path: gemini-helium.html
+      note:
+        zh: "190.3 KB、4,243 行，three.js r128 从 CDN 加载；未提供数字版本号，不单独收录为游戏条目。"
+        en: "190.3 KB, 4,243 lines, three.js r128 from CDN; no numeric version published, so it is not given a separate catalog game entry."
+    - id: muse-spark-1-3
+      model: Muse Spark 1.3
+      title:
+        zh: "Muse Spark 1.3 版主题公园"
+        en: "Theme Park (Muse Spark 1.3)"
+      play_url: https://liwang2013.github.io/super-nintendo/muse-spark-1.3.html
+      embeddable: true
+      game_id: liwang2013--super-nintendo--muse-spark-1-3
+      repo_path: muse-spark-1.3.html
+      note:
+        zh: "578.8 KB、4,101 行，three.js r170，可离线；熔岩与丛林主题会变成夜晚且偏暗。"
+        en: "578.8 KB, 4,101 lines, three.js r170, works offline; lava and jungle themes switch to night and look very dark."
+
+- id: times-square-three-models
+  title:
+    zh: "时代广场 3D 重建：Opus 5.6 vs GPT-6.3 Astra vs Gemini 4 Neon"
+    en: "Times Square in a Browser: Opus 5.6 vs GPT-6.3 Astra vs Gemini 4 Neon"
+  summary:
+    zh: "Imaginative Prompting 的「五题三模型」对决之 Times Square 回合：三个模型收到同一段「尽可能一比一复刻纽约时代广场并实时运行」的提示词，各自写出可步行、可开车的浏览器时代广场。其中 GPT-6.3 Astra 的版本获评委第一（1 小时 02 分），Opus 5.6 用时 3 小时 51 分，Gemini 4 Neon 仅 39 分钟。三个页面均禁止 iframe 内嵌，点击后在新窗口体验。"
+    en: "The Times Square round of Imaginative Prompting's three-model, five-prompt test: all three models got the same prompt to recreate Times Square as close to one-to-one as possible and run live in a browser, and each produced a walkable, drivable street scene. GPT-6.3 Astra's version was ranked first by the judges (1h 02m), Opus 5.6 took 3h 51m and Gemini 4 Neon just 39 minutes. All three pages block iframes and open in a new tab."
+  prompt_summary:
+    zh: "尽可能一比一复刻纽约时代广场并实时运行在浏览器中：站在那里的人应能认出每一个街角——真实的街道、建筑、招牌与屏幕，位于真实位置和真实尺寸；要有真实的汽车与行人交通；可以步行，也可以上车驾驶；在良好笔记本上保持 60 FPS 以上，因此必须深度优化；时间、天气与可探索内容由模型自定。"
+    en: "Recreate Times Square, New York, as close to one-to-one as possible, running live in a web browser: someone who has stood there should recognize every corner, with the real streets, buildings, signs and screens in their real places and sizes; car and foot traffic that behaves like the real thing; let people walk and get in a car to drive; keep a fast 60 FPS on a good laptop through heavy optimization; time of day, weather and what there is to do are up to the model."
+  prompt_url: https://github.com/Imaginative-Prompting/opus-5-6-tests/tree/main/times-square
+  repo_url: https://github.com/Imaginative-Prompting/opus-5-6-tests
+  author: imaginative-prompting
+  date: "2026-12-22"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "Opus 5.6 版时代广场"
+        en: "Times Square (Opus 5.6)"
+      play_url: https://imaginativeprompting.com/tests/opus-5-6/times-square/opus/
+      embeddable: false
+      game_id: imaginative-prompting--opus-5-6-tests--times-square-opus
+      repo_path: times-square/opus
+      duration_min: 231
+      note:
+        zh: "工作 3 小时 51 分；页面发送 X-Frame-Options: DENY 与 frame-ancestors 'none'，不可内嵌。"
+        en: "Worked 3h 51m; the page sends X-Frame-Options: DENY and frame-ancestors 'none', so it cannot be embedded."
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      title:
+        zh: "GPT-6.3 Astra 版时代广场"
+        en: "Times Square (GPT-6.3 Astra)"
+      play_url: https://imaginativeprompting.com/tests/opus-5-6/times-square/astra/
+      embeddable: false
+      game_id: imaginative-prompting--opus-5-6-tests--times-square-astra
+      repo_path: times-square/gpt-6.3-astra
+      duration_min: 62
+      note:
+        zh: "工作 1 小时 02 分，Times Square 回合评委第一；页面禁止内嵌。"
+        en: "Worked 1h 02m and placed first in the Times Square round; the page blocks framing."
+    - id: gemini-neon-4
+      model: Gemini 4 Neon
+      title:
+        zh: "Gemini 4 Neon 版时代广场"
+        en: "Times Square (Gemini 4 Neon)"
+      play_url: https://imaginativeprompting.com/tests/opus-5-6/times-square/gemini/
+      embeddable: false
+      game_id: imaginative-prompting--opus-5-6-tests--times-square-gemini
+      repo_path: times-square/gemini-4-neon
+      duration_min: 39
+      note:
+        zh: "工作 39 分钟；页面禁止内嵌。"
+        en: "Worked 39 minutes; the page blocks framing."
