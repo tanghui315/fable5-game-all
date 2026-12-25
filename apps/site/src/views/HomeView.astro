@@ -294,6 +294,45 @@ const filterStrings = {
   }
 
   {
+    featuredDuels.length > 0 && (
+      <section class="home-duels" aria-labelledby="home-duels-title">
+        <div class="home-duels-head">
+          <div>
+            <h2 class="home-duels-heading" id="home-duels-title">
+              {t(lang, 'home.duelsHeading')}
+            </h2>
+            <p class="home-duels-lede">{t(lang, 'home.duelsLede')}</p>
+          </div>
+          <a class="home-duels-all" href={duelsHref}>
+            {t(lang, 'home.duelsAll', { count: allDuelList.length })}
+          </a>
+        </div>
+        <ul class="home-duel-grid" role="list">
+          {featuredDuels.map((duel) => {
+            const shownContenders = duel.contenders.slice(0, 3);
+            const extraCount = duel.contenders.length - shownContenders.length;
+            return (
+              <li class="home-duel-item">
+                <a class="home-duel-card" href={localePath(lang, duelDetailPath(duel.id))}>
+                  <div class="home-duel-models">
+                    {shownContenders.map((c) => (
+                      <span class="home-duel-pill">{c.model}</span>
+                    ))}
+                    {extraCount > 0 && <span class="home-duel-pill">+{extraCount}</span>}
+                  </div>
+                  <h3 class="home-duel-title">{duel.title[lang]}</h3>
+                  <p class="home-duel-prompt">{duel.prompt_summary[lang]}</p>
+                  <span class="home-duel-cta">{t(lang, 'home.duelsCardCta')}</span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    )
+  }
+
+  {
     games.length > 0 && (
       <section class="catalogue" aria-labelledby="catalogue-title">
         <div class="catalogue-controls">
@@ -333,44 +372,6 @@ const filterStrings = {
             <GameCard view={view} lang={lang} />
           ))}
         </div>
-        {
-          featuredDuels.length > 0 && (
-            <section class="home-duels" aria-labelledby="home-duels-title">
-              <div class="home-duels-head">
-                <div>
-                  <h2 class="home-duels-heading" id="home-duels-title">
-                    {t(lang, 'home.duelsHeading')}
-                  </h2>
-                  <p class="home-duels-lede">{t(lang, 'home.duelsLede')}</p>
-                </div>
-                <a class="home-duels-all" href={duelsHref}>
-                  {t(lang, 'home.duelsAll', { count: allDuelList.length })}
-                </a>
-              </div>
-              <ul class="home-duel-grid" role="list">
-                {featuredDuels.map((duel) => {
-                  const shownContenders = duel.contenders.slice(0, 3);
-                  const extraCount = duel.contenders.length - shownContenders.length;
-                  return (
-                    <li class="home-duel-item">
-                      <a class="home-duel-card" href={localePath(lang, duelDetailPath(duel.id))}>
-                        <div class="home-duel-models">
-                          {shownContenders.map((c) => (
-                            <span class="home-duel-pill">{c.model}</span>
-                          ))}
-                          {extraCount > 0 && <span class="home-duel-pill">+{extraCount}</span>}
-                        </div>
-                        <h3 class="home-duel-title">{duel.title[lang]}</h3>
-                        <p class="home-duel-prompt">{duel.prompt_summary[lang]}</p>
-                        <span class="home-duel-cta">{t(lang, 'home.duelsCardCta')}</span>
-                      </a>
-                    </li>
-                  );
-                })}
-              </ul>
-            </section>
-          )
-        }
         {
           (allModelHubs.length > 0 || topComparisons.length > 0 || topTagHubs.length > 0) && (
             <nav class="home-directory" aria-label={t(lang, 'home.directoryLabel')}>

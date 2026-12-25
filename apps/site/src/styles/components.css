@@ -1571,11 +1571,15 @@ html[data-theater="on"] .player-controls {
 /* ---------- Home Model Duel Spotlight ---------- */
 
 .home-duels {
-  margin: var(--space-7) 0 0;
+  margin: var(--space-5) 0 var(--space-7);
   padding: var(--space-4);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   background: var(--surface);
+}
+
+.receipt-stats-grid + .home-duels {
+  margin-top: 0;
 }
 
 .home-duels-head {

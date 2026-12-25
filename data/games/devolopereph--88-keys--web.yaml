@@ -11,9 +11,9 @@ summary:
   en: "A three.js game made by Claude Opus 5.6 from one prompt: you are a finger leaping across 88 piano keys, each octave an age of Earth from fire and water to the future and the end, with seven ages, nine short films, beat-locked synthesized music and 14 languages."
 author: devolopereph
 repo:
-  url: https://github.com/devolopereph/88-keys
+  url: https://github.com/ephe-ai/88-keys
 play:
-  url: https://devolopereph.github.io/88-keys/
+  url: https://ephe-ai.github.io/88-keys/
   embeddable: true
   mirror_url: null
 media:

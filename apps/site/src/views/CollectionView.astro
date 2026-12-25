@@ -244,10 +244,6 @@ const homeHref = localePath(lang, '/');
     )
   }
 
-  <div class="game-grid">
-    {games.map((view) => <GameCard view={view} lang={lang} />)}
-  </div>
-
   {
     featuredModelDuels.length > 0 && (
       <section class="home-duels" aria-labelledby="collection-duels-title">
@@ -286,6 +282,10 @@ const homeHref = localePath(lang, '/');
       </section>
     )
   }
+
+  <div class="game-grid">
+    {games.map((view) => <GameCard view={view} lang={lang} />)}
+  </div>
 
   {
     modelFaqs.length > 0 && (

@@ -544,13 +544,6 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://devolopereph.github.io/88-keys/": {
-    "checked_at": "2026-12-25T11:38:23.831Z",
-    "status": "unknown",
-    "http_status": 404,
-    "embeddable": true,
-    "consecutive_failures": 1
-  },
   "https://playgeopin.netlify.app/": {
     "checked_at": "2026-12-25T11:38:23.831Z",
     "status": "ok",
@@ -3460,6 +3453,13 @@
   },
   "https://tomreilly.dev/deep-dive/": {
     "checked_at": "2026-12-25T13:36:47.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ephe-ai.github.io/88-keys/": {
+    "checked_at": "2026-12-25T16:15:31.414Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
