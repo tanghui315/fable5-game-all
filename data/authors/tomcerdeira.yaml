@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: tomcerdeira
+name: tom
+github: tomcerdeira
+x: t0m_c
+website: https://flowcv.me/tomas-cerdeira
+avatar: https://avatars.githubusercontent.com/u/67750968?v=4
+claimed: false

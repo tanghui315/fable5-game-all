@@ -22,21 +22,21 @@
 <!-- catalog:start -->
 ## 精选入口与代表作品
 
-共收录 **441 款可玩网页游戏**（其中 **186 款**使用 **Fable 5.2**），来自 **247** 位作者——**233 款**公开了生成小票（提示词、轮数或 API 成本）。
+共收录 **465 款可玩网页游戏**（其中 **186 款**使用 **Fable 5.2**），来自 **266** 位作者——**236 款**公开了生成小票（提示词、轮数或 API 成本）。
 
 - **全部作品试玩**：[stubhall.com/zh/](https://stubhall.com/zh/)（[English](https://stubhall.com/)）
-- **同题多模型擂台**：[模型对比试玩与投票（40 组）](https://stubhall.com/zh/duels/)
-- **模型合集**：[fable-5.2（186）](https://stubhall.com/zh/m/fable-5.2/) · [gpt-6.3（92）](https://stubhall.com/zh/m/gpt-6.3/) · [opus-5.6（80）](https://stubhall.com/zh/m/opus-5.6/) · [opus-5.5（34）](https://stubhall.com/zh/m/opus-5.5/) · [gemini-neon-4（10）](https://stubhall.com/zh/m/gemini-neon-4/) · [deepseek-4.1（9）](https://stubhall.com/zh/m/deepseek-4.1/) · [sonnet-5.5（8）](https://stubhall.com/zh/m/sonnet-5.5/) · [sonnet-5.6（6）](https://stubhall.com/zh/m/sonnet-5.6/) · [gemini-4（5）](https://stubhall.com/zh/m/gemini-4/) · [gpt-6.2（5）](https://stubhall.com/zh/m/gpt-6.2/)
-- **成本与小票工坊**：[生成小票汇总与卡片生成器（233）](https://stubhall.com/zh/receipts/#maker)
-- **热门标签专题**：[3D（280）](https://stubhall.com/zh/t/3d/) · [Three.js（204）](https://stubhall.com/zh/t/threejs/) · [手机（174）](https://stubhall.com/zh/t/mobile/) · [触屏（151）](https://stubhall.com/zh/t/touch/) · [WebGL（117）](https://stubhall.com/zh/t/webgl/) · [单文件（95）](https://stubhall.com/zh/t/single-file/) · [模型对决（89）](https://stubhall.com/zh/t/model-duel/) · [街机（83）](https://stubhall.com/zh/t/arcade/) · [单人（82）](https://stubhall.com/zh/t/single-player/) · [鼠标（79）](https://stubhall.com/zh/t/mouse/) · [单提示词（77）](https://stubhall.com/zh/t/one-prompt/) · [程序化（72）](https://stubhall.com/zh/t/procedural/)
+- **同题多模型擂台**：[模型对比试玩与投票（42 组）](https://stubhall.com/zh/duels/)
+- **模型合集**：[fable-5.2（186）](https://stubhall.com/zh/m/fable-5.2/) · [opus-5.6（100）](https://stubhall.com/zh/m/opus-5.6/) · [gpt-6.3（95）](https://stubhall.com/zh/m/gpt-6.3/) · [opus-5.5（34）](https://stubhall.com/zh/m/opus-5.5/) · [gemini-neon-4（10）](https://stubhall.com/zh/m/gemini-neon-4/) · [deepseek-4.1（9）](https://stubhall.com/zh/m/deepseek-4.1/) · [sonnet-5.5（8）](https://stubhall.com/zh/m/sonnet-5.5/) · [sonnet-5.6（7）](https://stubhall.com/zh/m/sonnet-5.6/) · [gemini-4（5）](https://stubhall.com/zh/m/gemini-4/) · [gpt-6.2（5）](https://stubhall.com/zh/m/gpt-6.2/)
+- **成本与小票工坊**：[生成小票汇总与卡片生成器（236）](https://stubhall.com/zh/receipts/#maker)
+- **热门标签专题**：[3D（294）](https://stubhall.com/zh/t/3d/) · [Three.js（206）](https://stubhall.com/zh/t/threejs/) · [手机（174）](https://stubhall.com/zh/t/mobile/) · [触屏（151）](https://stubhall.com/zh/t/touch/) · [WebGL（119）](https://stubhall.com/zh/t/webgl/) · [单文件（98）](https://stubhall.com/zh/t/single-file/) · [模型对决（93）](https://stubhall.com/zh/t/model-duel/) · [街机（86）](https://stubhall.com/zh/t/arcade/) · [单人（82）](https://stubhall.com/zh/t/single-player/) · [鼠标（79）](https://stubhall.com/zh/t/mouse/) · [单提示词（79）](https://stubhall.com/zh/t/one-prompt/) · [程序化（74）](https://stubhall.com/zh/t/procedural/)
 - **订阅与 AI/数据接口**：[RSS 订阅](https://stubhall.com/zh/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | 作品 | 模型 | 简介 | 小票 / 源码 |
 | --- | --- | --- | --- |
-| [Tiltyard · 倾斜城堡 3v3 乱斗](https://stubhall.com/zh/g/tiltyard/) | `opus-5.6` | Claude Opus 5.6 单提示词完成的 3v3 城堡庭院乱斗：六种动物英雄（獾、熊、兔、狐、鼹鼠、蛙）各有重量与特技… | [提示词](https://az9713.github.io/opus-5.6-one-shot-game/DEV-JOURNEY.html) · [源码](https://github.com/az9713/opus-5.6-one-shot-game) |
-| [霓虹峡谷 · 3D 飞行游戏（GPT-6.3 Astra）](https://stubhall.com/zh/g/neon-canyon-gpt-6-3-astra/) | `gpt-6.3` | EmilyDuet 同题三模型 3D 飞行游戏对决的 GPT-6.3 Astra… | [提示词](https://github.com/emilyduet/ai-model-bench/blob/main/prompts/g1_3d.txt) · [源码](https://github.com/emilyduet/ai-model-bench) |
 | [Bike Around NYC · 曼哈顿 3D 骑行](https://stubhall.com/zh/g/bike-around-nyc/) | `opus-5.6` | 由 100 多个 Claude Opus 5.6 子代理协作生成的 3D 曼哈顿骑行体验：基于真实… | L1 |
-| [SkyGlide · 奥林匹斯翼装飞行](https://stubhall.com/zh/g/skyglide/) | `gpt-6.3` | 基于 Three.js 打造的 3D 翼装飞行挑战游戏：从 2,918 米奥林匹斯山或 3,340 米 Kestrel… | 2★ · [源码](https://github.com/Joji228/SkyGlide) |
+| [霓虹峡谷 · 3D 飞行游戏（GPT-6.3 Astra）](https://stubhall.com/zh/g/neon-canyon-gpt-6-3-astra/) | `gpt-6.3` | EmilyDuet 同题三模型 3D 飞行游戏对决的 GPT-6.3 Astra… | [提示词](https://github.com/emilyduet/ai-model-bench/blob/main/prompts/g1_3d.txt) · [源码](https://github.com/emilyduet/ai-model-bench) |
+| [Slopwater（Opus 5.6 版）](https://stubhall.com/zh/g/slopwater-opus/) | `opus-5.6` | 驾驶微型潜艇探索潜伏着巨型生物的幽暗深海，浏览器内即点即玩，是 Theo Browne 发布的 Opus 5.6… | L1 |
+| [Boris Bikes · 伦敦骑行漫游](https://stubhall.com/zh/g/boris-bikes/) | `opus-5.6` | 在浏览器里骑上伦敦共享单车，穿越 3D 切尔西街区一路骑到塔桥，感受伦敦河岸与街景。 | 39★ · [源码](https://github.com/terminum-labs/boris-bikes) |
 | [Vesper — The Drowned Cathedral](https://stubhall.com/zh/g/vesper-drowned-cathedral/) | `gpt-6` | 沉没大教堂里的实时场景研究：等距视角、湿地面反射与手绘羽毛笔光标，点地面走动、拖拽旋转、滚轮缩放。作者用… | 2,869★ · [提示词](https://github.com/achimala/dream-loop#example) · [源码](https://github.com/achimala/dream-loop) |
 | [停雨钻井台 · Standing Rain](https://stubhall.com/zh/g/standing-rain/) | `opus-5.6` | 超写实单文件 FPS 射击游戏：置身风暴中的海上燃气钻井台，按住 Q 让满屏雨滴、闪电与巨浪瞬间悬停，子弹穿透雨幕钻出通道并迎… | 804★ · [提示词](https://github.com/RezAIT00/agent-demos/blob/main/prompts/standing-rain/prompt.md) · [源码](https://github.com/RezAIT00/agent-demos) |
 | [雾锁山门](https://stubhall.com/zh/g/wumen-gate/) | `fable-5.2` | 雪夜山门前的一场仙侠遭遇战：三段连招、格挡弹反、御剑与大招万剑归宗，打完小怪再迎战二阶段 Boss，带剧情和配音。 | 685★ · [源码](https://github.com/op7418/guizang-game-skill) |

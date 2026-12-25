@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevin-t-ngo--small-gravity--web
+slug: small-gravity
+kind: demo
+status: published
+title:
+  zh: "Small Gravity · 迷你星球工坊"
+  en: "Small Gravity"
+summary:
+  zh: "在浏览器里亲手捏造一颗属于自己的迷你星球，走上去漫步并导出带进自己的游戏。"
+  en: "Create your own mini planet right in the browser, walk across its surface, and take it into your own game."
+author: kevin-t-ngo
+play:
+  url: https://small-gravity.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevin-t-ngo--small-gravity--web/cover.webp
+genre: sandbox
+tags:
+  - planet
+  - 3d
+  - gravity
+  - procedural
+  - creative
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Publicly shared on X by Kevin Ngo as an Opus 5.6 interactive demo."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

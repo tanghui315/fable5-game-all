@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: masa-motopocket
+name: masa_motopocket
+x: masa_motopocket
+website: https://tokyo-night-ride.pages.dev/
+claimed: false

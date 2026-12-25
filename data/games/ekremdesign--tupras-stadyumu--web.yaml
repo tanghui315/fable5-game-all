@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ekremdesign--tupras-stadyumu--web
+slug: tupras-stadyumu
+kind: demo
+status: published
+title:
+  zh: "Tüpraş Stadyumu · 3D 球场漫游"
+  en: "Tupras Stadyumu 3D Tour"
+summary:
+  zh: "球迷制作的 3D 球场互动漫游（非官方）：从入口走进看台、落座、切换球场灯光并在草皮上射门进球。"
+  en: "A fan-made interactive 3D stadium tour: enter through the gate, walk to the stands, take a seat, switch the floodlights, and score a goal."
+author: ekremdesign
+play:
+  url: https://tupras-stadyumu.pages.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ekremdesign--tupras-stadyumu--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - stadium
+  - football
+  - walkable
+  - architecture
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Publicly shared on X by ekremdesign as an Opus 5.6 3D browser demo."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

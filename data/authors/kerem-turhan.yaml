@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: kerem-turhan
+name: Kerem Turhan
+github: kerem-turhan
+x: mkeremturhan
+website: https://kerem-turhan.github.io/roadto100k-site/
+avatar: https://avatars.githubusercontent.com/u/218960912?v=4
+claimed: false

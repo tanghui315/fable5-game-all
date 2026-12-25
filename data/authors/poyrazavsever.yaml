@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: poyrazavsever
+name: Poyraz Avsever
+github: poyrazavsever
+website: https://www.poyrazavsever.com
+avatar: https://avatars.githubusercontent.com/u/78071274?v=4
+claimed: false

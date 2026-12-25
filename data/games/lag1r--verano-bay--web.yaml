@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: lag1r--verano-bay--web
+slug: verano-bay
+kind: game
+status: published
+title:
+  zh: "Verano Bay · 3D 直升机"
+  en: "Verano Bay"
+summary:
+  zh: "无游戏引擎、纯代码实现的 3D 浏览器直升机飞行游戏，由 Claude Opus 5.6 打造。"
+  en: "A playable 3D helicopter game in the browser built with Opus 5.6 using no game engine — pure code."
+author: lag1r
+repo:
+  url: https://github.com/lag1r/verano-bay
+play:
+  url: https://lag1r.github.io/verano-bay/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/lag1r--verano-bay--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - helicopter
+  - flight
+  - pure-code
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "GitHub repository description states: 'Built with Opus 5.6, no game engine, just code.'"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

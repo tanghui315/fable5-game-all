@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: satviksinh1572--bukit-batok--web
+slug: bukit-batok
+kind: demo
+status: published
+title:
+  zh: "Bukit Batok · 新加坡武吉巴督 3D 街区"
+  en: "Bukit Batok 3D Town"
+summary:
+  zh: "基于开放地图数据纯代码重建的新加坡武吉巴督 3D 小镇，支持在浏览器中自由步行漫游。"
+  en: "A walkable 3D Singapore town — Bukit Batok rebuilt entirely in code from open map data right in the browser."
+author: satviksinh1572
+play:
+  url: https://bukit-batok.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/satviksinh1572--bukit-batok--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - singapore
+  - map
+  - walkable
+  - procedural
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Publicly shared on X by SatvikSinh1572 as an Opus 5.6 browser demo."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

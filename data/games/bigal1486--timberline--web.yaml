@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: bigal1486--timberline--web
+slug: timberline
+kind: game
+status: published
+title:
+  zh: "Timberline · 高山狩猎"
+  en: "Timberline"
+summary:
+  zh: "基于 WebGL2、Three.js 与自定义 GLSL 打造的写实风浏览器狩猎游戏：包含三座山谷、大型猎物、飞鸟与猎犬同伴。"
+  en: "A photoreal browser hunting game with three mountain valleys, big game, birds, and a dog companion, built with WebGL2, three.js, and custom GLSL."
+author: bigal1486
+repo:
+  url: https://github.com/BigAL1486/timberline
+play:
+  url: https://bigal1486.github.io/timberline/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/bigal1486--timberline--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - shaders
+  - nature
+  - hunting
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "GitHub repository description explicitly states: 'Built with Claude Opus 5.6.'"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

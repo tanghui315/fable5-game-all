@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: ekremdesign
+name: ekremdesign
+x: ekremdesign
+website: https://tupras-stadyumu.pages.dev/
+claimed: false

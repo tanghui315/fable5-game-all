@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kerem-turhan--fall-up--web
+slug: fall-up
+kind: game
+status: published
+title:
+  zh: "Fall Up · 垂直飞跃驾驶"
+  en: "Fall Up"
+summary:
+  zh: "与 Drive to 2077 同作者的 MIT 开源浏览器驾驶街机游戏，支持桌面与移动端。"
+  en: "An MIT-licensed browser driving arcade game by Kerem Turhan, built for both desktop and mobile play."
+author: kerem-turhan
+repo:
+  url: https://github.com/kerem-turhan/fall-up
+  license: MIT
+play:
+  url: https://kerem-turhan.github.io/fall-up/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kerem-turhan--fall-up--web/cover.webp
+genre: racing
+tags:
+  - driving
+  - vertical
+  - arcade
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Public MIT build repo by Kerem Turhan; publicly credited as built with Opus 5.6."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: almeidiano
+name: Samuel de Almeida
+github: almeidiano
+website: https://almeidiano.dev
+avatar: https://avatars.githubusercontent.com/u/57804926?v=4
+claimed: false

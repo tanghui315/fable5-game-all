@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sobedominik--second-reef--web
+slug: second-reef
+kind: game
+status: published
+title:
+  zh: "Second Reef · 第一人称冲浪"
+  en: "Second Reef"
+summary:
+  zh: "免费的第一人称浏览器冲浪游戏：在 Teahupoʻo、Uluwatu、Pipeline 与 Nazaré 四大浪点划水追浪、钻管并保存回放。"
+  en: "A free first-person browser surf game: paddle for waves at Teahupoo, Uluwatu, Pipeline, and Nazare, get barreled, and save your replays."
+author: sobedominik
+play:
+  url: https://secondreef.surf/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sobedominik--second-reef--web/cover.webp
+genre: arcade
+tags:
+  - surfing
+  - first-person
+  - ocean
+  - sports
+  - 3d
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Publicly shared on X by Dominik Sobe as an Opus 5.6 browser game."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

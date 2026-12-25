@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: alexmichael--paper-city--web
+slug: paper-city
+kind: demo
+status: published
+title:
+  zh: "Paper City · 折纸城市"
+  en: "Paper City"
+summary:
+  zh: "充满手作纸雕质感的浏览器 3D 折纸城市互动展示，支持桌面与触屏浏览。"
+  en: "An interactive browser papercraft city showcase rendered with warm tactile 3D paper architecture, playable on desktop and mobile."
+author: alexmichael
+play:
+  url: https://paper.alexmichael.net/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/alexmichael--paper-city--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - city
+  - paper
+  - diorama
+  - interactive
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Publicly shared on X by Alex Michael as an Opus 5.6 interactive demo."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

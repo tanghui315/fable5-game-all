@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: theo
+name: Theo Browne
+github: t3dotgg
+x: theo
+website: https://t3.gg
+avatar: https://avatars.githubusercontent.com/u/6751787?v=4
+claimed: false

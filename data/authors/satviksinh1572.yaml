@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: satviksinh1572
+name: SatvikSinh1572
+x: SatvikSinh1572
+website: https://bukit-batok.vercel.app/
+claimed: false

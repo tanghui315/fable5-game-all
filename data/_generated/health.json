@@ -3107,5 +3107,173 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://games.tslop.org/slopwater-opus/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://claudecraft-arena.pages.dev/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://borisbikes.terminum.ai/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://bigal1486.github.io/timberline/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://nzagros.github.io/hamster-haymaker/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://lag1r.github.io/verano-bay/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://patexplaintech.github.io/grey-harbour/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://www.trapitos.xyz/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kerem-turhan.github.io/drive-to-2077/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kerem-turhan.github.io/fall-up/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://lateforclassgame.com/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://secondreef.surf/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tokyo-night-ride.pages.dev/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://miettes.freudix.studio/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://small-gravity.vercel.app/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://runtimeterror-dev.github.io/astra-11/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://bukit-batok.vercel.app/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tupras-stadyumu.pages.dev/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://paper.alexmichael.net/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://almeidiano.github.io/resi-zombie-game/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rolly-opus.mirthilo.com/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rolly-astra.mirthilo.com/": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://poyrazavsever.github.io/opus-5-6-vs-astra-6-3/3-oyun/opus-5.6/son/index.html": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://poyrazavsever.github.io/opus-5-6-vs-astra-6-3/3-oyun/astra-6.3/son/index.html": {
+    "checked_at": "2026-12-25T02:59:34.556Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

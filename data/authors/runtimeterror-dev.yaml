@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: runtimeterror-dev
+name: Talha Asghar
+github: runtimeTerror-dev
+avatar: https://avatars.githubusercontent.com/u/81713630?v=4
+claimed: false

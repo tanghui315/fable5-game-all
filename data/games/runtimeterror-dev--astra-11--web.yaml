@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: runtimeterror-dev--astra-11--web
+slug: astra-11
+kind: demo
+status: published
+title:
+  zh: "ASTRA XX · 实时黑洞光线追踪"
+  en: "ASTRA XX: Black Hole"
+summary:
+  zh: "单文件（约 1.7 MB HTML）实时 WebGL2 Kerr 与 Schwarzschild 黑洞光线追踪演示，包含体积 3D 等离子体、火山海岸海面反射与程序化 Web Audio 音效。"
+  en: "Real-time WebGL2 Kerr and Schwarzschild black hole raytracer in a single ~1.7 MB HTML file with volumetric 3D plasma, volcanic coastline ocean reflections, and procedural Web Audio."
+author: runtimeterror-dev
+repo:
+  url: https://github.com/runtimeTerror-dev/astra-11
+play:
+  url: https://runtimeterror-dev.github.io/astra-11/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/runtimeterror-dev--astra-11--web/cover.webp
+genre: showcase
+tags:
+  - webgl
+  - shaders
+  - raytracing
+  - space
+  - single-file
+  - procedural-audio
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Public GitHub Pages repo runtimeTerror-dev/astra-11 showcasing a GPT-6.3 Astra single-file WebGL2 black hole raytracer."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-23

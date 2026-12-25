@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: nzagros--hamster-haymaker--web
+slug: hamster-haymaker
+kind: game
+status: published
+title:
+  zh: "Hamster Haymaker · 仓鼠拳击"
+  en: "Hamster Haymaker"
+summary:
+  zh: "由 Claude Sonnet 5.6（Low/Medium 推理档）生成的 Three.js 3D 仓鼠拳击游戏，仓库公开了完整模型提示词文档。"
+  en: "A 3D hamster boxing game in Three.js built with Claude Sonnet 5.6 on Low and Medium effort, with the full model prompt published in the repository."
+author: nzagros
+repo:
+  url: https://github.com/nzagros/hamster-haymaker
+  license: MIT
+play:
+  url: https://nzagros.github.io/hamster-haymaker/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/nzagros--hamster-haymaker--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - boxing
+  - fighting
+  - funny
+controls:
+  - keyboard
+mobile: false
+model:
+  name: sonnet-5.6
+  evidence: L3
+  evidence_notes: "Repository description credits Claude Sonnet 5.6 on Low and Medium effort and publishes docs/model-prompt.md."
+generation:
+  prompt_url: https://github.com/nzagros/hamster-haymaker/blob/main/docs/model-prompt.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

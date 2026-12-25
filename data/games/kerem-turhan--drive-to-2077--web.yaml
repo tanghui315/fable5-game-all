@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kerem-turhan--drive-to-2077--web
+slug: drive-to-2077
+kind: game
+status: published
+title:
+  zh: "Drive to 2077 · 赛博驾驶"
+  en: "Drive to 2077"
+summary:
+  zh: "免费即玩的浏览器未来驾驶竞速游戏，支持桌面键盘与触屏操作。"
+  en: "A free browser-playable futuristic driving game supporting desktop keyboard and mobile touch controls."
+author: kerem-turhan
+repo:
+  url: https://github.com/kerem-turhan/drive-to-2077
+play:
+  url: https://kerem-turhan.github.io/drive-to-2077/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kerem-turhan--drive-to-2077--web/cover.webp
+genre: racing
+tags:
+  - driving
+  - futuristic
+  - cyberpunk
+  - arcade
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Public GitHub Pages build repo by Kerem Turhan; publicly credited as built with Opus 5.6."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-23

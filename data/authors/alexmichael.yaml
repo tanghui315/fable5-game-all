@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: alexmichael
+name: Alex Michael
+x: alexmichael
+website: https://paper.alexmichael.net/
+claimed: false

@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: xzmzm--rolly-game--opus-5-6
+slug: rolly-opus-5-6
+kind: game
+status: published
+title:
+  zh: "Rolly（Opus 5.6 版）"
+  en: "Rolly (Opus 5.6)"
+summary:
+  zh: "一只老鼠、一轮奶酪与漫长下坡：六条赛道、堆满失物的地窖（The cellar）与可以恶搞猫咪的房屋（Rude Awakening）。这是基于 claude-v2 分支的 Claude Opus 5.6 版本。"
+  en: "A mouse, a cheese wheel, and a long way down: six courses, The cellar full of lost things, and Rude Awakening where you prank a cat. This is the Claude Opus 5.6 edition (claude-v2 branch)."
+author: xzmzm
+repo:
+  url: https://github.com/xzmzm/rolly-game
+  license: MIT
+play:
+  url: https://rolly-opus.mirthilo.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/xzmzm--rolly-game--opus-5-6/cover.webp
+genre: racing
+tags:
+  - 3d
+  - physics
+  - rolling
+  - model-duel
+  - funny
+controls:
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "Repository description explicitly links the Claude Opus 5.6 build at rolly-opus.mirthilo.com alongside the Astra 6.3 edition."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

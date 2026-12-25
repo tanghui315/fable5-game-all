@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tomcerdeira--trapitos--web
+slug: trapitos
+kind: game
+status: published
+title:
+  zh: "Trapitos · 布宜诺斯艾利斯指挥停车"
+  en: "Trapitos"
+summary:
+  zh: "3D 浏览器模拟游戏：扮演布宜诺斯艾利斯的街头停车指挥员（trapito），引导来往车辆停进紧俏车位。"
+  en: "A 3D browser game where you play a Buenos Aires trapito, guiding cars into tight street parking spots."
+author: tomcerdeira
+repo:
+  url: https://github.com/tomcerdeira/trapitos
+  license: MIT
+play:
+  url: https://www.trapitos.xyz/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tomcerdeira--trapitos--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - parking
+  - city
+  - argentina
+  - funny
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Public MIT repository tomcerdeira/trapitos; author publicly credited Opus 5.6."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

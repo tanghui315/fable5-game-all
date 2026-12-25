@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: poyrazavsever--opus-5-6-vs-astra-6-3--kuzey-astra
+slug: kuzey-game-astra-6-3
+kind: game
+status: published
+title:
+  zh: "KUZEY: Buz Avı（GPT-6.3 Astra 版）"
+  en: "KUZEY: Buz Avi (GPT-6.3 Astra)"
+summary:
+  zh: "Poyraz Avsever 同题品牌小游戏盲测回合的 GPT-6.3 Astra 终版：围绕虚拟冷萃咖啡罐 KUZEY 打造 30–60 秒递增街机挑战，含代码合成音效与稀有 5 秒黄金罐道具。"
+  en: "GPT-6.3 Astra's final build for Poyraz Avsever's blind brand-game test starring the fictional KUZEY iced coffee can: 30-60s escalating arcade runs, procedural audio, and a rare 5-second golden-can power-up."
+author: poyrazavsever
+repo:
+  url: https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3
+  path: 3-oyun/astra-6.3/son
+play:
+  url: https://poyrazavsever.github.io/opus-5-6-vs-astra-6-3/3-oyun/astra-6.3/son/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/poyrazavsever--opus-5-6-vs-astra-6-3--kuzey-astra/cover.webp
+genre: arcade
+tags:
+  - model-duel
+  - one-prompt
+  - single-file
+  - procedural-audio
+  - coffee
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "Repository publishes the exact Turkish prompt (promptlar/3-oyun.md) and both models' final single-file builds under 3-oyun/."
+generation:
+  prompt_url: https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3/blob/main/promptlar/3-oyun.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: masa-motopocket--tokyo-night-ride--web
+slug: tokyo-night-ride
+kind: game
+status: published
+title:
+  zh: "Tokyo Night Ride · 东京夜骑"
+  en: "Tokyo Night Ride"
+summary:
+  zh: "以东京夜晚街道为舞台的浏览器竞速骑行游戏，支持桌面键盘与触屏。"
+  en: "A browser night-riding game set on the illuminated streets of Tokyo, supporting desktop and touch controls."
+author: masa-motopocket
+play:
+  url: https://tokyo-night-ride.pages.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/masa-motopocket--tokyo-night-ride--web/cover.webp
+genre: racing
+tags:
+  - tokyo
+  - night
+  - driving
+  - motorcycle
+  - neon
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Publicly shared on X by masa_motopocket as an Opus 5.6 build."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

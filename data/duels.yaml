@@ -1906,3 +1906,74 @@
       note:
         zh: "视觉修订追加 52 分、50,767 输出 token，晚霞云层、睡莲与芦苇更细腻。"
         en: "Visual revision added 52m and 50,767 output tokens, adding layered sunset clouds, lilies and reeds."
+
+- id: rolly-opus-5-6-vs-astra-6-3
+  title:
+    zh: "Rolly · 奶酪滚轮下坡（Claude Opus 5.6 vs GPT-6.3 Astra）"
+    en: "Rolly: Claude Opus 5.6 vs GPT-6.3 Astra"
+  summary:
+    zh: "同一份创意命题「一只老鼠、一轮奶酪与漫长下坡」分别交给 Claude Opus 5.6 与 GPT-6.3 Astra，可在浏览器中直接切换体验两版 3D 滚轮竞速的手感与美术差异。"
+    en: "The same creative premise — a mouse, a cheese wheel, and a long way down — built by both Claude Opus 5.6 and GPT-6.3 Astra. Switch between the two live 3D rolling editions side by side."
+  prompt_summary:
+    zh: "制作以老鼠推动奶酪轮沿下坡滚行的 3D 浏览器游戏，包含多条赛道、物理滚动手感、收集要素与桌面/触屏操作。"
+    en: "Build a 3D browser game starring a mouse and a rolling cheese wheel heading downhill, featuring courses, physics-driven rolling, collectibles, and keyboard plus touch controls."
+  repo_url: https://github.com/xzmzm/rolly-game
+  author: xzmzm
+  date: "2026-12-25"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "Rolly（Opus 5.6 版）"
+        en: "Rolly (Opus 5.6)"
+      play_url: https://rolly-opus.mirthilo.com/
+      embeddable: true
+      game_id: xzmzm--rolly-game--opus-5-6
+      note:
+        zh: "六条赛道、失物地窖与可恶搞猫咪的房屋场景。"
+        en: "Six courses, a cellar full of lost things, and a house with a cat to prank."
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      title:
+        zh: "Rolly（GPT-6.3 Astra 版）"
+        en: "Rolly (GPT-6.3 Astra)"
+      play_url: https://rolly-astra.mirthilo.com/
+      embeddable: true
+      game_id: xzmzm--rolly-game--astra-6-3
+      note:
+        zh: "开源仓库默认主页版本，含离线版构建。"
+        en: "Primary edition linked from the MIT repository homepage, with an offline edition."
+
+- id: kuzey-coffee-game-opus-vs-astra
+  title:
+    zh: "KUZEY 冰咖啡小游戏 · Claude Opus 5.6 vs GPT-6.3 Astra"
+    en: "KUZEY Coffee Game: Claude Opus 5.6 vs GPT-6.3 Astra"
+  summary:
+    zh: "Poyraz Avsever 为虚拟冷萃咖啡品牌 KUZEY 发起的五回合盲测中的浏览器小游戏回合：两款模型基于完全相同的土耳其语提示词与黄金罐追加要求，各自交付单文件可玩终版。"
+    en: "The browser-game round of Poyraz Avsever's five-round blind brand test for fictional iced coffee KUZEY: both models received the exact same Turkish prompt plus a rare golden-can power-up note and delivered final single-file builds."
+  prompt_summary:
+    zh: "以 KUZEY 冰咖啡罐为主角打造无需阅读即可在 5 秒内理解玩法的浏览器街机游戏，每局 30–60 秒逐渐加速，支持键盘与触屏、本地最高分与代码合成音效，并追加一个带来 5 秒强化效果的稀有黄金罐。"
+    en: "Build an intuitive single-file browser arcade game starring the KUZEY iced coffee can with 30-60s escalating runs, one-key restart, keyboard and touch controls, persistent high score, procedural audio, and a rare golden can granting a 5-second power-up."
+  prompt_url: https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3/blob/main/promptlar/3-oyun.md
+  repo_url: https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3
+  author: poyrazavsever
+  date: "2026-12-25"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "KUZEY: Erimeden（Opus 5.6 版）"
+        en: "KUZEY: Erimeden (Opus 5.6)"
+      play_url: https://poyrazavsever.github.io/opus-5-6-vs-astra-6-3/3-oyun/opus-5.6/son/index.html
+      embeddable: true
+      game_id: poyrazavsever--opus-5-6-vs-astra-6-3--kuzey-opus
+      repo_path: 3-oyun/opus-5.6/son
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      title:
+        zh: "KUZEY: Buz Avı（GPT-6.3 Astra 版）"
+        en: "KUZEY: Buz Avi (GPT-6.3 Astra)"
+      play_url: https://poyrazavsever.github.io/opus-5-6-vs-astra-6-3/3-oyun/astra-6.3/son/index.html
+      embeddable: true
+      game_id: poyrazavsever--opus-5-6-vs-astra-6-3--kuzey-astra
+      repo_path: 3-oyun/astra-6.3/son

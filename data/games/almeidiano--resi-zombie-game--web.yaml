@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: almeidiano--resi-zombie-game--web
+slug: resi-zombie
+kind: game
+status: published
+title:
+  zh: "Resi Zombie · 生化丧尸射击"
+  en: "Resi Zombie Game"
+summary:
+  zh: "初代由 Grok 4.5 实现，最新版本由 Claude Opus 5.6 迭代重构的浏览器丧尸射击生存游戏。"
+  en: "A browser zombie shooter originally drafted by Grok 4.5 and upgraded in its latest version with Claude Opus 5.6."
+author: almeidiano
+repo:
+  url: https://github.com/almeidiano/resi-zombie-game
+play:
+  url: https://almeidiano.github.io/resi-zombie-game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/almeidiano--resi-zombie-game--web/cover.webp
+genre: shooter
+tags:
+  - zombie
+  - survival
+  - horror
+  - shooter
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description states: 'Made by grok 4.5 (first version) and opus 5.6 (latest)'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

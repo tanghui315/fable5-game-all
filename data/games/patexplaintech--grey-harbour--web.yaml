@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: patexplaintech--grey-harbour--web
+slug: grey-harbour
+kind: game
+status: published
+title:
+  zh: "Grey Harbour · 风暴救援"
+  en: "Grey Harbour"
+summary:
+  zh: "由 Claude Opus 5.6 编写的浏览器风暴海上救援游戏，在恶浪港湾中完成搜救任务。"
+  en: "A storm rescue browser game written by Claude Opus 5.6, navigating rough seas to complete harbour rescues."
+author: patexplaintech
+repo:
+  url: https://github.com/patexplaintech/grey-harbour
+  license: MIT
+play:
+  url: https://patexplaintech.github.io/grey-harbour/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/patexplaintech--grey-harbour--web/cover.webp
+genre: simulation
+tags:
+  - rescue
+  - storm
+  - harbour
+  - maritime
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "GitHub repository description states: 'A storm rescue game for the browser, written by Claude Opus 5.6'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: patexplaintech
+name: patexplaintech
+github: patexplaintech
+avatar: https://avatars.githubusercontent.com/u/372651995?v=4
+claimed: false

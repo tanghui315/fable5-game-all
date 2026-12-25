@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: theo--slopwater-opus--web
+slug: slopwater-opus
+kind: game
+status: published
+title:
+  zh: "Slopwater（Opus 5.6 版）"
+  en: "Slopwater (Opus 5.6 Edition)"
+summary:
+  zh: "驾驶微型潜艇探索潜伏着巨型生物的幽暗深海，浏览器内即点即玩，是 Theo Browne 发布的 Opus 5.6 深海探索重制版。"
+  en: "Pilot a tiny submarine through a dark ocean filled with giant creatures in Theo Browne's Opus 5.6 browser exploration edition of Slopwater."
+author: theo
+play:
+  url: https://games.tslop.org/slopwater-opus/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/theo--slopwater-opus--web/cover.webp
+genre: arcade
+tags:
+  - submarine
+  - ocean
+  - exploration
+  - deep-sea
+  - atmospheric
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Title and page explicitly credit the Opus 5.6 Edition hosted on Theo Browne's games.tslop.org."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

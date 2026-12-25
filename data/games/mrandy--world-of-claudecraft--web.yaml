@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mrandy--world-of-claudecraft--web
+slug: world-of-claudecraft
+kind: game
+status: published
+title:
+  zh: "World of Claudecraft · 3D 竞技场"
+  en: "World of Claudecraft"
+summary:
+  zh: "浏览器即玩的经典风格 3D 竞技场决斗游戏：选择职业与其他玩家 1v1 对战或挑战电脑对手，无需下载安装。"
+  en: "Classic-style 3D arena duels right in the browser: pick a class and duel other players 1v1 or battle AI opponents with no download required."
+author: mrandy
+play:
+  url: https://claudecraft-arena.pages.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mrandy--world-of-claudecraft--web/cover.webp
+genre: rpg
+tags:
+  - 3d
+  - arena
+  - duel
+  - pvp
+  - fantasy
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Hosted on Cloudflare Pages and publicly credited as an Opus 5.6 build."
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

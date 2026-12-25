@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: mrandy
+name: MrAndy
+x: MrAndy
+website: https://claudecraft-arena.pages.dev/
+claimed: false

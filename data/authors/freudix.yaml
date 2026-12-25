@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: freudix
+name: freudix
+x: freudix_
+website: https://miettes.freudix.studio/
+claimed: false

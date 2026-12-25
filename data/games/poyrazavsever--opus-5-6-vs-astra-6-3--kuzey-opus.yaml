@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: poyrazavsever--opus-5-6-vs-astra-6-3--kuzey-opus
+slug: kuzey-game-opus-5-6
+kind: game
+status: published
+title:
+  zh: "KUZEY: Erimeden（Opus 5.6 版）"
+  en: "KUZEY: Erimeden (Opus 5.6)"
+summary:
+  zh: "Poyraz Avsever 给同一虚拟冷萃咖啡品牌 KUZEY 出的盲测浏览器小游戏回合：以咖啡罐为主角、零阅读上手、30–60 秒递进节奏并追加 5 秒黄金罐道具，此为 Claude Opus 5.6 终版。"
+  en: "Claude Opus 5.6's final build for Poyraz Avsever's blind brand-game test starring the fictional KUZEY iced coffee can: intuitive play, 30-60s escalating runs, procedural audio, and a rare 5-second golden-can power-up."
+author: poyrazavsever
+repo:
+  url: https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3
+  path: 3-oyun/opus-5.6/son
+play:
+  url: https://poyrazavsever.github.io/opus-5-6-vs-astra-6-3/3-oyun/opus-5.6/son/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/poyrazavsever--opus-5-6-vs-astra-6-3--kuzey-opus/cover.webp
+genre: arcade
+tags:
+  - model-duel
+  - one-prompt
+  - single-file
+  - procedural-audio
+  - coffee
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Repository publishes the exact Turkish prompt (promptlar/3-oyun.md) and both models' final single-file builds under 3-oyun/."
+generation:
+  prompt_url: https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3/blob/main/promptlar/3-oyun.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-25

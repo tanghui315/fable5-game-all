@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: suraj3
+name: suraj3
+x: suraj3
+website: https://lateforclassgame.com/
+claimed: false

@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: xzmzm--rolly-game--astra-6-3
+slug: rolly-astra-6-3
+kind: game
+status: published
+title:
+  zh: "Rolly（GPT-6.3 Astra 版）"
+  en: "Rolly (GPT-6.3 Astra)"
+summary:
+  zh: "一只老鼠、五种滚轮座驾（瓶盖、甜甜圈、饼干盒、奶酪轮等）与自由探索大厅：含 12 口黄铜铃、六条计时赛道、实时调参及离线版，为 GPT-6.3 Astra 版本。"
+  en: "A mouse riding five rolling vehicles (bottle cap, donut, cookie tin, cheese wheel, and more) across Lantern Hall's 12 bells and six time trials, with live tuning, gamepad support, and an offline HTML edition. Built with GPT-6.3 Astra."
+author: xzmzm
+repo:
+  url: https://github.com/xzmzm/rolly-game
+  license: MIT
+play:
+  url: https://rolly-astra.mirthilo.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/xzmzm--rolly-game--astra-6-3/cover.webp
+genre: racing
+tags:
+  - 3d
+  - physics
+  - rolling
+  - model-duel
+  - funny
+controls:
+  - keyboard
+  - mouse
+  - touch
+  - gamepad
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repository homepage hosts the Astra 6.3 edition at rolly-astra.mirthilo.com paired with the Opus 5.6 edition."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-25
+  published_at: 2026-12-24

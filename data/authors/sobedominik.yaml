@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: sobedominik
+name: Dominik Sobe
+x: sobedominik
+website: https://secondreef.surf/
+claimed: false
