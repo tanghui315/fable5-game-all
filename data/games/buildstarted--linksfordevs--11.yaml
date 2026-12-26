@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: buildstarted--linksfordevs--11
+slug: links-for-11-march-2019-linksfor-dev-s
+kind: demo
+status: published
+title:
+  zh: Links for 11 March 2019 - linksfor.dev(s)
+  en: Links for 11 March 2019 - linksfor.dev(s)
+summary:
+  zh: A curated list of sources of development information including c#, c++, and other dev related links.
+  en: A curated list of sources of development information including c#, c++, and other dev related links.
+author: buildstarted
+repo:
+  url: https://github.com/buildstarted/linksfordevs
+  path: 2019/03/11
+  license: MIT
+play:
+  url: https://linksfor.dev/2019/03/11/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/buildstarted--linksfordevs--11/cover.webp
+genre: tech-demo
+tags:
+  - "11"
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
