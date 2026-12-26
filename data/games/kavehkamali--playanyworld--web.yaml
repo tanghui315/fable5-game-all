@@ -13,7 +13,7 @@ author: kavehkamali
 repo:
   url: https://github.com/kavehkamali/PlayAnyWorld
 play:
-  url: https://kavehkamali.github.io/PlayAnyWorld/
+  url: https://kavehkamali.github.io/PlayAnyWorld/play/
   embeddable: true
   mirror_url: null
 media:

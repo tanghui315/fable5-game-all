@@ -1525,13 +1525,6 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://kavehkamali.github.io/PlayAnyWorld/": {
-    "checked_at": "2026-12-26T11:04:43.666Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
   "https://kerem-turhan.github.io/drive-to-2077/": {
     "checked_at": "2026-12-26T11:04:43.666Z",
     "status": "ok",
@@ -3659,6 +3652,13 @@
   },
   "https://silicon-seduction.vercel.app/": {
     "checked_at": "2026-12-26T11:04:43.666Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kavehkamali.github.io/PlayAnyWorld/play/": {
+    "checked_at": "2026-12-26T11:20:31.440Z",
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
