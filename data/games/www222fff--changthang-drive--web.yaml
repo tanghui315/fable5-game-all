@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: www222fff--changthang-drive--web
+slug: changthang-drive
+kind: game
+status: published
+title:
+  zh: "羌塘无人区 · 藏北高原 3D 越野"
+  en: "Changthang Drive"
+summary:
+  zh: "由 GPT-6.3 Astra 打造的 Three.js 藏北高原 3D 越野穿越游戏：沿 2.4 公里湖岸砂石路自由切换追车与驾驶舱视角，连后视镜中远去的经幡都带实时渲染，支持浏览器与单文件离线游玩。"
+  en: "A 3D Three.js off-road crossing across 2.4 km of the Tibetan Plateau built with GPT-6.3 Astra, featuring chase and cockpit cameras, live-rendered prayer flags in the rearview mirror, alpine lakes, and both browser and single-file offline play."
+author: www222fff
+repo:
+  url: https://github.com/www222fff/changthang-drive
+play:
+  url: https://tibet.hashneuron.space/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/www222fff--changthang-drive--web/cover.webp
+genre: driving
+tags:
+  - 3d
+  - driving
+  - off-road
+  - threejs
+  - exploration
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "作者王小庄（@BlockInsight214，X 主页直链 github.com/www222fff）在 X 首发帖（https://x.com/BlockInsight214/status/2136658859448234196）明确说明使用 GPT 6.3 Astra 制作并公开在线试玩与源码。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26
