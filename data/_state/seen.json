@@ -9,6 +9,12 @@
     "last_seen": "2026-12-19T09:24:17.347Z",
     "pushed_at": "2026-10-28T21:13:38Z"
   },
+  "aamacmillan/ai-ethics-lab-demo": {
+    "repo": "aamacmillan/ai-ethics-lab-demo",
+    "last_seen": "2026-12-26T10:04:39.338Z",
+    "pushed_at": null,
+    "last_pr": 100
+  },
   "achraf921/boondocks": {
     "repo": "achraf921/boondocks",
     "last_seen": "2026-11-15T11:01:49.225Z",
@@ -88,6 +94,12 @@
     "last_seen": "2026-11-13T12:36:53.618Z",
     "pushed_at": "2026-11-13T04:45:07Z",
     "last_pr": 4
+  },
+  "buildstarted/linksfordevs": {
+    "repo": "buildstarted/linksfordevs",
+    "last_seen": "2026-12-26T10:08:10.383Z",
+    "pushed_at": null,
+    "last_pr": 101
   },
   "bxmaximum/bitrix_ai_challenge": {
     "repo": "bxmaximum/bitrix_ai_challenge",
@@ -606,8 +618,8 @@
   },
   "nexu-io/opengame": {
     "repo": "nexu-io/opengame",
-    "last_seen": "2026-12-25T10:37:32.368Z",
-    "pushed_at": "2026-12-25T10:34:53Z"
+    "last_seen": "2026-12-26T10:04:13.111Z",
+    "pushed_at": "2026-12-26T09:55:11Z"
   },
   "nickthelegend/hydra-minecraft": {
     "repo": "nickthelegend/hydra-minecraft",
