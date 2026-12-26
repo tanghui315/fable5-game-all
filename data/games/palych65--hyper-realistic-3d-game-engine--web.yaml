@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: palych65--hyper-realistic-3d-game-engine--web
+slug: hyper-realistic-3d-engine
+kind: demo
+status: published
+title:
+  zh: "WebGPU 超写实浏览器 3D 引擎"
+  en: "Hyper-Realistic 3D Browser Engine"
+summary:
+  zh: "由 Claude Opus 5.6 在 Claude Code 中用 WebGPU + TypeScript 编写的浏览器实时 3D 引擎，内置 PBR 材质、水面反射、大气光照与可玩的日落泻湖气垫船模板。"
+  en: "A real-time WebGPU and TypeScript 3D browser engine written by Claude Opus 5.6 in Claude Code, showcasing photoreal PBR materials, water reflections, sky lighting, and a playable sunset lagoon hovercraft demo."
+author: palych65
+repo:
+  url: https://github.com/palych65/hyper-realistic-3d-game-engine
+  license: MIT
+play:
+  url: https://palych65.github.io/hyper-realistic-3d-game-engine/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/palych65--hyper-realistic-3d-game-engine--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgpu
+  - shaders
+  - water
+  - lighting
+  - engine
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "MIT repository description and README explicitly state it was written by Claude Opus 5.6 in Claude Code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

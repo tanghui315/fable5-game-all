@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: wollymonjac--samir-simulator--web
+slug: samir-simulator
+kind: game
+status: published
+title:
+  zh: "Samir Simulator · 领航员拉力模拟器"
+  en: "Samir Simulator"
+summary:
+  zh: "梗向拉力赛车模拟器：3 公里滚烫土路上听领航员报路书，不计时，只看你让领航员焦虑到什么程度——分数越低越好，支持键盘与手柄，由 Opus 5.6 制作。"
+  en: "A humorous rally co-driver simulator built with Opus 5.6: 3 km of hot dirt road with no clock, scored purely by how anxious your co-driver gets (lower is better). Supports keyboard and gamepad."
+author: wollymonjac
+repo:
+  url: https://github.com/WollyMonjac/Samir-Simulator
+  license: MIT
+play:
+  url: https://wollymonjac.github.io/Samir-Simulator/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/wollymonjac--samir-simulator--web/cover.webp
+genre: racing
+tags:
+  - racing
+  - rally
+  - funny
+  - gamepad
+controls:
+  - keyboard
+  - gamepad
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "MIT repository description and README state: 'Samir Simulator made by Opus 5.6'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-23

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tselle--ef4-sonnet-5-6--web
+slug: emberfall-ef4-sonnet-5-6
+kind: game
+status: published
+title:
+  zh: "Emberfall: EF4（Claude Sonnet 5.6）"
+  en: "Emberfall: EF4 (Claude Sonnet 5.6)"
+summary:
+  zh: "致敬 80 年代金盒经典 RPG 的单人奇幻角色扮演游戏（非官方粉丝作品）：6 人小队探索城镇地牢与等距回合制战斗，为 tselle EF4 三模型对决中的 Claude Sonnet 5.6 版本。"
+  en: "An unofficial gold-box-inspired single-player fantasy RPG with a six-hero party, first-person towns and dungeons, and isometric turn-based combat. Claude Sonnet 5.6 edition of tselle's EF4 comparison."
+author: tselle
+repo:
+  url: https://github.com/tselle/ef4-sonnet-5-6
+  license: MIT
+play:
+  url: https://tselle.github.io/ef4-sonnet-5-6/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tselle--ef4-sonnet-5-6--web/cover.webp
+genre: rpg
+tags:
+  - rpg
+  - fantasy
+  - turn-based
+  - retro
+  - model-duel
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: sonnet-5.6
+  evidence: L2
+  evidence_notes: "MIT repository tselle/ef4-sonnet-5-6 hosts the Claude Sonnet 5.6 build alongside the Opus 5.6 and GPT-6.3 Astra EF4 repos."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-24

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: vulnetdeari--ares-opus--web
+slug: ares-opus
+kind: demo
+status: published
+title:
+  zh: "ARES OPUS · 灾难救援六足机器人仿真"
+  en: "ARES OPUS"
+summary:
+  zh: "离线 Three.js 0.188.0 互动 3D 灾难救援六足蜘蛛机器人仿真：支持姿态/步态微调、激光雷达与热成像、抓取残骸、无人机环绕与实时遥测，由 Claude Opus 5.6 构建。"
+  en: "An interactive 3D disaster-rescue hexapod spider robot simulation in offline Three.js 0.188.0 built with Claude Opus 5.6 — with gait and pose tuning, Lidar and thermal modes, debris grabbing, and drone orbit."
+author: vulnetdeari
+repo:
+  url: https://github.com/VulnetDeari/ares-opus
+play:
+  url: https://vulnetdeari.github.io/ares-opus/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/vulnetdeari--ares-opus--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - robotics
+  - simulation
+  - interactive
+controls:
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description credits clean-room build with claude-opus-5-6 on Three.js 0.188.0."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

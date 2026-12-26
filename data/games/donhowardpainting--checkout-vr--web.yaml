@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: donhowardpainting--checkout-vr--web
+slug: checkout-express-vr
+kind: game
+status: published
+title:
+  zh: "Checkout Express VR · 收银台极速扫码"
+  en: "Checkout Express VR"
+summary:
+  zh: "支持 WebXR、鼠标与触屏的 3D 超市收银模拟器：扫码、称重、装袋别压碎鸡蛋，提供 3 分钟冲刺与无尽禅模式，由 Claude Opus 5.6 Medium 构建。"
+  en: "A 3D grocery checkout simulator for WebXR, desktop, and touch built with Claude Opus 5.6 Medium — scan, weigh, and bag items without squishing the eggs across Rush Shift and Endless Zen modes."
+author: donhowardpainting
+repo:
+  url: https://github.com/donhowardpainting/checkout-vr
+play:
+  url: https://checkout-vr.vercel.app
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/donhowardpainting--checkout-vr--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - simulation
+  - webxr
+  - casual
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description and live game footer explicitly state: 'Built with Claude Opus 5.6 Medium'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

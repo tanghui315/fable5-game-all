@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: abjaiyad--echo-of-time--web
+slug: echo-of-time
+kind: game
+status: published
+title:
+  zh: "Echo of Time · 时间回响解谜"
+  en: "Echo of Time"
+summary:
+  zh: "科幻时间回响解谜冒险游戏（Astra 6.3 Game Builders Challenge 参赛作）：每一次失败的时间线都会化为你的回响盟友，含 8 个战役密室、每日挑战与速通模式。"
+  en: "A sci-fi puzzle adventure submitted to the Astra 6.3 Game Builders Challenge where every failed timeline creates an Echo ally — featuring 8 campaign chambers, daily challenges, and speedruns."
+author: abjaiyad
+repo:
+  url: https://github.com/abjaiyad/echo-of-time
+play:
+  url: https://abjaiyad.github.io/echo-of-time/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/abjaiyad--echo-of-time--web/cover.webp
+genre: puzzle
+tags:
+  - puzzle
+  - sci-fi
+  - time-loop
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "GitHub repository description and README credit building for the Astra 6.3 Game Builders Challenge."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-24

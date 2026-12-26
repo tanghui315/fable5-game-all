@@ -378,3 +378,11 @@
   reason: not-a-game
   note: BeamNG.drive 桌面游戏模组，需要安装 BeamNG.drive 才能运行，不是可在浏览器直接游玩的网页游戏。
   date: 2026-12-24
+- repo: https://github.com/aamacmillan/ai-ethics-lab-demo
+  reason: not-a-game
+  note: AI 伦理与治理研究笔记展示站（PR #100 误抓），不是可玩游戏或互动 3D 演示。
+  date: 2026-12-26
+- repo: https://github.com/buildstarted/linksfordevs
+  reason: not-a-game
+  note: 开发者资源链接归档站（PR #101 误抓），不是可玩游戏或互动演示。
+  date: 2026-12-26

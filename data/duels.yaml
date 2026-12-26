@@ -2229,3 +2229,178 @@
       note:
         zh: "工作 39 分钟；页面禁止内嵌。"
         en: "Worked 39 minutes; the page blocks framing."
+
+- id: emberfall-ef4-three-models
+  title:
+    zh: "Emberfall: EF4 · 金盒 RPG 三模型对比（Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra）"
+    en: "Emberfall: EF4 (Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra)"
+  summary:
+    zh: "tselle 的第四轮 Emberfall 奇幻 RPG 同题比较：六人小队、第一人称城镇地牢探索与等距回合制战斗，直接对比 Claude Opus 5.6、Claude Sonnet 5.6 与 GPT-6.3 Astra（xhigh）三个 MIT 开源版本。"
+    en: "tselle's EF4 round comparing three builds of a gold-box-inspired six-hero fantasy RPG with first-person dungeon exploration and isometric turn-based battles across Claude Opus 5.6, Claude Sonnet 5.6, and GPT-6.3 Astra (xhigh)."
+  prompt_summary:
+    zh: "打造致敬 80 年代金盒 RPG 的单人奇幻冒险游戏：最多六名队员、第一人称城镇与地牢探索、手绘风野外地图与等距视角回合制战术战斗。"
+    en: "Build an unofficial single-player fantasy RPG inspired by late-1980s gold-box classics: a party of up to six adventurers, first-person towns and dungeons, a wilderness map, and isometric turn-based combat."
+  repo_url: https://github.com/tselle/ef4-opus-5-6
+  author: tselle
+  date: "2026-12-26"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "Emberfall EF4（Opus 5.6）"
+        en: "Emberfall EF4 (Opus 5.6)"
+      play_url: https://tselle.github.io/ef4-opus-5-6/
+      embeddable: true
+      game_id: tselle--ef4-opus-5-6--web
+    - id: sonnet-5-6
+      model: Claude Sonnet 5.6
+      title:
+        zh: "Emberfall EF4（Sonnet 5.6）"
+        en: "Emberfall EF4 (Sonnet 5.6)"
+      play_url: https://tselle.github.io/ef4-sonnet-5-6/
+      embeddable: true
+      game_id: tselle--ef4-sonnet-5-6--web
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      title:
+        zh: "Emberfall EF4（GPT-6.3 Astra）"
+        en: "Emberfall EF4 (GPT-6.3 Astra)"
+      play_url: https://tselle.github.io/ef4-astra-6-3-xhigh/
+      embeddable: true
+      game_id: tselle--ef4-astra-6-3-xhigh--web
+
+- id: new-year-fireworks-opus-efforts
+  title:
+    zh: "跨年煙火師 · Opus 5.6 推理档对比（low vs xhigh）"
+    en: "New Year Fireworks: Opus 5.6 Low vs xhigh Effort"
+  summary:
+    zh: "EmilyDuet 用同一份提示词测试 Claude Opus 5.6 的推理档差异：low 档 8 分 16 秒（8 次自检 / 535 行）对比 xhigh 档 23 分 49 秒（26 次自检 / 1,002 行）。"
+    en: "EmilyDuet gave the exact same New Year fireworks prompt to Claude Opus 5.6 at low effort (8m 16s, 8 self-checks, 535 lines) versus xhigh effort (23m 49s, 26 self-checks, 1,002 lines)."
+  prompt_summary:
+    zh: "制作手机与桌面皆可直玩的跨年烟火施放与连击网页小游戏，附完整设计笔记与自检迭代记录。"
+    en: "Build a browser-playable New Year fireworks mini-game for mobile and desktop from a single shared brief, with design notes and self-check iteration counts."
+  prompt_url: https://github.com/emilyduet/opus-demos/blob/main/prompts/firework.txt
+  repo_url: https://github.com/emilyduet/opus-demos
+  author: emilyduet
+  date: "2026-12-26"
+  contenders:
+    - id: opus-5-6-low
+      model: Claude Opus 5.6
+      title:
+        zh: "跨年煙火師（low）"
+        en: "New Year Fireworks (low)"
+      play_url: https://emilyduet.github.io/opus-demos/works/firework/low/
+      embeddable: true
+      game_id: emilyduet--opus-demos--firework-low
+      repo_path: works/firework/low
+      duration_min: 8.3
+    - id: opus-5-6-xhigh
+      model: Claude Opus 5.6
+      title:
+        zh: "跨年煙火師（xhigh）"
+        en: "New Year Fireworks (xhigh)"
+      play_url: https://emilyduet.github.io/opus-demos/works/firework/xhigh/
+      embeddable: true
+      game_id: emilyduet--opus-demos--firework-xhigh
+      repo_path: works/firework/xhigh
+      duration_min: 23.8
+
+- id: night-market-goldfish-opus-efforts
+  title:
+    zh: "夜市撈金魚 · Opus 5.6 推理档对比（low vs xhigh）"
+    en: "Night Market Goldfish: Opus 5.6 Low vs xhigh Effort"
+  summary:
+    zh: "EmilyDuet 同题推理档实验：low 档 9 分 15 秒（14 次自检 / 407 行）对比 xhigh 档 26 分 37 秒（26 次自检 / 1,034 行），直观感受纸网物理与夜市细节差距。"
+    en: "EmilyDuet tested Claude Opus 5.6 on the exact same night-market goldfish scooping prompt at low effort (9m 15s, 14 self-checks, 407 lines) versus xhigh effort (26m 37s, 26 self-checks, 1,034 lines)."
+  prompt_summary:
+    zh: "制作台湾夜市纸网捞金鱼浏览器小游戏，支持触屏与鼠标，呈现水波、金鱼游动与纸网破损反馈。"
+    en: "Build a night-market goldfish scooping browser mini-game with touch and mouse controls, water motion, fish behavior, and paper-scoop fragility."
+  prompt_url: https://github.com/emilyduet/opus-demos/blob/main/prompts/fish.txt
+  repo_url: https://github.com/emilyduet/opus-demos
+  author: emilyduet
+  date: "2026-12-26"
+  contenders:
+    - id: opus-5-6-low
+      model: Claude Opus 5.6
+      title:
+        zh: "夜市撈金魚（low）"
+        en: "Night Market Goldfish (low)"
+      play_url: https://emilyduet.github.io/opus-demos/works/fish/low/
+      embeddable: true
+      game_id: emilyduet--opus-demos--fish-low
+      repo_path: works/fish/low
+      duration_min: 9.3
+    - id: opus-5-6-xhigh
+      model: Claude Opus 5.6
+      title:
+        zh: "夜市撈金魚（xhigh）"
+        en: "Night Market Goldfish (xhigh)"
+      play_url: https://emilyduet.github.io/opus-demos/works/fish/xhigh/
+      embeddable: true
+      game_id: emilyduet--opus-demos--fish-xhigh
+      repo_path: works/fish/xhigh
+      duration_min: 26.6
+
+- id: boba-toss-opus-vs-astra-remix
+  title:
+    zh: "珍奶丟給你 · 原版 Opus 5.6 vs GPT-6.3 Astra 改版"
+    en: "Boba Toss: Opus 5.6 Original vs GPT-6.3 Astra Remix"
+  summary:
+    zh: "EmilyDuet「把一个 AI 做的游戏交给另一个 AI 改」企划：GPT-6.3 Astra 接手 Claude Opus 5.6 的珍奶丟給你，新增五种客人集满加 300 元奖励，原版改版并排可玩。"
+    en: "EmilyDuet handed Claude Opus 5.6's Boba Toss browser game to GPT-6.3 Astra to polish and expand — compare the original against the remix with its five-customer +300 bonus."
+  prompt_summary:
+    zh: "基于既有 Opus 5.6 网页小游戏项目，由 GPT-6.3 Astra 在保留核心玩法的前提下优化引导与趣味性。"
+    en: "Take the completed Claude Opus 5.6 web mini-game folder and let GPT-6.3 Astra iterate to make it clearer and more fun."
+  repo_url: https://github.com/emilyduet/game-remix
+  author: emilyduet
+  date: "2026-12-26"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "珍奶丟給你（Opus 5.6 原版）"
+        en: "Boba Toss (Opus 5.6 Original)"
+      play_url: https://emilyduet.github.io/opus-games/games/boba/
+      embeddable: true
+      game_id: emilyduet--opus-games--boba
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      title:
+        zh: "珍奶丟給你（GPT-6.3 Astra 改版）"
+        en: "Boba Toss (GPT-6.3 Astra Remix)"
+      play_url: https://emilyduet.github.io/game-remix/games/boba/
+      embeddable: true
+      game_id: emilyduet--game-remix--boba
+      repo_path: games/boba
+
+- id: harbor-fishing-opus-vs-astra-remix
+  title:
+    zh: "港邊釣魚 · 原版 Opus 5.6 vs GPT-6.3 Astra 改版"
+    en: "Harbor Fishing: Opus 5.6 Original vs GPT-6.3 Astra Remix"
+  summary:
+    zh: "EmilyDuet 跨模型接力改版实验：GPT-6.3 Astra 接手 Claude Opus 5.6 的港邊釣魚，新增连钓三尾引来金色魚影机制，可直接对照前后手感差异。"
+    en: "EmilyDuet's cross-model remix: GPT-6.3 Astra updated Claude Opus 5.6's Harbor Fishing game so catching three fish in a row summons a golden fish shadow."
+  prompt_summary:
+    zh: "基于既有 Opus 5.6 网页小游戏项目，由 GPT-6.3 Astra 迭代优化玩法反馈与奖励循环。"
+    en: "Take the completed Claude Opus 5.6 web mini-game folder and let GPT-6.3 Astra improve gameplay clarity and reward loops."
+  repo_url: https://github.com/emilyduet/game-remix
+  author: emilyduet
+  date: "2026-12-26"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "港邊釣魚（Opus 5.6 原版）"
+        en: "Harbor Fishing (Opus 5.6 Original)"
+      play_url: https://emilyduet.github.io/opus-games/games/fishing/
+      embeddable: true
+      game_id: emilyduet--opus-games--fishing
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      title:
+        zh: "港邊釣魚（GPT-6.3 Astra 改版）"
+        en: "Harbor Fishing (GPT-6.3 Astra Remix)"
+      play_url: https://emilyduet.github.io/game-remix/games/fishing/
+      embeddable: true
+      game_id: emilyduet--game-remix--fishing
+      repo_path: games/fishing

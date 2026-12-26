@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ouor--korean-abandoned-city--web
+slug: haewon-in-the-rain
+kind: demo
+status: published
+title:
+  zh: "雨夜海原 · 废弃韩国小镇 3D 漫步"
+  en: "Haewon in the Rain"
+summary:
+  zh: "第一人称漫步于雨夜无人韩国地方小城的浏览器 3D 场景：代码、建模、贴图、地形均由 Claude Opus 5.6 在 Claude Code 中完成（含随身记录仪视角与画质档位）。"
+  en: "A rain-soaked abandoned Korean town you can walk through in first person in the browser — code, models, textures, and terrain built by Claude Opus 5.6 with three.js in Claude Code."
+author: ouor
+repo:
+  url: https://github.com/ouor/korean-abandoned-city
+  license: MIT
+play:
+  url: https://abancity.ouor.workers.dev
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ouor--korean-abandoned-city--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - atmospheric
+  - walkable
+  - first-person
+  - rain
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "MIT repository description and README explicitly credit Claude Opus 5.6 in Claude Code."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

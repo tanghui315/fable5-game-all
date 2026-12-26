@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: nikolai-paquin--porsche-drive--web
+slug: sierra-circuit-porsche
+kind: game
+status: published
+title:
+  zh: "Sierra Circuit · 保时捷 3D 驾驶演示"
+  en: "Sierra Circuit: Porsche Driving Demo"
+summary:
+  zh: "由 GPT-6.3 Astra 制作的独立浏览器驾驶演示：内置 10 款可定制部件的保时捷车型，支持计时赛、漂移与自由练习。"
+  en: "An independent browser driving demo made with GPT-6.3 Astra featuring ten customizable Porsche models with time trial, drift run, and free practice modes."
+author: nikolai-paquin
+repo:
+  url: https://github.com/nikolai-paquin/porsche-drive
+play:
+  url: https://nikolai-paquin.github.io/porsche-drive/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/nikolai-paquin--porsche-drive--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - driving
+  - racing
+  - cars
+  - drift
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "GitHub repository description states: 'Porsche Driving game made with Astra 6.3'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-23

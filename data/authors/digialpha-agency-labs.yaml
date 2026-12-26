@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: digialpha-agency-labs
+name: Digi Alpha Labs
+github: Digialpha-agency-labs
+website: https://digialpha.agency
+avatar: https://avatars.githubusercontent.com/u/373575161?v=4
+claimed: false

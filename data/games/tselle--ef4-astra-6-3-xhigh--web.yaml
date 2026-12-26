@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tselle--ef4-astra-6-3-xhigh--web
+slug: emberfall-ef4-astra-6-3
+kind: game
+status: published
+title:
+  zh: "Emberfall: EF4（GPT-6.3 Astra）"
+  en: "Emberfall: EF4 (GPT-6.3 Astra)"
+summary:
+  zh: "致敬 80 年代金盒经典 RPG 的单人奇幻角色扮演游戏（非官方粉丝作品）：配绘风主界面城堡立绘、6 人小队探索与回合制战术战斗，为 tselle EF4 三模型对决中的 GPT-6.3 Astra（xhigh）版本。"
+  en: "An unofficial gold-box-inspired single-player fantasy RPG with illustrated castle title art, a six-hero party, first-person exploration, and isometric turn-based combat. GPT-6.3 Astra (xhigh) edition of tselle's EF4 comparison."
+author: tselle
+repo:
+  url: https://github.com/tselle/ef4-astra-6-3-xhigh
+  license: MIT
+play:
+  url: https://tselle.github.io/ef4-astra-6-3-xhigh/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tselle--ef4-astra-6-3-xhigh--web/cover.webp
+genre: rpg
+tags:
+  - rpg
+  - fantasy
+  - turn-based
+  - retro
+  - model-duel
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "MIT repository tselle/ef4-astra-6-3-xhigh hosts the GPT-6.3 Astra (xhigh) build alongside the Opus 5.6 and Sonnet 5.6 EF4 repos."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-23

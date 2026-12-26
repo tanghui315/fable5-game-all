@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: swapnil-biswas
+name: Swapnil Biswas
+github: Swapnil-Biswas
+website: https://www.swapnilbiswas.space/
+avatar: https://avatars.githubusercontent.com/u/136622989?v=4
+claimed: false

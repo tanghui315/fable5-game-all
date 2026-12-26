@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kavehkamali--playanyworld--web
+slug: play-any-world
+kind: demo
+status: published
+title:
+  zh: "PlayAnyWorld · 家庭机器人 3D 沙盒"
+  en: "PlayAnyWorld"
+summary:
+  zh: "用纯自然语言指挥 GPT-6.3 Astra 仅凭相机与电机读数操控 Unitree G1-D 家庭机器人；无需账号即可观看 3D 回放、搭建房间分享并亲手遥控机器人。"
+  en: "GPT-6.3 Astra steers a Unitree G1-D home robot in any prompted room using cameras and motor readings only. Watch recorded 3D runs, build and share custom homes, or steer the robot yourself in the browser."
+author: kavehkamali
+repo:
+  url: https://github.com/kavehkamali/PlayAnyWorld
+play:
+  url: https://kavehkamali.github.io/PlayAnyWorld/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kavehkamali--playanyworld--web/cover.webp
+genre: sandbox
+tags:
+  - 3d
+  - robotics
+  - simulation
+  - sandbox
+  - interactive
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repository and project page showcase recorded GPT-6.3 Astra runs steering a simulated Unitree G1-D robot."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

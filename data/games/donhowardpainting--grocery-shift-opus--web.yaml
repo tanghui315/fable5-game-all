@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: donhowardpainting--grocery-shift-opus--web
+slug: grocery-shift-3d
+kind: game
+status: published
+title:
+  zh: "Grocery Shift 3D · 3D 超市轮班"
+  en: "Grocery Shift 3D"
+summary:
+  zh: "支持手机、桌面与 WebXR 头显的 Three.js 3D 超市模拟游戏：内置拣货冲刺、停车场收推车、理货归位与极速打包四项轮班任务，由 Claude Opus 5.6 Medium 构建。"
+  en: "A 3D supermarket shift game for phone, desktop, and WebXR built with Three.js and Claude Opus 5.6 Medium — pick from Shopper Rush, Cart Roundup, Go-Backs Dash, and Speed Bagging."
+author: donhowardpainting
+repo:
+  url: https://github.com/donhowardpainting/grocery-shift-opus
+play:
+  url: https://grocery-shift-opus.vercel.app
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/donhowardpainting--grocery-shift-opus--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - simulation
+  - webxr
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "Repository description and live game footer explicitly state: 'Built with Claude Opus 5.6 Medium'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: pankz3249--nightfall--web
+slug: nightfall-drama
+kind: game
+status: published
+title:
+  zh: "夜幕剧社 · 联机剧本杀"
+  en: "Nightfall Murder Mystery Club"
+summary:
+  zh: "由 GPT-6.3 Astra 开发的浏览器剧本杀大厅：内置六个原创剧本、原版规则与本地 AI 陪玩，支持单人开席或浏览器直连好友联机。"
+  en: "A browser murder-mystery game lobby built with GPT-6.3 Astra featuring six scripts, built-in AI companions for solo play, and direct peer-to-peer rooms with friends."
+author: pankz3249
+repo:
+  url: https://github.com/Pankz3249/nightfall
+play:
+  url: https://pankz3249.github.io/nightfall/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/pankz3249--nightfall--web/cover.webp
+genre: strategy
+tags:
+  - narrative
+  - multiplayer
+  - mystery
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "GitHub repository description explicitly credits GPT 6.3."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-24

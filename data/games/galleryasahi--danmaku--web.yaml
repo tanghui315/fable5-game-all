@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: galleryasahi--danmaku--web
+slug: snowball-danmaku
+kind: game
+status: published
+title:
+  zh: "雪玉弾幕 · 雪球弹幕躲避"
+  en: "Snowball Danmaku"
+summary:
+  zh: "由 Claude Sonnet 5.6 制作的冬日雪球弹幕躲避小游戏：仅中心红点为判定区，擦弹加分，支持键盘、WASD 与拖拽操作，Shift 低速微操。"
+  en: "A winter snowball bullet-hell dodge game built with Claude Sonnet 5.6 — dodge waves of snowballs with a tiny red-dot hitbox, earn graze bonuses, and hold Shift for precision movement."
+author: galleryasahi
+repo:
+  url: https://github.com/galleryAsahi/danmaku
+play:
+  url: https://galleryasahi.github.io/danmaku/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/galleryasahi--danmaku--web/cover.webp
+genre: shooter
+tags:
+  - bullet-hell
+  - arcade
+  - snow
+  - casual
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: false
+model:
+  name: sonnet-5.6
+  evidence: L1
+  evidence_notes: "GitHub repository description states: 'used claude sonnet 5.6'."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-23

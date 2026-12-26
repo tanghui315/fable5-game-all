@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--game-remix--fishing
+slug: harbor-fishing-astra-remix
+kind: game
+status: published
+title:
+  zh: "港邊釣魚（GPT-6.3 改版）"
+  en: "Harbor Fishing (GPT-6.3 Astra Remix)"
+summary:
+  zh: "EmilyDuet「換另一個 AI 來改」企劃：GPT-6.3 Astra 改版 Claude Opus 5.6 的港邊釣魚，連釣三尾即可引來金色魚影。"
+  en: "EmilyDuet's cross-model remix experiment: GPT-6.3 Astra upgraded Claude Opus 5.6's Harbor Fishing browser game so a three-catch streak lures a golden fish shadow."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/game-remix
+  path: games/fishing
+play:
+  url: https://emilyduet.github.io/game-remix/games/fishing/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--game-remix--fishing/cover.webp
+genre: arcade
+tags:
+  - casual
+  - fishing
+  - model-duel
+  - remix
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repository game-remix documents handing the Opus 5.6 original to GPT-6.3 Astra and hosts both versions side by side."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--game-remix--hamster
+slug: hamster-crossing-astra-remix
+kind: game
+status: published
+title:
+  zh: "倉鼠過馬路（GPT-6.3 改版）"
+  en: "Hamster Crossing (GPT-6.3 Astra Remix)"
+summary:
+  zh: "EmilyDuet「換另一個 AI 來改」企劃：GPT-6.3 Astra 改版 Claude Opus 5.6 的倉鼠過馬路，新增「每日路線」與連撿三次額外贈送兩顆瓜子機制。"
+  en: "EmilyDuet's cross-model remix experiment: GPT-6.3 Astra upgraded Claude Opus 5.6's Hamster Crossing browser game with a Daily Route and bonus seeds for three pickups in a row."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/game-remix
+  path: games/hamster
+play:
+  url: https://emilyduet.github.io/game-remix/games/hamster/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--game-remix--hamster/cover.webp
+genre: arcade
+tags:
+  - casual
+  - model-duel
+  - remix
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repository game-remix documents handing the Opus 5.6 original to GPT-6.3 Astra and hosts both versions side by side."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

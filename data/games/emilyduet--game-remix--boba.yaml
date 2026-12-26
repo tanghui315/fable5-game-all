@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--game-remix--boba
+slug: boba-toss-astra-remix
+kind: game
+status: published
+title:
+  zh: "珍奶丟給你（GPT-6.3 改版）"
+  en: "Boba Toss (GPT-6.3 Astra Remix)"
+summary:
+  zh: "EmilyDuet「換另一個 AI 來改」企劃：把 Claude Opus 5.6 原版珍奶丟給你交給 GPT-6.3 Astra 改版，新增五種客人各送到一杯集滿加 300 元的獎勵機制。"
+  en: "EmilyDuet's cross-model remix experiment: GPT-6.3 Astra upgraded Claude Opus 5.6's Boba Toss browser game, adding a +300 bonus when serving one cup to each of five customer types."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/game-remix
+  path: games/boba
+play:
+  url: https://emilyduet.github.io/game-remix/games/boba/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--game-remix--boba/cover.webp
+genre: arcade
+tags:
+  - casual
+  - model-duel
+  - remix
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "Repository game-remix documents handing the Opus 5.6 original to GPT-6.3 Astra and hosts both versions side by side."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

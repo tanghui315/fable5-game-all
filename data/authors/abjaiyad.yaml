@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: abjaiyad
+name: Amad Bin Jaiyad
+github: abjaiyad
+x: abjaiyad
+avatar: https://avatars.githubusercontent.com/u/174184024?v=4
+claimed: false

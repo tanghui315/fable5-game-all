@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: galleryasahi
+name: galleryAsahi
+github: galleryAsahi
+avatar: https://avatars.githubusercontent.com/u/251326222?v=4
+claimed: false

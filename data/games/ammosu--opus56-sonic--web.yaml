@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ammosu--opus56-sonic--web
+slug: pipit-skybreak-coast
+kind: game
+status: published
+title:
+  zh: "PIPIT · 破空海岸高速竞速"
+  en: "PIPIT: Skybreak Coast"
+summary:
+  zh: "Three.js r188 高速 3D 竞速平台游戏：操作履带飞行员机器鸟 PIPIT 在 6 公里废弃观测站海岸高架道上狂飙，含三大回环、螺旋弯、断桥大跳、七条滑轨与幽灵对手。无头 Claude Opus 5.6（xhigh）6 轮共 108 分钟独立完成。"
+  en: "A high-speed Three.js r188 3D platform racer starring PIPIT across a 6 km coastal viaduct with three loops, a spiral, gap jumps, seven grind rails, and ghost rivals. Built autonomously by Claude Opus 5.6 (xhigh) in 6 rounds (~108 min, ~$31)."
+author: ammosu
+repo:
+  url: https://github.com/ammosu/opus56-sonic
+play:
+  url: https://ammosu.github.io/opus56-sonic/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ammosu--opus56-sonic--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - racing
+  - platformer
+  - one-prompt
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README documents headless Claude Opus 5.6 (xhigh) run (108 min, 6 rounds, ~$31 API cost) and publishes PROMPT.md."
+generation:
+  prompt_url: https://github.com/ammosu/opus56-sonic/blob/main/PROMPT.md
+  turns: 6
+  duration_min: 108
+  cost_usd: 31
+  notes: "Headless Claude Opus 5.6 (xhigh), zero manual code edits."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-23

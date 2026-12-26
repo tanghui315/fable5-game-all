@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-demos--firework-xhigh
+slug: new-year-fireworks-opus-xhigh
+kind: game
+status: published
+title:
+  zh: "跨年煙火師（Opus 5.6 xhigh 档）"
+  en: "New Year Fireworks (Opus 5.6 xhigh)"
+summary:
+  zh: "EmilyDuet 四档推理强度对比实验之一：同一份提示词由 Claude Opus 5.6 xhigh 档耗时 23 分 49 秒、自检 26 次写出 1,002 行代码。"
+  en: "Part of EmilyDuet's four-effort comparison: Claude Opus 5.6 at xhigh effort built this New Year fireworks browser game in 23m 49s with 26 self-checks and 1,002 lines of code."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-demos
+  path: works/firework/xhigh
+play:
+  url: https://emilyduet.github.io/opus-demos/works/firework/xhigh/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-demos--firework-xhigh/cover.webp
+genre: arcade
+tags:
+  - fireworks
+  - model-duel
+  - one-prompt
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Published with full prompt (prompts/firework.txt), design notes, elapsed time, and self-check count."
+generation:
+  prompt_url: https://github.com/emilyduet/opus-demos/blob/main/prompts/firework.txt
+  duration_min: 23.8
+  notes: "Claude Opus 5.6 xhigh effort; 26 self-checks, 1,002 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-25

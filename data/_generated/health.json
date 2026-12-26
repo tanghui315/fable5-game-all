@@ -3464,5 +3464,201 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://ammosu.github.io/opus56-sonic/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://astronomer-alkor.github.io/tank-duel/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://digialpha-agency-labs.github.io/git-heist/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://naveen672.github.io/marea/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://lukestimson.github.io/nazare-surf/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://abancity.ouor.workers.dev": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://palych65.github.io/hyper-realistic-3d-game-engine/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://nikolai-paquin.github.io/porsche-drive/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kavehkamali.github.io/PlayAnyWorld/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://3d-with-sonnet-5-6.vercel.app": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-demos/works/firework/xhigh/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-demos/works/firework/low/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-demos/works/fish/xhigh/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/opus-demos/works/fish/low/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/game-remix/games/boba/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/game-remix/games/fishing/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/game-remix/games/hamster/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tselle.github.io/ef4-opus-5-6/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tselle.github.io/ef4-sonnet-5-6/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tselle.github.io/ef4-astra-6-3-xhigh/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://abjaiyad.github.io/echo-of-time/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://grocery-shift-opus.vercel.app": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://checkout-vr.vercel.app": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://store-shift-tycoon.vercel.app": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://wollymonjac.github.io/Samir-Simulator/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://vulnetdeari.github.io/ares-opus/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://galleryasahi.github.io/danmaku/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://pankz3249.github.io/nightfall/": {
+    "checked_at": "2026-12-26T10:47:41.504Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

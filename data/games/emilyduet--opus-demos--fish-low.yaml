@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--opus-demos--fish-low
+slug: night-market-goldfish-opus-low
+kind: game
+status: published
+title:
+  zh: "夜市撈金魚（Opus 5.6 low 档）"
+  en: "Night Market Goldfish (Opus 5.6 low)"
+summary:
+  zh: "EmilyDuet 四档推理强度对比实验之一：同一份捞金鱼提示词由 Claude Opus 5.6 low 档耗时 9 分 15 秒、自检 14 次写出 407 行代码。"
+  en: "Part of EmilyDuet's four-effort comparison: Claude Opus 5.6 at low effort built this night-market goldfish scooping game in 9m 15s with 14 self-checks and 407 lines of code."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/opus-demos
+  path: works/fish/low
+play:
+  url: https://emilyduet.github.io/opus-demos/works/fish/low/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--opus-demos--fish-low/cover.webp
+genre: arcade
+tags:
+  - casual
+  - model-duel
+  - one-prompt
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "Published with full prompt (prompts/fish.txt), design notes, elapsed time, and self-check count."
+generation:
+  prompt_url: https://github.com/emilyduet/opus-demos/blob/main/prompts/fish.txt
+  duration_min: 9.3
+  notes: "Claude Opus 5.6 low effort; 14 self-checks, 407 lines."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-25

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: astronomer-alkor--tank-duel--web
+slug: tank-duel-opus
+kind: game
+status: published
+title:
+  zh: "Tank Duel · 单挑 Opus 5.6 坦克机器人"
+  en: "Tank Duel: You vs Opus"
+summary:
+  zh: "浏览器即玩的 1v1 坦克对战游戏，对手机器人由 Claude Opus 5.6 与 Opus 5.5 基于同一份提示词各自编写（500 种子正反手测试中 Opus 5.6 8v8 全胜 1000/1000、1v1 胜 951/1000），支持桌面与手机。"
+  en: "A browser 1v1 tank duel against bots written from the same prompt by Claude Opus 5.6 and Opus 5.5. In 500-seed side-swapped matches, Opus 5.6 went 1000/1000 in 8v8 and 951/1000 in duels. Playable on desktop and mobile."
+author: astronomer-alkor
+repo:
+  url: https://github.com/astronomer-alkor/tank-duel
+  license: MIT
+play:
+  url: https://astronomer-alkor.github.io/tank-duel/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/astronomer-alkor--tank-duel--web/cover.webp
+genre: shooter
+tags:
+  - tank
+  - duel
+  - ai-bot
+  - one-prompt
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "MIT repo publishes prompt.md, both bots (bots/opus-5.6.js, bots/opus-5.5.js), engine, and 500-seed match runner."
+generation:
+  prompt_url: https://github.com/astronomer-alkor/tank-duel/blob/main/prompt.md
+  notes: "Same prompt for Opus 5.6 and Opus 5.5 at high effort; includes replayable seeds."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-25
