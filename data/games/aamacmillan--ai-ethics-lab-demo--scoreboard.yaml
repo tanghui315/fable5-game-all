@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: aamacmillan--ai-ethics-lab-demo--scoreboard
+slug: scoreboard
+kind: demo
+status: published
+title:
+  zh: scoreboard
+  en: scoreboard
+summary:
+  zh: AI Ethics Lab — Longitudinal AI ethics, governance, and policy research anchored on Mintlayer
+  en: AI Ethics Lab — Longitudinal AI ethics, governance, and policy research anchored on Mintlayer
+author: aamacmillan
+repo:
+  url: https://github.com/aamacmillan/ai-ethics-lab-demo
+  path: scoreboard
+play:
+  url: https://aamacmillan.github.io/ai-ethics-lab-demo/scoreboard/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/aamacmillan--ai-ethics-lab-demo--scoreboard/cover.webp
+genre: procedural-demo
+tags:
+  - scoreboard
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
