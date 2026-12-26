@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: papik47--breakwater--web
+slug: breakwater
+kind: game
+status: published
+title:
+  zh: "Breakwater · 港口战术 FPS"
+  en: "Breakwater"
+summary:
+  zh: "Claude Opus 5.6 为一个模型世代对比视频制作的浏览器战术 FPS：Three.js 港口街区，模型、贴图、音效与光照烘焙全部由代码生成，含团队死斗、占领与坚守三种模式、四级难度与可换武器配置，键鼠操控。"
+  en: "A browser tactical FPS built by Claude Opus 5.6 for a model-generation comparison video: a Three.js harbor district with every model, texture, sound and light bake generated in code, plus Team Deathmatch, Domination and Holdout modes, four difficulty tiers and swappable loadouts."
+author: papik47
+repo:
+  url: https://github.com/Papik47/breakwater
+play:
+  url: https://papik47.github.io/breakwater/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/papik47--breakwater--web/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - fps
+  - shooter
+  - first-person
+  - procedural
+  - webaudio
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README 明确写明 Made by Claude Opus 5.6，公开 PROMPT.md、全部源码与在线试玩链接。"
+generation:
+  prompt_url: https://github.com/Papik47/breakwater/blob/main/PROMPT.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

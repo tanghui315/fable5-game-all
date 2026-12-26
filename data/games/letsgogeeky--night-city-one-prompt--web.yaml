@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: letsgogeeky--night-city-one-prompt--web
+slug: night-city-one-prompt
+kind: demo
+status: published
+title:
+  zh: "夜城一提示词 · 雨夜霓虹飞行"
+  en: "Night City from One Prompt"
+summary:
+  zh: "Claude Opus 5.6 单独用一句提示词、75 分钟最高思考强度写出的雨夜霓虹城市飞行演示：单文件约 1,800 行 three.js 代码生成建筑、招牌、车辆与雨丝，默认自动进行五分钟巡游，拖动可转向、双指可调速度。"
+  en: "A rainy neon city fly-through built by Claude Opus 5.6 from a single prompt in 75 minutes at its highest thinking setting: one ~1,800-line file of three.js code generates every building, sign, car and rain streak, with an automatic five-minute tour, drag steering and pinch speed control."
+author: letsgogeeky
+repo:
+  url: https://github.com/letsgogeeky/night-city-one-prompt
+play:
+  url: https://letsgogeeky.github.io/night-city-one-prompt/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/letsgogeeky--night-city-one-prompt--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - procedural
+  - one-prompt
+  - atmospheric
+  - shaders
+  - lighting
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README 说明 Claude Opus 5.6 在最高思考强度下独自工作 75 分钟、由单条提示词一次生成，并公开 prompt.txt 与未编辑的 index.html。"
+generation:
+  prompt_url: https://github.com/letsgogeeky/night-city-one-prompt/blob/main/prompt.txt
+  duration_min: 75
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-23

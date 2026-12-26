@@ -386,3 +386,55 @@
   reason: not-a-game
   note: 开发者资源链接归档站（PR #101 误抓），不是可玩游戏或互动演示。
   date: 2026-12-26
+- repo: https://github.com/zdy718/TheCone
+  reason: broken
+  note: "仅支持本地 npm run dev 运行，没有可用的线上试玩地址。"
+  date: 2026-12-26
+- repo: https://github.com/emilyduet/threejs-badminton
+  reason: broken
+  note: "Claude Fable 5.2 手机羽球游戏源码完整，但仓库未部署在线试玩页面。"
+  date: 2026-12-26
+- repo: https://github.com/inkrafi/sudokerja
+  reason: broken
+  note: "Claude Opus 5.6 制作的印尼语 3D 职场学习游戏，仅提供源码与本地部署说明，无线上地址。"
+  date: 2026-12-26
+- repo: https://github.com/govedev/Pinball-AI_Comparations
+  reason: broken
+  note: "Opus 5.6 vs Astra 6.3 同提示词弹珠对比，仅仓库内单文件 HTML，无线上试玩地址。"
+  date: 2026-12-26
+- repo: https://github.com/0xInsiderhq/kilometer-9
+  reason: broken
+  note: "Claude Opus 5.6 浏览器恐怖游戏，唯一线上地址为 claude.ai artifact，触发 Cloudflare 验证且禁止 iframe 嵌入。"
+  date: 2026-12-26
+- repo: https://github.com/WaywardSkylark/iOdinquake3
+  reason: not-a-game
+  note: "Quake III Arena 引擎的 Odin 移植，不是 AI 生成的浏览器游戏。"
+  date: 2026-12-26
+- repo: https://github.com/jointsome0-lgtm/jointsome0-lgtm.github.io
+  reason: not-a-game
+  note: "GPT-6.3 Astra × Opus 5.6 制作的六页海港互动绘本故事，不是可玩游戏或 3D 技术演示。"
+  date: 2026-12-26
+- repo: https://github.com/seeconever/game-studio
+  reason: not-a-game
+  note: "18 个游戏短视频与 Claude Code 技能合集，不是单个可玩游戏。"
+  date: 2026-12-26
+- repo: https://github.com/markoostveen/game_prototype_1_christmas_2026
+  reason: not-a-game
+  note: "Godot 4.7 桌面端工厂游戏原型，不是浏览器直接可玩游戏。"
+  date: 2026-12-26
+- repo: https://github.com/shwan-ps5/hand-in-hand
+  reason: not-a-game
+  note: "面向破解 PS5 的双人滑冰游戏，不是浏览器游戏。"
+  date: 2026-12-26
+- repo: https://github.com/kioov/Snake-3D
+  reason: not-a-game
+  note: "Claude Sonnet 5.6 制作的 Windows 桌面安装包游戏，不是浏览器游戏。"
+  date: 2026-12-26
+- repo: https://github.com/arifdogan21/binbirinci-sabah
+  reason: not-a-game
+  note: "Claude Opus 5.6 制作的土耳其语 3D 剧情游戏，仅提供 Windows 启动器与本地源码，无浏览器线上地址。"
+  date: 2026-12-26
+- repo: https://github.com/Lioniee/blizzard-racer
+  reason: no-evidence
+  note: "Claude Opus 5.6 Artifact 工作流说明，未部署可在线试玩的游戏页面。"
+  date: 2026-12-26

@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: souranyp-stack--escape-the-screen--web
+slug: escape-the-screen
+kind: demo
+status: published
+title:
+  zh: "Escape the Screen · 溢出的潟湖"
+  en: "Escape the Screen"
+summary:
+  zh: "Claude Opus 5.6 用 Three.js、TypeScript 与 GSAP 制作的交互式水体 3D 演示：暗色桌面上的象牙白窗框盛着一片潟湖，按 Release 或用力摇晃后右下角弯折破开，海水倾泻并漫过桌面，树根、藤蔓、苔藓与银鱼随即爬出窗框。"
+  en: "An interactive Three.js water showcase built with Claude Opus 5.6, TypeScript and GSAP: an ivory window frame on a dark desk holds a lagoon; press Release or shake it hard and the corner bends open, pouring water onto the desk as roots, creepers, moss and silver fish climb out. Sound stays off until requested."
+author: souranyp-stack
+repo:
+  url: https://github.com/souranyp-stack/escape-the-screen
+play:
+  url: https://souranyp-stack.github.io/escape-the-screen/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/souranyp-stack--escape-the-screen--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - water
+  - physics
+  - shaders
+  - webaudio
+  - procedural
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README 写明 Built with Three.js, TypeScript, GSAP and Vite in Claude Code with Claude Opus 5.6。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-24

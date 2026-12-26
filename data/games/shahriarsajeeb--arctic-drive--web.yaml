@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shahriarsajeeb--arctic-drive--web
+slug: arctic-drive
+kind: game
+status: published
+title:
+  zh: "Arctic Drive · 拉普兰雪夜公路"
+  en: "Arctic Drive"
+summary:
+  zh: "Claude Opus 5.6 通过 OneMinute Build 制作的浏览器电影感驾驶模拟：22 公里芬兰拉普兰雪原公路，带 26 秒片头、午夜与蓝调时刻切换、暴雪与雨刷、车灯、驾驶舱/第三人称视角、自动驾驶及手机触控。"
+  en: "A cinematic 22 km driving simulator set in Finnish Lapland, built by Claude Opus 5.6 with OneMinute Build: a 26-second intro, midnight and blue-hour lighting, heavy snow with wipers and headlights, cockpit and chase cameras, autopilot, and phone touch controls."
+author: shahriarsajeeb
+repo:
+  url: https://github.com/shahriarsajeeb/arctic-drive
+play:
+  url: https://arcticdrive.becodemy.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shahriarsajeeb--arctic-drive--web/cover.webp
+genre: driving
+tags:
+  - 3d
+  - driving
+  - simulation
+  - atmospheric
+  - lighting
+  - mobile
+  - keyboard
+  - mouse
+  - touch
+  - webaudio
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README 写明 built with Claude Opus 5.6 using OneMinute Build，并附在线试玩链接与源码。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-24

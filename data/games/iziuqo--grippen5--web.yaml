@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: iziuqo--grippen5--web
+slug: grippen5
+kind: game
+status: published
+title:
+  zh: "Gripen 峡湾试飞"
+  en: "Gripen Over the Fjords"
+summary:
+  zh: "Claude Opus 5.6 凭一句提示词完成的浏览器写实飞行游戏：不依赖游戏引擎与外部模型，用代码生成 JAS 39 战机、峡湾地形、云层、水面与音效，含 26 门峡湾计时赛、拦截任务与自由飞行。"
+  en: "A realistic browser flight game built by Claude Opus 5.6 from a single prompt, with no game engine or downloaded assets: a code-generated JAS 39 Gripen, fjord terrain, clouds, water and sound drive a 26-gate Fjord Run, Intercept missions and Free Flight."
+author: iziuqo
+repo:
+  url: https://github.com/iziuqo/grippen5
+play:
+  url: https://grippen5.izaias.xyz/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/iziuqo--grippen5--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - flight
+  - simulation
+  - one-prompt
+  - procedural
+  - webaudio
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README 说明 Built by Claude Opus 5.6，并给出原始提示词 build a hyper realistic flight (gripen) game for the web。"
+generation:
+  notes: "One prompt: build a hyper realistic flight (gripen) game for the web."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-25

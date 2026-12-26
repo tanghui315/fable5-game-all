@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: duchangyu--whale-of-the-aurora--web
+slug: whale-of-the-aurora
+kind: game
+status: published
+title:
+  zh: "星鲸巡游：极光夜航"
+  en: "Whale of the Aurora"
+summary:
+  zh: "GPT-6.3 Astra 打造的全程序化 Three.js 夜航游戏：骑乘发光星鲸穿越极光帘幕，带领 1,200 只群飞鸟穿过八座星座门、收集星屑并躲避风暴柱；极光着色器、鲸鱼、云海与鲸歌全部运行时生成。"
+  en: "A fully procedural Three.js night flight built with GPT-6.3 Astra: ride a luminous sky whale through aurora curtains while leading 1,200 flocking birds through eight constellation gates, gathering star shards and dodging storm pillars. The aurora shader, whale, cloud sea and whale song are all generated at runtime."
+author: duchangyu
+repo:
+  url: https://github.com/duchangyu/whale-of-the-aurora
+  license: MIT
+play:
+  url: https://collections.byteonchain.com/aurora-whale/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/duchangyu--whale-of-the-aurora--web/cover.webp
+  preview: media/duchangyu--whale-of-the-aurora--web/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - flight
+  - procedural
+  - shaders
+  - atmospheric
+  - single-player
+  - mobile
+  - touch
+  - webaudio
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README 标明 Built with GPT-6.3 Astra for #12DaysOfAstra，说明全程序化着色器、鲸鱼、鸟群与鲸歌均在运行时生成。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

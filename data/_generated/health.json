@@ -3670,5 +3670,75 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://collections.byteonchain.com/dawn-balloon-3d/": {
+    "checked_at": "2026-12-26T13:15:33.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://collections.byteonchain.com/aurora-whale/": {
+    "checked_at": "2026-12-26T13:15:33.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://papik47.github.io/breakwater/": {
+    "checked_at": "2026-12-26T13:15:33.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://grippen5.izaias.xyz/": {
+    "checked_at": "2026-12-26T13:15:33.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rohanbalkondekar.github.io/pop-up-town/": {
+    "checked_at": "2026-12-26T13:15:33.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://souranyp-stack.github.io/escape-the-screen/": {
+    "checked_at": "2026-12-26T13:15:33.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://arcticdrive.becodemy.com/": {
+    "checked_at": "2026-12-26T13:15:33.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://imaginativeprompting.com/santa/": {
+    "checked_at": "2026-12-26T13:15:33.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://letsgogeeky.github.io/night-city-one-prompt/": {
+    "checked_at": "2026-12-26T13:19:18.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://moodsfilter122-ops.github.io/ambrascet-jatek/": {
+    "checked_at": "2026-12-26T13:19:18.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

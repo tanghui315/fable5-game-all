@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: moodsfilter122-ops--ambrascet-jatek--web
+slug: ambrascet-jatek
+kind: game
+status: published
+title:
+  zh: "A szürke ámbráscet · 灰抹香鲸成长记"
+  en: "A szürke ámbráscet (The Grey Sperm Whale)"
+summary:
+  zh: "由 Claude Sonnet 5.6 制作的匈牙利语 2D 鲸鱼街机游戏：操控一头灰色抹香鲸从 0.5 倍体型开始吞食鱼群、击沉船只、跃出水面并不断长大，含玩家命名、排行榜、暂停与屏幕触控。"
+  en: "A Hungarian-language 2D whale arcade game made with Claude Sonnet 5.6: steer a grey sperm whale from 0.5x size as it eats fish, sinks boats, leaps from the water and grows, with name entry, a leaderboard, pause and on-screen touch controls."
+author: moodsfilter122-ops
+repo:
+  url: https://github.com/moodsfilter122-ops/ambrascet-jatek
+play:
+  url: https://moodsfilter122-ops.github.io/ambrascet-jatek/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/moodsfilter122-ops--ambrascet-jatek--web/cover.webp
+genre: arcade
+tags:
+  - canvas
+  - arcade
+  - single-player
+  - mobile
+  - touch
+  - keyboard
+  - mouse
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: sonnet-5.6
+  evidence: L1
+  evidence_notes: "仓库描述写明作者为复刻童年游戏而试用 Claude Sonnet 5.6；页面为单文件 index.html 的 canvas 2D 游戏，附匈牙利语说明。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-24

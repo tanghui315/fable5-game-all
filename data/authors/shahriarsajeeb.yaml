@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: shahriarsajeeb
+name: "Shahriar Sajeeb"
+github: shahriarsajeeb
+x: ishahriarsajeeb
+website: https://www.oneminutestack.com
+avatar: https://avatars.githubusercontent.com/u/87035691?v=4
+claimed: false

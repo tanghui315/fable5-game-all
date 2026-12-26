@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rohanbalkondekar--pop-up-town--web
+slug: pop-up-town
+kind: game
+status: published
+title:
+  zh: "Pop-Up Town · 立体书纸飞机"
+  en: "Pop-Up Town"
+summary:
+  zh: "GPT-6.3 Astra 用 Three.js 制作的睡前立体书飞行游戏：驾驶红色纸飞机穿过翻开的书页，点亮六座房屋、收集六行诗句，并在移动的时针分针之间投递最后七封信；支持鼠标、触屏与 WASD，附构建记录。"
+  en: "A Three.js bedtime pop-up-book flight built with GPT-6.3 Astra: pilot a red paper plane through unfolding pages, light six houses, collect six lines of poetry and deliver the last seven letters between moving clock hands, with mouse, touch and keyboard steering plus a published build transcript."
+author: rohanbalkondekar
+repo:
+  url: https://github.com/rohanbalkondekar/pop-up-town
+play:
+  url: https://rohanbalkondekar.github.io/pop-up-town/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rohanbalkondekar--pop-up-town--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - flight
+  - atmospheric
+  - single-player
+  - mobile
+  - keyboard
+  - mouse
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库描述与 README 写明 Built with Astra 6.3 and Three.js，并附 TRANSCRIPT.md 提示词与构建记录及自动化测试。"
+generation:
+  prompt_url: https://github.com/rohanbalkondekar/pop-up-town/blob/main/TRANSCRIPT.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-26

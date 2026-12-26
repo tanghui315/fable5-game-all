@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: imaginative-prompting--santa-boss-fights--hub
+slug: santa-boss-fights
+kind: game
+status: published
+title:
+  zh: "你能打败圣诞老人吗？Opus 5.6 三种智能体规模挑战"
+  en: "Can You Beat Santa? (100, 10 & 1 Opus 5.6 Agents)"
+summary:
+  zh: "Imaginative Prompting 给 Claude Opus 5.6 同一份“魂类圣诞老人 Boss 战”提示词各一小时，分别由 100、10 与 1 个智能体协作完成三款浏览器 3D Boss 战（The Longest Night / Old Nick / Coal），并在主页并排对比代码规模与玩法。页面禁止 iframe 内嵌，请在新窗口打开。"
+  en: "Imaginative Prompting gave Claude Opus 5.6 the same soulslike Santa boss-fight prompt for one hour each, built by 100, 10 and 1 agents: three browser 3D boss fights (The Longest Night, Old Nick and Coal) compared side by side with their code sizes and controls. The page blocks iframes, so it opens in a new tab."
+author: imaginative-prompting
+repo:
+  url: https://github.com/Imaginative-Prompting/santa-boss-fights
+  license: MIT
+play:
+  url: https://imaginativeprompting.com/santa/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/imaginative-prompting--santa-boss-fights--hub/cover.webp
+genre: action
+tags:
+  - 3d
+  - boss-fight
+  - one-prompt
+  - procedural
+  - webaudio
+  - keyboard
+  - mouse
+  - gamepad
+controls:
+  - keyboard
+  - mouse
+  - gamepad
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README 与站内页面说明三款游戏由 Claude Opus 5.6 在同一提示词与一小时限制下、分别以 100/10/1 个智能体完成，并公开 PROMPT.txt 与对比视频。"
+generation:
+  prompt_url: https://github.com/Imaginative-Prompting/santa-boss-fights/blob/main/PROMPT.txt
+  duration_min: 60
+  runs: 3
+  notes: "Same prompt run three times with 100, 10 and 1 Claude Opus 5.6 agents, one hour each. Host page sends X-Frame-Options: DENY and CSP frame-ancestors 'none', so embeddable is false."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-26
+  published_at: 2026-12-24
