@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: wisepilot071--hit-me-beehive--web
+slug: hit-me-beehive
+kind: game
+status: published
+title:
+  zh: "Hit Me · 盐水蜂炮祭 3D 动作"
+  en: "Hit Me"
+summary:
+  zh: "以台湾盐水蜂炮为灵感的 3D 浏览器动作游戏：八座炮台各镇守一位病魔，玩家要抢在七名对手前冲入炮阵，承受越多火箭命中越强，唤醒并击败病魔后获得能力，把命中化作的光用来重建小镇，最后按受击数投票选出镇长；由 Claude Opus 5.6 制作，附带节庆考据文档。"
+  en: "A 3D browser action game inspired by Taiwan Yanshui Beehive Fireworks Festival, built with Claude Opus 5.6: race seven rivals to eight rocket towers, absorb as many rocket hits as possible to wake and defeat each sickness devil, turn every hit into light that rebuilds the town and win the final vote for mayor. A one-night run lasts 15 to 20 minutes and saves after every tower."
+author: wisepilot071
+repo:
+  url: https://github.com/wisepilot071/hit-me-beehive
+  license: MIT
+play:
+  url: https://wisepilot071.github.io/hit-me-beehive/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/wisepilot071--hit-me-beehive--web/cover.webp
+genre: action
+tags:
+  - 3d
+  - webgl
+  - action
+  - arcade
+  - boss-fight
+  - single-player
+  - touch
+  - mobile
+  - webaudio
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "README 说明游戏由 Claude Code（Claude Opus 5.6）依据团队设计简报制作，并附完整节庆研究文档。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27

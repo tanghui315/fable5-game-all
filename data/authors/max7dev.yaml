@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: max7dev
+name: "Max7"
+github: max7dev
+x: "max7dev"
+website: "https://max7.dev"
+avatar: https://avatars.githubusercontent.com/u/368726618?v=4
+claimed: false

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sn3hhaa--rattlejaw--web
+slug: rattlejaw
+kind: game
+status: published
+title:
+  zh: "RATTLEJAW · 霓虹城骷髅恐龙"
+  en: "RATTLEJAW"
+summary:
+  zh: "以骷髅脸小恐龙穿越断电霓虹城为主线的 3D 浏览器街机游戏，使用 Three.js、TypeScript、Blender 与 Python 资产管线制作；由 GPT-6.3 Astra 经 GMI Cloud 生成代码与素材，公开记录耗时 4 小时 6 分、成本 43.35 美元。"
+  en: "A short 3D arcade browser game about a skull-faced little dinosaur gliding home through a blacked-out neon city, built with Three.js, TypeScript, Blender and Python; the game and assets were made by GPT-6.3 Astra through GMI Cloud in 4 hours 6 minutes for $43.35, with production prompts and usage logs published."
+author: sn3hhaa
+repo:
+  url: https://github.com/sn3hhaa/rattlejaw
+play:
+  url: https://sn3hhaa.github.io/rattlejaw/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sn3hhaa--rattlejaw--web/cover.webp
+  preview: media/sn3hhaa--rattlejaw--web/preview.webp
+genre: action
+tags:
+  - 3d
+  - threejs
+  - arcade
+  - action
+  - atmospheric
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 与徽章说明代码、模型与动画由 GPT-6.3 Astra 经 GMI Cloud 制作，公开 Blender/Python 管线与用量日志。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27

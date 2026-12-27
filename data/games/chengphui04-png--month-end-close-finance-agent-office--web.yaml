@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: chengphui04-png--month-end-close-finance-agent-office--web
+slug: month-end-close
+kind: game
+status: published
+title:
+  zh: "Month-End Close · 财务 Agent 办公室"
+  en: "Month-End Close: Finance Agent Office"
+summary:
+  zh: "为 12 Days of Astra 制作的 90 秒 3D 浏览器小游戏：在温馨的等距视角办公室里管理 Collector、Cleaner、Checker 三个 AI 员工，将发票卡片依次送过录入、清洗与 ERP 过账工位，抓住重复发票、金额不符与缺少税号等异常，在 90 秒内完成 14 张发票过账；单文件 HTML 加载 Three.js，支持中英文、鼠标与触屏。"
+  en: "A 90-second 3D browser game built with Astra 6.3 for 12 Days of Astra: manage three AI agents, Collector, Cleaner and Checker, in a cozy isometric office. Route invoice cards through intake, cleaning and ERP posting, catch duplicate invoices, amount mismatches and missing tax IDs, and post 14 invoices before the books close, with a live management dashboard and an English/Chinese toggle."
+author: chengphui04-png
+repo:
+  url: https://github.com/chengphui04-png/month-end-close-finance-agent-office
+  license: MIT
+play:
+  url: https://chengphui04-png.github.io/month-end-close-finance-agent-office/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/chengphui04-png--month-end-close-finance-agent-office--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - single-file
+  - simulation
+  - management
+  - single-player
+  - touch
+  - mobile
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 写明 built with Astra 6.3 for 12 Days of Astra，并公开本作使用的提示词文件 PROMPTS.md。"
+generation:
+  prompt_url: https://github.com/chengphui04-png/month-end-close-finance-agent-office/blob/main/PROMPTS.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27

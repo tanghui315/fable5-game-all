@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jarretaorcutt--bannerbreak--web
+slug: bannerbreak
+kind: game
+status: published
+title:
+  zh: "Bannerbreak · 水墨卷轴 3D 动作"
+  en: "Bannerbreak"
+summary:
+  zh: "Jarret Orcutt 用 Claude Opus 5.6 与 Codex（Astra 6.3）打造的浏览器 3D 动作游戏：在墨迹失控的画卷世界中扮演 Sael Varrow、Brannoch Tull 或 Ione Marrs 三位武将，在盐谷与灯笼城两处战场攻打七座据点并挑战最终首领；共 164 个招式、15 件武器与可继承的锻造/符印成长，所有模型、音效与音乐均由代码生成。"
+  en: "A browser 3D action game built by Jarret Orcutt with Claude Opus 5.6 and Codex (Astra 6.3): play Sael Varrow, Brannoch Tull or Ione Marrs across two ink-painted battlefields, capturing seven strongholds and facing a rival officer and final boss in each. Includes 164 moves, 15 weapons, forging, seals, mounts and persistent progression, with every model, sound and note of music generated in code."
+author: jarretaorcutt
+repo:
+  url: https://github.com/jarretaorcutt/bannerbreak
+  license: MIT
+play:
+  url: https://jarretaorcutt.github.io/bannerbreak/play/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jarretaorcutt--bannerbreak--web/cover.webp
+genre: action
+tags:
+  - 3d
+  - threejs
+  - action
+  - atmospheric
+  - boss-fight
+  - single-player
+  - gamepad
+  - touch
+  - webaudio
+  - procedural
+controls:
+  - keyboard
+  - mouse
+  - gamepad
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "README 署名 Claude Opus 5.6（Anthropic）与 Codex / Astra 6.3（OpenAI）联合制作；所有美术、音效与音乐均在代码中生成。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-26

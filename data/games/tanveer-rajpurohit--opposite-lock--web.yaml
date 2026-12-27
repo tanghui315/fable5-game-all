@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tanveer-rajpurohit--opposite-lock--web
+slug: opposite-lock
+kind: game
+status: published
+title:
+  zh: "Opposite Lock · 写实浏览器拉力赛"
+  en: "Opposite Lock"
+summary:
+  zh: "Claude Opus 5.6 在 Claude Code 中打造的写实浏览器拉力赛：Whitepine 雪路、Rainwood 秋林、Redstone 峡谷与 Blacksand 海岸四地八条赛道、四辆按车门编号选择的赛车与三位对手；每处地形拥有不同抓地力，所有贴图、音效、树木、山脉与车辆均由代码生成。"
+  en: "A photoreal browser rally game built with Claude Opus 5.6 in Claude Code: four locations (Whitepine snow, Rainwood autumn forest, Redstone canyon and Blacksand coast), eight roads, four cars chosen by door number and three rivals, each with distinct grip. Every texture, sound, tree, mountain and car is generated in code, with only one open font downloaded."
+author: tanveer-rajpurohit
+repo:
+  url: https://github.com/Tanveer-rajpurohit/opposite-lock
+play:
+  url: https://opposite-lock-weld.vercel.app
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tanveer-rajpurohit--opposite-lock--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - webgl
+  - racing
+  - driving
+  - snow
+  - procedural
+  - shaders
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "README 明确写明 Built with Claude Opus 5.6 in Claude Code；所有贴图、音效、地形与车辆均由代码生成。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27

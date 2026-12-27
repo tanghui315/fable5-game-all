@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: starrail9789--null-meridian--web
+slug: null-meridian
+kind: game
+status: published
+title:
+  zh: "NULL MERIDIAN · 双黑洞并合 3D 模拟器"
+  en: "NULL MERIDIAN"
+summary:
+  zh: "为 12 Days of Astra 打造的 3D 黑洞模拟器：在 Binary Merger、Tidal Forces、GW150914、White Hole 与 Grey Hole 五种场景中拖拽环绕、滚轮缩放，发射行星、追踪光线并对照 GW150914 观测波形；由 GPT-6.3 Astra 构建，附带 Field Notes 与事件时间轴。"
+  en: "A playable 3D black hole simulator built with GPT-6.3 Astra for 12 Days of Astra: switch between Binary Merger, Tidal Forces, GW150914, White Hole and Grey Hole scenes, drag to orbit and scroll to zoom, launch planets into the accretion flow, trace light and compare the modeled strain with GW150914 observations. Includes Field Notes and an event timeline."
+author: starrail9789
+repo:
+  url: https://github.com/starrail9789/null-meridian
+play:
+  url: https://null-meridian-80d61d.gitlab.io/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/starrail9789--null-meridian--web/cover.webp
+  preview: media/starrail9789--null-meridian--web/preview.webp
+genre: simulation
+tags:
+  - 3d
+  - webgl
+  - space
+  - physics
+  - simulation
+  - shaders
+  - atmospheric
+  - single-player
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库简介与页面均标注 built with GPT-6.3 Astra for 12 Days of Astra。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27

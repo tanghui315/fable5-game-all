@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kabir-ragipani--lightning--web
+slug: lightning
+kind: game
+status: published
+title:
+  zh: "LIGHTNING · 手机当方向盘的浏览器赛车"
+  en: "LIGHTNING"
+summary:
+  zh: "为 GPT-6.3 Astra Arcade Challenge 打造的浏览器赛车游戏：笔记本充当主机、手机扫码后变成体感方向盘，在 24 公里阿尔卑斯山路上驾驶三辆高级跑车并应对实时车流；包含车库、玩法说明与设置页面，游戏画面只下载到主机端。"
+  en: "A browser racing game built for the GPT-6.3 Astra Arcade Challenge: the laptop is the console and your phone becomes a motion steering wheel after scanning a QR code. Drive three premium cars along a 24 km alpine route with live traffic; the game downloads only to the laptop console and caches for quick restarts."
+author: kabir-ragipani
+repo:
+  url: https://github.com/kabir-ragipani/lightning
+play:
+  url: https://kabir-ragipani.github.io/lightning/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kabir-ragipani--lightning--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - webgl
+  - racing
+  - driving
+  - mobile
+  - touch
+controls:
+  - touch
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README 标注作品为 GPT 6.3 Astra Arcade Challenge 而做（presented for / built for），未见更详细逐文件生成记录。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27

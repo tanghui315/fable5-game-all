@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: justinbaffico-svg--all-clear--web
+slug: all-clear
+kind: game
+status: published
+title:
+  zh: "All Clear · 信号楼夜班恐怖游戏"
+  en: "All Clear"
+summary:
+  zh: "Justin Baffico 的短篇浏览器恐怖游戏：在铁路信号楼值一夜班，操作六根拉杆、擦去不断起雾的玻璃窗并接听站内铃与电话；清晰的玻璃显示轨道，起雾的玻璃则映出正在占用轨道的东西。流程约 15 分钟、三种结局，支持手机与桌面并可离线游玩。游戏与音效由 Claude Opus 5.6 编写，美术与房间由 GPT-6.3 Astra 制作。"
+  en: "A short browser horror game by Justin Baffico: spend one night in a railway signal box working six levers, wiping a window that keeps fogging over and answering the bell and telephone. Clear glass shows the railway; fogged glass shows what is using it. About 15 minutes with three endings, playable on phone and desktop and offline after the first visit. Claude Opus 5.6 wrote the game and its sound; GPT-6.3 Astra made the paintings and room."
+author: justinbaffico-svg
+repo:
+  url: https://github.com/justinbaffico-svg/all-clear
+play:
+  url: https://allclear.baffico.me
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/justinbaffico-svg--all-clear--web/cover.webp
+genre: horror
+tags:
+  - horror
+  - atmospheric
+  - sound-design
+  - single-player
+  - mobile
+  - touch
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "README 说明 Claude Opus 5.6 编写游戏与音效、GPT-6.3 Astra 制作画作与房间，另有 Gemini Neon/Carbon 参与概念提案；主线代码归属 Opus 5.6。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-26

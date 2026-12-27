@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rikoappdev--carvesim--web
+slug: carvesim
+kind: game
+status: published
+title:
+  zh: "CarveSim · 真实雪场滑雪模拟器"
+  en: "CarveSim"
+summary:
+  zh: "由 Claude Opus 5.6 编写的浏览器写实滑雪模拟器：基于真实高程测量与 OpenStreetMap 雪道缆车数据重建 Jasná、Wengen、Kitzbühel、Verbier 与 St. Moritz 五座雪场，提供自由滑雪、多人速降与大回转/回转计时赛以及八节滑雪学校课程，并支持键盘、手柄与可选的摄像头体感控制。"
+  en: "A realistic browser ski simulator written by Claude Opus 5.6: real elevation surveys and OpenStreetMap pistes and lifts across Jasná, Wengen, Kitzbühel, Verbier and St. Moritz, with free skiing, downhill races against rivals, giant slalom and slalom time trials, and eight ski-school lessons. Supports keyboard, gamepad and optional webcam control."
+author: rikoappdev
+repo:
+  url: https://github.com/RikoAppDev/carvesim
+  license: AGPL-3.0
+play:
+  url: https://carvesim.vercel.app
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rikoappdev--carvesim--web/cover.webp
+genre: sports
+tags:
+  - 3d
+  - webgl
+  - physics
+  - snow
+  - racing
+  - simulation
+  - single-player
+controls:
+  - keyboard
+  - gamepad
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "README 说明 Claude Opus 5.6 编写游戏代码，Claude Sonnet 5.6 协助查找高程数据并检查仓库。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-26

@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: eltwor--bitbench--web
+slug: bitbench
+kind: game
+status: published
+title:
+  zh: "Bitbench · 海岛机器人编程花园"
+  en: "Bitbench"
+summary:
+  zh: "由 GPT-6.3 Astra 协助制作的编程解谜游戏：在 Clover Cay 岛上给机器人 Pip 选择工具、编排规则来照料花圃，通过 AND/OR/XOR 课程学习逻辑并让岛屿随订单与花束交付逐步生长；包含工坊、船队、市场与订单系统，支持英语/波兰语。"
+  en: "A cozy programming puzzle game built with help from GPT-6.3 Astra: teach robot Pip which flower beds need help, assemble simple tool-and-logic rules with AND/OR/XOR lessons and watch Clover Cay grow as you deliver bouquets. Includes a workshop, fleet, market and orders, with English and Polish support that can be switched mid-game."
+author: eltwor
+repo:
+  url: https://github.com/eltwor/BitBench
+play:
+  url: https://eltwor.github.io/BitBench/en/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/eltwor--bitbench--web/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - threejs
+  - puzzle
+  - simulation
+  - low-poly
+  - single-player
+  - touch
+  - mobile
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 说明游戏在 GPT-6.3 Astra（Astra）协助下制作；作者另公开了岛屿与工坊的完整实现。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-26

@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zhangyida0816--sunspool--web
+slug: sunspool
+kind: game
+status: published
+title:
+  zh: "Sunspool · 纸滑翔机穿越太阳环"
+  en: "Sunspool"
+summary:
+  zh: "为 12 Days of Astra 制作的原创 3D 纸滑翔机冒险：驾驶折纸滑翔机穿越群岛与 24 个太阳环，连续命中可叠加至 5 倍分数，俯冲掠过海面可回复专注值，按住空格或专注键可减缓世界速度；由 GPT-6.3 Astra（high）按公开提示词生成，用 Canvas 2D 投影程序化 3D 场景，单文件离线可玩，含自动演示与拍照模式。"
+  en: "An original 3D paper-glider adventure built for 12 Days of Astra: pilot a folded paper glider across a chain of islands through 24 sun rings, chain perfect passes for up to 5x score, skim the sea to restore Focus and hold Space or the Focus button to slow the world. Generated with GPT-6.3 Astra (high) from a published brief; projects a procedural 3D course onto Canvas 2D with a built-in watch mode and photo capture."
+author: zhangyida0816
+repo:
+  url: https://github.com/zhangyida0816/sunspool
+  license: MIT
+play:
+  url: https://sunspool-glider.silverzebra262144.chatgpt.site
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zhangyida0816--sunspool--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - canvas
+  - arcade
+  - flight
+  - procedural
+  - single-file
+  - single-player
+  - atmospheric
+  - touch
+  - mobile
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "PROVENANCE.md 明确记录模型 ID 为 gpt-6.3-astra（high），并附完整生成提示词与创意方向。"
+generation:
+  prompt_url: https://github.com/zhangyida0816/sunspool/blob/main/PROVENANCE.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-26

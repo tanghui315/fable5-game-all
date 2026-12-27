@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: donhowardpainting--grocery-shift-gemini--web
+slug: grocery-shift-3d-gemini-4
+kind: game
+status: published
+title:
+  zh: "Grocery Shift 3D · 超市轮班（Gemini 4 Carbon 版）"
+  en: "Grocery Shift 3D (Gemini 4 Carbon)"
+summary:
+  zh: "由 Gemini 4 Carbon High 构建的 3D 超市模拟游戏，支持桌面、手机与 WebXR：内含店内拣货冲刺、停车场收推车、临期退货归位与结账装袋四项轮班任务，带星级与最高分记录、操作教学；同一作者另有 Claude Opus 5.6 版本可对照。"
+  en: "A 3D supermarket simulator built with Gemini 4 Carbon High for desktop, mobile and WebXR: choose among four shifts, including in-store Shopper Rush, Parking Lot Cart Roundup, Go-Backs Dash and Speed Bagging, with star ratings, best scores and on-screen controls. A Claude Opus 5.6 counterpart by the same author is available separately."
+author: donhowardpainting
+repo:
+  url: https://github.com/donhowardpainting/grocery-shift-gemini
+play:
+  url: https://grocery-shift-gemini.vercel.app
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/donhowardpainting--grocery-shift-gemini--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - simulation
+  - webxr
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gemini-4
+  evidence: L1
+  evidence_notes: "GitHub 仓库简介与页面底栏均标明 Built with Gemini 4 Carbon High；仓库无 README。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-26

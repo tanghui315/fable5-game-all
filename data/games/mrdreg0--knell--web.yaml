@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mrdreg0--knell--web
+slug: knell
+kind: game
+status: published
+title:
+  zh: "KNELL · 暗黑奇幻 3D 放置动作 RPG"
+  en: "KNELL"
+summary:
+  zh: "由 GPT-6.3 Astra Persistent 在 Codex 中打造的 3D 暗黑奇幻放置动作 RPG：骑士会自动战斗，也可在关键时刻接管招架、闪避与治疗；包含遗物、誓言、同伴、分支后日谈与第三个结局，支持英/俄界面、触屏、本地存档与离线收益，原声音乐与三维场景均打包在单文件发布版中。"
+  en: "A 3D dark-fantasy idle action RPG built with GPT-6.3 Astra Persistent in Codex: let a knight auto-battle through a drowned abbey or take over at the critical moment to parry, dodge and heal. Discover relics, choose an oath and unlock companions, branching post-clear stories and a third ending in version 1.1, with English and Russian UI, touch controls, local saves and offline progress."
+author: mrdreg0
+repo:
+  url: https://github.com/MrDreg0/knell
+  license: MIT
+play:
+  url: https://knell.shumikhin-aa.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mrdreg0--knell--web/cover.webp
+genre: rpg
+tags:
+  - 3d
+  - threejs
+  - rpg
+  - idle
+  - fantasy
+  - single-player
+  - webaudio
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 说明这是 built with GPT-6.3 Astra Persistent in Codex 的 Astra-based 游戏，代码、模型与场景均为 KNELL 原创。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27

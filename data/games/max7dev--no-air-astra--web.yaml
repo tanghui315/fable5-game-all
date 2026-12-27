@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: max7dev--no-air-astra--web
+slug: no-air-astra
+kind: game
+status: published
+title:
+  zh: "NOAIR · 阿波罗 15 号月面探索"
+  en: "NOAIR"
+summary:
+  zh: "以阿波罗 15 号哈德利月溪着陆区为舞台的浏览器第一人称探索游戏：可步行或操控无人机考察月面地形与设备。使用 C++20 与 WebGPU 构建，渲染器、控制与工具由 GPT-6.3 Astra 在 Codex 中开发。站点通过 X-Frame-Options 禁止 iframe 嵌入，需在新标签页打开。"
+  en: "A first-person browser exploration game set at Apollo 15 Hadley Rille landing site: explore the lunar terrain on foot or by drone. Built in C++20 with WebGPU, with the renderer, controls and tools developed with GPT-6.3 Astra in Codex. The site sends X-Frame-Options: DENY, so it opens in a new tab."
+author: max7dev
+play:
+  url: https://max7.dev/games/no-air
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/max7dev--no-air-astra--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - webgpu
+  - wasm
+  - space
+  - first-person
+  - simulation
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "游戏页面署名为 Made by Max7 with GPT-6.3 Astra；仓库地址现已 404，证据以在线页面为准。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27

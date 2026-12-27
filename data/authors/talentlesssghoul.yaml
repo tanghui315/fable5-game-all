@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: talentlesssghoul
+name: "talentlesssghoul"
+github: talentlesssghoul
+x: null
+website: "https://talentless.studio"
+avatar: https://avatars.githubusercontent.com/u/172849169?v=4
+claimed: false

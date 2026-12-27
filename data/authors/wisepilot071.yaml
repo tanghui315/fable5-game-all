@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: wisepilot071
+name: "sagar choudhary"
+github: wisepilot071
+x: null
+website: "https://www.littlelovetoys.com"
+avatar: https://avatars.githubusercontent.com/u/216493847?v=4
+claimed: false

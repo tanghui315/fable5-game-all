@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mevlanayalcin--astra-horizon--web
+slug: astra-horizon
+kind: game
+status: published
+title:
+  zh: "EVENT HORIZON · 12 Lights of Astra"
+  en: "EVENT HORIZON: 12 Lights of Astra"
+summary:
+  zh: "为 12 Days of Astra 制作的 51 KB 单文件浏览器游戏：实时广义相对论黑洞光线追踪结合可操作轨道飞行，驾驶光帆小艇绕史瓦西黑洞收集 12 盏沿倾斜轨道运行的光，可穿越吸积盘并需留意视界半径；由 GPT-6.3 Astra High Thinking 制作，含物理实验室与电影式飞掠。"
+  en: "A 51 KB single-file browser game built for 12 Days of Astra: a real-time general-relativistic black hole ray tracer paired with playable orbital flight. Pilot a light-sail skiff around a Schwarzschild black hole, collect twelve lights on inclined orbits, cross the accretion disk safely and watch your radius near the horizon. Built with GPT-6.3 Astra High Thinking; includes a cinematic flyby and physics lab."
+author: mevlanayalcin
+repo:
+  url: https://github.com/mevlanayalcin/astra-horizon
+  license: MIT
+play:
+  url: https://mevlanayalcin.github.io/astra-horizon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mevlanayalcin--astra-horizon--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - webgl
+  - space
+  - physics
+  - simulation
+  - shaders
+  - single-file
+  - atmospheric
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 与 health.json 说明由 GPT-6.3 Astra High Thinking（Devin CLI）为 OpenAI × Y Combinator 12 Days of Astra 制作，并公开完整提示词与会话记录。"
+generation:
+  prompt_url: https://github.com/mevlanayalcin/astra-horizon/blob/main/PROMPT.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-26

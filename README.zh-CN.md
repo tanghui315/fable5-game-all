@@ -22,27 +22,27 @@
 <!-- catalog:start -->
 ## 精选入口与代表作品
 
-共收录 **556 款可玩网页游戏**（其中 **186 款**使用 **Fable 5.2**），来自 **317** 位作者——**268 款**公开了生成小票（提示词、轮数或 API 成本）。
+共收录 **576 款可玩网页游戏**（其中 **186 款**使用 **Fable 5.2**），来自 **335** 位作者——**271 款**公开了生成小票（提示词、轮数或 API 成本）。
 
 - **全部作品试玩**：[stubhall.com/zh/](https://stubhall.com/zh/)（[English](https://stubhall.com/)）
-- **同题多模型擂台**：[模型对比试玩与投票（53 组）](https://stubhall.com/zh/duels/)
-- **模型合集**：[fable-5.2（186）](https://stubhall.com/zh/m/fable-5.2/) · [opus-5.6（165）](https://stubhall.com/zh/m/opus-5.6/) · [gpt-6.3（110）](https://stubhall.com/zh/m/gpt-6.3/) · [opus-5.5（34）](https://stubhall.com/zh/m/opus-5.5/) · [sonnet-5.6（13）](https://stubhall.com/zh/m/sonnet-5.6/) · [gemini-neon-4（12）](https://stubhall.com/zh/m/gemini-neon-4/) · [deepseek-4.1（10）](https://stubhall.com/zh/m/deepseek-4.1/) · [sonnet-5.5（8）](https://stubhall.com/zh/m/sonnet-5.5/) · [gemini-4（6）](https://stubhall.com/zh/m/gemini-4/) · [gpt-6.2（5）](https://stubhall.com/zh/m/gpt-6.2/)
-- **成本与小票工坊**：[生成小票汇总与卡片生成器（268）](https://stubhall.com/zh/receipts/#maker)
-- **热门标签专题**：[3D（362）](https://stubhall.com/zh/t/3d/) · [Three.js（249）](https://stubhall.com/zh/t/threejs/) · [手机（207）](https://stubhall.com/zh/t/mobile/) · [触屏（182）](https://stubhall.com/zh/t/touch/) · [WebGL（151）](https://stubhall.com/zh/t/webgl/) · [模型对决（120）](https://stubhall.com/zh/t/model-duel/) · [单文件（113）](https://stubhall.com/zh/t/single-file/) · [鼠标（104）](https://stubhall.com/zh/t/mouse/) · [单提示词（104）](https://stubhall.com/zh/t/one-prompt/) · [单人（96）](https://stubhall.com/zh/t/single-player/) · [街机（94）](https://stubhall.com/zh/t/arcade/) · [程序化（94）](https://stubhall.com/zh/t/procedural/)
+- **同题多模型擂台**：[模型对比试玩与投票（54 组）](https://stubhall.com/zh/duels/)
+- **模型合集**：[fable-5.2（186）](https://stubhall.com/zh/m/fable-5.2/) · [opus-5.6（171）](https://stubhall.com/zh/m/opus-5.6/) · [gpt-6.3（122）](https://stubhall.com/zh/m/gpt-6.3/) · [opus-5.5（34）](https://stubhall.com/zh/m/opus-5.5/) · [sonnet-5.6（13）](https://stubhall.com/zh/m/sonnet-5.6/) · [gemini-neon-4（12）](https://stubhall.com/zh/m/gemini-neon-4/) · [deepseek-4.1（10）](https://stubhall.com/zh/m/deepseek-4.1/) · [gemini-4（8）](https://stubhall.com/zh/m/gemini-4/) · [sonnet-5.5（8）](https://stubhall.com/zh/m/sonnet-5.5/) · [gpt-6.2（5）](https://stubhall.com/zh/m/gpt-6.2/)
+- **成本与小票工坊**：[生成小票汇总与卡片生成器（271）](https://stubhall.com/zh/receipts/#maker)
+- **热门标签专题**：[3D（380）](https://stubhall.com/zh/t/3d/) · [Three.js（256）](https://stubhall.com/zh/t/threejs/) · [手机（219）](https://stubhall.com/zh/t/mobile/) · [触屏（196）](https://stubhall.com/zh/t/touch/) · [WebGL（160）](https://stubhall.com/zh/t/webgl/) · [模型对决（120）](https://stubhall.com/zh/t/model-duel/) · [单文件（117）](https://stubhall.com/zh/t/single-file/) · [单人（115）](https://stubhall.com/zh/t/single-player/) · [鼠标（105）](https://stubhall.com/zh/t/mouse/) · [单提示词（104）](https://stubhall.com/zh/t/one-prompt/) · [街机（99）](https://stubhall.com/zh/t/arcade/) · [氛围（98）](https://stubhall.com/zh/t/atmospheric/)
 - **订阅与 AI/数据接口**：[RSS 订阅](https://stubhall.com/zh/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | 作品 | 模型 | 简介 | 小票 / 源码 |
 | --- | --- | --- | --- |
 | [Bike Around NYC · 曼哈顿 3D 骑行](https://stubhall.com/zh/g/bike-around-nyc/) | `opus-5.6` | 由 100 多个 Claude Opus 5.6 子代理协作生成的 3D 曼哈顿骑行体验：基于真实… | L1 |
-| [羌塘无人区 · 藏北高原 3D 越野](https://stubhall.com/zh/g/changthang-drive/) | `gpt-6.3` | 由 GPT-6.3 Astra 打造的 Three.js 藏北高原 3D 越野穿越游戏：沿 2.4… | 6★ · [源码](https://github.com/www222fff/changthang-drive) |
+| [羌塘无人区 · 藏北高原 3D 越野](https://stubhall.com/zh/g/changthang-drive/) | `gpt-6.3` | 由 GPT-6.3 Astra 打造的 Three.js 藏北高原 3D 越野穿越游戏：沿 2.4… | 44★ · [源码](https://github.com/www222fff/changthang-drive) |
 | [罗马，公元 320 年（Opus 5.6 重制版）](https://stubhall.com/zh/g/rome-ad-320-opus/) | `opus-5.6` | Peter Gostev 用 Claude Opus 5.6 重制公元 320 年罗马 3D 可漫游古城，成本仅… | $310.00 |
 | [Photography Master · 3D 摄影教学游戏](https://stubhall.com/zh/g/photography-master/) | `opus-5.6` | 把 3D 探索与摄影课程合一：8 个场景、73 个任务，内置真实相机与镜头参数模拟，走入街头与荒野取景完成拍摄挑战。由… | [源码](https://github.com/RamonLinares/photographymaster) |
-| [Vesper — The Drowned Cathedral](https://stubhall.com/zh/g/vesper-drowned-cathedral/) | `gpt-6` | 沉没大教堂里的实时场景研究：等距视角、湿地面反射与手绘羽毛笔光标，点地面走动、拖拽旋转、滚轮缩放。作者用… | 2,901★ · [提示词](https://github.com/achimala/dream-loop#example) · [源码](https://github.com/achimala/dream-loop) |
-| [停雨钻井台 · Standing Rain](https://stubhall.com/zh/g/standing-rain/) | `opus-5.6` | 超写实单文件 FPS 射击游戏：置身风暴中的海上燃气钻井台，按住 Q 让满屏雨滴、闪电与巨浪瞬间悬停，子弹穿透雨幕钻出通道并迎… | 915★ · [提示词](https://github.com/RezAIT00/agent-demos/blob/main/prompts/standing-rain/prompt.md) · [源码](https://github.com/RezAIT00/agent-demos) |
-| [雾锁山门](https://stubhall.com/zh/g/wumen-gate/) | `fable-5.2` | 雪夜山门前的一场仙侠遭遇战：三段连招、格挡弹反、御剑与大招万剑归宗，打完小怪再迎战二阶段 Boss，带剧情和配音。 | 689★ · [源码](https://github.com/op7418/guizang-game-skill) |
-| [Cinderwatch · 烬守](https://stubhall.com/zh/g/cinderwatch/) | `fable-5.2` | 单文件 HTML 里的 3D 等距视角塔防：4 种三阶升级防御塔守卫五片战场的废墟烽火台，迎战 20 种怪物与每 5… | 627★ · [源码](https://github.com/kevintngo/cinderwatch) |
-| [Claude of Tanks · 3D 装甲坦克战](https://stubhall.com/zh/g/claude-of-tanks/) | `opus-5.5` | Three.js 与 Vite 打造的坦克世界风格 3D 装甲战斗模拟器：收录 316 辆载具、33 张可破坏战场与 16… | 592★ · [源码](https://github.com/Kevin-Liu-01/Claude-of-Tanks) |
-| [Papertrails · 纸境漫游](https://stubhall.com/zh/g/papertrails/) | `fable-5.2` | 随着脚步展开的无尽立体折纸世界：建筑物与山树会在你走近时像立体书一样弹出，昼夜交替之间在村庄与原野中漫步；Three.js… | 435★ · [源码](https://github.com/xikhar/papertrails) |
+| [Vesper — The Drowned Cathedral](https://stubhall.com/zh/g/vesper-drowned-cathedral/) | `gpt-6` | 沉没大教堂里的实时场景研究：等距视角、湿地面反射与手绘羽毛笔光标，点地面走动、拖拽旋转、滚轮缩放。作者用… | 2,904★ · [提示词](https://github.com/achimala/dream-loop#example) · [源码](https://github.com/achimala/dream-loop) |
+| [停雨钻井台 · Standing Rain](https://stubhall.com/zh/g/standing-rain/) | `opus-5.6` | 超写实单文件 FPS 射击游戏：置身风暴中的海上燃气钻井台，按住 Q 让满屏雨滴、闪电与巨浪瞬间悬停，子弹穿透雨幕钻出通道并迎… | 930★ · [提示词](https://github.com/RezAIT00/agent-demos/blob/main/prompts/standing-rain/prompt.md) · [源码](https://github.com/RezAIT00/agent-demos) |
+| [雾锁山门](https://stubhall.com/zh/g/wumen-gate/) | `fable-5.2` | 雪夜山门前的一场仙侠遭遇战：三段连招、格挡弹反、御剑与大招万剑归宗，打完小怪再迎战二阶段 Boss，带剧情和配音。 | 690★ · [源码](https://github.com/op7418/guizang-game-skill) |
+| [Cinderwatch · 烬守](https://stubhall.com/zh/g/cinderwatch/) | `fable-5.2` | 单文件 HTML 里的 3D 等距视角塔防：4 种三阶升级防御塔守卫五片战场的废墟烽火台，迎战 20 种怪物与每 5… | 629★ · [源码](https://github.com/kevintngo/cinderwatch) |
+| [Claude of Tanks · 3D 装甲坦克战](https://stubhall.com/zh/g/claude-of-tanks/) | `opus-5.5` | Three.js 与 Vite 打造的坦克世界风格 3D 装甲战斗模拟器：收录 316 辆载具、33 张可破坏战场与 16… | 593★ · [源码](https://github.com/Kevin-Liu-01/Claude-of-Tanks) |
+| [Papertrails · 纸境漫游](https://stubhall.com/zh/g/papertrails/) | `fable-5.2` | 随着脚步展开的无尽立体折纸世界：建筑物与山树会在你走近时像立体书一样弹出，昼夜交替之间在村庄与原野中漫步；Three.js… | 436★ · [源码](https://github.com/xikhar/papertrails) |
 <!-- catalog:end -->
 
 ## 「在票根试玩」作者徽章

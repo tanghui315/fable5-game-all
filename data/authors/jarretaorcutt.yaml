@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: jarretaorcutt
+name: "Jarret Orcutt"
+github: jarretaorcutt
+x: null
+website: "https://jarretaorcutt.github.io/"
+avatar: https://avatars.githubusercontent.com/u/297220223?v=4
+claimed: false

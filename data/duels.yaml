@@ -2467,3 +2467,124 @@
       play_url: https://umberto-eco-library-3d.netlify.app/
       embeddable: true
       game_id: emollick--umberto-eco-library-opus--web
+
+- id: escape-v-one-prompt
+  title:
+    zh: "Escape-V · 25 模型同题 2D 太空 Roguelike"
+    en: "Escape-V: 25 Models, One Prompt"
+  summary:
+    zh: "Chuck Jonas 的 Escape-V 同题评测：25 组模型与工具链配置在各自独立容器里仅凭同一份提示词完成 2D 太空物理 Roguelike，全程没有人工修复，可在同一站点切换试玩并对照 API 成本、构建时长与代码规模。"
+    en: "Chuck Jonas's Escape-V benchmark: 25 model and harness setups each built the same 2D space physics roguelike from one prompt in isolated containers with no human repairs, playable side by side with API cost, build time and line count."
+  prompt_summary:
+    zh: "构建可玩的 2D 太空 Roguelike：驾驶小火箭穿越程序生成的无限宇宙，具备真实引力物理、目标指引、空间站与升级，并提供完整新手体验。"
+    en: "Build a playable 2D space roguelike: fly a small rocket through an endless procedural universe with realistic gravity physics, clear guidance, stations, progression and a complete first-run experience."
+  prompt_url: https://github.com/ChuckJonas/escape-v-eval/blob/main/prompt.md
+  repo_url: https://github.com/ChuckJonas/escape-v-eval
+  author: chuckjonas
+  date: "2026-12-27"
+  contenders:
+    - id: opus-5-6-xhigh
+      model: Claude Opus 5.6
+      title:
+        zh: "Escape-V（Claude Opus 5.6）"
+        en: "Escape-V (Claude Opus 5.6)"
+      play_url: https://escape-v.com/play/claude-opus-5-6-claude-code-xhigh/
+      embeddable: true
+      repo_path: games/claude-opus-5.6--claude-code--xhigh
+      cost_usd: 38.22
+      duration_min: 190
+      note:
+        zh: "Claude Code x-high 档，约 3 小时 10 分、10,380 行、439 轮。"
+        en: "Claude Code at x-high effort: 3 h 10 min, 10,380 lines, 439 turns."
+    - id: sonnet-5-6-max
+      model: Claude Sonnet 5.6
+      title:
+        zh: "Escape-V（Claude Sonnet 5.6 max）"
+        en: "Escape-V (Claude Sonnet 5.6 max)"
+      play_url: https://escape-v.com/play/claude-sonnet-5-6-claude-code-max/
+      embeddable: true
+      repo_path: games/claude-sonnet-5.6--claude-code--max
+      cost_usd: 47.06
+      duration_min: 594
+      note:
+        zh: "Claude Code max 档，约 9 小时 54 分、9,819 行、1,189 轮。"
+        en: "Claude Code at max effort: 9 h 54 min, 9,819 lines, 1,189 turns."
+    - id: sonnet-5-6-medium
+      model: Claude Sonnet 5.6
+      title:
+        zh: "Escape-V（Claude Sonnet 5.6 medium）"
+        en: "Escape-V (Claude Sonnet 5.6 medium)"
+      play_url: https://escape-v.com/play/claude-sonnet-5-6-claude-code-medium/
+      embeddable: true
+      repo_path: games/claude-sonnet-5.6--claude-code--medium
+      cost_usd: 4.56
+      duration_min: 47
+      note:
+        zh: "Claude Code medium 档，47 分钟、3,378 行、79 轮。"
+        en: "Claude Code at medium effort: 47 min, 3,378 lines, 79 turns."
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: "Escape-V（Claude Fable 5.2）"
+        en: "Escape-V (Claude Fable 5.2)"
+      play_url: https://escape-v.com/play/claude-fable-5-2-claude-code-max/
+      embeddable: true
+      repo_path: games/claude-fable-5.2--claude-code--max
+    - id: opus-5-5
+      model: Claude Opus 5.5
+      title:
+        zh: "Escape-V（Claude Opus 5.5）"
+        en: "Escape-V (Claude Opus 5.5)"
+      play_url: https://escape-v.com/play/claude-opus-5-5-claude-code-xhigh/
+      embeddable: true
+      repo_path: games/claude-opus-5.5--claude-code--xhigh
+    - id: haiku-5-5
+      model: Claude Haiku 5.5
+      title:
+        zh: "Escape-V（Claude Haiku 5.5）"
+        en: "Escape-V (Claude Haiku 5.5)"
+      play_url: https://escape-v.com/play/claude-haiku-5-5-claude-code-max/
+      embeddable: true
+      repo_path: games/claude-haiku-5.5--claude-code--max
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      title:
+        zh: "Escape-V（GPT-6.3 Astra）"
+        en: "Escape-V (GPT-6.3 Astra)"
+      play_url: https://escape-v.com/play/gpt-6-3-astra-codex-max/
+      embeddable: true
+      repo_path: games/gpt-6.3-astra--codex--max
+      cost_usd: 8.81
+      duration_min: 40
+      note:
+        zh: "Codex CLI max 档，40 分钟、4,607 行、110 轮。"
+        en: "Codex CLI at max effort: 40 min, 4,607 lines, 110 turns."
+    - id: gpt-6-2-sol
+      model: GPT-6.2 Sol
+      title:
+        zh: "Escape-V（GPT-6.2 Sol）"
+        en: "Escape-V (GPT-6.2 Sol)"
+      play_url: https://escape-v.com/play/gpt-6-2-sol-codex-max/
+      embeddable: true
+      repo_path: games/gpt-6.2-sol--codex--max
+    - id: gpt-6-1-terra
+      model: GPT-6.1 Terra
+      title:
+        zh: "Escape-V（GPT-6.1 Terra）"
+        en: "Escape-V (GPT-6.1 Terra)"
+      play_url: https://escape-v.com/play/gpt-6-1-terra-codex-max/
+      embeddable: true
+      repo_path: games/gpt-6.1-terra--codex--max
+    - id: deepseek-4-1-flash
+      model: DeepSeek V4.1 Flash 1214
+      title:
+        zh: "Escape-V（DeepSeek V4.1 Flash 1214）"
+        en: "Escape-V (DeepSeek V4.1 Flash 1214)"
+      play_url: https://escape-v.com/play/deepseek-v4-1-flash-1214-pi-max/
+      embeddable: true
+      repo_path: games/deepseek-v4.1-flash-1214--pi--max
+      cost_usd: 0.82
+      duration_min: 101
+      note:
+        zh: "pi max 档，约 1 小时 41 分、8,078 行、247 轮。"
+        en: "pi at max effort: 1 h 41 min, 8,078 lines, 247 turns."

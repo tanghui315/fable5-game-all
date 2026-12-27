@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: arafanh1--monsoon-rescue--web
+slug: monsoon-rescue
+kind: game
+status: published
+title:
+  zh: "Monsoon Rescue · 喜马拉雅空中救援"
+  en: "Monsoon Rescue"
+summary:
+  zh: "设定在虚构尼泊尔科拉山谷的 3D 浏览器救援游戏：驾驶救援直升机完成五次呼叫，包括搜寻测量员、吊运受困家庭、穿越断桥送药，也可在停勤后驾车驶过河边公路、步行到气象站、拍摄六处地标并游玩支线故事 Two Skips；由 GPT-6.3 Astra 在 4–6 小时内制作，支持键盘与触屏。"
+  en: "A 3D browser rescue game set in the fictional Kora Valley of the Nepalese Himalayas: fly five rescue calls in any order, winch stranded hikers to safety, airlift families across a flooded bridge and deliver medicine, then go off duty to drive the river road, walk to weather stations, photograph landmarks and play the Two Skips side story. Built in 4-6 hours with GPT-6.3 Astra; keyboard and touch controls."
+author: arafanh1
+repo:
+  url: https://github.com/arafanh1/monsoon-rescue
+play:
+  url: https://monsoon-rescue-two-skips.amityonline-9548.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/arafanh1--monsoon-rescue--web/cover.webp
+genre: adventure
+tags:
+  - 3d
+  - webgl
+  - flight
+  - driving
+  - adventure
+  - atmospheric
+  - single-player
+  - touch
+  - mobile
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 署名 Created by @arafanh1 in just 4–6 hours with GPT-6.3 Astra。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27

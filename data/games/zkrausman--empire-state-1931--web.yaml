@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zkrausman--empire-state-1931--web
+slug: empire-state-1931
+kind: game
+status: published
+title:
+  zh: "Empire State, 1931 · 第 13 次飞艇投递"
+  en: "Empire State, 1931: The 13th Pass"
+summary:
+  zh: "取材 1931 年飞艇在帝国大厦系留塔旁十二次尝试投递邮袋的历史轶事：玩家用单键控制绞盘，在阵风中断续收放，完成第 13 次投递；含三段风向章节、120 Hz 物理与即时生成的双色油墨报纸头版。游戏由 11 个 GPT-6.3 Astra 智能体组成的全自动工作室制作，并公开 2,041 条制作对话记录。"
+  en: "Inspired by the 1931 dirigible that made twelve passes at the Empire State Building mooring mast and missed the mailbags, you take the thirteenth pass: hold one button to reel the winch and release to ease the brake through wind gusts across three authored dispatches, with 120 Hz physics, Gold/Clean/Delivery stamps and a downloadable two-ink newspaper front page rendered from your catch. Produced by an 11-agent GPT-6.3 Astra studio that published its full 2,041-message transcript."
+author: zkrausman
+repo:
+  url: https://github.com/Zkrausman/empire-state-1931
+play:
+  url: https://zkrausman.github.io/empire-state-1931/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zkrausman--empire-state-1931--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - arcade
+  - single-player
+  - physics
+  - webaudio
+  - touch
+  - mobile
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 说明游戏由 11 个 GPT-6.3 Astra 智能体组成的工作室完成研究与制作、建模、工程与 QA，并公开完整对话记录。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27

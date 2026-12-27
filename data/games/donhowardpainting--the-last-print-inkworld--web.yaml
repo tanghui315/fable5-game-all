@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: donhowardpainting--the-last-print-inkworld--web
+slug: the-last-print-inkworld
+kind: game
+status: published
+title:
+  zh: "THE LAST PRINT · 木版画水墨微观之旅"
+  en: "THE LAST PRINT"
+summary:
+  zh: "由 Gemini 4 Carbon High 构建的多尺度水墨冒险：挥笔修复一幅正在褪色的活木版画，再潜入笔触内部，从 2 公里尺度一路下探到 10 纳米再返回；包含上色、纤维、印章与微观生态互动，所有美术、音效与音乐均由代码程序化生成。"
+  en: "A multi-scale woodblock inkworld game built with Gemini 4 Carbon High: restore a fading living woodblock print by painting across it, then dive into your own brushstroke from 2 km down to 10 nm and back. Includes pigments, fibers, seals and microscopic interactions, with all art and sound generated procedurally in code and no external runtime assets."
+author: donhowardpainting
+repo:
+  url: https://github.com/donhowardpainting/the-last-print-inkworld
+play:
+  url: https://the-last-print-inkworld.vercel.app
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/donhowardpainting--the-last-print-inkworld--web/cover.webp
+genre: adventure
+tags:
+  - 3d
+  - webgl
+  - canvas
+  - webaudio
+  - procedural
+  - atmospheric
+  - adventure
+  - single-player
+  - touch
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gemini-4
+  evidence: L2
+  evidence_notes: "仓库简介明确写明 built with Gemini 4 Carbon High；README 详述 Vite、TypeScript、Canvas 2D、WebGL2 与 Web Audio 全程序化实现。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-26

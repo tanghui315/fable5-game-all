@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: mrdreg0
+name: "Anton Shumikhin"
+github: MrDreg0
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/34798685?v=4
+claimed: false

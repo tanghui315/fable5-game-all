@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: chrisuser--guess-the-song--web
+slug: guess-the-song
+kind: game
+status: published
+title:
+  zh: "Guess the Song · 意大利语猜歌游戏"
+  en: "Guess the Song"
+summary:
+  zh: "界面为意大利语的浏览器猜歌游戏：按年代、曲风、排除艺人与指定年份筛选，从 1,292 位艺人的 iTunes 试听片段中连猜 10 首歌曲，采用暗色专注式界面。由 Claude Opus 5.6 制作的个人项目。"
+  en: "A dark single-column browser song-guessing game in Italian: filter by decade, genre, excluded artists and exact year, then identify a round of 10 songs from Apple iTunes preview clips across a curated catalogue of 1,292 artists. Made with Claude Opus 5.6 as a private project."
+author: chrisuser
+repo:
+  url: https://github.com/ChrisUser/guess-the-song
+play:
+  url: https://chrisuser.github.io/guess-the-song/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/chrisuser--guess-the-song--web/cover.webp
+genre: music
+tags:
+  - music
+  - casual
+  - single-player
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "GitHub 仓库简介明确写明 Guess the song game (private project made with Claude Opus 5.6)；仓库无 README。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27
