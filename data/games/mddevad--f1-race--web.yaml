@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mddevad--f1-race--web
+slug: f1-race
+kind: game
+status: published
+title:
+  zh: "F1 Race · 雨战座舱 3D 方程式竞速"
+  en: "F1 Race"
+summary:
+  zh: "由 Claude Opus 5.6 制作的浏览器 3D 一级方程式赛车游戏，配备沉浸式雨战座舱第一人称视角、赛车引导线、排行榜与圈速计时。"
+  en: "A 3D browser Formula 1 racing game built with Claude Opus 5.6 featuring a rain-soaked cockpit view, racing line guide, standings, and lap timing."
+author: mddevad
+play:
+  url: https://f1-race-theta.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mddevad--f1-race--web/cover.webp
+genre: racing
+tags: [3d, racing, driving, first-person]
+controls: [keyboard]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者在 X 发帖（https://x.com/MDdevaD/status/2136131379977138293）声明使用 Opus 5.6 构建。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-24

@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mr-igor-sanz--table-wars--web
+slug: table-wars
+kind: game
+status: published
+title:
+  zh: "Table Wars · 桌面 AR 即时战术沙盘"
+  en: "Table Wars"
+summary:
+  zh: "Igor Sanz 用 Claude Opus 5.6 结合 Tripo 图生 3D 与 Forge 仿真引擎在 1 小时内打造的浏览器 AR 桌面战术实验：让微缩军团直接在现实桌面网格上交锋。"
+  en: "A browser AR tabletop strategy game built with Claude Opus 5.6 in 1 hour using Tripo image-to-3D assets and Forge simulations."
+author: mr-igor-sanz
+play:
+  url: https://dl.greenlightdash.pro/forge/live/table-wars/index.html?v=4
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mr-igor-sanz--table-wars--web/cover.webp
+genre: strategy
+tags: [3d, strategy, interactive, experimental, ar]
+controls: [mouse, touch]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "作者 Igor Sanz 在 X 发帖（https://x.com/mr_igor_sanz/status/2136547074187661649）记录 Opus 5.6 用时 1 小时完成该浏览器 AR 游戏。"
+generation:
+  duration_min: 60
+  notes: "作者自述使用 Opus 5.6 配合 Tripo/Forge 在 1 小时内构建。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-25

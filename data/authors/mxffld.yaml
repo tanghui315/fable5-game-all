@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: mxffld
+name: "Prof. Dr. Maximilian Freyenfeld"
+github: MXFFLD
+x: freyenfeld
+website: https://www.tha.de/service/personensuche/maximilian-freyenfeld/
+avatar: https://avatars.githubusercontent.com/u/214463401?v=4
+claimed: false

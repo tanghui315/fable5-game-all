@@ -3740,5 +3740,187 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://claude-rome.surge.sh/opus/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://umberto-eco-library-3d.netlify.app/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://smallweblab.com/play/photography-master/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://buildrlab.github.io/buildr-opus5.6/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://markjrogers92.github.io/supercell/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ngtrhieu.github.io/nutcrackers-and-mice/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ajeemofbrunei-glitch.github.io/bejaurr/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://echotide-dolphin.vercel.app/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://thunderseed-stormflight.vercel.app/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tselle.github.io/ef5-opus-5-6/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mxffld.github.io/dragonsmoke/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://siubie.github.io/platformer-demo/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://flxrnc.github.io/the-floor-is-lava/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://agentbattle.dev/exhibition/night-rally": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://drcollect.github.io/drone-lisbon/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://bisat.pages.dev/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tidetown.chirostudio.xyz/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://moongoons.app/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://f1-race-theta.vercel.app/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://games.nicks.work/lisboa1755": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://thinair.hridya.tech/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://dl.greenlightdash.pro/forge/live/table-wars/index.html?v=4": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://undertow.pplx.app/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://manxlab.com/excelsior": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://sandwake.apps.grok.bot/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://eco-library-map.netlify.app/": {
+    "checked_at": "2026-12-27T01:32:36.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

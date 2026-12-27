@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: nick-shatilo--vespera-lisboa-1755--web
+slug: vespera-lisboa-1755
+kind: game
+status: published
+title:
+  zh: "Véspera · 1755 里斯本大地震前夕"
+  en: "Véspera: Lisbon, 1755"
+summary:
+  zh: "依据历史档案、书籍与画作复原的 1755 年地震前夕里斯本 3D 叙事冒险：在灾难降临前两天自由步行、骑马或乘船探索古城，解锁多结局故事。支持英/葡语与手机触控。"
+  en: "A historical 3D story game built with Claude Opus 5.6 reconstructing Lisbon two days before the 1755 earthquake from archives and paintings. Explore on foot, horseback, or boat with keyboard, gamepad, or touch."
+author: nick-shatilo
+play:
+  url: https://games.nicks.work/lisboa1755
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/nick-shatilo--vespera-lisboa-1755--web/cover.webp
+genre: adventure
+tags: [3d, history, narrative, exploration, open-world]
+controls: [keyboard, mouse, touch, gamepad]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者 Nick Shatilo 在 X 发帖（https://x.com/nick_shatilo/status/2136477834059059347）明确说明使用 Opus 5.6 重建并游戏化 1755 年里斯本。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-25

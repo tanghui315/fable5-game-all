@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ngtrhieu--nutcrackers-and-mice--web
+slug: nutcrackers-and-mice
+kind: game
+status: published
+title:
+  zh: "Nutcrackers & Mice · 胡桃夹子圣诞棋盘即时战"
+  en: "Nutcrackers & Mice"
+summary:
+  zh: "零外部依赖纯 WebGL 2 打造的圣诞桌面即时战略游戏：59 格雪地棋盘上玩具士兵对抗鼠王大军，占领村庄收集糖果、招募小队并攻破敌方城堡，MIT 开源。"
+  en: "A real-time tabletop war game in zero-library WebGL 2 built with Claude Opus 5.6: toy soldiers battle the Mouse King across 59 snowy tiles, capturing villages for sugar to raise squads."
+author: ngtrhieu
+repo:
+  url: https://github.com/ngtrhieu/nutcrackers-and-mice
+  license: MIT
+play:
+  url: https://ngtrhieu.github.io/nutcrackers-and-mice/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ngtrhieu--nutcrackers-and-mice--web/cover.webp
+genre: strategy
+tags: [3d, strategy, webgl, christmas, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库提交历史与 PR 含 Co-Authored-By: Claude Opus 5.6 及 Claude-Session 链接。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-24

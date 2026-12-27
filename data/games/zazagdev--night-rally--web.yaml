@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zazagdev--night-rally--web
+slug: night-rally
+kind: game
+status: published
+title:
+  zh: "Night Rally · 雨夜拉力赛"
+  en: "Night Rally"
+summary:
+  zh: "让 Claude Opus 5.6 打磨 26 小时、21,000 行代码与 $351 token 打造的完整雨夜拉力赛：湿滑柏油、碎石与泥泞路段，两台可选车型，零外部模型与零 Blender 资产，MIT 开源。"
+  en: "A polished browser night rally game crafted with Claude Opus 5.6 over 26 hours ($351 in tokens, 21k lines): wet tarmac, gravel, and mud stages with procedural Three.js cars and textures. MIT-licensed."
+author: zazagdev
+repo:
+  url: https://github.com/ZazaGdev/night-rally
+  license: MIT
+play:
+  url: https://agentbattle.dev/exhibition/night-rally
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zazagdev--night-rally--web/cover.webp
+genre: racing
+tags: [3d, threejs, racing, driving, atmospheric, procedural]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "作者在 X 帖（https://x.com/ZazaGDev/status/2136068609273438424）公开了 Opus 5.6 构建指标（26 小时、21,000 行代码、$351 token 成本）与 MIT 源码。"
+generation:
+  duration_min: 1560
+  cost_usd: 351
+  notes: "26 小时开发，21,000 行代码，零 Blender 与外部模型，约 $351 token 消耗。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-24

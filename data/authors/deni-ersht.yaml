@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: deni-ersht
+name: Deni
+github: null
+x: deni_ersht
+website: null
+avatar: https://unavatar.io/x/deni_ersht
+claimed: false

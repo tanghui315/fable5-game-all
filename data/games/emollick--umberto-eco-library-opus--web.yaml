@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emollick--umberto-eco-library-opus--web
+slug: umberto-eco-library-opus
+kind: demo
+status: published
+title:
+  zh: "翁贝托·艾柯私人图书馆 3D（Opus 5.6 版）"
+  en: "Umberto Eco's Library (Opus 5.6)"
+summary:
+  zh: "Ethan Mollick 根据历史影像与资料重建的翁贝托·艾柯可漫游 3D 私人图书馆，由三个月前的 Fable 5 版升级为 Claude Opus 5.6 版，空间细节与照明显著跃升。"
+  en: "Ethan Mollick's walkable 3D reconstruction of Umberto Eco's private library built from surviving photos and records, rebuilt with Claude Opus 5.6 less than three months after the Fable 5 version."
+author: emollick
+play:
+  url: https://umberto-eco-library-3d.netlify.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emollick--umberto-eco-library-opus--web/cover.webp
+genre: showcase
+tags: [3d, threejs, history, exploration, model-duel]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者 Ethan Mollick 在 X 发帖（https://x.com/emollick/status/2136522121220120739）公布使用 Opus 5.6 重制的艾柯图书馆 3D 版并与旧版 Fable 5 对比。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-25

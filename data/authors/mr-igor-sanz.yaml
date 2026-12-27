@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: mr-igor-sanz
+name: "Igor Sanz"
+github: null
+x: mr_igor_sanz
+website: null
+avatar: https://unavatar.io/x/mr_igor_sanz
+claimed: false

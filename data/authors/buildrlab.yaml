@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: buildrlab
+name: buildrlab
+github: buildrlab
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/229223383?v=4
+claimed: false

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: premwomp
+name: "Prem Palhade"
+github: null
+x: premwomp
+website: null
+avatar: https://unavatar.io/x/premwomp
+claimed: false

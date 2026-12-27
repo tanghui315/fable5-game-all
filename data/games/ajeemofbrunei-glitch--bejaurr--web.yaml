@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ajeemofbrunei-glitch--bejaurr--web
+slug: bejaurr
+kind: game
+status: published
+title:
+  zh: "Bejaurr · 文莱真实道路 3D 驾驶"
+  en: "Bejaurr"
+summary:
+  zh: "基于 OpenStreetMap 真实道路与地标数据打造的文莱 Seria 3D 自由驾驶游戏，涵盖住宅区、清真寺地标搜索与手机触控操作，由 Claude Opus 5.6 协助开发。"
+  en: "A 3D browser driving game built on real OpenStreetMap roads and landmarks across Seria, Brunei, with landmark search and touch support, developed with Claude Opus 5.6."
+author: ajeemofbrunei-glitch
+repo:
+  url: https://github.com/ajeemofbrunei-glitch/bejaurr
+play:
+  url: https://ajeemofbrunei-glitch.github.io/bejaurr/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ajeemofbrunei-glitch--bejaurr--web/cover.webp
+genre: driving
+tags: [3d, driving, open-world, exploration, osm]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库提交历史包含 Co-Authored-By: Claude Opus 5.6 与 Claude-Session 记录。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-22

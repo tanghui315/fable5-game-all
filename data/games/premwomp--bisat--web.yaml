@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: premwomp--bisat--web
+slug: bisat
+kind: game
+status: published
+title:
+  zh: "Bisāt · 飞毯穿越海上 3D 奇境"
+  en: "Bisāt"
+summary:
+  zh: "不到 3 小时由 Claude Opus 5.6 × Three.js 打造的 3D 飞毯冒险游戏：无 Unreal 与 Blender，直接在碧海蓝天之上御毯滑翔，光影与水面质感惊艳。"
+  en: "A 3D flying-carpet browser adventure built in under 3 hours with Claude Opus 5.6 and Three.js — no Unreal, no Blender."
+author: premwomp
+play:
+  url: https://bisat.pages.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/premwomp--bisat--web/cover.webp
+genre: adventure
+tags: [3d, threejs, flight, adventure, water, atmospheric]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "作者 Prem Palhade 在 X 发帖（https://x.com/premwomp/status/2136356051473871133）记录使用 Opus 5.6 × Three.js 在 3 小时内完成。"
+generation:
+  duration_min: 180
+  notes: "作者自述不到 3 小时（约 180 分钟）使用 Opus 5.6 与 Three.js 完成。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-25

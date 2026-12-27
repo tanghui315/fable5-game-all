@@ -2404,3 +2404,66 @@
       embeddable: true
       game_id: emilyduet--game-remix--fishing
       repo_path: games/fishing
+
+- id: rome-ad-320-fable-vs-opus
+  title:
+    zh: "罗马，公元 320 年 · Fable 5.2 ($2,618) vs Opus 5.6 ($310)"
+    en: "Rome, AD 320: Fable 5.2 ($2,618) vs Opus 5.6 ($310)"
+  summary:
+    zh: "Peter Gostev 用同一历史古城命题横向对比：Claude Opus 5.6 以约 1/8 成本（$310 vs $2,618.48）完成公元 320 年可漫游罗马 3D 重建，作者评价整体质量更佳。"
+    en: "Peter Gostev rebuilt AD 320 Rome as a walkable 3D city with Claude Opus 5.6 for $310 — roughly 88% cheaper than his earlier $2,618.48 Claude Fable 5.2 run, and better overall."
+  prompt_summary:
+    zh: "根据史料重建公元 320 年罗马全城，支持自由飞行漫游、地名跳转与昼夜流转。"
+    en: "Reconstruct AD 320 Rome as a walkable 3D city with free flight, named landmarks, and a full day/night cycle."
+  repo_url: https://claude-rome.surge.sh/
+  author: petergostev
+  date: "2026-12-27"
+  contenders:
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      title:
+        zh: "罗马，公元 320 年（Fable 5.2）"
+        en: "Rome, AD 320 (Fable 5.2)"
+      play_url: https://fable-rome.surge.sh/
+      embeddable: true
+      game_id: petergostev--rome-ad-320--web
+      cost_usd: 2618.48
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "罗马，公元 320 年（Opus 5.6）"
+        en: "Rome, AD 320 (Opus 5.6)"
+      play_url: https://claude-rome.surge.sh/opus/
+      embeddable: true
+      game_id: petergostev--rome-ad-320-opus--web
+      cost_usd: 310
+
+- id: umberto-eco-library-fable-vs-opus
+  title:
+    zh: "翁贝托·艾柯私人图书馆 · Fable 5 vs Opus 5.6"
+    en: "Umberto Eco's Library: Fable 5 vs Opus 5.6"
+  summary:
+    zh: "Ethan Mollick 时隔不到三个月的跨代重做：对比 Fable 5 旧版与 Claude Opus 5.6 新版重建的翁贝托·艾柯私人藏书室 3D 漫游空间。"
+    en: "Ethan Mollick's three-month leap: comparing the original Fable 5 walkable map of Umberto Eco's library against the Claude Opus 5.6 rebuild."
+  prompt_summary:
+    zh: "依据存世照片、视频与档案，重建可自由步行的翁贝托·艾柯私人图书馆 3D 空间。"
+    en: "Build a walkable 3D version of Umberto Eco's entire private library from surviving images, videos, and records."
+  repo_url: https://x.com/emollick/status/2136522121220120739
+  author: emollick
+  date: "2026-12-27"
+  contenders:
+    - id: fable-5
+      model: Claude Fable 5
+      title:
+        zh: "翁贝托·艾柯图书馆（Fable 5 旧版）"
+        en: "Umberto Eco's Library (Fable 5)"
+      play_url: https://eco-library-map.netlify.app/
+      embeddable: true
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "翁贝托·艾柯图书馆（Opus 5.6 新版）"
+        en: "Umberto Eco's Library (Opus 5.6)"
+      play_url: https://umberto-eco-library-3d.netlify.app/
+      embeddable: true
+      game_id: emollick--umberto-eco-library-opus--web

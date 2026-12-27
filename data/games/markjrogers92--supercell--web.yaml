@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: markjrogers92--supercell--web
+slug: supercell
+kind: game
+status: published
+title:
+  zh: "SUPERCELL · 3D 追风猎龙卷模拟"
+  en: "SUPERCELL"
+summary:
+  zh: "化身追风摄影师深入 Mercy County 风暴核心：驾车逼近动态演化的龙卷风、拍摄画面换取装备升级并在山洪与风暴中逃生。含多普勒雷达、货运列车与无线电语音。"
+  en: "A 3D browser storm-chasing simulator built with Claude Opus 5.6: drive toward evolving tornadoes, film footage to fund better gear, read Doppler radar, and escape flash floods."
+author: markjrogers92
+repo:
+  url: https://github.com/MarkJRogers92/supercell
+play:
+  url: https://markjrogers92.github.io/supercell/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/markjrogers92--supercell--web/cover.webp
+genre: simulation
+tags: [3d, driving, simulation, atmospheric, physics, weather]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库提交历史包含 Co-Authored-By: Claude Opus 5.6 签名。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-26

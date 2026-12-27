@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: aravsrinivas--undertow--web
+slug: undertow
+kind: game
+status: published
+title:
+  zh: "Undertow · 池核阈限空间生存恐怖"
+  en: "Undertow"
+summary:
+  zh: "由 Aravind Srinivas 发布的浏览器第一人称生存游戏：置身十个互联的池核阈限空间，由 Astra 6.3 与 Opus 5.6 智能体集群手写 C++/CUDA 路径追踪与 Three.js 场景打造。站点禁止内嵌，点击在新窗口打开。"
+  en: "A first-person browser survival game set across ten interconnected liminal poolrooms, built with Three.js and a custom path tracer by a swarm of Opus 5.6 and Astra 6.3 agents on Perplexity Computer. Opens in a new tab."
+author: aravsrinivas
+play:
+  url: https://undertow.pplx.app/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/aravsrinivas--undertow--web/cover.webp
+genre: horror
+tags: [3d, threejs, horror, survival, first-person, atmospheric]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者 Aravind Srinivas 在 X 发帖（https://x.com/AravSrinivas/status/2136358465413234784）说明由 Opus 5.6 与 Astra 6.3 智能体集群构建。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-25

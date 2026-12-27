@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: hridyaagrawal--thin-air--web
+slug: thin-air
+kind: game
+status: published
+title:
+  zh: "Thin Air · 阿尔卑斯翼伞速滑"
+  en: "Thin Air"
+summary:
+  zh: "参考极限运动员速降翼伞视频、由 Claude Opus 5.6 与 GPT-6.3 Astra 协作结合 Three.js 与 Blender 打造的超写实高山翼伞速滑（Speedriding）游戏。"
+  en: "A hyperrealistic alpine speedriding browser game built with Three.js and Blender using Claude Opus 5.6 & Astra 6.3, inspired by real Red Bull mountain footage."
+author: hridyaagrawal
+play:
+  url: https://thinair.hridya.tech/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/hridyaagrawal--thin-air--web/cover.webp
+genre: sports
+tags: [3d, threejs, sports, snow, flight, atmospheric]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者在 X 发帖（https://x.com/hridyaagrawal/status/2136201081353121887）说明由 Opus 5.6 与 Astra 6.3 结合 Three.js 与 Blender 构建。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-24

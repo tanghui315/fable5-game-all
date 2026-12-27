@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: manxlab--excelsior--web
+slug: excelsior
+kind: demo
+status: published
+title:
+  zh: "Excelsior · 单提示词 8.9 小时视觉奇观"
+  en: "Excelsior"
+summary:
+  zh: "一句开放式提示词（“建造令人震撼的视觉奇观”）让 Claude Opus 5.6 自主运行 8 小时 54 分钟打造的宏伟光影殿堂。站点禁止 iframe 内嵌，点击在新窗口打开。"
+  en: "An awe-inspiring 3D architectural showcase built by Claude Opus 5.6 from a single open-ended prompt over 8 hours and 54 minutes. Opens in a new tab."
+author: manxlab
+play:
+  url: https://manxlab.com/excelsior
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/manxlab--excelsior--web/cover.webp
+genre: showcase
+tags: [3d, showcase, lighting, one-prompt, atmospheric]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "作者 Chris 在 X 发帖（https://x.com/manxlab/status/2136554321739477293）公开原始单句提示词及 8 小时 54 分钟构建耗时。"
+generation:
+  turns: 1
+  duration_min: 534
+  notes: "一句开放提示词 + “surprise me”，Opus 5.6 连续运行 8 小时 54 分钟。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-25

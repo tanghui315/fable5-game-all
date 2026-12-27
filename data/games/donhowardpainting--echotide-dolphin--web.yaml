@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: donhowardpainting--echotide-dolphin--web
+slug: echotide-dolphin
+kind: game
+status: published
+title:
+  zh: "ECHOTIDE · 跨尺度 3D 海洋海豚冒险"
+  en: "ECHOTIDE"
+summary:
+  zh: "从阳光珊瑚礁中的海豚起步，靠近鲸鱼、蝠鲼、海龟与螃蟹按 E 附身操控，并可在恒星到原子的 7 级连续尺度阶梯间穿梭。Three.js 程序化建模与音频（Opus 5.6 Medium）。"
+  en: "A multi-scale 3D ocean adventure in Three.js/WebGL2 built with Claude Opus 5.6 Medium: swim as a dolphin, possess reef creatures with E, and traverse seven continuous scales from star to atom."
+author: donhowardpainting
+repo:
+  url: https://github.com/donhowardpainting/echotide-dolphin
+play:
+  url: https://echotide-dolphin.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/donhowardpainting--echotide-dolphin--web/cover.webp
+genre: adventure
+tags: [3d, threejs, webgl, shaders, procedural, adventure, exploration]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库描述与提交信息明确写明 (Claude Opus 5.6 Medium)。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-26

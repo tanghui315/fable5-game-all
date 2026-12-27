@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tselle--ef5-opus-5-6--web
+slug: emberfall-ef5-opus-5-6
+kind: game
+status: published
+title:
+  zh: "Emberfall: EF5 · 灰烬荒原小队 RPG（Opus 5.6）"
+  en: "Emberfall: The Emberwild Saga (EF5, Opus 5.6)"
+summary:
+  zh: "经典金盒风格单人小队 RPG 第五代测试版（EF5）：率领最多六名英雄第一人称探索城镇、地牢与荒原，并在战术棋盘上按经典二版规则回合制战斗。MIT 开源纯静态文件。"
+  en: "A gold-box style party RPG (EF5 benchmark) built with Claude Opus 5.6: lead up to six heroes through towns, dungeons, and wilds in first person with tactical turn-based combat. MIT-licensed."
+author: tselle
+repo:
+  url: https://github.com/tselle/ef5-opus-5-6
+  license: MIT
+play:
+  url: https://tselle.github.io/ef5-opus-5-6/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tselle--ef5-opus-5-6--web/cover.webp
+genre: rpg
+tags: [rpg, dungeon-crawler, retro, strategy, single-file]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库命名为 tselle/ef5-opus-5-6，延续作者 Emberfall 系列按模型命名的基准测试仓库规范。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-27

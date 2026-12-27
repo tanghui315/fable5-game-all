@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: drcollect--drone-lisbon--web
+slug: drone-lisbon
+kind: game
+status: published
+title:
+  zh: "Drone Lisbon · 里斯本屋顶无人机穿梭"
+  en: "Drone Lisbon"
+summary:
+  zh: "操控航拍无人机飞越真实屋顶与起伏丘陵的里斯本（含圣诞雪景与 28 米巨魔彩蛋），穿环竞速并拍摄 66 处地标景观。基于 Bike Lisbon 扩展，支持手机游玩与 MIT 开源。"
+  en: "Fly a camera drone over real Lisbon roofs, hills, and tram lines (plus a snowy Christmas mode) built with Claude Opus 5.6. Race through rings and photograph 66 landmarks; works on phones."
+author: drcollect
+repo:
+  url: https://github.com/drcollect/drone-lisbon
+  license: MIT
+play:
+  url: https://drcollect.github.io/drone-lisbon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/drcollect--drone-lisbon--web/cover.webp
+genre: simulation
+tags: [3d, flight, exploration, open-world, mobile, christmas]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者在 X 发帖（https://x.com/drcollect/status/2136120322961056133）说明使用 Opus 5.6 制作并公开 MIT 仓库。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-24

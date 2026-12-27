@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rayfernando1337--moongoons--web
+slug: moongoons
+kind: game
+status: published
+title:
+  zh: "MOONGOONS · 太空战机多人狗斗"
+  en: "MOONGOONS"
+summary:
+  zh: "Ray Fernando 用同一提示词对比 Astra 6.3 与 Opus 5.6 打造的 3D 太空空战射击原型：多款星舰可选，支持在线实时对战，作者评价首日 Opus 5.6 表现远超对比版本。"
+  en: "A 3D multiplayer space dogfighting game built with Claude Opus 5.6 as part of Ray Fernando's head-to-head test against Astra 6.3, featuring selectable starships and live battles."
+author: rayfernando1337
+play:
+  url: https://moongoons.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rayfernando1337--moongoons--web/cover.webp
+genre: shooter
+tags: [3d, space, shooter, multiplayer]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者在 X 发帖（https://x.com/RayFernando1337/status/2136616607900434729）展示 Opus 5.6 与 Astra 6.3 同题太空狗斗对比。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-26

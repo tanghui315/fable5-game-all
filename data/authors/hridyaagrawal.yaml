@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: hridyaagrawal
+name: Hridya
+github: null
+x: hridyaagrawal
+website: null
+avatar: https://unavatar.io/x/hridyaagrawal
+claimed: false

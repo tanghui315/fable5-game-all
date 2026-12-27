@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: rayfernando1337
+name: "Ray Fernando"
+github: null
+x: RayFernando1337
+website: null
+avatar: https://unavatar.io/x/RayFernando1337
+claimed: false

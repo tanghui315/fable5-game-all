@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: nick-shatilo
+name: "Nick Shatilo"
+github: null
+x: nick_shatilo
+website: null
+avatar: https://unavatar.io/x/nick_shatilo
+claimed: false

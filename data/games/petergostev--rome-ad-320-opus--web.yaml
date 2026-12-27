@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: petergostev--rome-ad-320-opus--web
+slug: rome-ad-320-opus
+kind: demo
+status: published
+title:
+  zh: "罗马，公元 320 年（Opus 5.6 重制版）"
+  en: "Rome, AD 320 (Opus 5.6)"
+summary:
+  zh: "Peter Gostev 用 Claude Opus 5.6 重制公元 320 年罗马 3D 可漫游古城，成本仅 $310（对比 Fable 5.2 版 $2,618.48 下降约 88%），作者认为整体观感更胜一筹。"
+  en: "Peter Gostev's Claude Opus 5.6 rebuild of AD 320 Rome as a walkable 3D city for $310 — roughly 88% cheaper than the $2,618.48 Fable 5.2 build, with side-by-side comparison."
+author: petergostev
+play:
+  url: https://claude-rome.surge.sh/opus/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/petergostev--rome-ad-320-opus--web/cover.webp
+genre: showcase
+tags: [rome, history, city, threejs, webgl, procedural, 3d, model-duel]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "作者在 X 帖（https://x.com/petergostev/status/2135869246626230732）公开对比了 Fable 5.2（$2,623）与 Opus 5.6（$310）两版重建成本并附双版直达页 https://claude-rome.surge.sh/。"
+generation:
+  cost_usd: 310
+  notes: "作者公开的 Claude Opus 5.6 重制成本 $310（较 Fable 5.2 版节省约 88%）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-23

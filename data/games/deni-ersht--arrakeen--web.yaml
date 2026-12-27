@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: deni-ersht--arrakeen--web
+slug: arrakeen
+kind: game
+status: published
+title:
+  zh: "ARRAKEEN · 沙丘巨虫御沙冲浪"
+  en: "ARRAKEEN"
+summary:
+  zh: "灵感来自《沙丘》巨虫漂移名场面的浏览器 3D 沙海生存动作游戏，由 Claude Opus 5.6 打造。站点禁止 iframe 内嵌，点击在新窗口打开。"
+  en: "A 3D desert sandworm-riding browser action game built with Claude Opus 5.6, inspired by the dune worm-drift sequence. Opens in a new tab."
+author: deni-ersht
+play:
+  url: https://sandwake.apps.grok.bot/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/deni-ersht--arrakeen--web/cover.webp
+genre: arcade
+tags: [3d, arcade, action, desert, atmospheric]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者 Deni 在 X 发帖（https://x.com/deni_ersht/status/2136470370395791558）声明使用 Opus 5.6 制作。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-27
+  published_at: 2026-12-25
