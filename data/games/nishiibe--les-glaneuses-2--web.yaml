@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: nishiibe--les-glaneuses-2--web
+slug: les-glaneuses-2
+kind: game
+status: published
+title:
+  zh: "拾穗者 2 · Les Glaneuses 2"
+  en: "The Gleaners 2 (Les Glaneuses)"
+summary:
+  zh: "X 上收获 3,700+ 赞的现象级创意名画游戏：把米勒名作《拾穗者》变成轻松有趣的浏览器小游戏，支持电脑与手机触控游玩，由 Claude Opus 5.6 打造。"
+  en: "A viral browser mini-game (3,700+ likes on X) built with Claude Opus 5.6 that turns Millet's famous painting The Gleaners into a playful mobile-friendly experience."
+author: nishiibe
+play:
+  url: https://game.nishiibe.com/ochibo2/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/nishiibe--les-glaneuses-2--web/cover.webp
+genre: arcade
+tags: [arcade, funny, casual, mobile, touch]
+controls: [mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者 ニスィーベ 在 X 发帖（https://x.com/nishiibe/status/2136394997557776848）说明使用 Opus 5.6 制作并支持手机游玩。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-25

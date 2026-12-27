@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: leo3duy--tiny-shipyard--web
+slug: tiny-shipyard
+kind: game
+status: published
+title:
+  zh: "Tiny Shipyard · 微缩玩具造船工坊"
+  en: "Tiny Shipyard"
+summary:
+  zh: "治愈系桌面 3D 拼装游戏：在工作台上亲手拼出微缩木质玩具小船并下水航行，画面暖调精致，由 Claude Opus 5.6 × Three.js 构建。"
+  en: "A cozy tabletop 3D browser game built with Claude Opus 5.6 and Three.js where you assemble tiny wooden toy boats and sail them."
+author: leo3duy
+repo:
+  url: https://github.com/leo3duy/tiny-shipyard
+play:
+  url: https://leo3duy.github.io/tiny-shipyard/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/leo3duy--tiny-shipyard--web/cover.webp
+genre: sandbox
+tags: [3d, threejs, cozy, sandbox, water]
+controls: [mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库描述写明 Claude Opus 5.6，且提交记录含 Co-Authored-By: Claude Opus 5.6。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-27

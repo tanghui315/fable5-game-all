@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: az9713--opus-5-6-football-game--web
+slug: opus-5-6-football
+kind: game
+status: published
+title:
+  zh: "Opus 5.6 Football · 11v11 3D 足球比赛"
+  en: "Opus 5.6 Football"
+summary:
+  zh: "由 Claude Opus 5.6 结合 Three.js 与 Blender 脚本打造的 11 对 11 浏览器 3D 足球游戏：支持单人控球切人、AI 跑位决策、多种难度与手柄操控，MIT 开源。"
+  en: "An 11-vs-11 3D browser football game built with Claude Opus 5.6, Three.js, and Blender scripts featuring AI teammates, difficulty settings, and gamepad support. MIT-licensed."
+author: az9713
+repo:
+  url: https://github.com/az9713/opus-5.6-football-game
+  license: MIT
+play:
+  url: https://az9713.github.io/opus-5.6-football-game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/az9713--opus-5-6-football-game--web/cover.webp
+genre: sports
+tags: [3d, threejs, sports, single-player]
+controls: [keyboard, mouse, gamepad]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库描述与多条提交记录含 Co-Authored-By: Claude Opus 5.6。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-27

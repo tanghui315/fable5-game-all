@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rishabhjaiz--indiranagar-on-a-yulu--web
+slug: ride-around-indiranagar
+kind: game
+status: published
+title:
+  zh: "Ride Around Indiranagar · 班加罗尔电动骑行"
+  en: "Ride Around Indiranagar"
+summary:
+  zh: "骑着共享电单车 Yulu 穿梭在班加罗尔 Indiranagar 街区，途经 Toit、Truffles 与 Smoor 等真实地标，由 Claude Opus 5.6 构建。"
+  en: "Cruise through Bengaluru's Indiranagar neighborhood on a Yulu scooter past local landmarks like Toit, Truffles, and Smoor, built with Claude Opus 5.6."
+author: rishabhjaiz
+repo:
+  url: https://github.com/rishabhjaiz/indiranagar-on-a-yulu
+play:
+  url: https://rishabhjaiz.github.io/indiranagar-on-a-yulu/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rishabhjaiz--indiranagar-on-a-yulu--web/cover.webp
+genre: driving
+tags: [3d, driving, exploration, open-world]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者 Rishabh Jain 在 X 发帖（https://x.com/rishabhjaiz/status/2136713107552776653）说明使用 Claude Opus 5.6 制作。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-26

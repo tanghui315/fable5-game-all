@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: luckeyfaraday--observable-universe--web
+slug: observable-universe-atlas
+kind: demo
+status: published
+title:
+  zh: "Observable Universe Atlas · 可观测宇宙 3D 星图"
+  en: "Observable Universe Atlas"
+summary:
+  zh: "从金门大桥一路飞跃到宇宙边缘！由 Claude Opus 5.6 纯代码渲染 124,000 个基于真实 NASA 数据定位的星系，打造沉浸式尺度漫游。"
+  en: "Fly from the Golden Gate Bridge to the edge of the observable universe — 124,000 galaxies placed from real NASA data and rendered in code by Claude Opus 5.6."
+author: luckeyfaraday
+play:
+  url: https://explore-the-universe.pages.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/luckeyfaraday--observable-universe--web/cover.webp
+genre: showcase
+tags: [3d, space, procedural, exploration, webgl]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者 Luckey Faraday 在 X 发帖（https://x.com/luckeyfaraday/status/2136877228117954679）说明使用 Opus 5.6 与 NASA 数据纯代码渲染。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-26

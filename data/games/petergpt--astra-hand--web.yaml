@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: petergpt--astra-hand--web
+slug: astra-hand
+kind: demo
+status: published
+title:
+  zh: "3D Hand Modelling · $10–$500 六阶程序化人手"
+  en: "3D Hand Modelling ($10–$500)"
+summary:
+  zh: "GPT-6.3 Astra 用纯 C++20 连续迭代 6 版的程序化 3D 人手解剖模型（累计成本从 $10 到 $500）：网页端可直接交互式对比挥手、弹指、剪刀石头布与转硬币等 8 种动作。"
+  en: "Six iterative procedural 3D human hands generated in C++20 by GPT-6.3 Astra from $10 to $500 cumulative API cost, comparable side by side in the browser across eight hand movements."
+author: petergostev
+repo:
+  url: https://github.com/petergpt/astra-hand
+  license: MIT
+play:
+  url: https://hand-movement.petergostev.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/petergpt--astra-hand--web/cover.webp
+genre: showcase
+tags: [3d, modeling, procedural, animation, interactive]
+controls: [mouse]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "MIT 开源仓库 README 与网页端公开标注 GPT-6.3-Astra 连续六轮迭代成本（$10–$500）。"
+generation:
+  cost_usd: 500
+  notes: "GPT-6.3 Astra 六版人手建模累计 API 等效成本约 $500（$10 → $30 → $70 → $140 → $290 → $500）。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-27

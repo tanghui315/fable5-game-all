@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: buraclaude--kiraz-gecidi--web
+slug: kiraz-gecidi
+kind: game
+status: published
+title:
+  zh: "Kiraz Geçidi · 樱花山口 JDM 漂移"
+  en: "Kiraz Geçidi (Sakura Pass)"
+summary:
+  zh: "一条落樱山道、8 辆经典 JDM 跑车、零抓地力极限横滑。由 Claude Opus 5.6 与 Three.js 打造的免费浏览器漂移竞速游戏。"
+  en: "One cherry-blossom mountain pass, eight JDM legends, and zero grip — a 3D browser drift game built with Claude Opus 5.6 and Three.js."
+author: buraclaude
+play:
+  url: https://kiraz-gecidi.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/buraclaude--kiraz-gecidi--web/cover.webp
+genre: racing
+tags: [3d, threejs, racing, driving, japanese]
+controls: [keyboard]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者 Burak 在 X 发帖（https://x.com/Buraclaude/status/2136886544296464766）说明使用 Claude Opus 5.6 与 Three.js 制作。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-26

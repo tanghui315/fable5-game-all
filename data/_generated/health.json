@@ -4129,5 +4129,131 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://hand-movement.petergostev.chatgpt.site/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://az9713.github.io/opus-5.6-football-game/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://leo3duy.github.io/tiny-shipyard/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://leo3duy.github.io/escuadron-de-juguete/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://mxffld.github.io/solzero/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://jackncw.github.io/the-cloudlings/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rishabhjaiz.github.io/indiranagar-on-a-yulu/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kerem-turhan.github.io/fall-damage/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://game.nishiibe.com/ochibo2/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kurogane.constech.dev/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ridearoundahmedabad.vercel.app/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sg-mrt-3d.vercel.app/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://midnight-sprint-seven.vercel.app/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://living-room-chaos.pages.dev/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://roofline-mx.pages.dev/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kiraz-gecidi.vercel.app/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://explore-the-universe.pages.dev/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://blade-lab.pages.dev/": {
+    "checked_at": "2026-12-27T23:23:48.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

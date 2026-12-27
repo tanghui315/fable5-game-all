@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: rishabhjaiz
+name: "Rishabh Jain"
+github: rishabhjaiz
+x: rishabhjaiz
+website: null
+avatar: https://avatars.githubusercontent.com/u/51243003?v=4
+claimed: false

@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: constechdev--kurogane--web
+slug: kurogane
+kind: game
+status: published
+title:
+  zh: "Kurogane · 终端指令赛博动作 RPG"
+  en: "Kurogane"
+summary:
+  zh: "用 Claude Opus 5.6 在 24 小时内打造的动漫短片风动作 RPG：把终端命令变成战斗技能——ssh 拉扯敌人、throttle 冻结时间、firewall 反弹攻击、sudo 释放强化大招。"
+  en: "An anime-styled action RPG built in 24 hours with Claude Opus 5.6 where your combat moves are terminal commands: ssh pulls enemies, throttle slows them, firewall reflects attacks, and sudo amplifies everything."
+author: constechdev
+play:
+  url: https://kurogane.constech.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/constechdev--kurogane--web/cover.webp
+genre: rpg
+tags: [rpg, action, narrative, atmospheric, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "作者 Christian De Santis 在 X 发帖（https://x.com/constechDev/status/2136985925544751492）记录使用 Opus 5.6 在 24 小时内完成该作品。"
+generation:
+  duration_min: 1440
+  notes: "作者自述使用 Opus 5.6 耗时 24 小时完成动画短片与可玩动作 RPG。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-27

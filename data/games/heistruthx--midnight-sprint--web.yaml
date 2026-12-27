@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: heistruthx--midnight-sprint--web
+slug: midnight-sprint
+kind: game
+status: published
+title:
+  zh: "Midnight Sprint · 极品飞车风夜港狂飙"
+  en: "Midnight Sprint"
+summary:
+  zh: "Claude Opus 5.6 零人工干预连续运行 6 小时打造的浏览器 3D 午夜街头竞速：五车混战港区集装箱赛道、霓虹光影与氮气漂移。"
+  en: "A Need for Speed-style 3D street racing game built autonomously by Claude Opus 5.6 in 6 hours with zero human intervention, featuring five-car port races directly in the browser."
+author: heistruthx
+play:
+  url: https://midnight-sprint-seven.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/heistruthx--midnight-sprint--web/cover.webp
+genre: racing
+tags: [3d, racing, driving, arcade]
+controls: [keyboard]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "作者在 X 发帖（https://x.com/heistruthX/status/2136858239035937008）记录 Opus 5.6 零人工干预自主运行 6 小时完成。"
+generation:
+  duration_min: 360
+  notes: "Opus 5.6 零人工干预自主运行 6 小时（360 分钟）完成。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-26

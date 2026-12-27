@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: leo3duy--escuadron-de-juguete--web
+slug: escuadron-de-juguete
+kind: game
+status: published
+title:
+  zh: "Escuadrón de juguete · 玩具小队大战铁皮机器人"
+  en: "Escuadrón de juguete"
+summary:
+  zh: "微缩书桌世界里的 3D 玩具大作战：指挥你的玩具小队迎战发条铁皮机器人，木尺与积木构成的鲜活布景，由 Claude Opus 5.6 × Three.js 打造。"
+  en: "Command a toy squad against wind-up tin robots across a colorful tabletop diorama built with Three.js and Claude Opus 5.6."
+author: leo3duy
+repo:
+  url: https://github.com/leo3duy/escuadron-de-juguete
+play:
+  url: https://leo3duy.github.io/escuadron-de-juguete/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/leo3duy--escuadron-de-juguete--web/cover.webp
+genre: action
+tags: [3d, threejs, action, cozy, arcade]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库描述写明 Claude Opus 5.6，且提交记录含 Co-Authored-By: Claude Opus 5.6。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-27

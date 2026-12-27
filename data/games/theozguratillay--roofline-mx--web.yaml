@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: theozguratillay--roofline-mx--web
+slug: roofline-mx
+kind: game
+status: published
+title:
+  zh: "ROOFLINE MX · 雨后布鲁克林屋顶越野摩托"
+  en: "ROOFLINE MX"
+summary:
+  zh: "单句提示词让 Claude Opus 5.6 仅用纯 Three.js 代码打造的屋顶越野摩托极限特技游戏，连作者本人都感叹难以通关。"
+  en: "A challenging 3D rooftop motocross game set in rainy Brooklyn, built from a single prompt with Claude Opus 5.6 and raw Three.js — no game engine."
+author: theozguratillay
+play:
+  url: https://roofline-mx.pages.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/theozguratillay--roofline-mx--web/cover.webp
+genre: racing
+tags: [3d, threejs, racing, one-prompt, atmospheric]
+controls: [keyboard]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "作者 Özgür Atilla 在 X 发帖（https://x.com/theozguratillay/status/2136951033779908878）注明使用 Opus 5.6 单句提示词与纯 Three.js 完成。"
+generation:
+  turns: 1
+  notes: "单句提示词直接生成纯 Three.js 屋顶摩托游戏。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-26

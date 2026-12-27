@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: satviksinh1572--sg-mrt-3d--web
+slug: singapore-mrt-3d
+kind: demo
+status: published
+title:
+  zh: "Singapore's MRT in 3D · 新加坡地铁全网 3D"
+  en: "Singapore's MRT in 3D"
+summary:
+  zh: "用 Claude Opus 5.6 纯代码重建新加坡完整地铁网络 3D 沙盘：涵盖 187 座车站、多条线路与立体多层换乘枢纽，可自由缩放漫游。"
+  en: "A full 3D procedural reconstruction of Singapore's MRT network built with Claude Opus 5.6: 187 stations, multiple lines, and multi-level interchanges."
+author: satviksinh1572
+play:
+  url: https://sg-mrt-3d.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/satviksinh1572--sg-mrt-3d--web/cover.webp
+genre: showcase
+tags: [3d, city, simulation, procedural, exploration]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者 Satvik Sinha 在 X 发帖（https://x.com/SatvikSinh1572/status/2136991617634746608）说明使用 Opus 5.6 纯代码重建全网 3D 地铁。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-27

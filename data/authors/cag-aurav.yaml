@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: cag-aurav
+name: "Gaurav Makwana"
+github: null
+x: CAG_aurav
+website: null
+avatar: https://unavatar.io/x/CAG_aurav
+claimed: false

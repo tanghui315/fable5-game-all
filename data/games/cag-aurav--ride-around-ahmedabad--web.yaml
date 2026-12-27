@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: cag-aurav--ride-around-ahmedabad--web
+slug: ride-around-ahmedabad
+kind: game
+status: published
+title:
+  zh: "Ride Around Ahmedabad · 艾哈迈达巴德 3D 骑行"
+  en: "Ride Around Ahmedabad"
+summary:
+  zh: "基于真实地图数据与 Three.js 纯代码构建的印度艾哈迈达巴德 3D 城市漫游，内置 Atal Bridge、古城与河滨等多地标及昼夜切换，兼容手机与电脑浏览器。"
+  en: "Explore Ahmedabad in 3D from real map data built purely with code using Claude Opus 5.6 and Three.js, featuring Atal Bridge, time-of-day presets, and phone/desktop support."
+author: cag-aurav
+play:
+  url: https://ridearoundahmedabad.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/cag-aurav--ride-around-ahmedabad--web/cover.webp
+genre: driving
+tags: [3d, threejs, driving, open-world, exploration, mobile]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者 Gaurav Makwana 在 X 发帖（https://x.com/CAG_aurav/status/2136676313037693229）说明使用 Opus 5.6、Three.js 与真实地图数据构建。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-26

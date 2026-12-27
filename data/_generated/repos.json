@@ -2264,5 +2264,53 @@
     "last_commit": "2026-12-26T02:36:59Z",
     "alive": true,
     "checked_at": "2026-12-27T13:27:10.000Z"
+  },
+  "https://github.com/petergpt/astra-hand": {
+    "stars": 1,
+    "last_commit": "2026-12-27T23:17:57Z",
+    "alive": true,
+    "checked_at": "2026-12-27T23:23:48.000Z"
+  },
+  "https://github.com/az9713/opus-5.6-football-game": {
+    "stars": 0,
+    "last_commit": "2026-12-27T23:20:43Z",
+    "alive": true,
+    "checked_at": "2026-12-27T23:23:48.000Z"
+  },
+  "https://github.com/leo3duy/tiny-shipyard": {
+    "stars": 0,
+    "last_commit": "2026-12-27T22:51:31Z",
+    "alive": true,
+    "checked_at": "2026-12-27T23:23:48.000Z"
+  },
+  "https://github.com/leo3duy/escuadron-de-juguete": {
+    "stars": 0,
+    "last_commit": "2026-12-27T22:51:24Z",
+    "alive": true,
+    "checked_at": "2026-12-27T23:23:48.000Z"
+  },
+  "https://github.com/MXFFLD/solzero": {
+    "stars": 0,
+    "last_commit": "2026-12-27T22:39:30Z",
+    "alive": true,
+    "checked_at": "2026-12-27T23:23:48.000Z"
+  },
+  "https://github.com/jackncw/the-cloudlings": {
+    "stars": 0,
+    "last_commit": "2026-12-27T23:16:42Z",
+    "alive": true,
+    "checked_at": "2026-12-27T23:23:48.000Z"
+  },
+  "https://github.com/rishabhjaiz/indiranagar-on-a-yulu": {
+    "stars": 0,
+    "last_commit": "2026-12-26T19:45:40Z",
+    "alive": true,
+    "checked_at": "2026-12-27T23:23:48.000Z"
+  },
+  "https://github.com/kerem-turhan/fall-damage": {
+    "stars": 0,
+    "last_commit": "2026-12-26T10:37:33Z",
+    "alive": true,
+    "checked_at": "2026-12-27T23:23:48.000Z"
   }
 }

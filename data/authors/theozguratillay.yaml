@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: theozguratillay
+name: "Özgür Atilla"
+github: null
+x: theozguratillay
+website: null
+avatar: https://unavatar.io/x/theozguratillay
+claimed: false

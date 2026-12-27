@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: premwomp--the-living-room--web
+slug: the-living-room
+kind: game
+status: published
+title:
+  zh: "The Living Room · 客厅大破坏解压沙盒"
+  en: "The Living Room"
+summary:
+  zh: "Prem Palhade 用 Opus 5.6 + Three.js 耗时 6 小时打造的 3D 解压破坏沙盒：把小时候妈妈不让碰的客厅摆设、电视和瓷器统统砸个痛快。"
+  en: "A 3D physics-smashing sandbox built with Claude Opus 5.6 and Three.js in 6 hours — break everything in the living room you were never allowed to touch."
+author: premwomp
+play:
+  url: https://living-room-chaos.pages.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/premwomp--the-living-room--web/cover.webp
+genre: sandbox
+tags: [3d, threejs, sandbox, physics, funny]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "作者 Prem Palhade 在 X 发帖（https://x.com/premwomp/status/2136818915347226696）记录使用 Opus 5.6 + Three.js 耗时 6 小时完成。"
+generation:
+  duration_min: 360
+  notes: "作者自述使用 Opus 5.6 + Three.js 耗时 6 小时完成。"
+source:
+  discovered_by: manual
+  discovered_at: 2026-12-28
+  published_at: 2026-12-26

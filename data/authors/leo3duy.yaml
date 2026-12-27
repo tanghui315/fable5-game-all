@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: leo3duy
+name: "Leonardo Clavijo"
+github: leo3duy
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/7230417?v=4
+claimed: false
