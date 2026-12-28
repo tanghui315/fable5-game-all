@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sam1983aing--ticket-tear--ticket-tear
+slug: ticket-tear-holographic-pass
+kind: demo
+status: published
+title:
+  zh: Ticket Tear · Holographic pass
+  en: Ticket Tear · Holographic pass
+summary:
+  zh: A 3D ticket you can bend, flip and tear off. Verlet paper physics, holographic GLSL foil and a rip sound made in code. Built with Gemini 4 Argon.
+  en: A 3D ticket you can bend, flip and tear off. Verlet paper physics, holographic GLSL foil and a rip sound made in code. Built with Gemini 4 Argon.
+author: sam1983aing
+repo:
+  url: https://github.com/sam1983aing/ticket-tear
+play:
+  url: https://sam1983aing.github.io/ticket-tear/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sam1983aing--ticket-tear--ticket-tear/cover.webp
+genre: audio-demo
+tags:
+  - antigravity
+  - gemini
+  - glsl
+  - physics
+  - shaders
+  - threejs
+  - typescript
+  - verlet
+  - vite
+  - web-audio
+controls:
+  - mouse
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: README/描述引用：[**Play with it live**](https://sam1983aing.github.io/ticket-tear/) · [**The prompt**](PROMPT.md) · [**Source**](https://github.com/Sam1983Aing/ticket-tear) · [**The Fable 5.2 version**](https://sam1983aing.github.io/ticket-tear/fable/) | The Fable 5.2 version | On Nov 9, 2026 I gave Claude Fable 5.2 the same idea, not this prompt, and let it design its own ticket. It came back with Perihelion, a concert at an observatory on the night the Earth passes closest to the Sun.
+generation:
+  prompt_url: https://github.com/sam1983aing/ticket-tear/blob/main/PROMPT.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-28
