@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--opus-5-6-solo--snow-globe
+slug: snow-globe-opus-solo
+kind: demo
+status: published
+title:
+  zh: "Snow Globe · Claude Opus 5.6 圣诞雪花球"
+  en: "Snow Globe (Claude Opus 5.6)"
+summary:
+  zh: "评测频道 Ботанутый Костя 的单提示词测试：Claude Opus 5.6 在 Claude Code 最大思考档、无人工修改下一次生成 3D 圣诞雪花球，可抓起摇晃、滚轮缩放、空格摇球，里面有圣诞树、小火车、雪橇、姜饼人与橘猫；耗时 1 小时 55 分，API 等值成本约 $23.96。"
+  en: "A 3D Christmas snow globe generated from one prompt with no edits by Claude Opus 5.6 at max thinking: grab and shake the globe, zoom with the wheel or press Space to shake, and watch the tiny village, tree, train, sleigh, gingerbread man and orange cat inside. Built in 1 h 55 min (~$23.96 API-equivalent)."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/opus-5-6-solo
+play:
+  url: https://rating.kostya.app/play/opus-5-6/snow-globe/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--opus-5-6-solo--snow-globe/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - physics
+  - procedural
+  - webaudio
+  - one-prompt
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "评测页面与仓库 README 标注 Claude Opus 5.6 在 Claude Code 最大思考档下单提示词生成，公开 prompt、耗时 1:54:59、30.19M tokens 与 API 等值 $23.96。"
+generation:
+  duration_min: 115
+  cost_usd: 23.96
+  notes: "Claude Code max thinking, one prompt, no edits; 30.19M tokens, API-equivalent $23.96."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-28
+  published_at: 2026-12-28

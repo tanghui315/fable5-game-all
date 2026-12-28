@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--opus-5-6-solo--loophole
+slug: loophole
+kind: game
+status: published
+title:
+  zh: "Loophole · 收费站女孩的开放世界犯罪夜"
+  en: "Loophole"
+summary:
+  zh: "Claude Opus 5.6 在 Claude Code 最大思考档单提示词生成的 3D 开放世界犯罪游戏：11 岁女孩 Penny 在收费站坐了十一年后，今晚抢走第一辆车；可步行、驾驶、偷车、奔跑、跳跃手刹与收听电台，城市包含雾中大桥、可交互 NPC 与 Three.js + Rapier 物理。耗时 2 小时 58 分，API 等值 $36.26。"
+  en: "A 3D open-world crime game generated from one prompt by Claude Opus 5.6 at max thinking: eleven-year-old Penny has sat in a toll booth for eleven years and tonight steals her first car. Walk, drive, steal vehicles, sprint, jump, handbrake and tune the radio across a foggy bridge city with interactive NPCs, built with Three.js and Rapier physics in 2 h 58 min (~$36.26 API-equivalent)."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/opus-5-6-solo
+play:
+  url: https://rating.kostya.app/play/opus-5-6/gta/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--opus-5-6-solo--loophole/cover.webp
+genre: sandbox
+tags:
+  - 3d
+  - threejs
+  - open-world
+  - driving
+  - sandbox
+  - third-person
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "评测页面与仓库 README 标注 Claude Opus 5.6 在 Claude Code 最大思考档下单提示词生成，公开 prompt、耗时 2:57:40、47.07M tokens 与 API 等值 $36.26。"
+generation:
+  duration_min: 178
+  cost_usd: 36.26
+  notes: "Claude Code max thinking, one prompt, no edits; 47.07M tokens, API-equivalent $36.26."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-28
+  published_at: 2026-12-28

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: syunkuro123--lantern-wake--web
+slug: lantern-wake
+kind: game
+status: published
+title:
+  zh: "Lantern Wake · 纸船折鹤的一分钟河灯之旅"
+  en: "Lantern Wake"
+summary:
+  zh: "GPT-6.3 Astra 在 Codex 中制作的一分钟 3D 河灯游戏：驾纸船穿过黄昏水镇，收集 72 盏金灯笼，抵达终点后每盏灯化作一只纸鹤；含 WebGL2 水面反射、程序化建筑与立体声音效，支持英文与日文界面，以及键盘、鼠标和触屏操作。"
+  en: "A one-minute 3D river game built with GPT-6.3 Astra in Codex: steer a folded paper boat through a lantern-lit sunset town, catch up to 72 golden lanterns and watch each one become a paper crane at the end, with WebGL2 water reflections, procedural geometry and stereo audio in English and Japanese on keyboard, mouse or touch."
+author: syunkuro123
+repo:
+  url: https://github.com/syunkuro123/lantern-wake
+  license: MIT
+play:
+  url: https://syunkuro123.github.io/lantern-wake/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/syunkuro123--lantern-wake--web/cover.webp
+  preview: media/syunkuro123--lantern-wake--web/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - webgl
+  - webaudio
+  - arcade
+  - single-player
+  - touch
+  - mobile
+  - single-file
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 署名 Made by Sun with GPT-6.3 Astra in Codex，公开 PROMPT.md，页面底部标注 MADE WITH ASTRA 6.3。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-28
+  published_at: 2026-12-26

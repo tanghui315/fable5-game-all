@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kenneth705--opus-persistent-3d--web
+slug: opus-persistent-3d
+kind: demo
+status: published
+title:
+  zh: "Opus 5.6 · Normal vs Persistent 3D 材质对比"
+  en: "Opus 5.6: Normal vs Persistent 3D"
+summary:
+  zh: "两次独立的 Claude Opus 5.6 高推理运行根据同一张参考图重建 3D 左轮道具：Normal 仅靠高推理，Persistent 额外使用逐轮检查脚本；网页可同步旋转对比，切换纹理/白模/线框与参考擦除，并查看轮廓误差、耗时和三角面数。"
+  en: "Two independent Claude Opus 5.6 high-reasoning runs recreate the same revolver prop from one reference image: Normal with high reasoning alone, Persistent with a script that checks each revision. Compare both side by side in 3D with orbit controls, textured/clay/wireframe modes, a reference wipe, outline-loss scores, timings and triangle counts."
+author: kenneth705
+repo:
+  url: https://github.com/kenneth705/opus-persistent-3d
+play:
+  url: https://kenneth705.github.io/opus-persistent-3d/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kenneth705--opus-persistent-3d--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - modeling
+  - materials
+  - lighting
+  - procedural
+controls:
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "页面标题与说明标注两次独立的 Opus 5.6 High reasoning 运行，并列出各版本耗时、三角面数与轮廓误差评分。"
+generation:
+  notes: "Two independent Opus 5.6 high-reasoning runs: Normal 767 s / 65,436 triangles vs Persistent 1,241 s / 60,808 triangles."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-28
+  published_at: 2026-12-26

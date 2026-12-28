@@ -4187,5 +4187,68 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://zkrausman.github.io/the-37th-view/": {
+    "checked_at": "2026-12-28T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://shawnsiao.github.io/yiming-echoes/": {
+    "checked_at": "2026-12-28T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://syunkuro123.github.io/lantern-wake/": {
+    "checked_at": "2026-12-28T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kenneth705.github.io/opus-persistent-3d/": {
+    "checked_at": "2026-12-28T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sam1983aing.github.io/ticket-tear/": {
+    "checked_at": "2026-12-28T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://faderportarcade.com/": {
+    "checked_at": "2026-12-28T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rating.kostya.app/play/opus-5-6/snow-globe/": {
+    "checked_at": "2026-12-28T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://rating.kostya.app/play/opus-5-6/gta/": {
+    "checked_at": "2026-12-28T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://kara-delik-mavi.higgsfield.app": {
+    "checked_at": "2026-12-28T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
   }
 }

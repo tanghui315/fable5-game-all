@@ -2588,3 +2588,83 @@
       note:
         zh: "pi max 档，约 1 小时 41 分、8,078 行、247 轮。"
         en: "pi at max effort: 1 h 41 min, 8,078 lines, 247 turns."
+
+- id: kara-delik-opus-5-6-vs-astra-6-3
+  title:
+    zh: "Kara Delik 黑洞吞噬伊斯坦布尔：Opus 5.6 vs GPT-6.3 Astra"
+    en: "Kara Delik: Claude Opus 5.6 vs GPT-6.3 Astra"
+  summary:
+    zh: "Avenox 把同一份 8 小时「黑洞吞噬伊斯坦布尔」提示词同时交给 Claude Opus 5.6 与 GPT-6.3 Astra：从茶托一路吞到博斯普鲁斯大桥与月亮，并可按住回溯复原。两版均托管在 Higgsfield，限制跨站 iframe 嵌入，点击新标签即可直接游玩。"
+    en: "Avenox gave Claude Opus 5.6 and GPT-6.3 Astra the same 8-hour brief: play a black hole growing from a tea glass to the whole of Istanbul, then hold to rewind and restore the city. Both builds are hosted on Higgsfield with cross-origin iframe embedding restricted, so open them in a new tab."
+  prompt_summary:
+    zh: "在浏览器中制作完整游戏：玩家是一个黑洞，从伊斯坦布尔茶园里茶杯大小的黑洞开始，吞下茶托、桌子、街道、渡轮、加拉塔塔与博斯普鲁斯大桥，最终吞到月亮；全程无分章与加载画面，按住按键可让时间倒流复原城市；两名模型各 8 小时同题竞速。"
+    en: "Build a full browser game where the player is a black hole starting the size of a tea glass in an Istanbul tea garden, swallowing saucers, tables, streets, ferries, Galata Tower and the Bosphorus bridge up to the Moon, with no chapters or loading screens and hold-to-rewind time restoration; both models raced the same brief for 8 hours."
+  prompt_url: https://github.com/avenoxai/opus-astra-oyunlar/blob/main/istemler/1-kara-delik/1-gorev.md
+  repo_url: https://github.com/avenoxai/opus-astra-oyunlar
+  author: avenoxai
+  date: "2026-12-27"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      title:
+        zh: "Kara Delik · 蓝版 / Dem · İstanbul（GPT-6.3 Astra）"
+        en: "Dem · Istanbul — Blue (GPT-6.3 Astra)"
+      play_url: https://kara-delik-mavi.higgsfield.app
+      embeddable: false
+      repo_path: kara-delik-mavi
+      duration_min: 480
+      note:
+        zh: "蓝版由 GPT-6.3 Astra 耗时 8 小时完成，页面标题为 Dem · İstanbul，已收录为游戏条目。"
+        en: "Blue build by GPT-6.3 Astra in 8 hours, titled Dem · Istanbul on the page; also listed as a catalog game."
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "Kara Delik · 橙版（Claude Opus 5.6）"
+        en: "Kara Delik — Orange (Claude Opus 5.6)"
+      play_url: https://kara-delik-turuncu.higgsfield.app
+      embeddable: false
+      repo_path: kara-delik-turuncu
+      duration_min: 480
+      note:
+        zh: "橙版由 Claude Opus 5.6 耗时 8 小时完成；Higgsfield 资源加载较慢，无图形加速的无头环境无法稳定截图。"
+        en: "Orange build by Claude Opus 5.6 in 8 hours; assets load slowly on Higgsfield and headless capture without GPU acceleration is unreliable."
+
+- id: tebesir-yildiz-tozu-opus-5-6-vs-astra-6-3
+  title:
+    zh: "Tebeşir / Yıldız Tozu 粉笔城市：Opus 5.6 vs GPT-6.3 Astra"
+    en: "Tebeşir & Yıldız Tozu: Claude Opus 5.6 vs GPT-6.3 Astra"
+  summary:
+    zh: "Avenox 第二场 4 小时同题对决：让 Claude Opus 5.6 与 GPT-6.3 Astra 把一支会自己在教室黑板上写字的粉笔变成浏览器游戏，让玩家真正用粉笔改变世界；Opus 5.6 版为粉色 Tebeşir，Astra 6.3 版为黄色 Yıldız Tozu，均托管于 Higgsfield，需在新标签直接打开。"
+    en: "Avenox's second 4-hour same-prompt race: Claude Opus 5.6 and GPT-6.3 Astra each turn a self-writing classroom chalk into a browser game where the player's chalk changes the world. The Opus 5.6 build is pink Tebeşir; the Astra 6.3 build is yellow Yıldız Tozu, both hosted on Higgsfield and best opened in a new tab."
+  prompt_summary:
+    zh: "把三分钟短片《Tebeşir》改造成真正可玩的浏览器游戏：保留单一物件粉笔、粉笔手写字迹、从教室延伸到街道与海面的尺度感，以及结尾橡皮擦在玩家手里；不要只做成点按钮看片，玩家的绘制必须真实改变世界，规则、关卡与难度由模型自行设计，限时 4 小时。"
+    en: "Turn the three-minute short film Tebeşir into a real playable browser game: keep the single chalk object, chalk handwriting, the scale from classroom to street and sea, and the eraser ending in the player's hands; no click-through film, the player's chalk strokes must truly affect the world, with rules, levels and difficulty designed by the model in 4 hours."
+  prompt_url: https://github.com/avenoxai/opus-astra-oyunlar/blob/main/istemler/2-tebesir/1-gorev.md
+  repo_url: https://github.com/avenoxai/opus-astra-oyunlar
+  author: avenoxai
+  date: "2026-12-27"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      title:
+        zh: "Yıldız Tozu · 黄版（GPT-6.3 Astra）"
+        en: "Yıldız Tozu — Yellow (GPT-6.3 Astra)"
+      play_url: https://yildiz-tozu.higgsfield.app
+      embeddable: false
+      repo_path: yildiz-tozu
+      duration_min: 240
+      note:
+        zh: "黄版由 GPT-6.3 Astra 耗时 4 小时完成。"
+        en: "Yellow build by GPT-6.3 Astra in 4 hours."
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "Tebeşir · 粉版（Claude Opus 5.6）"
+        en: "Tebeşir — Pink (Claude Opus 5.6)"
+      play_url: https://tebesir-oyunu.higgsfield.app
+      embeddable: false
+      repo_path: tebesir-oyunu
+      duration_min: 240
+      note:
+        zh: "粉版由 Claude Opus 5.6 耗时 4 小时完成。"
+        en: "Pink build by Claude Opus 5.6 in 4 hours."

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: avenoxai--opus-astra-oyunlar--kara-delik-mavi
+slug: kara-delik-mavi
+kind: game
+status: published
+title:
+  zh: "Dem · İstanbul（Kara Delik 蓝版）"
+  en: "Dem · Istanbul (Kara Delik Blue)"
+summary:
+  zh: "Avenox 同题对决中 GPT-6.3 Astra 用 8 小时完成的「黑洞吞噬伊斯坦布尔」游戏：从茶杯大小开始吞噬茶托、桌子、街道、渡轮、加拉塔塔与博斯普鲁斯大桥，按住可回溯时间让城市复原；Higgsfield 页面限制跨站 iframe 嵌入，需在新标签打开。"
+  en: "The GPT-6.3 Astra entry in Avenox's same-prompt Opus 5.6 vs Astra 6.3 race, built in 8 hours: grow a black hole from a tea glass to the whole of Istanbul by swallowing tables, streets, ferries, Galata Tower and the Bosphorus bridge, and hold to rewind time and restore the city. Hosted on Higgsfield with cross-origin iframe embedding restricted, so open it in a new tab."
+author: avenoxai
+repo:
+  url: https://github.com/avenoxai/opus-astra-oyunlar
+  license: MIT
+play:
+  url: https://kara-delik-mavi.higgsfield.app
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/avenoxai--opus-astra-oyunlar--kara-delik-mavi/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - arcade
+  - single-player
+  - one-prompt
+  - model-duel
+  - physics
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库 README 同题八小时对决表标注 Mavi: Astra 6.3，并公开 istemler/1-kara-delik 提示词与两版结果。"
+generation:
+  duration_min: 480
+  prompt_url: https://github.com/avenoxai/opus-astra-oyunlar/blob/main/istemler/1-kara-delik/1-gorev.md
+  notes: "Same-prompt 8-hour race against Claude Opus 5.6 (Orange build)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-28
+  published_at: 2026-12-27

@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shawnsiao--yiming-echoes--web
+slug: yiming-echoes
+kind: game
+status: published
+title:
+  zh: "Echoes of Bronze · 一鸣千年"
+  en: "Echoes of Bronze"
+summary:
+  zh: "GPT-6.3 Astra 在 Codex 中打造的中国古编钟 3D 音乐记忆游戏：每枚铜钟可击打正面或下缘发出两个音，收录 17 首编配曲目（含《致爱丽丝》《最后列车》与《六礼》），支持五线谱/简谱切换、跟弹、节奏计分、二重奏、全谱视图、MIDI 导出与好友挑战。"
+  en: "A 3D musical memory game for ancient Chinese bronze bells built with GPT-6.3 Astra in Codex: each bell sings two pitches from its face and lower edge, across 17 arrangements from Fur Elise to The Last Train, with staff or numbered notation, Follow, Rhythm scoring, duet strings, full-score view, MIDI export and challenge links."
+author: shawnsiao
+repo:
+  url: https://github.com/ShawnSiao/yiming-echoes
+  license: MIT
+play:
+  url: https://shawnsiao.github.io/yiming-echoes/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shawnsiao--yiming-echoes--web/cover.webp
+genre: music
+tags:
+  - 3d
+  - threejs
+  - music
+  - webaudio
+  - single-player
+  - touch
+  - mobile
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 署名 Created by Shawn Siao with GPT-6.3 Astra in Codex，并公开 PROMPTS.md 制作提示词与完整编钟乐谱工程。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-28
+  published_at: 2026-12-27

@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zkrausman--the-37th-view--web
+slug: the-37th-view
+kind: game
+status: published
+title:
+  zh: "The 37th View · 北斋木版画巨浪冲浪"
+  en: "The 37th View"
+summary:
+  zh: "由 11 个 GPT-6.3 Astra 智能体组成的自主工作室制作：化身锦鲤画笔，在北斋《神奈川冲浪里》风格木版巨浪中俯冲跃出，越过江户木船，收集枫叶与纸灯笼；包含《巨浪》《赤富士风暴》与无尽潮汐三张木版，以及 360° 冻结雕塑与 1600×1000 和纸版画导出，并公开 1,871 条完整制作对话记录。"
+  en: "Play as a koi brush across Hokusai-inspired woodblock waves: hold to dive, release to leap and tuck into the barrel, vault Edo skiffs and catch maple leaves and paper lanterns across The Great Wave, Red Fuji Storm and Endless Tide; then orbit your frozen leap in 360 degrees and press a 1600x1000 washi print. Built by an 11-agent GPT-6.3 Astra studio that published its full 1,871-message transcript."
+author: zkrausman
+repo:
+  url: https://github.com/Zkrausman/the-37th-view
+play:
+  url: https://zkrausman.github.io/the-37th-view/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zkrausman--the-37th-view--web/cover.webp
+  preview: media/zkrausman--the-37th-view--web/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - arcade
+  - single-player
+  - webaudio
+  - shaders
+  - procedural
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README 说明本作由 11 个 GPT-6.3 Astra 智能体组成的 Hokusai Studio 完成概念、Blender 建模、Three.js/WebGL2 工程与 QA，并公开 1,871 条多智能体制作对话记录。"
+generation:
+  notes: "An 11-agent GPT-6.3 Astra studio built the game across 1,871 logged messages."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-28
+  published_at: 2026-12-28

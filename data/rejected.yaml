@@ -438,3 +438,31 @@
   reason: no-evidence
   note: "Claude Opus 5.6 Artifact 工作流说明，未部署可在线试玩的游戏页面。"
   date: 2026-12-26
+- repo: https://github.com/megasu/jimao-3a-game
+  reason: duplicate
+  note: "Saltline 中文版本存档（PR #102），README 自述并非原创且沿用他人作品名称与案例；PR 中文案仍含中文且模型归属混淆。"
+  date: 2026-12-28
+- repo: https://github.com/cktang88/racing-game
+  reason: broken
+  note: "Astra 6.3 与 Opus 5.6 双人赛车游戏，但仓库未部署任何线上可玩地址，GitHub Pages 返回 404。"
+  date: 2026-12-28
+- repo: https://github.com/Hashiburi/Tokyo-2D
+  reason: broken
+  note: "Gemini 4 Helium 制作的 2D 城市游戏，未提供线上试玩地址。"
+  date: 2026-12-28
+- repo: https://github.com/roryp/astra-harbor
+  reason: broken
+  note: "GPT-6.3 Astra 港口灯塔 3D 游戏，仓库无线上部署地址，GitHub Pages 返回 404。"
+  date: 2026-12-28
+- repo: https://github.com/maryna-ux/potterbox
+  reason: ip-clone
+  note: "哈利·波特魔法世界粉丝布置游戏，直接使用霍格沃茨、古灵阁等受版权保护 IP 场景与角色。"
+  date: 2026-12-28
+- repo: https://github.com/milespember/hillraisers
+  reason: no-evidence
+  note: "Show HN 旧金山 1:1 越野摩托游戏，作者仅称使用 AI 工具，未给出具体模型与版本号，且仓库要求本地 Python 服务运行。"
+  date: 2026-12-28
+- repo: https://github.com/phyyzr/AI-FPS-SHOOTING-GAME-by-PHYYZR
+  reason: no-evidence
+  note: "仓库称由 Gemini Helium、Sonnet 5.6 与 ChatGPT 免费版共同完成，无法确认单一模型版本与各版本归属。"
+  date: 2026-12-28

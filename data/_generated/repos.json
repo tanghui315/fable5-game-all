@@ -2304,5 +2304,53 @@
     "last_commit": "2026-12-27T06:08:31Z",
     "alive": true,
     "checked_at": "2026-12-28T13:21:35.525Z"
+  },
+  "https://github.com/avenoxai/opus-astra-oyunlar": {
+    "stars": 2,
+    "last_commit": "2026-12-27T17:52:18Z",
+    "alive": true,
+    "checked_at": "2026-12-28T13:30:00.000Z"
+  },
+  "https://github.com/Zkrausman/the-37th-view": {
+    "stars": 0,
+    "last_commit": "2026-12-28T05:07:45Z",
+    "alive": true,
+    "checked_at": "2026-12-28T13:30:00.000Z"
+  },
+  "https://github.com/ShawnSiao/yiming-echoes": {
+    "stars": 0,
+    "last_commit": "2026-12-27T17:26:33Z",
+    "alive": true,
+    "checked_at": "2026-12-28T13:30:00.000Z"
+  },
+  "https://github.com/syunkuro123/lantern-wake": {
+    "stars": 0,
+    "last_commit": "2026-12-26T13:46:54Z",
+    "alive": true,
+    "checked_at": "2026-12-28T13:30:00.000Z"
+  },
+  "https://github.com/kenneth705/opus-persistent-3d": {
+    "stars": 0,
+    "last_commit": "2026-12-26T21:26:49Z",
+    "alive": true,
+    "checked_at": "2026-12-28T13:30:00.000Z"
+  },
+  "https://github.com/Sam1983Aing/ticket-tear": {
+    "stars": 97,
+    "last_commit": "2026-11-10T00:39:05Z",
+    "alive": true,
+    "checked_at": "2026-12-28T13:30:00.000Z"
+  },
+  "https://github.com/dehrman/faderport-arcade": {
+    "stars": 0,
+    "last_commit": "2026-12-25T15:51:49Z",
+    "alive": true,
+    "checked_at": "2026-12-28T13:30:00.000Z"
+  },
+  "https://github.com/KostiKoNeuro/opus-5-6-solo": {
+    "stars": 0,
+    "last_commit": "2026-12-28T11:32:42Z",
+    "alive": true,
+    "checked_at": "2026-12-28T13:30:00.000Z"
   }
 }
