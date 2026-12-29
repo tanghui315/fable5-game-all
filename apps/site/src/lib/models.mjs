@@ -127,6 +127,27 @@ export const MODEL_CATALOG = {
   },
 };
 
+export const MODEL_COMPARE_ORDER = [
+  'opus-5.6',
+  'gpt-6.3',
+  'opus-5.5',
+  'gemini-neon-4',
+  'sonnet-5.6',
+  'deepseek-4.1',
+  'gemini-4',
+  'sonnet-5.5',
+  'gpt-6.2',
+  'gpt-6',
+  'gemini-argon-4',
+  'kimi-3.1',
+  'muse-spark-1.3',
+  'haiku-5.5',
+  'gemini-3.8',
+  'fable-5.1',
+  'fable-5.2',
+];
+const MODEL_COMPARE_RANK = new Map(MODEL_COMPARE_ORDER.map((id, idx) => [id, idx]));
+
 function fallbackDisplayName(modelId) {
   return modelId
     .split('-')
@@ -174,14 +195,16 @@ export function compareSlug(modelA, modelB) {
 }
 
 /**
- * Order comparison pairs so challengers appear before the incumbent `fable-5.2`
- * (matching natural comparison queries such as "GPT-6.3 vs Fable 5.2"), while
- * ordering all other pairs consistently by descending game count then ID.
+ * Order comparison pairs deterministically so `/compare/` URLs never drift as
+ * game counts change. Challengers always appear before the incumbent `fable-5.2`,
+ * and all other pairs follow `MODEL_COMPARE_ORDER` then model ID.
  */
 export function orderComparisonPair(rowA, rowB) {
   if (rowA.model === 'fable-5.2' && rowB.model !== 'fable-5.2') return [rowB, rowA];
   if (rowB.model === 'fable-5.2' && rowA.model !== 'fable-5.2') return [rowA, rowB];
-  if (rowA.count !== rowB.count) return rowA.count > rowB.count ? [rowA, rowB] : [rowB, rowA];
+  const rankA = MODEL_COMPARE_RANK.get(rowA.model) ?? Number.POSITIVE_INFINITY;
+  const rankB = MODEL_COMPARE_RANK.get(rowB.model) ?? Number.POSITIVE_INFINITY;
+  if (rankA !== rankB) return rankA < rankB ? [rowA, rowB] : [rowB, rowA];
   return rowA.model.localeCompare(rowB.model, 'en') <= 0 ? [rowA, rowB] : [rowB, rowA];
 }
 

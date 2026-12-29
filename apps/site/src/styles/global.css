@@ -1057,12 +1057,14 @@ ol {
 }
 
 [data-game-grid][data-sort='popular'] .game-card[data-has-plays='true'] .card-extra-default,
-[data-game-grid][data-sort='rising'] .game-card[data-has-plays='true'] .card-extra-default {
+[data-game-grid][data-sort='rising'] .game-card[data-has-plays='true'] .card-extra-default,
+[data-popular-strip] .game-card[data-has-plays='true'] .card-extra-default {
   display: none;
 }
 
 [data-game-grid][data-sort='popular'] .game-card[data-has-plays='true'] .card-extra-plays,
-[data-game-grid][data-sort='rising'] .game-card[data-has-plays='true'] .card-extra-plays {
+[data-game-grid][data-sort='rising'] .game-card[data-has-plays='true'] .card-extra-plays,
+[data-popular-strip] .game-card[data-has-plays='true'] .card-extra-plays {
   display: inline;
 }
 
@@ -1985,6 +1987,34 @@ html[lang^="zh"] .prose {
   flex-wrap: wrap;
   gap: 8px;
   margin-top: var(--space-4);
+}
+
+.collection-popular {
+  margin-bottom: var(--space-7);
+}
+
+.collection-popular-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.collection-popular-head .section-title {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.collection-explore {
+  margin-top: var(--space-7);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--line);
+}
+
+.collection-explore .collection-links {
+  margin-top: 0;
 }
 
 .receipt-stats-grid {

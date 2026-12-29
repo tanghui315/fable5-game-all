@@ -1,6 +1,41 @@
-import type { Lang } from '../i18n';
+import { kindLabel, t, type Lang } from '../i18n';
+import type { FilterStrings } from '../components/FilterBar';
 import type { GameView } from './data';
 import { modelShortName } from './models.mjs';
+
+const CONTROL_VALUES = ['keyboard', 'mouse', 'touch', 'gamepad'] as const;
+
+export function buildFilterStrings(lang: Lang): FilterStrings {
+  return {
+    kindLabel: t(lang, 'filter.kindLabel'),
+    all: t(lang, 'filter.all'),
+    game: kindLabel(lang, 'game'),
+    demo: kindLabel(lang, 'demo'),
+    modelsLabel: t(lang, 'filter.modelsLabel'),
+    allModels: t(lang, 'filter.allModels'),
+    tagsLabel: t(lang, 'filter.tagsLabel'),
+    scrollPrev: t(lang, 'filter.scrollPrev'),
+    scrollNext: t(lang, 'filter.scrollNext'),
+    moreShort: t(lang, 'filter.moreShort'),
+    lessShort: t(lang, 'filter.lessShort'),
+    filters: t(lang, 'filter.filters'),
+    controlsLabel: t(lang, 'filter.controlsLabel'),
+    deviceLabel: t(lang, 'filter.deviceLabel'),
+    mobile: t(lang, 'filter.mobile'),
+    reset: t(lang, 'filter.reset'),
+    sort: t(lang, 'filter.sort'),
+    latest: t(lang, 'filter.latest'),
+    popular: t(lang, 'filter.popular'),
+    rising: t(lang, 'filter.rising'),
+    stars: t(lang, 'filter.stars'),
+    empty: t(lang, 'filter.empty'),
+    clear: t(lang, 'filter.clear'),
+    controls: CONTROL_VALUES.map((value) => ({
+      value,
+      label: t(lang, `control.${value}`),
+    })),
+  };
+}
 
 /**
  * Tags omitted from the homepage tag strip because they duplicate either the

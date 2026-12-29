@@ -6,7 +6,7 @@ export const en = {
   'site.name': 'Stub',
   'site.tagline': 'AI-made browser games, with their receipts',
   'site.description':
-    'An unofficial community archive of playable browser games made with AI models — Claude Fable 5.2, Opus 5.5, Sonnet 5.5, GPT-6.3 Astra & more — with generation receipts and same-prompt duels.',
+    'An unofficial community archive of playable browser games made with AI models — Claude Opus 5.6, Fable 5.2, GPT-6.3 Astra, Gemini 4 & more — with generation receipts and same-prompt duels.',
   'site.skip': 'Skip to main content',
   'site.url': 'https://stubhall.com',
 
@@ -111,7 +111,7 @@ export const en = {
   'home.trendingRising': 'Rising this week',
   'home.trendingAll': 'See all →',
   'home.nowPlaying': 'Now playing',
-  'home.seoTitle': 'Stub - Playable AI browser games (Fable 5.2, Opus 5.5, GPT-6.3 Astra) & receipts',
+  'home.seoTitle': 'Stub - Playable AI browser games (Opus 5.6, Fable 5.2, GPT-6.3 Astra) & receipts',
   'home.heading': 'Playable AI browser games',
   'home.browseModels': 'Models',
   'home.browseTags': 'Top tags',
@@ -122,9 +122,9 @@ export const en = {
     'Play builds made from the exact same prompt side by side and vote for the best one.',
   'home.duelsAll': 'All {count} duels →',
   'home.duelsCardCta': 'Play & vote →',
-  'home.ledeBefore': 'Playable in place — mostly ',
-  'home.ledeModel': 'Fable 5.2',
-  'home.ledeMid': ' — with ',
+  'home.ledeBefore': 'Playable in place across ',
+  'home.ledeModelSep': ', ',
+  'home.ledeMid': ' & more — with ',
   'home.ledeReceipts': 'generation receipts',
   'home.ledeJoin': ' and ',
   'home.ledeDuels': 'same-prompt model duels',
@@ -132,7 +132,7 @@ export const en = {
   'home.noscript': 'Filtering and sorting need JavaScript. All games are listed below.',
   'home.emptyTitle': 'No games yet',
   'home.emptyBody':
-    'This is a collection of browser games made with AI models, mostly Fable 5.x, playable right here, with the prompt, turns and cost on show. The first entries are being prepared.',
+    'This is a collection of browser games made with AI models — Claude Opus 5.6, Fable 5.2, GPT-6.3 Astra & more — playable right here, with the prompt, turns and cost on show. The first entries are being prepared.',
   'home.emptyAbout': 'Read the inclusion criteria',
 
   'filter.kindLabel': 'Kind',
@@ -191,6 +191,8 @@ export const en = {
   'badge.copyHtml': 'Copy HTML',
   'badge.copied': 'Copied',
 
+  'detail.seoTitleGame': '{title} — Play {model} Browser Game Free | Stub',
+  'detail.seoTitleDemo': '{title} — {model} Interactive Web Demo | Stub',
   'detail.related': 'More from this repository',
   'detail.similar': 'More like this',
   'detail.duelBanner': 'Part of a same-prompt Model Duel:',
@@ -225,7 +227,7 @@ export const en = {
   'about.description':
     'Inclusion criteria, evidence levels, removal and the unofficial disclaimer for Stub.',
   'about.lede':
-    "Stub is an unofficial community collection of browser games made with AI models, mostly Fable 5.x. Every entry lists the author, the source and how it was made — prompt, turns and cost — and embeds the author's own page by default, so visits go to them.",
+    "Stub is an unofficial community collection of browser games made with AI models — including Claude Opus 5.6, Fable 5.2, GPT-6.3 Astra, and peer models. Every entry lists the author, the source and how it was made — prompt, turns and cost — and embeds the author's own page by default, so visits go to them.",
   'about.introBefore':
     'This site has no database and no accounts. Entries, edits and removals are handled through issues and pull requests on the ',
   'about.introLink': 'GitHub repository',
@@ -314,11 +316,24 @@ export const en = {
   'collection.faqFreeQ': 'Are these {model} games free and open source?',
   'collection.faqFreeA':
     'All {count} listed {model} entries are free to play in the browser; open-source projects link directly to their source repositories while closed-source builds are labeled clearly.',
+  'collection.popularHeading': 'Most played {label} builds',
+  'collection.popularAll': 'Sort all by popular →',
+  'collection.allHeading': 'All {label} entries',
   'collection.tagTitle': '{tag} AI browser games',
+  'collection.tagSeoTitle': '{tag} AI Browser Games ({count} Playable Online) - Stub',
   'collection.tagDescription':
     'Browse and play {count} AI-made {tag} browser games on Stub, with source links and generation receipts.',
   'collection.tagIntro':
     '{count} playable AI-made {tag} entries, including {receiptCount} with generation receipts and {mobileCount} mobile-friendly.',
+  'collection.tagFaqCountQ': 'How many {tag} AI browser games are playable here?',
+  'collection.tagFaqCountA':
+    'As of {date}, Stub lists {count} live {tag} entries ({gameCount} games and {demoCount} tech demos) across {modelCount} AI models, all playable directly in your browser with zero install.',
+  'collection.tagFaqModelsQ': 'Which AI models built the most {tag} games on Stub?',
+  'collection.tagFaqModelsA':
+    'Top models in this {tag} collection include {topModels}. Every entry displays its model badge, verification tier (L1–L3), and repository link when open source.',
+  'collection.tagFaqReceiptsQ': 'Do these {tag} AI games include receipts or mobile support?',
+  'collection.tagFaqReceiptsA':
+    '{receiptCount} of {count} {tag} entries publish generation receipts (prompts, turns, build time, or API cost), and {mobileCount} are mobile-friendly.',
   'collection.relatedTags': 'Browse other tags',
 
   'receipts.title': 'Generation receipts',
@@ -372,7 +387,7 @@ export const en = {
   'receiptMaker.titleHint': 'Displayed in bold on the left dark card.',
   'receiptMaker.titleError': 'Enter a game title.',
   'receiptMaker.modelLabel': 'Model',
-  'receiptMaker.modelHint': 'e.g. fable-5.2, opus-5.5, gpt-6.2',
+  'receiptMaker.modelHint': 'e.g. opus-5.6, gpt-6.3, fable-5.2',
   'receiptMaker.modelError': 'Enter the model name.',
   'receiptMaker.authorLabel': 'Author or handle',
   'receiptMaker.authorHint': 'Optional. Printed under the title.',
@@ -394,7 +409,7 @@ export const en = {
   'receiptMaker.errorPrefix': 'Error',
 
   'duels.title': 'Model duels',
-  'duels.seoTitle': 'AI Model Game Duels: compare Fable 5.2 vs Opus & GPT live - Stub',
+  'duels.seoTitle': 'AI Model Game Duels: Opus 5.6 vs GPT-6.3 Astra & Fable 5.2 Live - Stub',
   'duels.description':
     'Play side-by-side browser games built by different AI models from the exact same prompt, inspect source repos, and vote for the best build.',
   'duels.lede':

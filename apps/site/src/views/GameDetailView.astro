@@ -26,7 +26,7 @@ import {
   type GameView,
 } from '../lib/data';
 import { duelDetailPath, gamePath, kindLabel, localePath, modelPath, t, tagLabel, tagPath, type Lang } from '../i18n';
-import { modelDisplayName } from '../lib/models.mjs';
+import { modelDisplayName, modelShortName } from '../lib/models.mjs';
 import { buildGameSearchKeywords } from '../lib/search-keywords';
 import { gameJsonLd } from '../lib/seo';
 
@@ -45,6 +45,12 @@ const isArchived = game.status === 'archived';
 const isUnavailable = !isListed(view);
 const title = gameTitle(view, lang);
 const summary = gameSummary(view, lang);
+const seoTitle = isUnavailable
+  ? undefined
+  : t(lang, game.kind === 'demo' ? 'detail.seoTitleDemo' : 'detail.seoTitleGame', {
+      title,
+      model: modelShortName(game.model.name),
+    });
 const author = view.author;
 const related: GameView[] = sameRepoGames(view);
 const similar: GameView[] = similarGames(view, 6);
@@ -104,6 +110,7 @@ const playsSummary =
 
 <BaseLayout
   title={title}
+  seoTitle={seoTitle}
   description={summary}
   lang={lang}
   path={gamePath(game.slug)}

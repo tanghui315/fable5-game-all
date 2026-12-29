@@ -76,8 +76,8 @@ export function homeJsonLd(lang: Lang, games: GameView[]): JsonLdObject[] {
   const orgId = `${SITE_URL}/#organization`;
   const orgDescription =
     lang === 'zh'
-      ? '票根（Stub / stubhall.com）是一个非官方社区 AI 网页游戏收录站点（涵盖 Claude Fable 5.2、Opus 5.5、Sonnet 5.5、GPT-6.3 Astra 等），附带生成小票与同题模型擂台；与 Anthropic、OpenAI 及 StubHub 无关。'
-      : 'Stub (stubhall.com) is an unofficial community directory of playable browser games made with AI models (Claude Fable 5.2, Opus 5.5, Sonnet 5.5, GPT-6.3 Astra & more), featuring generation receipts and same-prompt duels — not affiliated with Anthropic, OpenAI, or StubHub.';
+      ? '票根（Stub / stubhall.com）是一个非官方社区 AI 网页游戏收录站点（涵盖 Claude Opus 5.6、Fable 5.2、GPT-6.3 Astra、Gemini 4 等），附带生成小票与同题模型擂台；与 Anthropic、OpenAI 及 StubHub 无关。'
+      : 'Stub (stubhall.com) is an unofficial community directory of playable browser games made with AI models (Claude Opus 5.6, Fable 5.2, GPT-6.3 Astra, Gemini 4 & more), featuring generation receipts and same-prompt duels — not affiliated with Anthropic, OpenAI, or StubHub.';
 
   return [
     {

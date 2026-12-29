@@ -1,6 +1,10 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
 import { trackSearch } from '../lib/analytics';
-import { rankFallbackResults, splitSearchTokens } from '../lib/search-keywords';
+import {
+  rankFallbackResults,
+  splitCjkFallbackTokens,
+  splitSearchTokens,
+} from '../lib/search-keywords';
 
 export type Lang = 'en' | 'zh';
 
@@ -112,8 +116,9 @@ export default function SearchBox({ lang, strings }: { lang: Lang; strings: Sear
           data = await Promise.all(search.results.slice(0, 20).map((result) => result.data()));
         } else {
           const tokens = splitSearchTokens(trimmed);
-          if (tokens.length >= 2) {
-            const perToken = await Promise.all(tokens.map((token) => pagefind.search(token)));
+          const fallbackTokens = tokens.length >= 2 ? tokens : splitCjkFallbackTokens(trimmed);
+          if (fallbackTokens.length >= 2) {
+            const perToken = await Promise.all(fallbackTokens.map((token) => pagefind.search(token)));
             const ranked = rankFallbackResults(
               perToken.map((item) => item?.results ?? []),
               12,

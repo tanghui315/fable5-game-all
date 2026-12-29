@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GameCard from '../components/GameCard.astro';
+import FilterBar from '../components/FilterBar';
 import {
   SITE_URL,
   duelsForModel,
@@ -16,6 +17,7 @@ import {
   qualifyingTags,
   type GameView,
 } from '../lib/data';
+import { buildFilterStrings, buildModelFacets, buildTagFacets } from '../lib/filter-facets';
 import { modelDisplayName, modelShortName } from '../lib/models.mjs';
 import {
   comparePath,
@@ -53,6 +55,9 @@ const path = kind === 'model' ? modelPath(value) : tagPath(value);
 const canonicalUrl = `${SITE_URL}${localePath(lang, path)}`;
 const receiptCount = games.filter(hasGenerationReceipt).length;
 const mobileCount = games.filter((view) => view.game.mobile).length;
+const gameKindCount = games.filter((view) => view.game.kind === 'game').length;
+const demoKindCount = games.length - gameKindCount;
+const tagModelFacets = buildModelFacets(games);
 
 const modelBench =
   kind === 'model' ? (modelBenchmarkSummary().find((row) => row.model === value) ?? null) : null;
@@ -73,7 +78,7 @@ const title =
 const seoTitle =
   kind === 'model'
     ? t(lang, 'collection.modelSeoTitle', { model: label, count: games.length })
-    : undefined;
+    : t(lang, 'collection.tagSeoTitle', { tag: label, count: games.length });
 const description =
   kind === 'model'
     ? t(lang, 'collection.modelDescription', { model: label, count: games.length })
@@ -104,7 +109,12 @@ const intro =
           mobileCount: formatCount(mobileCount, lang),
         });
 
-const modelFaqs: FaqEntry[] =
+const topModels = tagModelFacets
+  .slice(0, 3)
+  .map((facet) => `${modelDisplayName(facet.id)} (${formatCount(facet.count, lang)})`)
+  .join(lang === 'zh' ? '、' : ', ');
+
+const faqs: FaqEntry[] =
   kind === 'model' && modelBench
     ? [
         {
@@ -134,7 +144,60 @@ const modelFaqs: FaqEntry[] =
           }),
         },
       ]
+    : kind === 'tag'
+      ? [
+          {
+            question: t(lang, 'collection.tagFaqCountQ', { tag: label }),
+            answer: t(lang, 'collection.tagFaqCountA', {
+              date: asOfDate,
+              tag: label,
+              count: formatCount(games.length, lang),
+              gameCount: formatCount(gameKindCount, lang),
+              demoCount: formatCount(demoKindCount, lang),
+              modelCount: formatCount(tagModelFacets.length, lang),
+            }),
+          },
+          {
+            question: t(lang, 'collection.tagFaqModelsQ', { tag: label }),
+            answer: t(lang, 'collection.tagFaqModelsA', {
+              tag: label,
+              topModels,
+            }),
+          },
+          {
+            question: t(lang, 'collection.tagFaqReceiptsQ', { tag: label }),
+            answer: t(lang, 'collection.tagFaqReceiptsA', {
+              tag: label,
+              count: formatCount(games.length, lang),
+              receiptCount: formatCount(receiptCount, lang),
+              mobileCount: formatCount(mobileCount, lang),
+            }),
+          },
+        ]
+      : [];
+
+const popularTop =
+  games.length >= 12
+    ? [...games]
+        .filter((view) => view.popularScore > 0)
+        .sort(
+          (a, b) =>
+            b.popularScore - a.popularScore ||
+            (b.popularity?.plays_7d ?? 0) - (a.popularity?.plays_7d ?? 0) ||
+            (b.popularity?.plays_total ?? 0) - (a.popularity?.plays_total ?? 0) ||
+            b.date.localeCompare(a.date),
+        )
+        .slice(0, 4)
     : [];
+const showPopularStrip = popularTop.length >= 4;
+
+const filterModels = kind === 'tag' ? tagModelFacets : [];
+const filterTags = buildTagFacets(games, lang, tagLabel).filter(
+  (facet) => !(kind === 'tag' && facet.id === value),
+);
+const hasPopular = games.some((view) => view.popularScore > 0);
+const hasRising = games.some((view) => view.risingScore > 0);
+const filterStrings = buildFilterStrings(lang);
 
 const coverGame = games.find((view) => hasCoverArt(view) && view.coverUrl.startsWith('/media/'));
 const peerTags = qualifyingTags()
@@ -157,7 +220,7 @@ const homeHref = localePath(lang, '/');
     url: canonicalUrl,
     breadcrumbName: label,
     games,
-    faqs: modelFaqs,
+    faqs,
   })}
 >
   <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -180,25 +243,6 @@ const homeHref = localePath(lang, '/');
         </div>
       )
     }
-    <div class="collection-links" aria-label={t(lang, 'collection.relatedTags')}>
-      {
-        peerModels.map((entry) => (
-          <a class="tag" href={localePath(lang, modelPath(entry.model))}>
-            {modelDisplayName(entry.model)} ({entry.games.length})
-          </a>
-        ))
-      }
-      {
-        peerTags.map((entry) => (
-          <a class="tag" href={localePath(lang, tagPath(entry.tag))}>
-            {tagLabel(lang, entry.tag)} ({entry.games.length})
-          </a>
-        ))
-      }
-      <a class="tag" href={localePath(lang, receiptsPath())}>
-        {t(lang, 'receipts.title')}
-      </a>
-    </div>
   </header>
 
   {
@@ -245,6 +289,54 @@ const homeHref = localePath(lang, '/');
   }
 
   {
+    showPopularStrip && (
+      <section class="collection-popular" aria-labelledby="collection-popular-title">
+        <div class="collection-popular-head">
+          <h2 class="section-title" id="collection-popular-title">
+            {t(lang, 'collection.popularHeading', { label })}
+          </h2>
+          <a class="home-duels-all" href="?sort=popular#collection-catalogue">
+            {t(lang, 'collection.popularAll')}
+          </a>
+        </div>
+        <div class="game-grid" data-popular-strip>
+          {popularTop.map((view) => <GameCard view={view} lang={lang} />)}
+        </div>
+      </section>
+    )
+  }
+
+  <section class="catalogue" id="collection-catalogue" aria-labelledby="collection-catalogue-title">
+    <div class="catalogue-controls">
+      <div class="catalogue-intro">
+        <div class="catalogue-title-row">
+          <h2 class="section-title" id="collection-catalogue-title">
+            {t(lang, 'collection.allHeading', { label })}
+          </h2>
+          <span class="catalogue-count" data-catalogue-count>
+            {games.length}
+          </span>
+        </div>
+      </div>
+      <FilterBar
+        client:load
+        totalCount={games.length}
+        models={filterModels}
+        tags={filterTags}
+        hasPopular={hasPopular}
+        hasRising={hasRising}
+        strings={filterStrings}
+      />
+    </div>
+    <noscript>
+      <p class="noscript-note">{t(lang, 'home.noscript')}</p>
+    </noscript>
+    <div class="game-grid" data-game-grid>
+      {games.map((view) => <GameCard view={view} lang={lang} />)}
+    </div>
+  </section>
+
+  {
     featuredModelDuels.length > 0 && (
       <section class="home-duels" aria-labelledby="collection-duels-title">
         <div class="home-duels-head">
@@ -283,16 +375,37 @@ const homeHref = localePath(lang, '/');
     )
   }
 
-  <div class="game-grid">
-    {games.map((view) => <GameCard view={view} lang={lang} />)}
-  </div>
+  <nav class="collection-explore" aria-labelledby="collection-explore-title">
+    <h2 class="home-dir-heading" id="collection-explore-title">
+      {t(lang, kind === 'model' ? 'collection.otherModels' : 'collection.relatedTags')}
+    </h2>
+    <div class="collection-links">
+      {
+        peerModels.map((entry) => (
+          <a class="tag" href={localePath(lang, modelPath(entry.model))}>
+            {modelDisplayName(entry.model)} ({entry.games.length})
+          </a>
+        ))
+      }
+      {
+        peerTags.map((entry) => (
+          <a class="tag" href={localePath(lang, tagPath(entry.tag))}>
+            {tagLabel(lang, entry.tag)} ({entry.games.length})
+          </a>
+        ))
+      }
+      <a class="tag" href={localePath(lang, receiptsPath())}>
+        {t(lang, 'receipts.title')}
+      </a>
+    </div>
+  </nav>
 
   {
-    modelFaqs.length > 0 && (
-      <section class="geo-faq" aria-labelledby="model-faq-title">
-        <h2 class="section-title" id="model-faq-title">{t(lang, 'collection.faqTitle')}</h2>
+    faqs.length > 0 && (
+      <section class="geo-faq" aria-labelledby="collection-faq-title">
+        <h2 class="section-title" id="collection-faq-title">{t(lang, 'collection.faqTitle')}</h2>
         <div class="geo-faq-list">
-          {modelFaqs.map((faq) => (
+          {faqs.map((faq) => (
             <article class="geo-faq-item">
               <h3>{faq.question}</h3>
               <p>{faq.answer}</p>
@@ -303,3 +416,25 @@ const homeHref = localePath(lang, '/');
     )
   }
 </BaseLayout>
+
+<script>
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  if (finePointer.matches && !reduceMotion.matches) {
+    document.querySelectorAll<HTMLElement>('[data-preview-src]').forEach((preview) => {
+      const card = preview.closest<HTMLElement>('.game-card');
+      if (!card) return;
+      card.addEventListener('pointerenter', () => {
+        if (!preview.getAttribute('src')) {
+          const source = preview.dataset.previewSrc;
+          if (source) preview.setAttribute('src', source);
+        }
+        card.classList.add('is-previewing');
+      });
+      card.addEventListener('pointerleave', () => {
+        card.classList.remove('is-previewing');
+      });
+    });
+  }
+</script>

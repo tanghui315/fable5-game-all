@@ -14,17 +14,15 @@ import {
   latestGames,
   modelComparisonPairs,
   qualifyingModels,
-  qualifyingModelSet,
   qualifyingTags,
 } from '../lib/data';
-import { buildModelFacets, buildTagFacets } from '../lib/filter-facets';
+import { buildFilterStrings, buildModelFacets, buildTagFacets } from '../lib/filter-facets';
 import { modelDisplayName, modelShortName } from '../lib/models.mjs';
 import {
   comparePath,
   duelDetailPath,
   duelsPath,
   gamePath,
-  kindLabel,
   localePath,
   modelPath,
   receiptsPath,
@@ -45,8 +43,7 @@ const games = latestGames();
 const allModelHubs = qualifyingModels();
 const topTagHubs = qualifyingTags().slice(0, 8);
 const topComparisons = modelComparisonPairs();
-const hasFable52Page = qualifyingModelSet().has('fable-5.2');
-const fable52Href = localePath(lang, modelPath('fable-5.2'));
+const topLedeModels = allModelHubs.slice(0, 3);
 const receiptsHref = localePath(lang, receiptsPath());
 const duelsHref = localePath(lang, duelsPath());
 const allDuelList = allDuels();
@@ -86,36 +83,7 @@ const risingTop = [...games]
       (b.popularity?.plays_7d ?? 0) - (a.popularity?.plays_7d ?? 0),
   )
   .slice(0, 5);
-const controlValues = ['keyboard', 'mouse', 'touch', 'gamepad'] as const;
-const filterStrings = {
-  kindLabel: t(lang, 'filter.kindLabel'),
-  all: t(lang, 'filter.all'),
-  game: kindLabel(lang, 'game'),
-  demo: kindLabel(lang, 'demo'),
-  modelsLabel: t(lang, 'filter.modelsLabel'),
-  allModels: t(lang, 'filter.allModels'),
-  tagsLabel: t(lang, 'filter.tagsLabel'),
-  scrollPrev: t(lang, 'filter.scrollPrev'),
-  scrollNext: t(lang, 'filter.scrollNext'),
-  moreShort: t(lang, 'filter.moreShort'),
-  lessShort: t(lang, 'filter.lessShort'),
-  filters: t(lang, 'filter.filters'),
-  controlsLabel: t(lang, 'filter.controlsLabel'),
-  deviceLabel: t(lang, 'filter.deviceLabel'),
-  mobile: t(lang, 'filter.mobile'),
-  reset: t(lang, 'filter.reset'),
-  sort: t(lang, 'filter.sort'),
-  latest: t(lang, 'filter.latest'),
-  popular: t(lang, 'filter.popular'),
-  rising: t(lang, 'filter.rising'),
-  stars: t(lang, 'filter.stars'),
-  empty: t(lang, 'filter.empty'),
-  clear: t(lang, 'filter.clear'),
-  controls: controlValues.map((value) => ({
-    value,
-    label: t(lang, `control.${value}`),
-  })),
-};
+const filterStrings = buildFilterStrings(lang);
 ---
 
 <BaseLayout
@@ -346,11 +314,12 @@ const filterStrings = {
               </span>
             </div>
             <p class="catalogue-lede">
-              {t(lang, 'home.ledeBefore')}{hasFable52Page ? (
-                <a href={fable52Href}>{t(lang, 'home.ledeModel')}</a>
-              ) : (
-                t(lang, 'home.ledeModel')
-              )}{t(lang, 'home.ledeMid')}<a href={receiptsHref}>{t(lang, 'home.ledeReceipts')}</a>{t(lang, 'home.ledeJoin')}<a href={duelsHref}>{t(lang, 'home.ledeDuels')}</a>{t(lang, 'home.ledeAfter')}
+              {t(lang, 'home.ledeBefore')}{topLedeModels.map((entry, index) => (
+                <>
+                  {index > 0 && t(lang, 'home.ledeModelSep')}
+                  <a href={localePath(lang, modelPath(entry.model))}>{modelShortName(entry.model)}</a>
+                </>
+              ))}{t(lang, 'home.ledeMid')}<a href={receiptsHref}>{t(lang, 'home.ledeReceipts')}</a>{t(lang, 'home.ledeJoin')}<a href={duelsHref}>{t(lang, 'home.ledeDuels')}</a>{t(lang, 'home.ledeAfter')}
             </p>
           </div>
           <FilterBar

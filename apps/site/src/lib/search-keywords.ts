@@ -53,6 +53,62 @@ const TAG_SYNONYMS: Record<string, { en: readonly string[]; zh: readonly string[
     en: ['tower defense', 'td'],
     zh: ['塔防'],
   },
+  shooter: {
+    en: ['shooter', 'gun', 'fps', 'shoot em up'],
+    zh: ['射击', '枪战', '吃鸡', '弹幕'],
+  },
+  'open-world': {
+    en: ['open world', 'sandbox', 'gta', 'exploration'],
+    zh: ['开放世界', '自由探索', '沙盒', 'GTA'],
+  },
+  wuxia: {
+    en: ['wuxia', 'martial arts', 'action rpg', 'swordplay'],
+    zh: ['武侠', '仙侠', '江湖', '动作', '山门'],
+  },
+  rpg: {
+    en: ['rpg', 'role playing', 'adventure', 'action rpg'],
+    zh: ['角色扮演', 'RPG', '冒险'],
+  },
+  puzzle: {
+    en: ['puzzle', 'brain teaser', 'logic'],
+    zh: ['解谜', '益智'],
+  },
+  strategy: {
+    en: ['strategy', 'tactics', 'rts'],
+    zh: ['策略', '战术', '即时战略'],
+  },
+  simulation: {
+    en: ['simulation', 'sim', 'management', 'tycoon'],
+    zh: ['模拟', '经营', '仿真'],
+  },
+  sandbox: {
+    en: ['sandbox', 'physics', 'toy', 'builder'],
+    zh: ['沙盒', '物理玩具', '建造'],
+  },
+  'one-prompt': {
+    en: ['one prompt', 'one shot', 'single prompt', 'zero shot'],
+    zh: ['单提示词', '一句话生成', '一键生成'],
+  },
+  'single-file': {
+    en: ['single file', 'single html', 'one file'],
+    zh: ['单文件', '单HTML'],
+  },
+  card: {
+    en: ['card', 'deckbuilder', 'roguelike deckbuilder'],
+    zh: ['卡牌', '牌组', '打牌'],
+  },
+  flight: {
+    en: ['flight', 'airplane', 'flying', 'pilot'],
+    zh: ['飞行', '飞机', '空战'],
+  },
+  space: {
+    en: ['space', 'sci-fi', 'starship', 'orbit'],
+    zh: ['太空', '科幻', '星际', '飞船'],
+  },
+  music: {
+    en: ['music', 'rhythm', 'synth', 'audio'],
+    zh: ['音乐', '音游', '节奏', '合成器'],
+  },
 };
 
 function appendUnique(
@@ -160,6 +216,25 @@ export function splitSearchTokens(query: string): string[] {
     if (seen.has(key)) continue;
     seen.add(key);
     tokens.push(clean);
+  }
+  return tokens;
+}
+
+/**
+ * Split a pure CJK query of length >= 4 into deduplicated overlapping bigrams
+ * (capped at `maxTokens`) so typo-adjacent Chinese searches can fall back to
+ * partial matches when Pagefind finds zero exact hits.
+ */
+export function splitCjkFallbackTokens(query: string, maxTokens = 6): string[] {
+  const trimmed = query.trim();
+  if (!/^[\u3400-\u9fff]{4,}$/.test(trimmed)) return [];
+  const seen = new Set<string>();
+  const tokens: string[] = [];
+  for (let i = 0; i <= trimmed.length - 2 && tokens.length < maxTokens; i += 1) {
+    const bigram = trimmed.slice(i, i + 2);
+    if (seen.has(bigram)) continue;
+    seen.add(bigram);
+    tokens.push(bigram);
   }
   return tokens;
 }

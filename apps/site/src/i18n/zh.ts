@@ -8,7 +8,7 @@ export const zh: Record<MessageKey, string> = {
   'site.name': '票根',
   'site.tagline': 'AI 网页游戏收录',
   'site.description':
-    '非官方社区收录：用 AI 模型（Claude Fable 5.2、Opus 5.5、Sonnet 5.5、GPT-6.3 Astra 等）生成的网页游戏，打开即玩并附带提示词、轮数、成本小票与同题对比。',
+    '非官方社区收录：用 AI 模型（Claude Opus 5.6、Fable 5.2、GPT-6.3 Astra、Gemini 4 等）生成的网页游戏，打开即玩并附带提示词、轮数、成本小票与同题对比。',
   'site.skip': '跳到主要内容',
   'site.url': 'https://stubhall.com',
 
@@ -113,7 +113,7 @@ export const zh: Record<MessageKey, string> = {
   'home.trendingRising': '本周上升',
   'home.trendingAll': '查看全部 →',
   'home.nowPlaying': '正在放映',
-  'home.seoTitle': '票根 Stub - AI 网页游戏收录（Fable 5.2 / Opus 5.5 / GPT-6.3 Astra），打开即玩与生成小票',
+  'home.seoTitle': '票根 Stub - AI 网页游戏收录（Opus 5.6 / Fable 5.2 / GPT-6.3 Astra），打开即玩与生成小票',
   'home.heading': '可在线试玩的 AI 网页游戏',
   'home.browseModels': '按模型浏览',
   'home.browseTags': '热门标签',
@@ -123,9 +123,9 @@ export const zh: Record<MessageKey, string> = {
   'home.duelsLede': '多款前沿模型基于同一条提示词独立生成，切换标签即可同场试玩并投票。',
   'home.duelsAll': '查看全部 {count} 组对决 →',
   'home.duelsCardCta': '同场试玩并投票 →',
-  'home.ledeBefore': '打开即玩（以 ',
-  'home.ledeModel': 'Fable 5.2',
-  'home.ledeMid': ' 为主），附带',
+  'home.ledeBefore': '打开即玩，收录 ',
+  'home.ledeModelSep': '、',
+  'home.ledeMid': ' 等前沿模型作品，附带',
   'home.ledeReceipts': '生成小票与提示词',
   'home.ledeJoin': '及',
   'home.ledeDuels': '同题模型擂台',
@@ -133,7 +133,7 @@ export const zh: Record<MessageKey, string> = {
   'home.noscript': '筛选和排序需要 JavaScript；全部作品已列出。',
   'home.emptyTitle': '还没有收录作品',
   'home.emptyBody':
-    '这里会收录用 AI 模型（以 Fable 5.x 为主）生成、可以直接在浏览器里玩的网页游戏，并展示提示词、轮数和成本。第一批作品正在整理中。',
+    '这里会收录用 AI 模型（Claude Opus 5.6、Fable 5.2、GPT-6.3 Astra 等）生成、可以直接在浏览器里玩的网页游戏，并展示提示词、轮数和成本。第一批作品正在整理中。',
   'home.emptyAbout': '了解收录标准',
 
   'filter.kindLabel': '类型',
@@ -191,6 +191,8 @@ export const zh: Record<MessageKey, string> = {
   'badge.copyHtml': '复制 HTML',
   'badge.copied': '已复制',
 
+  'detail.seoTitleGame': '{title} — {model} 网页游戏在线试玩 | 票根 Stub',
+  'detail.seoTitleDemo': '{title} — {model} 交互技术演示在线体验 | 票根 Stub',
   'detail.related': '同仓库的其他作品',
   'detail.similar': '同类作品',
   'detail.duelBanner': '本作参与了同题多模型对照：',
@@ -224,7 +226,7 @@ export const zh: Record<MessageKey, string> = {
   'about.title': '关于',
   'about.description': '票根的收录标准、证据等级、下架方式和非官方声明。',
   'about.lede':
-    '票根是一个非官方的社区收录站，集中整理用 AI 模型（以 Fable 5.x 为主）生成的网页游戏。每个作品都挂作者信息、开源地址和生成过程（提示词、轮数、成本），默认嵌入作者自己的原地址，流量归作者。',
+    '票根是一个非官方的社区收录站，集中整理用 AI 模型（涵盖 Claude Opus 5.6、Fable 5.2、GPT-6.3 Astra 等前沿模型）生成的网页游戏。每个作品都挂作者信息、开源地址和生成过程（提示词、轮数、成本），默认嵌入作者自己的原地址，流量归作者。',
   'about.introBefore': '本站没有数据库和账号系统。收录、修改和下架都在',
   'about.introLink': 'GitHub 仓库',
   'about.introAfter': '上通过 Issue 和 Pull Request 完成，审核记录公开可查。',
@@ -307,11 +309,24 @@ export const zh: Record<MessageKey, string> = {
   'collection.faqFreeQ': '这些 {model} 网页游戏都免费且开源吗？',
   'collection.faqFreeA':
     '全部 {count} 款收录作品均免费在线试玩；开源作品直接挂出仓库源代码，未开源作品则会清晰注明。',
+  'collection.popularHeading': '{label} 热门试玩',
+  'collection.popularAll': '按热门排序查看全部 →',
+  'collection.allHeading': '全部 {label} 作品',
   'collection.tagTitle': '{tag} 类 AI 网页游戏',
+  'collection.tagSeoTitle': '{tag} 类 AI 网页游戏合集（{count} 款在线试玩）- 票根 Stub',
   'collection.tagDescription':
     '浏览并试玩 {count} 款 {tag} 主题 AI 网页游戏，附带开源地址与生成过程记录。',
   'collection.tagIntro':
     '共收录 {count} 款 {tag} AI 作品，其中 {receiptCount} 款公开了生成小票，{mobileCount} 款适配手机。',
+  'collection.tagFaqCountQ': '目前共收录多少款 {tag} 类 AI 网页游戏？',
+  'collection.tagFaqCountA':
+    '截至 {date}，票根共收录 {count} 款通过在线验证的 {tag} 主题浏览器作品（游戏 {gameCount} 款、技术演示 {demoCount} 款），覆盖 {modelCount} 个 AI 模型，无需下载安装即可游玩。',
+  'collection.tagFaqModelsQ': '哪些 AI 模型生成了最多 {tag} 类网页游戏？',
+  'collection.tagFaqModelsA':
+    '本 {tag} 合集中的主力模型包括 {topModels}。每款作品均标注所用模型、L1–L3 证据分级，并在开源时直连源码仓库。',
+  'collection.tagFaqReceiptsQ': '这些 {tag} AI 游戏是否附带生成小票或支持手机游玩？',
+  'collection.tagFaqReceiptsA':
+    '在全部 {count} 款 {tag} 作品中，共有 {receiptCount} 款公开了生成小票（提示词、轮数、耗时或 API 成本），{mobileCount} 款支持手机端直接试玩。',
   'collection.relatedTags': '浏览更多标签',
 
   'receipts.title': '生成小票',
@@ -363,7 +378,7 @@ export const zh: Record<MessageKey, string> = {
   'receiptMaker.titleHint': '将显示在左侧深色主票面上。',
   'receiptMaker.titleError': '请填写作品名称。',
   'receiptMaker.modelLabel': '生成模型',
-  'receiptMaker.modelHint': '例如 fable-5.2、opus-5.5、gpt-6.2',
+  'receiptMaker.modelHint': '例如 opus-5.6、gpt-6.3、fable-5.2',
   'receiptMaker.modelError': '请填写模型名称。',
   'receiptMaker.authorLabel': '作者 / Handle',
   'receiptMaker.authorHint': '选填，将印在标题下方。',
@@ -385,7 +400,7 @@ export const zh: Record<MessageKey, string> = {
   'receiptMaker.errorPrefix': '错误',
 
   'duels.title': '模型擂台',
-  'duels.seoTitle': '同题多模型 AI 游戏擂台：Fable 5.2 / Opus / GPT 对照试玩 - 票根 Stub',
+  'duels.seoTitle': '同题多模型 AI 游戏擂台：Opus 5.6 / GPT-6.3 Astra / Fable 5.2 对照试玩 - 票根 Stub',
   'duels.description':
     '在同一段提示词或主题下由不同 AI 模型分别完成的可玩网页游戏对照赛：直接切换模型原地试玩并投票。',
   'duels.lede':

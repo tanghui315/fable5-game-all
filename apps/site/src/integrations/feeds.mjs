@@ -62,8 +62,8 @@ function buildRss(lang, listed, authorMap) {
   const siteLink = `${SITE}${isZh ? '/zh/' : '/'}`;
   const title = isZh ? '票根 Stub - AI 网页游戏收录' : 'Stub - AI-made browser games';
   const description = isZh
-    ? '非官方 AI 网页游戏收录（以 Fable 5.2 为主），打开即玩并查看提示词、轮数与成本小票。'
-    : 'An unofficial community archive of browser games made with AI models (mostly Fable 5.2), playable in place with prompts, turns, and cost receipts.';
+    ? '非官方 AI 网页游戏收录（涵盖 Claude Opus 5.6、Fable 5.2、GPT-6.3 Astra 等），打开即玩并查看提示词、轮数与成本小票。'
+    : 'An unofficial community archive of browser games made with AI models (Claude Opus 5.6, Fable 5.2, GPT-6.3 Astra & more), playable in place with prompts, turns, and cost receipts.';
   const items = listed.slice(0, RSS_LIMIT).map((game) => {
     const link = `${SITE}${isZh ? `/zh/g/${game.slug}/` : `/g/${game.slug}/`}`;
     const gameTitle = isZh ? game.title.zh : game.title.en;
@@ -245,7 +245,7 @@ export default function feedsIntegration() {
         const llmsLines = [
           '# Stub (票根) — stubhall.com',
           '',
-          '> Unofficial community benchmark archive of playable AI-generated browser games (Claude Fable 5.2, Claude Opus 5.5, Claude Sonnet 5.5, GPT-6.3 Astra & GPT-6.2 Astra). Not affiliated with Anthropic, OpenAI, or StubHub.',
+          '> Unofficial community benchmark archive of playable AI-generated browser games (Claude Opus 5.6, Claude Fable 5.2, GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 4 & DeepSeek V4.1). Not affiliated with Anthropic, OpenAI, or StubHub.',
           '',
           'Every entry runs directly in the browser (no install or account required) and lists author attribution, source repository, verification tier (L1/L2/L3), and author-published generation receipts (prompts, turns, build duration, API cost).',
           '',

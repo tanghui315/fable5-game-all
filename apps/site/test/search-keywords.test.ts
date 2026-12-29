@@ -3,6 +3,7 @@ import type { Game } from '@fable5/schema';
 import {
   buildGameSearchKeywords,
   rankFallbackResults,
+  splitCjkFallbackTokens,
   splitSearchTokens,
 } from '../src/lib/search-keywords';
 
@@ -76,6 +77,31 @@ describe('search keywords & fallback helpers', () => {
     expect(splitSearchTokens('星林·fable')).toEqual(['星林', 'fable']);
     expect(splitSearchTokens('dota')).toEqual(['dota']);
     expect(splitSearchTokens('   ')).toEqual([]);
+  });
+
+  it('expands wuxia, shooter, and open-world synonyms without leaking CJK into EN', () => {
+    const richGame: Game = {
+      ...sampleMobaGame,
+      tags: ['wuxia', 'shooter', 'open-world'],
+      genre: 'shooter',
+    };
+    const enKeywords = buildGameSearchKeywords(richGame, 'en');
+    expect(enKeywords).not.toMatch(/[\u3400-\u9fff]/);
+    expect(enKeywords.toLowerCase()).toContain('gta');
+
+    const zhKeywords = buildGameSearchKeywords(richGame, 'zh');
+    expect(zhKeywords).toContain('武侠');
+    expect(zhKeywords).toContain('山门');
+    expect(zhKeywords).toContain('枪战');
+    expect(zhKeywords).toContain('开放世界');
+    expect(zhKeywords.toLowerCase()).toContain('gta');
+  });
+
+  it('splits pure CJK queries of length >= 4 into capped deduplicated bigrams', () => {
+    expect(splitCjkFallbackTokens('雾隐山门')).toEqual(['雾隐', '隐山', '山门']);
+    expect(splitCjkFallbackTokens('雾锁')).toEqual([]);
+    expect(splitCjkFallbackTokens('starglade')).toEqual([]);
+    expect(splitCjkFallbackTokens('雾锁山门江湖传奇测试')).toHaveLength(6);
   });
 
   it('ranks OR-fallback results with IDF weighting regardless of word order', () => {

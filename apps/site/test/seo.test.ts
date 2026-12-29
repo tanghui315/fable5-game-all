@@ -28,7 +28,12 @@ import {
   receiptStats,
   similarGames,
 } from '../src/lib/data';
-import { contenderMatchesModel, isDuelLive, modelDisplayName } from '../src/lib/models.mjs';
+import {
+  contenderMatchesModel,
+  isDuelLive,
+  modelDisplayName,
+  orderComparisonPair,
+} from '../src/lib/models.mjs';
 import {
   aboutJsonLd,
   collectionJsonLd,
@@ -103,6 +108,29 @@ describe('SEO helpers & JSON-LD', () => {
     );
   });
 
+  it('orders comparison pairs deterministically regardless of game counts', () => {
+    expect(
+      orderComparisonPair(
+        { model: 'gpt-6.3', count: 500 },
+        { model: 'opus-5.6', count: 5 },
+      ).map((row) => row.model),
+    ).toEqual(['opus-5.6', 'gpt-6.3']);
+
+    expect(
+      orderComparisonPair(
+        { model: 'fable-5.2', count: 999 },
+        { model: 'opus-5.6', count: 1 },
+      ).map((row) => row.model),
+    ).toEqual(['opus-5.6', 'fable-5.2']);
+
+    expect(
+      orderComparisonPair(
+        { model: 'zeta-1', count: 100 },
+        { model: 'alpha-1', count: 1 },
+      ).map((row) => row.model),
+    ).toEqual(['alpha-1', 'zeta-1']);
+  });
+
   it('computes medians accurately for odd and even arrays', () => {
     expect(median([])).toBeNull();
     expect(median([5])).toBe(5);
@@ -152,6 +180,12 @@ describe('SEO helpers & JSON-LD', () => {
     expect(home.map((item) => item['@type'])).toEqual(['WebSite', 'Organization', 'ItemList']);
     expect((home[0] as { url: string }).url).toBe('https://stubhall.com/');
     expect((home[1] as { sameAs: string[] }).sameAs).toContain(X_URL);
+    expect((home[1] as { description: string }).description).toContain('Opus 5.6');
+    expect((home[1] as { description: string }).description).toContain('GPT-6.3 Astra');
+
+    const homeZh = homeJsonLd('zh', listed);
+    expect((homeZh[1] as { description: string }).description).toContain('Opus 5.6');
+    expect((homeZh[1] as { description: string }).description).toContain('GPT-6.3 Astra');
 
     const multiplayer = listed.find((v) => v.game.tags.includes('multiplayer'));
     expect(multiplayer).toBeDefined();
