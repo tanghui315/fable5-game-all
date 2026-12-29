@@ -4399,5 +4399,61 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://gerardreyes.github.io/kamote-express/": {
+    "checked_at": "2026-12-29T13:11:30.733Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://river031167-alt.github.io/windbell-harbour/": {
+    "checked_at": "2026-12-29T13:11:30.733Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://asj252.github.io/blubber-blitz/": {
+    "checked_at": "2026-12-29T13:11:30.733Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://after-rain-astra.taahirbhamjee.workers.dev/": {
+    "checked_at": "2026-12-29T13:11:30.733Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://manupatel007.github.io/paperun/": {
+    "checked_at": "2026-12-29T13:11:30.733Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://zkrausman.github.io/through-the-canvas/": {
+    "checked_at": "2026-12-29T13:11:30.733Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://theaters-1942-1944.pages.dev/": {
+    "checked_at": "2026-12-29T13:11:30.733Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://your-2027-will-be.vercel.app/": {
+    "checked_at": "2026-12-29T13:11:30.733Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

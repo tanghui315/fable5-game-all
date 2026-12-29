@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: asj252--blubber-blitz--web
+slug: blubber-blitz
+kind: game
+status: published
+title:
+  zh: "Blubber Blitz · 动物脂肪滚雪球"
+  en: "Blubber Blitz"
+summary:
+  zh: "用动物真实体脂率与对数体重机制对抗寒冬的 3D 策略街机：左右滑选择门、上下拖拽调整队伍顺序，让大块头挡伤害、高体脂动物输出攻击，躲开红色攻击并把幸存者滚成大球。由 GPT-6.3 Astra 经反复试玩迭代完成，数值参考 169 种动物的脂肪缩放数据。"
+  en: "A 3D strategy arcade game about surviving Winter with a huddle of animals: slide left or right to pick gates, drag animals to reorder the pack, let big bodies tank and high body-fat species hit, dodge red attacks and roll into Winter as one giant ball. Built with GPT-6.3 Astra through repeated playtest iterations, with log-mass hearts and per-animal body-fat attack grounded in a 169-species fat-scaling dataset."
+author: asj252
+repo:
+  url: https://github.com/asj252/blubber-blitz
+  license: MIT
+play:
+  url: https://asj252.github.io/blubber-blitz/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/asj252--blubber-blitz--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - arcade
+  - strategy
+  - runner
+  - single-player
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "Repository description, README and built-by badge credit GPT-6.3 Astra (model tag gpt-6.3-astra); README documents iterative prompts and playtest feedback."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-29
+  published_at: 2026-12-29

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zkrausman--through-the-canvas--web
+slug: through-the-canvas
+kind: demo
+status: published
+title:
+  zh: "Through the Canvas · 穿入名画的三维雨滴"
+  en: "Through the Canvas"
+summary:
+  zh: "由 7 个 GPT-6.3 Astra 智能体组成的 Masterpiece Studio 制作的互动 3D 飞行体验：跟随一滴雨穿过梵高《卧室》、广重《大桥骤雨》与莫奈《日本桥》三幅公版名画，可 360 度环视、跳转任一画境或拖动滑块瞬间收回画框，并公开 219 条完整工作室对话记录。"
+  en: "An interactive 3D flight through three public-domain masterpieces built by a 7-agent GPT-6.3 Astra studio: follow a single raindrop through Van Gogh's The Bedroom, Hiroshige's Sudden Shower over Shin-Ohashi Bridge and Monet's The Japanese Footbridge, orbit 360 degrees, jump between worlds or snap the scene back into its museum frame. Includes the full 219-message studio transcript."
+author: zkrausman
+repo:
+  url: https://github.com/Zkrausman/through-the-canvas
+play:
+  url: https://zkrausman.github.io/through-the-canvas/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zkrausman--through-the-canvas--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - shaders
+  - procedural
+  - webaudio
+  - atmospheric
+  - single-player
+  - mouse
+  - touch
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "README states the scene was modeled in Blender and engineered in Three.js/WebGL2 by a 7-agent GPT-6.3 Astra studio, with a 219-message transcript and production build in the repository."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-29
+  published_at: 2026-12-28

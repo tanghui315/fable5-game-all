@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: asj252
+name: "An-Sheng Jhang"
+github: asj252
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/6107742?v=4
+claimed: false

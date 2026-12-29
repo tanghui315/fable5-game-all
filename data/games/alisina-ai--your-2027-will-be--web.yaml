@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: alisina-ai--your-2027-will-be--web
+slug: your-2027-will-be
+kind: demo
+status: published
+title:
+  zh: "Your 2027 will be... · 一杆挥出七种未来"
+  en: "Your 2027 Will Be..."
+summary:
+  zh: "由 GPT-6.3 Astra 在 GMI Cloud 上用 3 次 API 调用完成的纯 HTML/JS 物理占卜小玩具：按住蓄力、松开挥杆，看 2027 小球落进爱情、暴富、住院、受伤、宝宝、婚礼或 RIP 七个格子之一；手写 2D 物理，无第三方库。"
+  en: "A tiny physics fortune toy built entirely with GPT-6.3 Astra on GMI Cloud in three API calls: hold to charge, release to swing and watch where the 2027 ball lands among Love, Rich, Hospital, Injured, Baby, Wedding or RIP, with hand-written 2D physics in plain HTML and JavaScript."
+author: alisina-ai
+repo:
+  url: https://github.com/Alisina-ai/your-2027-will-be
+play:
+  url: https://your-2027-will-be.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/alisina-ai--your-2027-will-be--web/cover.webp
+genre: experimental
+tags:
+  - canvas
+  - physics
+  - mobile
+  - touch
+  - mouse
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "Repository README and in-page footer state the toy was built entirely with GPT-6.3 Astra on GMI Cloud in 3 API calls."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-29
+  published_at: 2026-12-28

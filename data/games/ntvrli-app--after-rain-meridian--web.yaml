@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ntvrli-app--after-rain-meridian--web
+slug: after-rain-meridian
+kind: game
+status: published
+title:
+  zh: "After Rain · 梅里迪安夜雨赛道"
+  en: "After Rain: Meridian Run"
+summary:
+  zh: "由 GPT-6.3 Astra 为 NTVRLI World 制作的独立 WebGL 赛车竞赛版：驾驶 Nivalis 01、Vesper GT 或 Rook RS 在 2096 年的雨夜港城 Meridian Run 单圈迎战五位对手，支持车库调校、回放拖动与中途接管；包含 Web Audio 合成引擎声与湿滑路面反射着色器。"
+  en: "A standalone WebGL racing game built with GPT-6.3 Astra for NTVRLI World: pick the Nivalis 01, Vesper GT or Rook RS, tune it in the garage and race five rivals over one wet neon lap of Port Meridian in 2096, with replay scrubbing and mid-race takeover, synthesized Web Audio engines and real-time wet-asphalt reflections."
+author: ntvrli-app
+repo:
+  url: https://github.com/ntvrli-app/after-rain-meridian
+play:
+  url: https://after-rain-astra.taahirbhamjee.workers.dev/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/ntvrli-app--after-rain-meridian--web/cover.webp
+  preview: media/ntvrli-app--after-rain-meridian--web/preview.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - racing
+  - driving
+  - webaudio
+  - procedural
+  - shaders
+  - single-player
+  - touch
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "Repository description says built with Astra 6.3; README credits state 'Competition development with Astra 6.3'. CSP frame-ancestors only allows self and astra-games.ycombinator.com, so the game cannot be embedded on stubhall.com (embeddable: false)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-29
+  published_at: 2026-12-28

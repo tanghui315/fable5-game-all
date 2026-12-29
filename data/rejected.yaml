@@ -474,3 +474,11 @@
   reason: policy
   note: "3D 地球图集前端国家列表（countryIds）将台湾列为独立国家条目，触及中国涉政红线，已移除并永久拒收。"
   date: 2026-12-29
+- repo: https://github.com/Its-Choudhary/jodhpur-block-city
+  reason: no-evidence
+  note: "Jodhpur Block City 网页游戏，但仓库 README 与 CLAUDE.md 仅称使用 Claude Code / 让 Claude 修改，未给出具体模型及版本号（L1 不足）。"
+  date: 2026-12-29
+- repo: https://github.com/KrickmanC/Las-Vegas-Grand-Prix
+  reason: ip-clone
+  note: "以拉斯维加斯大奖赛围场为卖点的 F1 头盔镜头复刻，直接使用 F1/车队商标与真实赛事转播画面素材，并公开搬运原始 YouTube 录像，涉及商业体育 IP 与版权素材。"
+  date: 2026-12-29

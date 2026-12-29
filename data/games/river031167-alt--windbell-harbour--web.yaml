@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: river031167-alt--windbell-harbour--web
+slug: windbell-harbour
+kind: game
+status: published
+title:
+  zh: "海之记忆 · 风铃港"
+  en: "Sea of Memories: Windbell Harbour"
+summary:
+  zh: "由 GPT-6.3 Astra 在 Codex 中以 Three.js 制作的双语 3D 冒险：帮三花猫乘纸船驶入玻璃球里的冬日港湾，按节奏敲击玻璃，跟随银色小鱼寻找星星与月亮，摇响风铃并集齐七颗星回家。包含实时 3D 小镇、程序化烟花的互动与合成音效。"
+  en: "A bilingual 3D Three.js adventure built with GPT-6.3 Astra in Codex: sail a calico cat's paper boat into a winter harbour inside a glass sphere, knock out rhythms on the glass, follow a silver fish to gather stars and the moon, ring the bell and bring seven stars home. Features a real-time 3D town, interactive fireworks and synthesized sound."
+author: river031167-alt
+repo:
+  url: https://github.com/river031167-alt/windbell-harbour
+  license: MIT
+play:
+  url: https://river031167-alt.github.io/windbell-harbour/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/river031167-alt--windbell-harbour--web/cover.webp
+genre: adventure
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - puzzle
+  - atmospheric
+  - webaudio
+  - procedural
+  - mobile
+  - touch
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "Repository README states it was developed with GPT-6.3 Astra in Codex; the MIT-licensed site publishes its prompts and illustrated process notes."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-29
+  published_at: 2026-12-29

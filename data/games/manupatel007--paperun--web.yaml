@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: manupatel007--paperun--web
+slug: paperun
+kind: game
+status: published
+title:
+  zh: "Paperun · 晨间送报摩托"
+  en: "Paperun: Morning Delivery"
+summary:
+  zh: "由 Astra 6.3 制作的 3D 街机送报游戏：骑摩托穿行在清晨的印度街区，在绿灯时点击或按空格加速、向上滑动做特技，把报纸准确送到订户手中并刷新最高分。"
+  en: "A 3D arcade newspaper-delivery game built with Astra 6.3: ride a motorcycle through sunlit Indian streets, tap or press Space on green lights and swipe up for tricks while delivering papers to subscribers and chasing a high score."
+author: manupatel007
+repo:
+  url: https://github.com/manupatel007/paperun
+  license: MIT
+play:
+  url: https://manupatel007.github.io/paperun/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/manupatel007--paperun--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - arcade
+  - racing
+  - single-player
+  - mobile
+  - touch
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "Repository description states 'A fun game built with Astra 6.3'; the MIT-licensed live build is a playable 3D browser game."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-29
+  published_at: 2026-12-27
