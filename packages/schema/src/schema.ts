@@ -42,6 +42,7 @@ export const RejectedReasonSchema = z.enum([
   'malicious',
   'duplicate',
   'author-optout',
+  'policy',
 ]);
 export const HealthStatusSchema = z.enum(['ok', 'broken', 'unknown']);
 

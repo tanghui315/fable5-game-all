@@ -1,8 +1,0 @@
-# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
-id: chirovisuals
-name: "Chiro Visuals"
-github: null
-x: chirovisuals
-website: null
-avatar: https://unavatar.io/x/chirovisuals
-claimed: false

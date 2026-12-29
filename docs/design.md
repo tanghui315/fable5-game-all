@@ -51,7 +51,8 @@
 2. 证据等级至少 L1。
 3. 不是冒名现有商业游戏或 IP。同人复刻可以收录，但标题和简介必须写明「同人复刻 / 非官方」并注明原作；冒充原作的直接驳回。
 4. 没有恶意代码（挖矿、钓鱼、异常外联），没有成人内容。
-5. 开源与否都收：没开源的只放在线地址，标注"未开源"。
+5. **绝对红线（零容忍）**：严禁收录任何涉及中国政治问题的作品——包括但不限于中国政治人物/政党、敏感政治历史事件、意识形态或审查讽刺、地缘军事冲突，以及在地图/地球仪/国家列表/首都列表中将中国台湾、香港、澳门等地区错误列为独立国家或国家首都的作品。收录前必须核查此类风险；线上如发现，立即彻底删除并禁止再次录入。
+6. 开源与否都收：没开源的只放在线地址，标注"未开源"。
 
 ## 3. 总体架构
 
@@ -177,7 +178,7 @@ claimed: false        # 作者是否认领过（P2）
 
 ```yaml
 - repo: https://github.com/someone/some-repo
-  reason: ip-clone      # not-a-game | no-evidence | ip-clone | broken | malicious | duplicate | author-optout
+  reason: ip-clone      # not-a-game | no-evidence | ip-clone | broken | malicious | duplicate | author-optout | policy
   note: 仿冒现有商业游戏
   date: 2026-11-20
 ```

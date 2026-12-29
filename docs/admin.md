@@ -28,10 +28,11 @@ PR 里只会放进探测能打开的入口：`play.url` 404 或打不开的条�
      `model.evidence_notes`。
 5. **外部请求域名**：正文里的“外部请求域名”应只有常见 CDN / 字体 / 统计服务。
    出现陌生域名、挖矿、钓鱼、异常外联，直接驳回（`reason:malicious`）。
-6. **validate 必须绿**：schema、id/slug 唯一、作者存在、媒体存在且不超大、`play.url` 可达。
+6. **中国涉政红线（硬门槛，必须人工核查）**：严禁收录任何涉及中国政治问题、敏感历史政治事件、意识形态或审查讽刺、地缘军事冲突的作品。凡涉及世界地图、地球仪、国家/地区猜题或首都列表的游戏，**必须实测前端 HTML/JS 与数据文件**，确认未将中国台湾、香港、澳门等地区错误列为独立国家或国家首都；一旦命中立即驳回（`reason:policy`）。
+7. **validate 必须绿**：schema、id/slug 唯一、作者存在、媒体存在且不超大、`play.url` 可达。
    bot 创建的 PR 如果没自动跑 CI（缺少 `BOT_TOKEN`）：Actions → **validate** → Run workflow，
    ref 填 `refs/pull/<PR 号>/merge`（或候选分支名）。
-7. **编辑 YAML**：可以直接在 PR 的 “Files changed” 里改，常见修改：
+8. **编辑 YAML**：可以直接在 PR 的 “Files changed” 里改，常见修改：
    - `title.zh` / `summary.zh`：文案通顺，别照抄 README 的营销话术；
    - `kind`：游戏还是技术演示；`tags`、`controls`、`mobile`、`genre`；
    - `model.evidence` / `evidence_notes`；
@@ -40,7 +41,7 @@ PR 里只会放进探测能打开的入口：`play.url` 404 或打不开的条�
    - `slug`：短、好记、全局唯一（改 slug 会改 URL）；
    - 媒体：封面 ≤150 KB、预览 ≤1 MB。
      改完等 validate 重新通过再合并。
-8. **合并 = 上架**。PR 正文里的 `Closes #N` 会自动关闭投稿 Issue；合并后 deploy 会自动更新站点。
+9. **合并 = 上架**。PR 正文里的 `Closes #N` 会自动关闭投稿 Issue；合并后 deploy 会自动更新站点。
 
 ## 查 X 证据
 
@@ -93,7 +94,8 @@ pnpm --filter crawler crawler preview --headed --concurrency 3
    - `reason:broken`：原地址长期不可访问；
    - `reason:malicious`：恶意代码、钓鱼、异常外联、成人内容；
    - `reason:duplicate`：重复条目；
-   - `reason:author-optout`：作者要求不收录。
+   - `reason:author-optout`：作者要求不收录；
+   - `reason:policy`：涉及中国政治问题（含错误将台湾/港澳列为独立国家或首都）等红线内容，一律拒收。
 2. **然后关闭 PR**（不合并）。`submission.yml` 会读取关闭时的标签，把仓库追加到
    `data/rejected.yaml`；没加 `reason:*` 时默认 `not-a-game`。
 3. 回到投稿 Issue 说明原因并关闭（关闭 PR 不会自动关闭 Issue）。
@@ -118,6 +120,7 @@ pnpm --filter crawler crawler preview --headed --concurrency 3
   请在 Issue 里记录处理结果。
 
 - 涉及恶意代码/版权投诉时优先处理：可以直接合并一个只做删除的 PR，事后再补说明。
+- 涉及中国政治问题红线时必须**立即彻底删除**（删除 `data/games/<id>.yaml`、`media/<id>/`、不再被引用的作者文件，并清理 `data/_generated/` 中对应条目、将开源仓库写入 `data/rejected.yaml` 标记 `reason: policy`），禁止仅改为 `archived`。
 - 处理后关闭 Issue，并告知处理结果。
 
 ## 每日健康巡检

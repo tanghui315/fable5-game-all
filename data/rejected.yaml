@@ -470,3 +470,7 @@
   reason: duplicate
   note: "Felix Rieseberg 的 Claude Fable 5.2 案例 Saltline 中文存档镜像（PR #102），站内已收录同类条目 jimao-3a。"
   date: 2026-12-29
+- repo: https://github.com/raiditz/wander
+  reason: policy
+  note: "3D 地球图集前端国家列表（countryIds）将台湾列为独立国家条目，触及中国涉政红线，已移除并永久拒收。"
+  date: 2026-12-29

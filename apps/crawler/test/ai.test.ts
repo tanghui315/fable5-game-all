@@ -59,6 +59,29 @@ describe('reviewEntry without AI', () => {
     );
     expect(outcome.review.kind).toBe('demo');
   });
+
+  it('flags explicit China-political content under the hard gate', async () => {
+    const outcome = await reviewEntry(
+      context({
+        description: 'A satire game about social credit and the Great Firewall.',
+        readme: 'Built with Fable 5.2.',
+      }),
+      { useAi: false, aiConfig },
+    );
+    expect(outcome.review.risks.some((r) => r.includes('[HARD-GATE:CHINA-POLITICS]'))).toBe(true);
+  });
+
+  it('flags world-map, country, and capital-list games for manual JS inspection', async () => {
+    const outcome = await reviewEntry(
+      context({
+        description: 'An interactive world map atlas to explore countries and capitals.',
+        readme: 'Built with Fable 5.2.',
+      }),
+      { useAi: false, aiConfig },
+    );
+    expect(outcome.review.risks.some((r) => r.includes('[HARD-GATE:CHINA-POLITICS]'))).toBe(true);
+    expect(outcome.review.risks.some((r) => r.includes('台湾/港澳'))).toBe(true);
+  });
 });
 
 describe('reviewEntry with AI', () => {
@@ -99,6 +122,7 @@ describe('reviewEntry with AI', () => {
     expect(params.model).toBe('claude-haiku-5-5');
     expect(params.tool_choice).toEqual({ type: 'tool', name: 'record_review' });
     expect(String(params.system)).toContain('UNTRUSTED DATA');
+    expect(String(params.system)).toContain('[HARD-GATE:CHINA-POLITICS]');
     expect(String((params.messages as Array<{ content: string }>)[0]?.content)).toContain(
       '<untrusted_readme>',
     );

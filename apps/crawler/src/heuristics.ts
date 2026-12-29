@@ -50,6 +50,10 @@ const GAME_WORDS =
 const SUSPICIOUS_IP =
   /\b(minecraft|mario|pokemon|zelda|doom|halo|fortnite|among us|tetris|pac-?man|sonic|star wars|marvel|disney)\b/i;
 const SUSPICIOUS_HOSTS = /(coinhive|cryptonight|miner|mining|coin-hive)/i;
+const CHINA_POLITICAL_RISK =
+  /\b(ccp|cpc|tiananmen|june\s*4|tank\s*man|cultural\s*revolution|xi\s*jinping|mao\s*zedong|falun\s*gong|dalai\s*lama|uyghur|uighur|xinjiang|south\s*china\s*sea|taiwan\s*strait|free\s*tibet|free\s*hong\s*kong|umbrella\s*movement|social\s*credit|great\s*firewall|republic\s*of\s*china)\b|(中共|共产党|天安门|六四|坦克人|文革|毛泽东|习近平|法轮功|达赖|维吾尔|新疆|台独|港独|藏独|反送中|雨伞运动|社会信用|防火墙|台海|南海冲突|中华民国|光复香港)/i;
+const WORLD_MAP_COUNTRY_RISK =
+  /\b(world\s*map|earth\s*atlas|globe|country\s*(?:quiz|list|guess\w*)|countries|capitals?|geoguess\w*)\b|(世界地图|地球仪|全球国家|国家列表|猜国家|各国首都)/i;
 
 export function detectModelName(text: string): string {
   const id = MODEL_ID.exec(text);
@@ -212,6 +216,14 @@ export function heuristicReview(context: HeuristicContext): EntryReview {
     risks.push('外部请求域名中出现疑似挖矿服务。');
   }
   if (SUSPICIOUS_IP.test(haystack)) risks.push('标题/简介疑似引用现有商业游戏 IP，请人工核对。');
+  if (CHINA_POLITICAL_RISK.test(haystack)) {
+    risks.push('[HARD-GATE:CHINA-POLITICS] 命中中国涉政敏感关键词，禁止收录，请按 reason:policy 驳回。');
+  }
+  if (WORLD_MAP_COUNTRY_RISK.test(haystack)) {
+    risks.push(
+      '[HARD-GATE:CHINA-POLITICS] 涉及世界地图/地球仪/国家或首都列表，收录前必须核查前端 JS 数据未将台湾/港澳列为独立国家或首都。',
+    );
+  }
 
   const promptUrl = pickPromptUrl(
     context.promptCandidates ?? [],

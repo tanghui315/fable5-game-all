@@ -523,13 +523,6 @@
     "embeddable": true,
     "consecutive_failures": 0
   },
-  "https://tidetown.chirostudio.xyz/": {
-    "checked_at": "2026-12-28T13:21:35.525Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
   "https://chomachomachoma.github.io/candyland_pwa/": {
     "checked_at": "2026-12-28T13:21:35.525Z",
     "status": "ok",
@@ -684,14 +677,6 @@
     "status": "ok",
     "http_status": 200,
     "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://playgeopin.netlify.app/": {
-    "checked_at": "2026-12-28T13:21:35.525Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": false,
-    "note": "X-Frame-Options: DENY",
     "consecutive_failures": 0
   },
   "https://digialpha-agency-labs.github.io/git-heist/": {
@@ -2981,13 +2966,6 @@
     "consecutive_failures": 0
   },
   "https://provascripts.github.io/Melo-Bench-Gemini-4-Neon-Effort-High/": {
-    "checked_at": "2026-12-28T13:21:35.525Z",
-    "status": "ok",
-    "http_status": 200,
-    "embeddable": true,
-    "consecutive_failures": 0
-  },
-  "https://wander-eul.pages.dev": {
     "checked_at": "2026-12-28T13:21:35.525Z",
     "status": "ok",
     "http_status": 200,

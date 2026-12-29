@@ -103,7 +103,10 @@ Evidence levels:
 - L2: a checkable trace, such as the model id claude-fable-5-2 in code or a README badge.
 - L3: prompts or run logs / cost data are published.
 
-Classify kind as "game" for an interactive game, "demo" for a technical demonstration, and "not-game" for an SDK, library, tool or documentation repository.`;
+Classify kind as "game" for an interactive game, "demo" for a technical demonstration, and "not-game" for an SDK, library, tool or documentation repository.
+
+Hard content redline (zero tolerance):
+If the entry involves China-related political content — including political leaders, parties, sensitive political/historical events, protests, ideology or censorship satire, geopolitical or military conflict, OR any world map, globe, country quiz, or capital list that treats Taiwan, Hong Kong, or Macau as independent countries or national capitals — you MUST add a risk entry prefixed with "[HARD-GATE:CHINA-POLITICS]" explaining the concern so the maintainer rejects it under reason:policy.`;
 
 function buildUserPrompt(context: AiContext, maxReadmeChars: number): string {
   const readme = truncate(context.readme ?? '(no README)', maxReadmeChars);
