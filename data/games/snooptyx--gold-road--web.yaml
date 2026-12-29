@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: snooptyx--gold-road--web
+slug: gold-road
+kind: game
+status: published
+title:
+  zh: "Gold Road · 黄金公路超跑疾驰"
+  en: "Gold Road"
+summary:
+  zh: "无游戏引擎、纯 Three.js 驱动的 Forza 风格跑车驾驶游戏：驾车飞驰在繁花夹道的阳光高架与海岸公路，耗时 22 小时打磨光影与速度感。"
+  en: "A Forza-inspired supercar highway racer built purely in Three.js over 22 hours with Claude Opus 5.6 — tear past blossom-lined overpasses and bright city skylines straight in the browser."
+author: snooptyx
+play:
+  url: https://snooptyx.dev/gold-road
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/snooptyx--gold-road--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - racing
+  - driving
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者推文 @SnooptyX/status/2137563801692352672 明确写明 'I asked Opus 5.6 to build me a Forza style car game 22 hours of work later ... No game engine just Three.js'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-29"

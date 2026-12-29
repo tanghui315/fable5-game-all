@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: 0xnickonchain
+name: nick can't code
+github: null
+x: 0xnickonchain
+website: null
+avatar: https://pbs.twimg.com/profile_images/2135627280164761600/3UqKFs1J_200x200.png
+claimed: false

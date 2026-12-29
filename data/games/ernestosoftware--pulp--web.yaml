@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ernestosoftware--pulp--web
+slug: pulp
+kind: game
+status: published
+title:
+  zh: "PULP · 写实 3D 挥刀切水果"
+  en: "PULP"
+summary:
+  zh: "Claude Opus 5.6 两小时打造的写实风格第一人称 3D 切水果街机：挥动鼠标操纵武士刀斩开迎面飞来的西瓜与鲜果，Juice 溅射与打击感拉满。"
+  en: "A hyper-realistic first-person 3D fruit-slicing arcade game built by Claude Opus 5.6 in two hours — swing the katana with your mouse to cleave incoming melons and fruit in mid-air."
+author: ernestosoftware
+play:
+  url: https://playpulp.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ernestosoftware--pulp--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - arcade
+  - casual
+  - first-person
+  - single-player
+controls:
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者推文 @ErnestoSOFTWARE/status/2137324680964956385 写明 'I asked Opus 5.6 to build me a hyperrealistic Fruit Ninja game in only 2 hours'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-28"

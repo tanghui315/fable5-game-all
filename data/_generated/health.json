@@ -4250,5 +4250,173 @@
     "http_status": 200,
     "embeddable": false,
     "consecutive_failures": 0
+  },
+  "https://lab.edizegemercan.com/play/nobody/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sam1983aing.github.io/minamo-house/opus-5-6/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sam1983aing.github.io/minamo-house/astra-6-3/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sam1983aing.github.io/ticket-tear/fable/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ammosu.github.io/procedural-face-lab/opus/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rift.loreandlag.com/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://astronomer-alkor.github.io/toy-dam/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://jeantimex.github.io/Intertidal/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://lambo.qwinty.my/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://yashpatel-py.github.io/beat-me/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://gerardreyes.github.io/devils-corner-marilaque/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sofiacity.pages.dev/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://wrongwaychicken.ohscene.com/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://flight-simulator-game.antonmos25.workers.dev/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kalaanakonda.github.io/descenso/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://highpass.alexmichael.net/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://fjord-city.kviskr.workers.dev/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://atlasscales.app/play/breakwater/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://playpulp.vercel.app/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tidecrest-ride.vercel.app/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://castle-siege-ochre.vercel.app/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://snooptyx.dev/gold-road": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://luohua-phz.pages.dev/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rezait00.github.io/sitting-up/": {
+    "checked_at": "2026-12-29T03:01:59.465Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

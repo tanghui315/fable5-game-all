@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: loreandlag--rift-downhill--web
+slug: rift-downhill
+kind: game
+status: published
+title:
+  zh: "Rift Downhill · 裂隙速降山地车"
+  en: "Rift Downhill"
+summary:
+  zh: "从零手写 WebGPU + WGSL 引擎的硬核对抗速降山地车游戏：8 名车手同台、三座山地赛道、拳脚对抗、腾空特技、氮气与最高 8 人联机房间，模型以代码在 Blender 中生成。"
+  en: "Contact downhill mountain-bike racing built on a scratch TypeScript + WebGPU/WGSL engine with eight riders, three mountains, punches, kicks, tricks, turbo, and online rooms up to 8 players."
+author: loreandlag
+repo:
+  url: https://github.com/loreandlag/rift-downhill
+  license: MIT
+play:
+  url: https://rift.loreandlag.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/loreandlag--rift-downhill--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - webgpu
+  - racing
+  - sports
+  - multiplayer
+  - procedural
+  - gamepad
+controls:
+  - keyboard
+  - gamepad
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库描述写明 'Contact downhill mountain bike racing in the browser, on a WebGPU engine written from scratch, with online rooms. Built with Claude Opus 5.6.'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-29"

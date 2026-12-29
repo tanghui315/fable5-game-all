@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: suriadesign
+name: Yogi Suria
+github: null
+x: suriadesign
+website: null
+avatar: https://pbs.twimg.com/profile_images/2069218465169498112/1HVW00Nj_200x200.jpg
+claimed: false

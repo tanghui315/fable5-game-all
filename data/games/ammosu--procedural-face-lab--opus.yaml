@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ammosu--procedural-face-lab--opus
+slug: procedural-face-opus
+kind: demo
+status: published
+title:
+  zh: "无名氏 · 人像实验室（Claude Opus 5.6）"
+  en: "Procedural Face Lab: Nameless (Opus 5.6)"
+summary:
+  zh: "作者复刻 Ediz 互动人像题目的 Claude Opus 5.6 独立实现：纯代码 WebGL2 实时生成可捏脸、泼水、吹风机与手电筒交互的真人头模，支持 8–90 岁与冷热状态切换，并附与 Codex Forma II 的校准评测。"
+  en: "A standalone procedural WebGL2 portrait built by Claude Opus 5.6 in Claude Code for the interactive face benchmark: pinch cheeks, splash water, test a hair dryer or flashlight, scrub age 8–90, and toggle heat/cold."
+author: ammosu
+repo:
+  url: https://github.com/ammosu/procedural-face-lab
+  path: opus
+play:
+  url: https://ammosu.github.io/procedural-face-lab/opus/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ammosu--procedural-face-lab--opus/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgl
+  - procedural
+  - shaders
+  - physics
+  - single-file
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "仓库 comparison/Report.md 披露 Claude Code 两段运行回传 claude-opus-5-6，累计 21,648 秒（6 小时 01 分）、1,827 次工具调用，并公开完整 protocol.md 与对照数据。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/ammosu/procedural-face-lab/blob/main/comparison/protocol.md
+  duration_min: 361
+  turns: 1827
+  notes: "21,648 s (6h01m) across two sessions, 1,827 tool calls; benchmarked against Codex Forma II."
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-29"

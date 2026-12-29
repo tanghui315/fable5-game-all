@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: suriadesign--descenso--web
+slug: descenso
+kind: game
+status: published
+title:
+  zh: "Descenso · 雪山群车速降赛"
+  en: "Descenso"
+summary:
+  zh: "节奏明快的 3D 山地车群竞速游戏：在新增积雪赛道 Glaciar Blanco 与大批车手肩并肩俯冲下山，由 Claude Opus 5.6 约一小时构建。"
+  en: "A brisk 3D downhill mountain-bike mass-start racer set on a snowy Glaciar Blanco course, built by Claude Opus 5.6 in about an hour."
+author: suriadesign
+play:
+  url: https://kalaanakonda.github.io/descenso/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/suriadesign--descenso--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - racing
+  - sports
+  - arcade
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者推文 @suriadesign/status/2137204747455402114 写明 'asked Opus 5.6 for a snow level, it cooked for an hour and made this'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-28"

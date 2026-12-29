@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: aantonov--sofia-city--web
+slug: sofia-city
+kind: game
+status: published
+title:
+  zh: "Sofia City · 索非亚开放世界"
+  en: "Sofia City"
+summary:
+  zh: "以保加利亚首都索非亚为蓝本的 GTA 风格浏览器开放世界：可步行、驾车、偷开有轨电车或无轨电车、驾马车、撸流浪狗、看德比球赛（页脚标注由 Raycast Agents、Opus 5.6 与 Astra 6.3 协同构建）。"
+  en: "A GTA-style open-world browser game set in Sofia: walk or drive the streets, commandeer a tram or trolleybus, ride a horse cart, pet stray dogs, or catch the derby (built with Raycast Agents, Opus 5.6, and Astra 6.3)."
+author: aantonov
+play:
+  url: https://sofiacity.pages.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/aantonov--sofia-city--web/cover.webp
+genre: adventure
+tags:
+  - 3d
+  - open-world
+  - driving
+  - sandbox
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "线上页面页脚明确标注 'Raycast Agents, Opus 5.6 and Astra 6.3'；按主推协同构建归档于 opus-5.6，作者推文 @aantonov_/status/2137514196262597049。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-29"

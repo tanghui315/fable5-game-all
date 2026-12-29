@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: gkxspace
+name: 余温
+github: null
+x: gkxspace
+website: null
+avatar: https://pbs.twimg.com/profile_images/1952432952928784384/k7SIkQ7I_200x200.jpg
+claimed: false

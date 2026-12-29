@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mrandy--fjord-city--web
+slug: fjord-city
+kind: game
+status: published
+title:
+  zh: "Fjord City · 奥斯陆海滨 FPS"
+  en: "Fjord City"
+summary:
+  zh: "一夜之间复刻奥斯陆市中心滨海街区的 3D 第一人称射击游戏，基于 Claude Opus 5.6 与 Three.js 构建，包含装甲载具、海岸建筑与任务关卡。"
+  en: "A Three.js first-person shooter recreating downtown Oslo's waterfront in one night with Claude Opus 5.6, featuring armored vehicles, recognizable coastal architecture, and mission objectives."
+author: mrandy
+play:
+  url: https://fjord-city.kviskr.workers.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mrandy--fjord-city--web/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - threejs
+  - shooter
+  - first-person
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者推文 @MrAndy/status/2137215522223620296 写明 'cloned downtown Oslo as a first-person shooter in one night. Made with Opus 5.6 and @threejs'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-28"

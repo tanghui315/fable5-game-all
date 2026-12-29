@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ektelligence--tidecrest--web
+slug: tidecrest
+kind: game
+status: published
+title:
+  zh: "Tidecrest · 悬崖海岛单车竞速"
+  en: "Tidecrest"
+summary:
+  zh: "沿着火山口海岛的悬崖盘山道与热气球天空俯冲冲向灯塔，可选择冒险飞跃断崖或贴着外侧弯道超越红衣对手。"
+  en: "Race a rival rider in red down a caldera island cliffside toward the lighthouse — take the risky jump shortcut or carve the winding coastal road underneath drifting hot-air balloons."
+author: ektelligence
+play:
+  url: https://tidecrest-ride.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ektelligence--tidecrest--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - racing
+  - arcade
+  - sports
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者推文 @ektelligence/status/2137214749595324881 明确写明 'asked opus 5.6 to recreate how my dad claims he cycled to school'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-28"

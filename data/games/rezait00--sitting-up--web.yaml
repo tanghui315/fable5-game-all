@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rezait00--sitting-up--web
+slug: sitting-up
+kind: game
+status: published
+title:
+  zh: "Sitting Up · 写实卧室恐怖探索"
+  en: "Sitting Up"
+summary:
+  zh: "暖灯走廊与复古座钟营造压迫感的浏览器写实恐怖游戏，由 5 个 Opus 5.6 与 5 个 GPT-6.3 Astra 共 10 个 Agent 协作构建。"
+  en: "A photorealistic browser horror game set inside a dim, wood-paneled home with warm hallway sconces and an antique clock — built collaboratively by 10 agents (5 Claude Opus 5.6 and 5 GPT-6.3 Astra)."
+author: rezait00
+play:
+  url: https://rezait00.github.io/sitting-up/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rezait00--sitting-up--web/cover.webp
+genre: horror
+tags:
+  - 3d
+  - horror
+  - first-person
+  - atmospheric
+  - lighting
+  - single-player
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者推文 @RezAIT00/status/2137562199254348281 明确写明 '10 agents built this, 5 Astra, 5 Opus'；按双旗舰协作归档于 opus-5.6。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-29"

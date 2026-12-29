@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: gerardreyes--devils-corner-marilaque--web
+slug: devils-corner-marilaque
+kind: game
+status: published
+title:
+  zh: "Devil's Corner: Marilaque · 魔鬼弯压弯摩托"
+  en: "Devil's Corner: Marilaque"
+summary:
+  zh: "以菲律宾 Marilaque 山路「魔鬼弯」为灵感的 3D 摩托压弯街机游戏：把倾角压在绿色区间内，过浅冲出弯道、过深轮胎打滑，兼顾触屏与键盘。"
+  en: "A 3D motorcycle corner-banking arcade game inspired by Marilaque's Devil's Corner: lean inside the green sweet spot or risk running wide or losing grip, built for both touch and keyboard."
+author: gerardreyes
+repo:
+  url: https://github.com/gerardreyes/devils-corner-marilaque
+play:
+  url: https://gerardreyes.github.io/devils-corner-marilaque/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/gerardreyes--devils-corner-marilaque--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - racing
+  - arcade
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库描述与 README 均写明 'Made by Talentless Prompt with Claude Opus 5.6'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-28"

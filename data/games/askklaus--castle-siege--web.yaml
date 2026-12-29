@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: askklaus--castle-siege--web
+slug: castle-siege
+kind: game
+status: published
+title:
+  zh: "Castle Siege · 昼夜筑塔守城战"
+  en: "Castle Siege"
+summary:
+  zh: "由 7 个 Claude Opus 5.6 Agent 在 4 小时内协作打造的 Three.js 攻城塔防：白昼修筑城防箭塔，入夜吹响号角并用闪电与陨石击退攀墙攻城的敌军。"
+  en: "A Three.js castle-defense game built in under 4 hours by a swarm of 7 Claude Opus 5.6 agents: fortify your bailey with towers by day, then sound the horn and repel siege ladders with lightning and meteors at night."
+author: askklaus
+play:
+  url: https://castle-siege-ochre.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/askklaus--castle-siege--web/cover.webp
+genre: strategy
+tags:
+  - 3d
+  - threejs
+  - strategy
+  - action
+  - single-player
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者推文 @askKlaus/status/2137168091691823320 明确写明 'under 4 hours and a swarm of 7 opus agents later, it made this CASTLE SIEGE'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-28"

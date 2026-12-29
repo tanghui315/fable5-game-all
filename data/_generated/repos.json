@@ -2352,5 +2352,59 @@
     "last_commit": "2026-12-28T11:32:42Z",
     "alive": true,
     "checked_at": "2026-12-28T13:30:00.000Z"
+  },
+  "https://github.com/EddizEge/nobody": {
+    "stars": 644,
+    "last_commit": "2026-12-28T08:20:02Z",
+    "alive": true,
+    "checked_at": "2026-12-29T03:01:59.465Z"
+  },
+  "https://github.com/sam1983aing/minamo-house": {
+    "stars": 0,
+    "last_commit": "2026-12-26T20:44:54Z",
+    "alive": true,
+    "checked_at": "2026-12-29T03:01:59.465Z"
+  },
+  "https://github.com/ammosu/procedural-face-lab": {
+    "stars": 0,
+    "last_commit": "2026-12-29T00:46:13Z",
+    "alive": true,
+    "checked_at": "2026-12-29T03:01:59.465Z"
+  },
+  "https://github.com/loreandlag/rift-downhill": {
+    "stars": 1,
+    "last_commit": "2026-12-29T00:06:13Z",
+    "alive": true,
+    "checked_at": "2026-12-29T03:01:59.465Z"
+  },
+  "https://github.com/astronomer-alkor/toy-dam": {
+    "stars": 0,
+    "last_commit": "2026-12-28T19:49:04Z",
+    "alive": true,
+    "checked_at": "2026-12-29T03:01:59.465Z"
+  },
+  "https://github.com/jeantimex/Intertidal": {
+    "stars": 52,
+    "last_commit": "2026-12-28T17:41:17Z",
+    "alive": true,
+    "checked_at": "2026-12-29T03:01:59.465Z"
+  },
+  "https://github.com/Qwinty/aventador-svj-webgpu": {
+    "stars": 5,
+    "last_commit": "2026-12-28T18:10:06Z",
+    "alive": true,
+    "checked_at": "2026-12-29T03:01:59.465Z"
+  },
+  "https://github.com/yashpatel-py/beat-me": {
+    "stars": 1,
+    "last_commit": "2026-12-28T02:14:36Z",
+    "alive": true,
+    "checked_at": "2026-12-29T03:01:59.465Z"
+  },
+  "https://github.com/gerardreyes/devils-corner-marilaque": {
+    "stars": 0,
+    "last_commit": "2026-12-28T13:59:54Z",
+    "alive": true,
+    "checked_at": "2026-12-29T03:01:59.465Z"
   }
 }

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: atlastwts
+name: Atlas
+github: null
+x: atlastwts
+website: null
+avatar: https://pbs.twimg.com/profile_images/2131827796737478656/nuepBk19_200x200.jpg
+claimed: false

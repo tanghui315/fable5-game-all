@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: qwinty
+name: Maxim Esipov
+github: Qwinty
+x: QwintyM
+website: https://qwinty.my
+avatar: https://avatars.githubusercontent.com/u/61796844?v=4
+claimed: false

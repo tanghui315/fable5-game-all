@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sam1983aing--minamo-house--opus-5-6
+slug: minamo-house-opus
+kind: demo
+status: published
+title:
+  zh: "Minamo House · 水面居日式住宅（Opus 5.6 精修版）"
+  en: "Minamo House (Opus 5.6)"
+summary:
+  zh: "从平面户型图滚动升起一座 20 多间房间与庭院的纯代码 Three.js 日式住宅：零照片零外部模型，先由 GPT-6.3 Astra 搭建并打磨，再由 Claude Opus 5.6 接手精修细节。"
+  en: "Scroll to raise a 20-room Japanese house and garden directly out of a flat floor plan in pure procedural Three.js — built and polished first by GPT-6.3 Astra, then refined for detail by Claude Opus 5.6."
+author: sam1983aing
+repo:
+  url: https://github.com/sam1983aing/minamo-house
+  path: opus-5-6
+  license: MIT
+play:
+  url: https://sam1983aing.github.io/minamo-house/opus-5-6/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sam1983aing--minamo-house--opus-5-6/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - procedural
+  - model-duel
+  - architecture
+  - atmospheric
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库 README 与 detail-sheet.html 明确记录 GPT-6.3 Astra 先行构建打磨、Claude Opus 5.6 接手精修，并同步提供两版源码与在线页面。"
+generation:
+  prompt_url: https://sam1983aing.github.io/minamo-house/detail-sheet.html
+  notes: "Refined copy by Claude Opus 5.6 starting from GPT-6.3 Astra's polished Three.js house."
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-28"

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: qwinty--aventador-svj-webgpu--web
+slug: aventador-svj
+kind: demo
+status: published
+title:
+  zh: "Lamborghini Aventador SVJ · 零素材 WebGPU 整车"
+  en: "Lamborghini Aventador SVJ (WebGPU)"
+summary:
+  zh: "Rust + WGSL + TypeScript 纯代码实时生成兰博基尼 Aventador SVJ：无外部 3D 模型、贴图与音频采样，可开关剪刀门、卸下车身观看 V12 与 7 速变速箱慢动作运转并启动合成声浪。"
+  en: "A zero-asset Lamborghini Aventador SVJ computed live in Rust, WGSL, and TypeScript — open the scissor doors, strip the body off to inspect the working V12 engine and 7-speed gearbox, and rev synthesized audio."
+author: qwinty
+repo:
+  url: https://github.com/Qwinty/aventador-svj-webgpu
+  license: MIT
+play:
+  url: https://lambo.qwinty.my/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/qwinty--aventador-svj-webgpu--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgpu
+  - procedural
+  - rust
+  - webaudio
+  - simulation
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库 README 写明 'AI agents wrote the code, mostly Claude Opus 5.6.'，作者推文 @QwintyM/status/2137590128889491771 亦确认。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-29"

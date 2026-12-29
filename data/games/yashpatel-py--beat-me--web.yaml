@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: yashpatel-py--beat-me--web
+slug: beat-me
+kind: game
+status: published
+title:
+  zh: "Beat Me · 专克玩家习惯的整蛊平台跳跃"
+  en: "Beat Me"
+summary:
+  zh: "No Bluff Builds 频道实验作品：Claude Opus 5.6 先观察作者在第一关的游玩日志，再针对操作习惯定制后续 2 关反直觉陷阱，共 3 关限时挑战。"
+  en: "A three-level troll platformer from No Bluff Builds: Claude Opus 5.6 studied logs of how the creator played each stage and crafted the next level specifically to counter their habits."
+author: yashpatel-py
+repo:
+  url: https://github.com/yashpatel-py/beat-me
+play:
+  url: https://yashpatel-py.github.io/beat-me/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/yashpatel-py--beat-me--web/cover.webp
+genre: platformer
+tags:
+  - 2d
+  - platformer
+  - arcade
+  - single-player
+  - single-file
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库描述写明 'A troll platform game Claude Opus 5.6 built to beat me, by studying how I play.'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-28"

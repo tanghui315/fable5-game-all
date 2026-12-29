@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: askklaus
+name: Klaus
+github: null
+x: askKlaus
+website: null
+avatar: https://pbs.twimg.com/profile_images/2133872123131105281/0B01n9rA_200x200.jpg
+claimed: false

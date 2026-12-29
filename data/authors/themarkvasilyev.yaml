@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: themarkvasilyev
+name: Mark Vasilyev
+github: null
+x: themarkvasilyev
+website: null
+avatar: https://pbs.twimg.com/profile_images/1934936411804712960/3qhLgsCT_200x200.jpg
+claimed: false

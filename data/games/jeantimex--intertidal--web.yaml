@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jeantimex--intertidal--web
+slug: intertidal
+kind: demo
+status: published
+title:
+  zh: "Intertidal · 潮间带实时 WebGPU 浪涌模拟"
+  en: "Intertidal"
+summary:
+  zh: "用 WebGPU 实时模拟海浪拍击玄武岩海湾：每一滴飞沫、气泡与白浪泡沫皆由 APIC/SPH 粒子即时运算而成，仓库并附带完整流体与白水渲染算法教程。"
+  en: "Real-time WebGPU water simulation of waves crashing into a basalt inlet, where every drop, bubble, and patch of foam is live-simulated using APIC/SPH solvers, accompanied by an in-depth tutorial."
+author: jeantimex
+repo:
+  url: https://github.com/jeantimex/Intertidal
+  license: MIT
+play:
+  url: https://jeantimex.github.io/Intertidal/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jeantimex--intertidal--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - webgpu
+  - water
+  - physics
+  - simulation
+  - shaders
+controls:
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者推文 @jeantimex/status/2137002722973171827 明确写明 'I asked Opus 5.6 to help me create the realtime version of it using WebGPU'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-28"

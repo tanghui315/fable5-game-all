@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: yashpatel-py
+name: Yash Patel
+github: yashpatel-py
+x: null
+website: https://yashpatel-py.github.io/
+avatar: https://avatars.githubusercontent.com/u/72184681?v=4
+claimed: false

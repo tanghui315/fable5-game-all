@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: ektelligence
+name: Ekta
+github: null
+x: ektelligence
+website: null
+avatar: https://pbs.twimg.com/profile_images/2130744325227356160/wA8F510D_200x200.jpg
+claimed: false

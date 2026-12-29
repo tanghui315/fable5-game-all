@@ -2668,3 +2668,82 @@
       note:
         zh: "粉版由 Claude Opus 5.6 耗时 4 小时完成。"
         en: "Pink build by Claude Opus 5.6 in 4 hours."
+
+- id: minamo-house-opus-5-6-vs-astra-6-3
+  title:
+    zh: "Minamo House · 水面居日式住宅：Opus 5.6 vs GPT-6.3 Astra"
+    en: "Minamo House: Claude Opus 5.6 vs GPT-6.3 Astra"
+  summary:
+    zh: "同一张日式平面户型图在纯代码 Three.js 中滚动升起 20 多间房间与庭院：零照片、零外部模型。GPT-6.3 Astra 先行搭建打磨整座住宅，再由 Claude Opus 5.6 接手精修细节，两版均已开源并支持页内直玩对比。"
+    en: "A flat floor plan rises into a walkable 20-room Japanese house and garden in pure procedural Three.js with zero photos or external models. GPT-6.3 Astra built and polished the baseline copy first, then Claude Opus 5.6 refined the details; both builds are open-source and embedded live."
+  prompt_summary:
+    zh: "用纯代码 Three.js 从一张平面图生成可滚动升起并逐间漫步的日式住宅与庭院，不得使用照片、贴图文件或外部 3D 模型。"
+    en: "Turn a flat floor plan into a walkable Japanese house and garden in pure procedural Three.js, scrolling to raise the walls room by room with no photos, image files, or downloaded 3D models."
+  prompt_url: https://sam1983aing.github.io/minamo-house/detail-sheet.html
+  repo_url: https://github.com/sam1983aing/minamo-house
+  author: sam1983aing
+  date: "2026-12-28"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: sam1983aing--minamo-house--astra-6-3
+      title:
+        zh: "Minamo House · 初建版（GPT-6.3 Astra）"
+        en: "Minamo House (GPT-6.3 Astra)"
+      play_url: https://sam1983aing.github.io/minamo-house/astra-6-3/
+      embeddable: true
+      repo_path: astra-6-3
+      note:
+        zh: "GPT-6.3 Astra 先行完成主体搭建与打磨（作者推文提及约 80 小时迭代）。"
+        en: "Initial full build and polish pass by GPT-6.3 Astra (~80h iterative build per author tweet)."
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      game_id: sam1983aing--minamo-house--opus-5-6
+      title:
+        zh: "Minamo House · 精修版（Claude Opus 5.6）"
+        en: "Minamo House (Claude Opus 5.6)"
+      play_url: https://sam1983aing.github.io/minamo-house/opus-5-6/
+      embeddable: true
+      repo_path: opus-5-6
+      note:
+        zh: "在 Astra 6.3 打磨稿基础上，由 Claude Opus 5.6 接手进一步精修光影与材质细节。"
+        en: "Detail refinement pass by Claude Opus 5.6 starting from the polished Astra 6.3 copy."
+
+- id: ticket-tear-argon-4-vs-fable-5-2
+  title:
+    zh: "Ticket Tear · 3D 演唱会撕票演示：Gemini 4 Argon vs Fable 5.2"
+    en: "Ticket Tear: Gemini 4 Argon vs Claude Fable 5.2"
+  summary:
+    zh: "同一个可弯折、翻面与撕下票根的 3D 演唱会门票交互概念：Gemini 4 Argon 在 Google Antigravity 一次生成全息烫金版，Claude Fable 5.2 则自由设计出天文台音乐会门票《Perihelion》，两版均可页内互动体验。"
+    en: "The same interactive 3D concert-ticket concept built twice: Gemini 4 Argon first-tried the holographic Verlet foil pass in Google Antigravity, while Claude Fable 5.2 freely designed its own observatory pass (Perihelion). Both run live in-page."
+  prompt_summary:
+    zh: "用 Three.js、自定义着色器与 Web Audio 实时合成制作一张可弯折、翻面并撕下票根的 3D 演唱会门票结账演示，零图片与外部音频。"
+    en: "Create an interactive 3D concert ticket checkout demo in Three.js with custom shaders and synthesized Web Audio where the user can bend, flip, and tear off the perforated stub."
+  prompt_url: https://github.com/sam1983aing/ticket-tear/blob/main/PROMPT.md
+  repo_url: https://github.com/sam1983aing/ticket-tear
+  author: sam1983aing
+  date: "2026-11-09"
+  contenders:
+    - id: gemini-4-argon
+      model: Gemini 4 Argon
+      game_id: sam1983aing--ticket-tear--web
+      title:
+        zh: "Ticket Tear · 全息票（Gemini 4 Argon）"
+        en: "Ticket Tear: Holographic Pass (Gemini 4 Argon)"
+      play_url: https://sam1983aing.github.io/ticket-tear/
+      embeddable: true
+      note:
+        zh: "Gemini 4 Argon（High）在 Google Antigravity 中一次生成，含三种箔纸配色与弹簧调试视图。"
+        en: "Built on the first try with Gemini 4 Argon (High) in Google Antigravity with three foil themes and spring debug view."
+    - id: fable-5-2
+      model: Claude Fable 5.2
+      game_id: sam1983aing--ticket-tear--fable
+      title:
+        zh: "Perihelion · 天文台门票（Claude Fable 5.2）"
+        en: "Ticket Tear: Perihelion (Claude Fable 5.2)"
+      play_url: https://sam1983aing.github.io/ticket-tear/fable/
+      embeddable: true
+      repo_path: public/fable
+      note:
+        zh: "同一概念下由 Claude Fable 5.2 自由设计的天文台音乐会门票版本。"
+        en: "Free-design observatory concert ticket created by Claude Fable 5.2 from the same idea."

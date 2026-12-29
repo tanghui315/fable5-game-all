@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: astronomer-alkor--toy-dam--web
+slug: toy-dam
+kind: game
+status: published
+title:
+  zh: "Toy Dam · 积木堤坝决堤模拟"
+  en: "Toy Dam"
+summary:
+  zh: "轻点砖墙敲出缺口，看 WebGPU 实时计算的浅水波与粒子把庭院里的玩具小镇逐一冲走：可提前拖拽摆放房屋、调节水位与开启 0.2× 慢动作回放决堤瞬间。"
+  en: "Poke bricks out of a backyard dam and watch real-time WebGPU shallow-water waves and particles sweep away a miniature toy town — rearrange houses, tune water level, or switch to 0.2x slow motion."
+author: astronomer-alkor
+repo:
+  url: https://github.com/astronomer-alkor/toy-dam
+  license: MIT
+play:
+  url: https://astronomer-alkor.github.io/toy-dam/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/astronomer-alkor--toy-dam--web/cover.webp
+genre: sandbox
+tags:
+  - 3d
+  - webgpu
+  - physics
+  - water
+  - sandbox
+  - simulation
+  - mobile
+  - touch
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "GitHub 仓库描述与 README 写明 'Shallow water plus particles on WebGPU. By Claude Opus 5.6.'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-28"

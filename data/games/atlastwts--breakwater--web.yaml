@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: atlastwts--breakwater--web
+slug: breakwater-fps
+kind: game
+status: published
+title:
+  zh: "BREAKWATER · 港口车站 5v5 射击"
+  en: "BREAKWATER"
+summary:
+  zh: "在阳光港口车站地图中展开 5v5 团队竞技的第一人称射击游戏，先拿 35 击杀获胜，由 Claude Opus 5.6 单次生成并附带完整提示词。"
+  en: "A sunny port-station 5v5 team deathmatch FPS where the first squad to 35 eliminations wins — one-shotted in the browser with Claude Opus 5.6, with the creator's exact prompt published on Atlas."
+author: atlastwts
+play:
+  url: https://atlasscales.app/play/breakwater/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/atlastwts--breakwater--web/cover.webp
+genre: shooter
+tags:
+  - 3d
+  - shooter
+  - first-person
+  - one-prompt
+  - action
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者推文 @atlastwts/status/2137498450426032341 明确写明 'OPUS 5.6 ONE SHOTTED THIS ENTIRE GAME'。"
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-29"

@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sam1983aing--minamo-house--astra-6-3
+slug: minamo-house-astra
+kind: demo
+status: published
+title:
+  zh: "Minamo House · 水面居日式住宅（GPT-6.3 Astra 初建版）"
+  en: "Minamo House (GPT-6.3 Astra)"
+summary:
+  zh: "从平面户型图滚动升起一座 20 多间房间与庭院的纯代码 Three.js 日式住宅：零照片零外部模型，由 GPT-6.3 Astra 先行完成主体构建与打磨，并与 Opus 5.6 精修版同库对比。"
+  en: "Scroll to raise a 20-room Japanese house and garden from a flat floor plan in pure procedural Three.js — initially built and polished by GPT-6.3 Astra as the baseline for the Opus 5.6 refinement pass."
+author: sam1983aing
+repo:
+  url: https://github.com/sam1983aing/minamo-house
+  path: astra-6-3
+  license: MIT
+play:
+  url: https://sam1983aing.github.io/minamo-house/astra-6-3/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sam1983aing--minamo-house--astra-6-3/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - procedural
+  - model-duel
+  - architecture
+  - atmospheric
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "GitHub 仓库 README 与作者推文 @SammmAing/status/2137313801598857529 明确记录 GPT-6.3 Astra 先行构建打磨整座住宅。"
+generation:
+  prompt_url: https://sam1983aing.github.io/minamo-house/detail-sheet.html
+  notes: "Built and polished first by GPT-6.3 Astra from a flat floor plan (~80h iterative build per author tweet)."
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-12-28"

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sam1983aing--ticket-tear--fable
+slug: ticket-tear-fable
+kind: demo
+status: published
+title:
+  zh: "Perihelion · 演唱会撕票 3D 演示（Fable 5.2 版）"
+  en: "Ticket Tear: Perihelion (Fable 5.2)"
+summary:
+  zh: "同题撕票互动演示的 Claude Fable 5.2 版本：自由设计的天文台音乐会全息门票《Perihelion》，支持弯折、翻面与撕下票根，含 Web Audio 合成撕纸音效，与 Gemini 4 Argon 版构成同题对决。"
+  en: "The Claude Fable 5.2 counterpart to Ticket Tear: an original observatory concert ticket (Perihelion) you can bend, flip, and tear off with synthesized paper-rip audio, paired against Gemini 4 Argon."
+author: sam1983aing
+repo:
+  url: https://github.com/sam1983aing/ticket-tear
+  path: public/fable
+play:
+  url: https://sam1983aing.github.io/ticket-tear/fable/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sam1983aing--ticket-tear--fable/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - physics
+  - shaders
+  - webaudio
+  - procedural
+  - model-duel
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L2
+  evidence_notes: "GitHub 仓库 README 写明 'On Nov 9, 2026 I gave Claude Fable 5.2 the same idea ... It came back with Perihelion'，源码置于 public/fable/。"
+generation:
+  prompt_url: https://github.com/sam1983aing/ticket-tear/blob/main/PROMPT.md
+  notes: "Claude Fable 5.2 free-design interpretation of the interactive 3D concert ticket concept."
+source:
+  discovered_by: manual
+  discovered_at: "2026-12-29"
+  published_at: "2026-11-09"
