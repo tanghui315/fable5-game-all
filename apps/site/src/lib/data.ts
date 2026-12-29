@@ -363,6 +363,26 @@ export function gamesByAuthor(authorId: string): GameView[] {
 export const MIN_COLLECTION_GAMES = 5;
 export const EXCLUDED_COLLECTION_TAGS = new Set(['fable', 'web']);
 export const SIMILARITY_IGNORED_TAGS = new Set(['fable', 'web']);
+export const PLAYABLE_GENRE_SLUGS = new Set([
+  'arcade',
+  'showcase',
+  'simulation',
+  'racing',
+  'puzzle',
+  'shooter',
+  'action',
+  'adventure',
+  'sandbox',
+  'strategy',
+  'driving',
+  'rpg',
+  'sports',
+  'platformer',
+  'horror',
+  'runner',
+  'experimental',
+  'fighting',
+]);
 
 export function similarGames(view: GameView, limit = 6): GameView[] {
   const excluded = new Set([view.game.id, ...sameRepoGames(view).map((other) => other.game.id)]);
@@ -409,7 +429,11 @@ export function qualifyingModels(
 export function qualifyingTags(min = MIN_COLLECTION_GAMES): { tag: string; games: GameView[] }[] {
   const byTag = new Map<string, GameView[]>();
   for (const view of listedGames()) {
-    for (const tag of new Set(view.game.tags)) {
+    const bucketKeys = new Set(view.game.tags);
+    if (view.game.genre && view.game.genre !== 'other') {
+      bucketKeys.add(view.game.genre);
+    }
+    for (const tag of bucketKeys) {
       if (EXCLUDED_COLLECTION_TAGS.has(tag)) continue;
       const list = byTag.get(tag) ?? [];
       list.push(view);
@@ -592,6 +616,10 @@ export interface ModelBenchmarkRow {
   threejsCount: number;
   webgpuCount: number;
   duelCount: number;
+  plays7d: number;
+  playsTotal: number;
+  upvotesTotal: number;
+  avgPlaysPerGame: number;
   cost: NumericDistribution | null;
   turns: NumericDistribution | null;
   duration: NumericDistribution | null;
@@ -611,6 +639,9 @@ export function modelBenchmarkSummary(min = MIN_COLLECTION_GAMES): ModelBenchmar
     let mobileCount = 0;
     let threejsCount = 0;
     let webgpuCount = 0;
+    let plays7d = 0;
+    let playsTotal = 0;
+    let upvotesTotal = 0;
     let latestDate = '';
     const tagFreq = new Map<string, number>();
 
@@ -623,6 +654,9 @@ export function modelBenchmarkSummary(min = MIN_COLLECTION_GAMES): ModelBenchmar
       if (game.mobile) mobileCount += 1;
       if (game.tags.includes('threejs')) threejsCount += 1;
       if (game.tags.includes('webgpu')) webgpuCount += 1;
+      plays7d += view.popularity?.plays_7d ?? 0;
+      playsTotal += view.popularity?.plays_total ?? 0;
+      upvotesTotal += view.popularity?.upvotes_total ?? 0;
       if (view.date > latestDate) latestDate = view.date;
       if (game.generation?.cost_usd !== undefined) costs.push(game.generation.cost_usd);
       if (game.generation?.turns !== undefined) turns.push(game.generation.turns);
@@ -650,6 +684,10 @@ export function modelBenchmarkSummary(min = MIN_COLLECTION_GAMES): ModelBenchmar
       threejsCount,
       webgpuCount,
       duelCount: duelsForModel(model).length,
+      plays7d,
+      playsTotal,
+      upvotesTotal,
+      avgPlaysPerGame: Number((playsTotal / Math.max(games.length, 1)).toFixed(1)),
       cost: summarizeNumbers(costs),
       turns: summarizeNumbers(turns),
       duration: summarizeNumbers(durations),

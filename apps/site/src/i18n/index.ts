@@ -88,6 +88,11 @@ export function comparePath(slug: string): string {
   return `/compare/${slug}/`;
 }
 
+/** Locale-neutral path for the AI models & games leaderboard page. */
+export function leaderboardPath(): string {
+  return '/leaderboard/';
+}
+
 function lookup(lang: Lang, key: string, fallback: string): string {
   const dictionary = DICTIONARIES[lang] as Record<string, string | undefined>;
   return dictionary[key] ?? fallback;

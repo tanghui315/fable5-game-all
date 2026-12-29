@@ -157,7 +157,9 @@ export default function feedsIntegration() {
             l3Count += 1;
             bucket.l3 += 1;
           }
-          for (const tag of new Set(game.tags)) {
+          const bucketKeys = new Set(game.tags);
+          if (game.genre && game.genre !== 'other') bucketKeys.add(game.genre);
+          for (const tag of bucketKeys) {
             if (EXCLUDED_COLLECTION_TAGS.has(tag)) continue;
             tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
           }
@@ -282,6 +284,7 @@ export default function feedsIntegration() {
           '## Primary Pages',
           `- [Home (EN)](${SITE}/): Browse, filter, and sort all ${listed.length} listed AI browser games`,
           `- [首页 (中文)](${SITE}/zh/): 中文版 AI 网页游戏收录首页`,
+          `- [AI Browser Games Leaderboard](${SITE}/leaderboard/): Live model rankings by builds, weekly plays, L3 receipts, and same-prompt duels`,
           `- [Model Duels](${SITE}/duels/): ${sortedDuels.length} same-prompt multi-model browser game benchmarks with live voting`,
           `- [Generation Receipts & Cost Benchmarks](${SITE}/receipts/): Aggregate cost, turns, duration stats, receipt maker and prompt links`,
           `- [About, Criteria & Sponsorship](${SITE}/about/): Inclusion criteria, L1/L2/L3 verification tiers and Game Jam partnerships`,

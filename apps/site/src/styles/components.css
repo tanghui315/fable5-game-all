@@ -1421,7 +1421,7 @@ html[data-theater="on"] .player-controls {
   padding-top: var(--space-6);
   border-top: 1px solid var(--line);
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--space-5) var(--space-6);
 }
 
@@ -1470,7 +1470,26 @@ html[data-theater="on"] .player-controls {
   font-size: 11px;
 }
 
-@media (max-width: 860px) {
+.home-dir-more {
+  color: var(--signal);
+  font-weight: 600;
+}
+
+.leaderboard-community {
+  margin-bottom: var(--space-7);
+}
+
+.leaderboard-community .home-trending {
+  margin-top: var(--space-4);
+}
+
+@media (max-width: 1024px) {
+  .home-directory {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
   .home-directory {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-5);

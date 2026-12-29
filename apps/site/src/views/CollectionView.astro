@@ -234,13 +234,13 @@ const homeHref = localePath(lang, '/');
     <p class="lede">{intro}</p>
     {
       modelComparisons.length > 0 && (
-        <div class="collection-links" aria-label={t(lang, 'collection.compareHeading', { model: label })}>
+        <nav class="collection-links" aria-label={t(lang, 'collection.compareHeading', { model: label })}>
           {modelComparisons.map((pair) => (
             <a class="tag" href={localePath(lang, comparePath(pair.slug))}>
               {modelShortName(pair.modelA)} vs {modelShortName(pair.modelB)} ({pair.duels.length})
             </a>
           ))}
-        </div>
+        </nav>
       )
     }
   </header>

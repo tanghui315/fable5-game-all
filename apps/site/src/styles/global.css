@@ -422,7 +422,8 @@ ol {
   .header-nav {
     order: 4;
     flex-basis: 100%;
-    gap: var(--space-5);
+    flex-wrap: wrap;
+    gap: 10px 16px;
     font-size: var(--text-13);
   }
 

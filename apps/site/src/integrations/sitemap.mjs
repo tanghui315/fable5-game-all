@@ -91,7 +91,9 @@ function buildLastmodMap() {
     modelCounts.set(model, (modelCounts.get(model) ?? 0) + 1);
     maxDate(modelDates, model, date);
 
-    for (const tag of new Set(game.tags)) {
+    const bucketKeys = new Set(game.tags);
+    if (game.genre && game.genre !== 'other') bucketKeys.add(game.genre);
+    for (const tag of bucketKeys) {
       if (EXCLUDED_COLLECTION_TAGS.has(tag)) continue;
       tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
       maxDate(tagDates, tag, date);
@@ -113,6 +115,8 @@ function buildLastmodMap() {
   if (siteLatest) {
     map.set('/', siteLatest);
     map.set('/zh/', siteLatest);
+    map.set('/leaderboard/', siteLatest);
+    map.set('/zh/leaderboard/', siteLatest);
   }
   if (receiptsLatest) {
     map.set('/receipts/', receiptsLatest);

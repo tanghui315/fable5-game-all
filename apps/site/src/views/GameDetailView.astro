@@ -25,7 +25,7 @@ import {
   similarGames,
   type GameView,
 } from '../lib/data';
-import { duelDetailPath, gamePath, kindLabel, localePath, modelPath, t, tagLabel, tagPath, type Lang } from '../i18n';
+import { duelDetailPath, gamePath, genreLabel, kindLabel, localePath, modelPath, t, tagLabel, tagPath, type Lang } from '../i18n';
 import { modelDisplayName, modelShortName } from '../lib/models.mjs';
 import { buildGameSearchKeywords } from '../lib/search-keywords';
 import { gameJsonLd } from '../lib/seo';
@@ -209,6 +209,22 @@ const playsSummary =
           <span class="fact-label">{t(lang, 'common.type')}</span>
           <span class="fact-value">{kindLabel(lang, game.kind)}</span>
         </p>
+        {
+          game.genre && game.genre !== 'other' && (
+            <p class="fact">
+              <span class="fact-label">{t(lang, 'common.genre')}</span>
+              <span class="fact-value">
+                {tagPages.has(game.genre) ? (
+                  <a href={localePath(lang, tagPath(game.genre))}>
+                    {genreLabel(lang, game.genre)}
+                  </a>
+                ) : (
+                  genreLabel(lang, game.genre)
+                )}
+              </span>
+            </p>
+          )
+        }
         <p class="fact">
           <span class="fact-label">{t(lang, 'common.model')}</span>
           <span class="fact-value">

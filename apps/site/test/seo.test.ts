@@ -8,9 +8,11 @@ import {
   duelDetailPath,
   duelsPath,
   gamePath,
+  leaderboardPath,
   localePath,
   modelPath,
   receiptsPath,
+  tagLabel,
   tagPath,
 } from '../src/i18n';
 import type { Duel, Game, HealthRecord } from '@fable5/schema';
@@ -42,6 +44,7 @@ import {
   duelsJsonLd,
   gameJsonLd,
   homeJsonLd,
+  leaderboardJsonLd,
   receiptsJsonLd,
   safeJsonLd,
 } from '../src/lib/seo';
@@ -77,6 +80,8 @@ describe('SEO helpers & JSON-LD', () => {
     expect(localePath('zh', comparePath('gpt-6-3-vs-fable-5-2'))).toBe(
       '/zh/compare/gpt-6-3-vs-fable-5-2/',
     );
+    expect(localePath('en', leaderboardPath())).toBe('/leaderboard/');
+    expect(localePath('zh', leaderboardPath())).toBe('/zh/leaderboard/');
     expect(localePath('en', '/rss.xml')).toBe('/rss.xml');
     expect(localePath('zh', '/rss.xml')).toBe('/zh/rss.xml');
   });
@@ -102,6 +107,12 @@ describe('SEO helpers & JSON-LD', () => {
 
     const summary = modelBenchmarkSummary();
     expect(summary.length).toBeGreaterThan(0);
+    for (const row of summary) {
+      expect(typeof row.plays7d).toBe('number');
+      expect(typeof row.playsTotal).toBe('number');
+      expect(typeof row.upvotesTotal).toBe('number');
+      expect(typeof row.avgPlaysPerGame).toBe('number');
+    }
     const comparisons = modelComparisonPairs();
     expect(comparisons.some((p) => p.slug === 'gpt-6-3-vs-fable-5-2' && p.duels.length > 0)).toBe(
       true,
@@ -147,9 +158,18 @@ describe('SEO helpers & JSON-LD', () => {
 
     const tags = qualifyingTags();
     expect(tags.length).toBeGreaterThan(0);
+    expect(tags.some((entry) => entry.tag === 'showcase')).toBe(true);
+    const arcadeBucket = tags.find((entry) => entry.tag === 'arcade');
+    const arcadeGenreOrTagCount = listedGames().filter(
+      (v) => v.game.tags.includes('arcade') || v.game.genre === 'arcade',
+    ).length;
+    expect(arcadeBucket?.games.length).toBe(arcadeGenreOrTagCount);
+    expect(tagLabel('zh', 'showcase')).toBe('技术展示');
+    expect(tagLabel('zh', 'action')).toBe('动作');
     for (const entry of tags) {
       expect(entry.games.length).toBeGreaterThanOrEqual(5);
       expect(['fable', 'web']).not.toContain(entry.tag);
+      expect(tagLabel('zh', entry.tag)).not.toBe(entry.tag);
     }
 
     const stats = receiptStats();
@@ -254,6 +274,19 @@ describe('SEO helpers & JSON-LD', () => {
       faqs: [{ question: 'Q?', answer: 'A.' }],
     });
     expect(compLd.map((item) => item['@type'])).toEqual([
+      'CollectionPage',
+      'FAQPage',
+      'BreadcrumbList',
+    ]);
+
+    const lbLd = leaderboardJsonLd('en', {
+      title: 'AI browser game leaderboard',
+      description: 'desc',
+      url: 'https://stubhall.com/leaderboard/',
+      topGames: listed.slice(0, 5),
+      faqs: [{ question: 'Q?', answer: 'A.' }],
+    });
+    expect(lbLd.map((item) => item['@type'])).toEqual([
       'CollectionPage',
       'FAQPage',
       'BreadcrumbList',

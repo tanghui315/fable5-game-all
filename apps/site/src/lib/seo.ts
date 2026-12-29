@@ -479,3 +479,35 @@ export function compareJsonLd(
     ]),
   ];
 }
+
+export function leaderboardJsonLd(
+  lang: Lang,
+  opts: {
+    title: string;
+    description: string;
+    url: string;
+    topGames: GameView[];
+    faqs: FaqEntry[];
+  },
+): JsonLdObject[] {
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      url: opts.url,
+      name: opts.title,
+      description: opts.description,
+      inLanguage: HTML_LANG[lang],
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: Math.min(opts.topGames.length, 20),
+        itemListElement: itemListElements(lang, opts.topGames, 20),
+      },
+    },
+    faqJsonLd(lang, opts.faqs),
+    breadcrumbJsonLd([
+      { name: t(lang, 'breadcrumb.home'), url: `${SITE_URL}${localePath(lang, '/')}` },
+      { name: t(lang, 'header.leaderboard'), url: opts.url },
+    ]),
+  ];
+}

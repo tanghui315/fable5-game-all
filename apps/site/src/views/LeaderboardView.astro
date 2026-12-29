@@ -1,0 +1,370 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GameCard from '../components/GameCard.astro';
+import {
+  SITE_URL,
+  allDuels,
+  formatCost,
+  formatCount,
+  gameTitle,
+  hasGenerationReceipt,
+  latestPublishedDate,
+  listedGames,
+  modelBenchmarkSummary,
+  modelComparisonPairs,
+} from '../lib/data';
+import { modelDisplayName, modelShortName, modelVendor } from '../lib/models.mjs';
+import {
+  comparePath,
+  gamePath,
+  leaderboardPath,
+  localePath,
+  modelPath,
+  t,
+  type Lang,
+} from '../i18n';
+import { leaderboardJsonLd, type FaqEntry } from '../lib/seo';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const games = listedGames();
+const modelRows = [...modelBenchmarkSummary()].sort(
+  (a, b) =>
+    b.plays7d - a.plays7d ||
+    b.playsTotal - a.playsTotal ||
+    b.count - a.count ||
+    a.model.localeCompare(b.model, 'en'),
+);
+const comparisons = modelComparisonPairs().slice(0, 12);
+const asOfDate = latestPublishedDate(games) ?? new Date().toISOString().slice(0, 10);
+const duelsCount = allDuels().length;
+const receiptsCount = games.filter(hasGenerationReceipt).length;
+const totalPlays7d = games.reduce((sum, v) => sum + (v.popularity?.plays_7d ?? 0), 0);
+const totalPlaysAll = games.reduce((sum, v) => sum + (v.popularity?.plays_total ?? 0), 0);
+
+const popularTop = [...games]
+  .filter((v) => v.popularScore > 0)
+  .sort(
+    (a, b) =>
+      b.popularScore - a.popularScore ||
+      (b.popularity?.plays_7d ?? 0) - (a.popularity?.plays_7d ?? 0) ||
+      (b.popularity?.plays_total ?? 0) - (a.popularity?.plays_total ?? 0) ||
+      b.date.localeCompare(a.date),
+  )
+  .slice(0, 12);
+
+const risingTop = [...games]
+  .filter((v) => v.risingScore > 0)
+  .sort(
+    (a, b) =>
+      b.risingScore - a.risingScore ||
+      (b.popularity?.plays_7d ?? 0) - (a.popularity?.plays_7d ?? 0),
+  )
+  .slice(0, 8);
+
+const upvotedTop = [...games]
+  .filter((v) => (v.popularity?.upvotes_total ?? 0) >= 1)
+  .sort(
+    (a, b) =>
+      (b.popularity?.upvotes_total ?? 0) - (a.popularity?.upvotes_total ?? 0) ||
+      b.popularScore - a.popularScore,
+  )
+  .slice(0, 10);
+
+const starredTop = [...games]
+  .filter((v) => (v.repoStats?.stars ?? 0) > 0)
+  .sort((a, b) => (b.repoStats?.stars ?? 0) - (a.repoStats?.stars ?? 0) || b.date.localeCompare(a.date))
+  .slice(0, 10);
+
+const title = t(lang, 'leaderboard.title');
+const description = t(lang, 'leaderboard.description');
+const canonicalUrl = `${SITE_URL}${localePath(lang, leaderboardPath())}`;
+const homeHref = localePath(lang, '/');
+
+const faqs: FaqEntry[] = [
+  { question: t(lang, 'leaderboard.faqRankQ'), answer: t(lang, 'leaderboard.faqRankA') },
+  { question: t(lang, 'leaderboard.faqDataQ'), answer: t(lang, 'leaderboard.faqDataA') },
+  { question: t(lang, 'leaderboard.faqPaidQ'), answer: t(lang, 'leaderboard.faqPaidA') },
+];
+---
+
+<BaseLayout
+  title={title}
+  seoTitle={t(lang, 'leaderboard.seoTitle')}
+  description={description}
+  lang={lang}
+  path={leaderboardPath()}
+  jsonLd={leaderboardJsonLd(lang, {
+    title,
+    description,
+    url: canonicalUrl,
+    topGames: popularTop.length > 0 ? popularTop : games.slice(0, 12),
+    faqs,
+  })}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href={homeHref}>{t(lang, 'breadcrumb.home')}</a>
+    <span aria-hidden="true">/</span>
+    <span>{t(lang, 'header.leaderboard')}</span>
+  </nav>
+
+  <header class="collection-head">
+    <h1 class="page-title">{title}</h1>
+    <p class="lede">
+      {
+        t(lang, 'leaderboard.answerLead', {
+          date: asOfDate,
+          games: formatCount(games.length, lang),
+          models: formatCount(modelRows.length, lang),
+          plays7d: formatCount(totalPlays7d, lang),
+          playsAll: formatCount(totalPlaysAll, lang),
+          receipts: formatCount(receiptsCount, lang),
+          duels: formatCount(duelsCount, lang),
+        })
+      }
+    </p>
+    <nav class="collection-links" aria-label={title}>
+      <a class="tag" href="#models">{t(lang, 'leaderboard.jumpModels')}</a>
+      {popularTop.length > 0 && <a class="tag" href="#popular">{t(lang, 'leaderboard.jumpPopular')}</a>}
+      {risingTop.length > 0 && <a class="tag" href="#rising">{t(lang, 'leaderboard.jumpRising')}</a>}
+      {(upvotedTop.length > 0 || starredTop.length > 0) && (
+        <a class="tag" href="#community">{t(lang, 'leaderboard.jumpCommunity')}</a>
+      )}
+      {comparisons.length > 0 && (
+        <a class="tag" href="#comparisons">{t(lang, 'leaderboard.jumpComparisons')}</a>
+      )}
+    </nav>
+  </header>
+
+  <section class="receipt-stats-grid" aria-label={title}>
+    <div class="receipt-stat">
+      <p class="receipt-stat-label">{t(lang, 'leaderboard.statTotalBuilds')}</p>
+      <p class="receipt-stat-value">{formatCount(games.length, lang)}</p>
+      <p class="receipt-stat-sub">{asOfDate}</p>
+    </div>
+    <div class="receipt-stat">
+      <p class="receipt-stat-label">{t(lang, 'leaderboard.statWeeklyPlays')}</p>
+      <p class="receipt-stat-value">{formatCount(totalPlays7d, lang)}</p>
+      <p class="receipt-stat-sub">{formatCount(totalPlaysAll, lang)} total</p>
+    </div>
+    <div class="receipt-stat">
+      <p class="receipt-stat-label">{t(lang, 'leaderboard.statModelsTracked')}</p>
+      <p class="receipt-stat-value">{formatCount(modelRows.length, lang)}</p>
+      <p class="receipt-stat-sub">5+ builds</p>
+    </div>
+    <div class="receipt-stat">
+      <p class="receipt-stat-label">{t(lang, 'leaderboard.statDuelsReceipts')}</p>
+      <p class="receipt-stat-value">
+        {formatCount(receiptsCount, lang)} / {formatCount(duelsCount, lang)}
+      </p>
+      <p class="receipt-stat-sub">{t(lang, 'header.receipts')} / {t(lang, 'header.duels')}</p>
+    </div>
+  </section>
+
+  <section class="receipt-table-section" id="models" aria-labelledby="lb-models-title">
+    <div class="receipt-tools-head">
+      <h2 class="section-title" id="lb-models-title">{t(lang, 'leaderboard.modelsHeading')}</h2>
+      <p class="receipt-tools-note">{t(lang, 'leaderboard.modelsNote')}</p>
+    </div>
+    <div
+      class="receipt-table-wrap"
+      tabindex="0"
+      role="region"
+      aria-labelledby="lb-models-title"
+    >
+      <table class="receipt-table">
+        <caption class="visually-hidden">{t(lang, 'leaderboard.modelsHeading')}</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colRank')}</th>
+            <th scope="col">{t(lang, 'leaderboard.colModel')}</th>
+            <th scope="col">{t(lang, 'leaderboard.colVendor')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colBuilds')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colPlays7d')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colPlaysTotal')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colUpvotes')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colMobile')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colL3')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colDuels')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colMedianCost')}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            modelRows.map((row, idx) => (
+              <tr>
+                <td class="num mono">{idx + 1}</td>
+                <th scope="row">
+                  <a class="receipt-table-game" href={localePath(lang, modelPath(row.model))}>
+                    {modelDisplayName(row.model)}
+                  </a>
+                </th>
+                <td>{modelVendor(row.model) ?? '—'}</td>
+                <td class="num mono">{formatCount(row.count, lang)}</td>
+                <td class="num mono">{formatCount(row.plays7d, lang)}</td>
+                <td class="num mono">{formatCount(row.playsTotal, lang)}</td>
+                <td class="num mono">{formatCount(row.upvotesTotal, lang)}</td>
+                <td class="num mono">{Math.round((row.mobileCount / row.count) * 100)}%</td>
+                <td class="num mono">{formatCount(row.l3Count, lang)}</td>
+                <td class="num mono">{formatCount(row.duelCount, lang)}</td>
+                <td class="num mono">{row.cost ? formatCost(row.cost.median) : '—'}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  {
+    popularTop.length > 0 && (
+      <section class="collection-popular" id="popular" aria-labelledby="lb-popular-title">
+        <div class="collection-popular-head">
+          <h2 class="section-title" id="lb-popular-title">
+            {t(lang, 'leaderboard.popularHeading')}
+          </h2>
+          <a class="home-duels-all" href={`${homeHref}?sort=popular`}>
+            {t(lang, 'leaderboard.popularAll')}
+          </a>
+        </div>
+        <div class="game-grid" data-popular-strip>
+          {popularTop.map((view) => <GameCard view={view} lang={lang} />)}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    risingTop.length > 0 && (
+      <section class="collection-popular" id="rising" aria-labelledby="lb-rising-title">
+        <div class="collection-popular-head">
+          <h2 class="section-title" id="lb-rising-title">
+            {t(lang, 'leaderboard.risingHeading')}
+          </h2>
+          <a class="home-duels-all" href={`${homeHref}?sort=rising`}>
+            {t(lang, 'leaderboard.risingAll')}
+          </a>
+        </div>
+        <div class="game-grid" data-popular-strip>
+          {risingTop.map((view) => <GameCard view={view} lang={lang} />)}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    (upvotedTop.length > 0 || starredTop.length > 0) && (
+      <section class="leaderboard-community" id="community" aria-labelledby="lb-community-title">
+        <h2 class="section-title" id="lb-community-title">
+          {t(lang, 'leaderboard.communityHeading')}
+        </h2>
+        <div class="home-trending">
+          {upvotedTop.length > 0 && (
+            <div class="home-trending-col">
+              <div class="home-trending-head">
+                <h3 class="home-trending-title">{t(lang, 'leaderboard.topUpvotedTitle')}</h3>
+              </div>
+              <ol class="home-trending-list">
+                {upvotedTop.map((view, index) => {
+                  const votes = view.popularity?.upvotes_total ?? 0;
+                  return (
+                    <li>
+                      <a class="home-trending-row" href={localePath(lang, gamePath(view.game.slug))}>
+                        <span class="trend-rank">{index + 1}</span>
+                        <span class="trend-name">{gameTitle(view, lang)}</span>
+                        <span class="trend-plays">
+                          {t(lang, votes === 1 ? 'common.upvotesOne' : 'common.upvotes', {
+                            count: formatCount(votes, lang),
+                          })}
+                        </span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
+          )}
+          {starredTop.length > 0 && (
+            <div class="home-trending-col">
+              <div class="home-trending-head">
+                <h3 class="home-trending-title">{t(lang, 'leaderboard.topStarredTitle')}</h3>
+              </div>
+              <ol class="home-trending-list">
+                {starredTop.map((view, index) => {
+                  const stars = view.repoStats?.stars ?? 0;
+                  return (
+                    <li>
+                      <a class="home-trending-row" href={localePath(lang, gamePath(view.game.slug))}>
+                        <span class="trend-rank">{index + 1}</span>
+                        <span class="trend-name">{gameTitle(view, lang)}</span>
+                        <span class="trend-plays">
+                          {t(lang, stars === 1 ? 'common.starsOne' : 'common.stars', {
+                            count: formatCount(stars, lang),
+                          })}
+                        </span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
+          )}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    comparisons.length > 0 && (
+      <section class="compare-duels-section" id="comparisons" aria-labelledby="lb-comparisons-title">
+        <h2 class="section-title" id="lb-comparisons-title">
+          {t(lang, 'leaderboard.comparisonsHeading')}
+        </h2>
+        <div class="collection-links">
+          {comparisons.map((pair) => (
+            <a class="tag" href={localePath(lang, comparePath(pair.slug))}>
+              {modelShortName(pair.modelA)} vs {modelShortName(pair.modelB)} ({pair.duels.length})
+            </a>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <section class="geo-faq" aria-labelledby="lb-faq-title">
+    <h2 class="section-title" id="lb-faq-title">{t(lang, 'leaderboard.faqTitle')}</h2>
+    <div class="geo-faq-list">
+      {faqs.map((faq) => (
+        <article class="geo-faq-item">
+          <h3>{faq.question}</h3>
+          <p>{faq.answer}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  if (finePointer.matches && !reduceMotion.matches) {
+    document.querySelectorAll<HTMLElement>('[data-preview-src]').forEach((preview) => {
+      const card = preview.closest<HTMLElement>('.game-card');
+      if (!card) return;
+      card.addEventListener('pointerenter', () => {
+        if (!preview.getAttribute('src')) {
+          const source = preview.dataset.previewSrc;
+          if (source) preview.setAttribute('src', source);
+        }
+        card.classList.add('is-previewing');
+      });
+      card.addEventListener('pointerleave', () => {
+        card.classList.remove('is-previewing');
+      });
+    });
+  }
+</script>

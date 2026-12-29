@@ -5,6 +5,7 @@ import Receipt from '../components/Receipt.astro';
 import SponsorSlot from '../components/SponsorSlot.astro';
 import FilterBar from '../components/FilterBar';
 import {
+  PLAYABLE_GENRE_SLUGS,
   allDuels,
   cardMeta,
   duelsForGame,
@@ -23,6 +24,7 @@ import {
   duelDetailPath,
   duelsPath,
   gamePath,
+  leaderboardPath,
   localePath,
   modelPath,
   receiptsPath,
@@ -41,7 +43,11 @@ const { lang } = Astro.props;
 
 const games = latestGames();
 const allModelHubs = qualifyingModels();
-const topTagHubs = qualifyingTags().slice(0, 8);
+const allTagHubs = qualifyingTags();
+const genreHubs = allTagHubs.filter((entry) => PLAYABLE_GENRE_SLUGS.has(entry.tag)).slice(0, 12);
+const techTagHubs = allTagHubs
+  .filter((entry) => !PLAYABLE_GENRE_SLUGS.has(entry.tag))
+  .slice(0, 10);
 const topComparisons = modelComparisonPairs();
 const topLedeModels = allModelHubs.slice(0, 3);
 const receiptsHref = localePath(lang, receiptsPath());
@@ -342,7 +348,7 @@ const filterStrings = buildFilterStrings(lang);
           ))}
         </div>
         {
-          (allModelHubs.length > 0 || topComparisons.length > 0 || topTagHubs.length > 0) && (
+          (allModelHubs.length > 0 || topComparisons.length > 0 || genreHubs.length > 0 || techTagHubs.length > 0) && (
             <nav class="home-directory" aria-label={t(lang, 'home.directoryLabel')}>
               {allModelHubs.length > 0 && (
                 <div class="home-dir-col">
@@ -354,6 +360,9 @@ const filterStrings = buildFilterStrings(lang);
                         <span class="home-dir-count">{entry.games.length}</span>
                       </a>
                     ))}
+                    <a class="home-dir-link home-dir-more" href={localePath(lang, leaderboardPath())}>
+                      {t(lang, 'home.leaderboardLink')}
+                    </a>
                   </div>
                 </div>
               )}
@@ -371,11 +380,24 @@ const filterStrings = buildFilterStrings(lang);
                   </div>
                 </div>
               )}
-              {topTagHubs.length > 0 && (
+              {genreHubs.length > 0 && (
+                <div class="home-dir-col">
+                  <h2 class="home-dir-heading">{t(lang, 'home.browseGenres')}</h2>
+                  <div class="home-dir-list">
+                    {genreHubs.map((entry) => (
+                      <a class="home-dir-link" href={localePath(lang, tagPath(entry.tag))}>
+                        <span>{tagLabel(lang, entry.tag)}</span>
+                        <span class="home-dir-count">{entry.games.length}</span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {techTagHubs.length > 0 && (
                 <div class="home-dir-col">
                   <h2 class="home-dir-heading">{t(lang, 'home.browseTags')}</h2>
                   <div class="home-dir-list">
-                    {topTagHubs.map((entry) => (
+                    {techTagHubs.map((entry) => (
                       <a class="home-dir-link" href={localePath(lang, tagPath(entry.tag))}>
                         <span>{tagLabel(lang, entry.tag)}</span>
                         <span class="home-dir-count">{entry.games.length}</span>
