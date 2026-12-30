@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jstar269--lbp-psp-decomp--lbp-psp-decomp
+slug: lbp-psp-decomp-decompilation-progress-bytematch
+kind: game
+status: published
+title:
+  zh: lbp-psp-decomp decompilation progress · ByteMatch
+  en: lbp-psp-decomp decompilation progress · ByteMatch
+summary:
+  zh: "Matching decompilation of LittleBigPlanet (PSP). Source only: bring your own disc; no game data, keys or compilers."
+  en: "Matching decompilation of LittleBigPlanet (PSP). Source only: bring your own disc; no game data, keys or compilers."
+author: jstar269
+repo:
+  url: https://github.com/jstar269/lbp-psp-decomp
+  path: Jstar269/lbp-psp-decomp
+  license: CC0-1.0
+play:
+  url: https://bytematch.dev/Jstar269/lbp-psp-decomp/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jstar269--lbp-psp-decomp--lbp-psp-decomp/cover.webp
+genre: arcade
+tags:
+  - allegrex
+  - decomp
+  - decompilation
+  - game-preservation
+  - gcc
+  - littlebigplanet
+  - matching-decompilation
+  - mips
+  - playstation
+  - playstation-portable
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
