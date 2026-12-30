@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: thenic95--g-force--web
+slug: g-force-alpine-valley
+kind: game
+status: published
+title:
+  zh: "G-FORCE · 阿尔卑斯过山车建造"
+  en: "G-FORCE · Alpine Valley"
+summary:
+  zh: "GPT-6.3 Astra 打造的单文件 3D 过山车建造与试乘游戏：在桌面微缩阿尔卑斯山谷中规划轨道、控制过载 G 值，再以第一视角全尺寸试乘。"
+  en: "Build a 3D roller coaster on a tabletop Alpine valley model within budget and G-force limits, then ride it at full scale. Built with GPT-6.3 Astra in Codex."
+author: thenic95
+repo:
+  url: https://github.com/thenic95/g-force
+play:
+  url: https://thenic95.github.io/g-force/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/thenic95--g-force--web/cover.webp
+genre: simulation
+tags: [3d, webgl, simulation, physics, single-file, sandbox, single-player]
+controls: [mouse, keyboard]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库描述与提交日志明确注明 Browser roller coaster game built with GPT-6.3 Astra in Codex (26-27 Dec 2026)。"
+generation:
+  tool: "Codex"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-29

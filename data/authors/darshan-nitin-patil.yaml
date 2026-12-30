@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: darshan-nitin-patil
+name: "Darshan Patil"
+github: darshan-nitin-patil
+x: null
+website: null
+avatar: https://github.com/darshan-nitin-patil.png
+claimed: false

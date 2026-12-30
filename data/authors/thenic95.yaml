@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: thenic95
+name: "Nicolas Cerny"
+github: thenic95
+x: NicolasC3rny
+website: null
+avatar: https://github.com/thenic95.png
+claimed: false

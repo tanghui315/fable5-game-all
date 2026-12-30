@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: aravhawk
+name: "Arav Jain"
+github: aravhawk
+x: aravhawk
+website: https://infiniflop.com
+avatar: https://github.com/aravhawk.png
+claimed: false

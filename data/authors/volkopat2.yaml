@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: volkopat2
+name: "volkopat2"
+github: null
+x: null
+website: https://volkopat.me/vibe/nyc-overworld
+avatar: null
+claimed: false

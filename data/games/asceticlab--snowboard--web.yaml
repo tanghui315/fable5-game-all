@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: asceticlab--snowboard--web
+slug: fall-line-snowboard
+kind: game
+status: published
+title:
+  zh: "Fall Line · 写实雪道单板滑雪"
+  en: "Fall Line"
+summary:
+  zh: "GPT-6.3 Astra 制作的 3D 单板滑雪物理模拟与实时全局光照演示：提供 4 条不同难度雪道、持久雪痕、天气与昼夜切换及 GI 对比视图。"
+  en: "A 3D snowboarding physics simulator and real-time global illumination showcase built with GPT-6.3 Astra, featuring four alpine trails, persistent snow tracks, weather toggles, and a split-screen GI comparison."
+author: asceticlab
+repo:
+  url: https://github.com/asceticlab/snowboard
+  license: MIT
+play:
+  url: https://snowboard-game-astra.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/asceticlab--snowboard--web/cover.webp
+  preview: media/asceticlab--snowboard--web/preview.webp
+genre: sports
+tags: [3d, sports, simulation, physics, snow, lighting, webgl, single-player]
+controls: [keyboard]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库公开完整 prompt.md 提示词，并注明为 Astra 6.3 生成作品。"
+generation:
+  prompt_url: "https://github.com/asceticlab/snowboard/blob/main/prompt.md"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

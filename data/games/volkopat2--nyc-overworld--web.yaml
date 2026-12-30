@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: volkopat2--nyc-overworld--web
+slug: nyc-overworld
+kind: game
+status: published
+title:
+  zh: "NYC Overworld · 1:1 曼哈顿自由漫游"
+  en: "NYC Overworld"
+summary:
+  zh: "结合 Claude Opus 5.6、GPT-6.3 Astra 与 Gemini Neon 制作的浏览器 1:1 曼哈顿卡通渲染 3D 开放世界沙盒，支持街头自由漫游、小游戏与通缉追逐机制。"
+  en: "A 1:1 free-roam Manhattan cel-shaded 3D open-world browser sandbox vibecoded with Claude Opus 5.6, GPT-6.3 Astra, and Gemini Neon, featuring city exploration, minigames, and wanted levels."
+author: volkopat2
+play:
+  url: https://nycoverworld.volkopat.me/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/volkopat2--nyc-overworld--web/cover.webp
+  preview: media/volkopat2--nyc-overworld--web/preview.webp
+genre: sandbox
+tags: [3d, pixel-art, open-world, sandbox, city, exploration, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者在 Show HN (item 51065080) 说明由 Opus 5.6、Astra 6.3 与 Neon 协作生成。"
+source:
+  discovered_by: hn
+  discovered_at: 2026-12-30
+  published_at: 2026-12-26

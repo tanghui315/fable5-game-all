@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: natenc12--perigee--web
+slug: perigee
+kind: game
+status: published
+title:
+  zh: "Perigee · 近地点潮汐解谜"
+  en: "Perigee"
+summary:
+  zh: "Claude Opus 5.6 从单条提示词耗时 56 小时独立生成的 13 章潮汐解谜冒险：你化身月亮，借真实潮汐涨落为提灯人 Ebba 辟出干路。"
+  en: "A thirteen-chapter tidal puzzle game built end-to-end by Claude Opus 5.6 from a one-shot prompt: play as the Moon and shift real tides to guide lamplighter Ebba."
+author: natenc12
+repo:
+  url: https://github.com/Natenc12/perigee
+  license: MIT
+play:
+  url: https://natenc12.github.io/perigee/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/natenc12--perigee--web/cover.webp
+  preview: media/natenc12--perigee--web/preview.webp
+genre: puzzle
+tags: [puzzle, atmospheric, narrative, one-prompt, water, cozy, single-player]
+controls: [mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README 与 docs/MAKING-OF.md 公开完整 56 小时多 Agent 运行日志（184 个 Claude Opus 5.6 Agent、24,431 次响应、预估 $2,200 成本）且提交带 Co-Authored-By: Claude Opus 5.6。"
+generation:
+  tool: "Claude Code"
+  prompt_url: "https://github.com/Natenc12/perigee/blob/main/docs/MAKING-OF.md"
+  cost_usd: 2200
+  duration_min: 3360
+  notes: "184 Claude Opus 5.6 agents across 12 rounds (24,431 responses, 44,286 tool calls, 15,730 LOC)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-29

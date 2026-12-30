@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: nathanqueme--santa-vs-everybody--web
+slug: santa-vs-everybody
+kind: game
+status: published
+title:
+  zh: "Santa vs Everybody · 圣诞老人擂台拳击"
+  en: "Santa vs Everybody"
+summary:
+  zh: "用新编程语言 Blood 与 Claude Opus 5.6 零引擎纯代码打造的 3D 圣诞拳击格斗游戏：先后迎战精灵叠罗汉、直立驯鹿和扔礼物的熊孩子，并支持自动生成击倒回放。"
+  en: "A zero-engine 3D boxing brawler written in the Blood programming language with Claude Opus 5.6: fight stacked elves, a boxing reindeer, and gift-throwing kids in a snowbound ring with shareable knockout clips."
+author: nathanqueme
+repo:
+  url: https://github.com/nathanqueme/santa-vs-everybody
+  license: MIT
+play:
+  url: https://santa-vs-everybody.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/nathanqueme--santa-vs-everybody--web/cover.webp
+  preview: media/nathanqueme--santa-vs-everybody--web/preview.webp
+genre: arcade
+tags: [3d, fighting, arcade, christmas, funny, wasm, single-file, single-player]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "作者在 Show HN (item 51041941) 说明本作使用 Blood 语言与 Claude Opus 5.6 零引擎纯代码构建，仓库 MIT 开源。"
+source:
+  discovered_by: hn
+  discovered_at: 2026-12-30
+  published_at: 2026-12-24

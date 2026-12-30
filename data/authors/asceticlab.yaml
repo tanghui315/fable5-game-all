@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: asceticlab
+name: "asceticlab"
+github: asceticlab
+x: null
+website: null
+avatar: https://github.com/asceticlab.png
+claimed: false

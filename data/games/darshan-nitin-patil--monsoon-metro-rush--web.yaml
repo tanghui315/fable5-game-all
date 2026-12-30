@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: darshan-nitin-patil--monsoon-metro-rush--web
+slug: monsoon-metro-rush
+kind: game
+status: published
+title:
+  zh: "Monsoon Metro Rush · 孟买雨季地铁跑酷"
+  en: "Monsoon Metro Rush"
+summary:
+  zh: "GPT-6.3 Astra 游戏挑战赛参赛作品：以孟买雨季通勤为主题的单文件网页跑酷街机游戏，支持键盘与触屏操作。"
+  en: "A Mumbai monsoon metro dash browser arcade runner built as an Astra 6.3 Game Builders Challenge entry, supporting keyboard and touch controls."
+author: darshan-nitin-patil
+repo:
+  url: https://github.com/darshan-nitin-patil/monsoon-metro-rush
+play:
+  url: https://darshan-nitin-patil.github.io/monsoon-metro-rush/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/darshan-nitin-patil--monsoon-metro-rush--web/cover.webp
+  preview: media/darshan-nitin-patil--monsoon-metro-rush--web/preview.webp
+genre: runner
+tags: [runner, arcade, single-file, single-player]
+controls: [keyboard, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "GitHub 仓库描述写明 Astra 6.3 Game Builders Challenge entry。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

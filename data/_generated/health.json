@@ -4455,5 +4455,61 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://natenc12.github.io/perigee/": {
+    "checked_at": "2026-12-30T09:42:57.407Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://thenic95.github.io/g-force/": {
+    "checked_at": "2026-12-30T09:42:57.407Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://stolen-arc.aravjain.dev/": {
+    "checked_at": "2026-12-30T09:42:57.407Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://snowboard-game-astra.vercel.app/": {
+    "checked_at": "2026-12-30T09:42:57.407Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://darshan-nitin-patil.github.io/monsoon-metro-rush/": {
+    "checked_at": "2026-12-30T09:42:57.407Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://santa-vs-everybody.vercel.app/": {
+    "checked_at": "2026-12-30T09:42:57.407Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://nycoverworld.volkopat.me/": {
+    "checked_at": "2026-12-30T09:42:57.407Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://emilyduet.github.io/rainy-study-room/": {
+    "checked_at": "2026-12-30T09:42:57.407Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

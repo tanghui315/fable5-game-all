@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: emilyduet--rainy-study-room--web
+slug: rainy-study-room
+kind: demo
+status: published
+title:
+  zh: "雨夜读书房 · 3D 白噪音与专注空间"
+  en: "Rainy Study Room"
+summary:
+  zh: "Claude Opus 5.6 耗时 71 分钟构建的交互式 3D 雨夜书房演示：11 路纯 Web Audio 合成环境音与窗外雨势、闪电、猫咪呼噜实时联动，零外部音频文件。"
+  en: "An interactive 3D rainy study room built by Claude Opus 5.6 in 71 minutes: 11 synthesized Web Audio ambient tracks tied live to rain intensity, lightning, a purring cat, and a focus timer with zero audio files."
+author: emilyduet
+repo:
+  url: https://github.com/emilyduet/rainy-study-room
+play:
+  url: https://emilyduet.github.io/rainy-study-room/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/emilyduet--rainy-study-room--web/cover.webp
+genre: audio-tool
+tags: [3d, cozy, atmospheric, webaudio, sound-design, interactive, single-player]
+controls: [mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README 公开完整构建实测记录（71 分 28 秒、229,228 输出 token、717 行代码），提交记录带 Co-Authored-By: Claude Opus 5.6。"
+generation:
+  tool: "Claude Code"
+  prompt_url: "https://github.com/emilyduet/rainy-study-room#readme"
+  duration_min: 71
+  notes: "71 min 28 s, 229,228 output tokens, 717 LOC, 11 Web Audio synthesized channels."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-27
