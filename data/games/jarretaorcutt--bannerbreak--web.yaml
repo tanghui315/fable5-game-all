@@ -19,6 +19,7 @@ play:
   mirror_url: null
 media:
   cover: media/jarretaorcutt--bannerbreak--web/cover.webp
+  preview: media/jarretaorcutt--bannerbreak--web/preview.webp
 genre: action
 tags:
   - 3d

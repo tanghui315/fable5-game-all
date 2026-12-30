@@ -216,6 +216,15 @@ export const zh: Record<MessageKey, string> = {
   'upvote.already': '当前浏览器已赞过该作品。',
   'upvote.postPlayHint': '刚试玩过？觉得好玩点个赞：',
 
+  'shuffle.surprise': '随机开玩',
+  'shuffle.surpriseAria': '随机跳转一款可在线试玩的 AI 游戏',
+  'shuffle.loading': '挑选中…',
+  'shuffle.nextPrefix': '下一款：',
+  'shuffle.nextShort': '换一款：',
+  'shuffle.another': '再换一款',
+  'shuffle.anotherAria': '换一个下一款游戏推荐',
+  'shuffle.announced': '下一款推荐：{title}',
+
   'author.description': '{name} 用 AI 模型生成的网页游戏。',
   'author.games': '作品',
   'author.empty': '这个作者还没有可展示的作品。',
@@ -624,6 +633,7 @@ export const zh: Record<MessageKey, string> = {
   'arena.buildLabel': '作品 {label}',
   'arena.progress': '第 {current} / {total} 组',
   'arena.roundsLabel': '已完成 {count} 轮盲投',
+  'arena.roundsLabelOne': '已完成 {count} 轮盲投',
   'arena.copyScore': '复制战绩',
   'arena.copiedScore': '已复制战绩',
   'arena.resetScore': '清空战绩',

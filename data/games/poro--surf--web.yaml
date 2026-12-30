@@ -18,6 +18,7 @@ play:
   mirror_url: null
 media:
   cover: media/poro--surf--web/cover.webp
+  preview: media/poro--surf--web/preview.webp
 genre: arcade
 tags:
   - 3d

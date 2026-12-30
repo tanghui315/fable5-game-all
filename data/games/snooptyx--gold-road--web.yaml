@@ -16,6 +16,7 @@ play:
   mirror_url: null
 media:
   cover: media/snooptyx--gold-road--web/cover.webp
+  preview: media/snooptyx--gold-road--web/preview.webp
 genre: racing
 tags:
   - 3d

@@ -19,6 +19,7 @@ play:
   mirror_url: null
 media:
   cover: media/ouor--korean-abandoned-city--web/cover.webp
+  preview: media/ouor--korean-abandoned-city--web/preview.webp
 genre: showcase
 tags:
   - 3d

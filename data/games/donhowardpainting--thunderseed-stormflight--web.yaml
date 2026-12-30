@@ -18,6 +18,7 @@ play:
   mirror_url: null
 media:
   cover: media/donhowardpainting--thunderseed-stormflight--web/cover.webp
+  preview: media/donhowardpainting--thunderseed-stormflight--web/preview.webp
 genre: action
 tags: [3d, threejs, webgl, shaders, flight, procedural, webaudio]
 controls: [keyboard, mouse]

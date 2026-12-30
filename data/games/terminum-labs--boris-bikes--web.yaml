@@ -19,6 +19,7 @@ play:
   mirror_url: null
 media:
   cover: media/terminum-labs--boris-bikes--web/cover.webp
+  preview: media/terminum-labs--boris-bikes--web/preview.webp
 genre: simulation
 tags:
   - 3d

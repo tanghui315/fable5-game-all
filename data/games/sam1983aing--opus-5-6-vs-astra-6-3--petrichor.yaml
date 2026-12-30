@@ -19,6 +19,7 @@ play:
   mirror_url: null
 media:
   cover: media/sam1983aing--opus-5-6-vs-astra-6-3--petrichor/cover.webp
+  preview: media/sam1983aing--opus-5-6-vs-astra-6-3--petrichor/preview.webp
 genre: showcase
 tags:
   - 3d

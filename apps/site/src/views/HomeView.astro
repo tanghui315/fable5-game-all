@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import GameCard from '../components/GameCard.astro';
 import Receipt from '../components/Receipt.astro';
 import SponsorSlot from '../components/SponsorSlot.astro';
+import ShuffleButton from '../components/ShuffleButton.tsx';
 import FilterBar from '../components/FilterBar';
 import {
   PLAYABLE_GENRE_SLUGS,
@@ -92,6 +93,13 @@ const risingTop = [...games]
   )
   .slice(0, 5);
 const filterStrings = buildFilterStrings(lang);
+const fallbackShuffleGame =
+  popularTop.find((view) => view.embeddable) ??
+  games.find((view) => view.embeddable) ??
+  null;
+const fallbackShuffleHref = fallbackShuffleGame
+  ? localePath(lang, gamePath(fallbackShuffleGame.game.slug))
+  : undefined;
 ---
 
 <BaseLayout
@@ -325,6 +333,16 @@ const filterStrings = buildFilterStrings(lang);
               <span class="catalogue-count" data-catalogue-count>
                 {games.length}
               </span>
+              <ShuffleButton
+                client:idle
+                lang={lang}
+                fallbackHref={fallbackShuffleHref}
+                label={t(lang, 'shuffle.surprise')}
+                loadingLabel={t(lang, 'shuffle.loading')}
+                ariaLabel={t(lang, 'shuffle.surpriseAria')}
+                variant="ghost"
+                className="home-shuffle-btn"
+              />
             </div>
             <p class="catalogue-lede">
               {t(lang, 'home.ledeBefore')}{topLedeModels.map((entry, index) => (

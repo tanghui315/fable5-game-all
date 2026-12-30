@@ -16,6 +16,7 @@ play:
   mirror_url: null
 media:
   cover: media/snooptyx--overdeep--web/cover.webp
+  preview: media/snooptyx--overdeep--web/preview.webp
 genre: rpg
 tags:
   - 3d

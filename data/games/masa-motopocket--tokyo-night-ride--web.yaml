@@ -16,6 +16,7 @@ play:
   mirror_url: null
 media:
   cover: media/masa-motopocket--tokyo-night-ride--web/cover.webp
+  preview: media/masa-motopocket--tokyo-night-ride--web/preview.webp
 genre: racing
 tags:
   - tokyo

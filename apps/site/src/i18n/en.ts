@@ -216,6 +216,15 @@ export const en = {
   'upvote.already': 'Already voted from this browser.',
   'upvote.postPlayHint': 'Enjoyed playing? Give it a vote:',
 
+  'shuffle.surprise': 'Surprise me',
+  'shuffle.surpriseAria': 'Jump to a random playable AI game',
+  'shuffle.loading': 'Picking…',
+  'shuffle.nextPrefix': 'Play next:',
+  'shuffle.nextShort': 'Next:',
+  'shuffle.another': 'Shuffle another',
+  'shuffle.anotherAria': 'Pick a different next game recommendation',
+  'shuffle.announced': 'Next up: {title}',
+
   'author.description': 'Browser games made with AI models by {name}.',
   'author.games': 'Games',
   'author.empty': "This author doesn't have any games to show yet.",
@@ -637,6 +646,7 @@ export const en = {
   'arena.buildLabel': 'Build {label}',
   'arena.progress': 'Matchup {current} / {total}',
   'arena.roundsLabel': '{count} rounds voted',
+  'arena.roundsLabelOne': '{count} round voted',
   'arena.copyScore': 'Copy score',
   'arena.copiedScore': 'Score copied',
   'arena.resetScore': 'Reset score',

@@ -19,6 +19,7 @@ play:
   mirror_url: null
 media:
   cover: media/ammosu--rainline--web/cover.webp
+  preview: media/ammosu--rainline--web/preview.webp
 genre: racing
 tags:
   - 3d

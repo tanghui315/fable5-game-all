@@ -410,12 +410,51 @@ export default function feedsIntegration() {
         };
         writeFileSync(path.join(outDir, 'catalog.json'), `${JSON.stringify(catalog, null, 2)}\n`);
 
+        const shuffleItems = listed
+          .filter(
+            (game) =>
+              game.play.embeddable !== false &&
+              generated.health[game.play.url]?.embeddable !== false,
+          )
+          .map((game) => {
+            const pop = generated.popularity?.games?.[game.id];
+            const score = pop
+              ? (pop.plays_7d ?? 0) * 2 + (pop.plays_30d ?? 0) + (pop.upvotes_total ?? 0) * 3
+              : 0;
+            return {
+              id: game.id,
+              slug: game.slug,
+              kind: game.kind,
+              title: game.title,
+              model: game.model.name,
+              genre: game.genre,
+              mobile: Boolean(game.mobile),
+              score,
+              hasPreview: Boolean(game.media?.preview),
+              _date: game.source.published_at ?? game.source.discovered_at,
+            };
+          })
+          .sort(
+            (a, b) =>
+              b.score - a.score ||
+              b._date.localeCompare(a._date) ||
+              a.title.en.localeCompare(b.title.en, 'en'),
+          )
+          .map(({ _date, ...item }) => item);
+
+        writeFileSync(
+          path.join(outDir, 'shuffle.json'),
+          JSON.stringify({ generated_at: generatedAt, items: shuffleItems }),
+        );
+
         writeFileSync(path.join(outDir, 'rss.xml'), buildRss('en', listed, authorMap));
         const zhDir = path.join(outDir, 'zh');
         mkdirSync(zhDir, { recursive: true });
         writeFileSync(path.join(zhDir, 'rss.xml'), buildRss('zh', listed, authorMap));
 
-        logger.info(`feeds: wrote llms.txt, llms-full.txt, catalog.json, and RSS (${listed.length} games)`);
+        logger.info(
+          `feeds: wrote llms.txt, llms-full.txt, catalog.json, shuffle.json, and RSS (${listed.length} games, ${shuffleItems.length} shuffleable)`,
+        );
       },
     },
   };

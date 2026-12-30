@@ -33,6 +33,7 @@ export interface BlindArenaStrings {
   byAuthor: string;
   progress: string;
   roundsLabel: string;
+  roundsLabelOne: string;
   copyScore: string;
   copiedScore: string;
   resetScore: string;
@@ -376,7 +377,9 @@ export default function BlindArena({
             {fill(strings.progress, { current: currentIndex + 1, total: duels.length })}
           </span>
           <span className="arena-rounds mono">
-            {fill(strings.roundsLabel, { count: sessionScore.rounds })}
+            {fill(sessionScore.rounds === 1 ? strings.roundsLabelOne : strings.roundsLabel, {
+              count: sessionScore.rounds,
+            })}
           </span>
         </div>
         {scoreEntries.length > 0 && (

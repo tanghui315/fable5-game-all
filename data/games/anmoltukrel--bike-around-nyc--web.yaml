@@ -16,6 +16,7 @@ play:
   mirror_url: null
 media:
   cover: media/anmoltukrel--bike-around-nyc--web/cover.webp
+  preview: media/anmoltukrel--bike-around-nyc--web/preview.webp
 genre: simulation
 tags:
   - 3d

@@ -6,6 +6,7 @@ import EvidenceDots from '../components/EvidenceDots.astro';
 import GameCard from '../components/GameCard.astro';
 import BadgeCard from '../components/BadgeCard.astro';
 import UpvoteButton from '../components/UpvoteButton.tsx';
+import ShuffleButton from '../components/ShuffleButton.tsx';
 import ReceiptShareButton from '../components/ReceiptShareButton.tsx';
 import {
   MIN_DISPLAY_PLAYS,
@@ -19,6 +20,7 @@ import {
   getSiteData,
   hasCoverArt,
   isListed,
+  listedGames,
   qualifyingModelSet,
   qualifyingTagSet,
   sameRepoGames,
@@ -89,6 +91,26 @@ const upvoteStrings = {
   postPlayHint: t(lang, 'upvote.postPlayHint'),
 };
 const initialUpvotes = view.popularity?.upvotes_total ?? 0;
+const fallbackNextView =
+  similar.find((candidate) => candidate.embeddable && candidate.game.id !== game.id) ??
+  related.find((candidate) => candidate.embeddable && candidate.game.id !== game.id) ??
+  listedGames().find((candidate) => candidate.embeddable && candidate.game.id !== game.id) ??
+  null;
+const fallbackNext = fallbackNextView
+  ? {
+      id: fallbackNextView.game.id,
+      slug: fallbackNextView.game.slug,
+      title: gameTitle(fallbackNextView, lang),
+      href: localePath(lang, gamePath(fallbackNextView.game.slug)),
+    }
+  : null;
+const shuffleStrings = {
+  nextPrefix: t(lang, 'shuffle.nextPrefix'),
+  nextShort: t(lang, 'shuffle.nextShort'),
+  another: t(lang, 'shuffle.another'),
+  anotherAria: t(lang, 'shuffle.anotherAria'),
+  announced: t(lang, 'shuffle.announced'),
+};
 const ogImage =
   hasCoverArt(view) && view.coverUrl.startsWith('/media/')
     ? `/og/${game.slug}.jpg`
@@ -162,6 +184,9 @@ const playsSummary =
         controls={game.controls}
         initialUpvotes={initialUpvotes}
         upvoteStrings={upvoteStrings}
+        genre={game.genre}
+        fallbackNext={fallbackNext}
+        shuffleStrings={shuffleStrings}
       />
     )
   }
@@ -190,6 +215,20 @@ const playsSummary =
                 lang={lang}
                 initialCount={initialUpvotes}
                 strings={upvoteStrings}
+              />
+            )}
+            {!isUnavailable && (
+              <ShuffleButton
+                client:idle
+                lang={lang}
+                currentId={game.id}
+                preferredGenre={game.genre}
+                fallbackHref={fallbackNext?.href}
+                label={t(lang, 'shuffle.surprise')}
+                loadingLabel={t(lang, 'shuffle.loading')}
+                ariaLabel={t(lang, 'shuffle.surpriseAria')}
+                variant="ghost"
+                className="detail-shuffle-btn"
               />
             )}
             {primaryDuel && (

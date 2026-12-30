@@ -1,5 +1,14 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { trackPlay } from '../lib/analytics';
+import {
+  loadShufflePool,
+  pickNextShuffleGame,
+  readPlayedIds,
+  recordPlayedId,
+  shuffleHref,
+  shuffleItemTitle,
+  type ShuffleItem,
+} from '../lib/shuffle';
 import UpvoteButton, { type UpvoteButtonStrings } from './UpvoteButton';
 
 export type Lang = 'en' | 'zh';
@@ -20,6 +29,21 @@ export interface GamePlayerStrings {
   openAnyway: string;
 }
 
+export interface NextGameTarget {
+  id: string;
+  slug: string;
+  title: string;
+  href: string;
+}
+
+export interface ShuffleStrings {
+  nextPrefix: string;
+  nextShort: string;
+  another: string;
+  anotherAria: string;
+  announced: string;
+}
+
 export interface GamePlayerProps {
   lang: Lang;
   gameId: string;
@@ -30,6 +54,9 @@ export interface GamePlayerProps {
   controls: string[];
   initialUpvotes?: number | undefined;
   upvoteStrings?: (UpvoteButtonStrings & { postPlayHint: string }) | undefined;
+  genre?: string | undefined;
+  fallbackNext?: NextGameTarget | null | undefined;
+  shuffleStrings?: ShuffleStrings | undefined;
 }
 
 export default function GamePlayer({
@@ -42,14 +69,84 @@ export default function GamePlayer({
   controls,
   initialUpvotes = 0,
   upvoteStrings,
+  genre,
+  fallbackNext = null,
+  shuffleStrings,
 }: GamePlayerProps) {
   const [coarsePointer, setCoarsePointer] = useState(false);
   const [started, setStarted] = useState(false);
   const [hasPlayed, setHasPlayed] = useState(false);
   const [mounted, setMounted] = useState(false);
+  const [nextGame, setNextGame] = useState<NextGameTarget | null>(fallbackNext);
+  const [shuffleAnnouncement, setShuffleAnnouncement] = useState('');
   const stageRef = useRef<HTMLDivElement>(null);
   const startRef = useRef<HTMLButtonElement>(null);
   const timerRef = useRef<number | null>(null);
+  const poolRef = useRef<ShuffleItem[]>([]);
+  const seenSuggestionsRef = useRef<Set<string>>(new Set());
+
+  const toTarget = useCallback(
+    (item: ShuffleItem): NextGameTarget => ({
+      id: item.id,
+      slug: item.slug,
+      title: shuffleItemTitle(item, lang),
+      href: shuffleHref(item.slug, lang),
+    }),
+    [lang],
+  );
+
+  const pickFromPool = useCallback(
+    (pool: readonly ShuffleItem[], extraExclude: readonly string[] = []): NextGameTarget | null => {
+      if (pool.length === 0) return null;
+      const preferMobile =
+        typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
+      const visited = [...readPlayedIds(), ...extraExclude];
+      const picked = pickNextShuffleGame(pool, {
+        currentId: gameId,
+        visitedIds: visited,
+        preferredGenre: genre,
+        preferMobile,
+      });
+      return picked ? toTarget(picked) : null;
+    },
+    [gameId, genre, toTarget],
+  );
+
+  const ensurePoolAndPick = useCallback(
+    async (reroll = false) => {
+      let pool = poolRef.current;
+      if (pool.length === 0) {
+        pool = await loadShufflePool();
+        poolRef.current = pool;
+      }
+      if (pool.length === 0) return;
+
+      const extraExclude: string[] = reroll ? [...seenSuggestionsRef.current] : [];
+      if (reroll && nextGame?.id) {
+        seenSuggestionsRef.current.add(nextGame.id);
+        extraExclude.push(nextGame.id);
+      }
+
+      let candidate = pickFromPool(pool, extraExclude);
+      if (!candidate && reroll) {
+        seenSuggestionsRef.current.clear();
+        candidate = pickFromPool(pool, nextGame?.id ? [nextGame.id] : []);
+      }
+      if (!candidate) return;
+
+      if (reroll && nextGame && candidate.id === nextGame.id) {
+        const alternate = pool.find((item) => item.id !== gameId && item.id !== nextGame.id);
+        if (alternate) candidate = toTarget(alternate);
+      }
+
+      seenSuggestionsRef.current.add(candidate.id);
+      setNextGame(candidate);
+      if (reroll && shuffleStrings) {
+        setShuffleAnnouncement(shuffleStrings.announced.split('{title}').join(candidate.title));
+      }
+    },
+    [gameId, nextGame, pickFromPool, shuffleStrings, toTarget],
+  );
 
   useEffect(() => {
     const query = window.matchMedia('(pointer: coarse)');
@@ -58,6 +155,39 @@ export default function GamePlayer({
     query.addEventListener('change', update);
     return () => query.removeEventListener('change', update);
   }, []);
+
+  useEffect(() => {
+    if (!shuffleStrings) return;
+    let cancelled = false;
+    const warm = () => {
+      if (cancelled || poolRef.current.length > 0) return;
+      void loadShufflePool().then((pool) => {
+        if (cancelled || pool.length === 0) return;
+        poolRef.current = pool;
+        const picked = pickFromPool(pool);
+        if (picked && !cancelled) {
+          seenSuggestionsRef.current.add(picked.id);
+          setNextGame(picked);
+        }
+      });
+    };
+    const w = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (handle: number) => void;
+    };
+    if (typeof w.requestIdleCallback === 'function') {
+      const id = w.requestIdleCallback(warm, { timeout: 2000 });
+      return () => {
+        cancelled = true;
+        w.cancelIdleCallback?.(id);
+      };
+    }
+    const timer = window.setTimeout(warm, 800);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+    };
+  }, [pickFromPool, shuffleStrings]);
 
   useEffect(() => {
     return () => {
@@ -69,10 +199,18 @@ export default function GamePlayer({
   const needsDesktop = coarsePointer && !controls.includes('touch');
   const unavailable = !embeddable;
 
+  const markPlayed = () => {
+    recordPlayedId(gameId);
+    setHasPlayed(true);
+    if (shuffleStrings && poolRef.current.length === 0) {
+      void ensurePoolAndPick(false);
+    }
+  };
+
   const start = () => {
     if (unavailable || needsDesktop) return;
     trackPlay(gameId, 'play_start', lang);
-    setHasPlayed(true);
+    markPlayed();
     setStarted(true);
     document.documentElement.dataset.theater = 'on';
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -109,6 +247,45 @@ export default function GamePlayer({
     void stage.requestFullscreen?.().catch(() => {});
   };
 
+  const showPostPlay = Boolean(hasPlayed && (upvoteStrings || (nextGame && shuffleStrings)));
+  const renderPostPlay = () =>
+    showPostPlay ? (
+      <div className="player-postplay">
+        {upvoteStrings && (
+          <div className="player-postplay-vote">
+            <span className="player-postplay-hint">{upvoteStrings.postPlayHint}</span>
+            <UpvoteButton
+              gameId={gameId}
+              lang={lang}
+              initialCount={initialUpvotes}
+              strings={upvoteStrings}
+              variant="toolbar"
+            />
+          </div>
+        )}
+        {nextGame && shuffleStrings && (
+          <div className="player-postplay-next">
+            <a className="btn btn-primary player-next-cta" href={nextGame.href}>
+              <span>{shuffleStrings.nextPrefix}</span>
+              <span className="player-next-title">{nextGame.title}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <button
+              type="button"
+              className="btn btn-ghost player-shuffle-btn"
+              aria-label={shuffleStrings.anotherAria}
+              onClick={() => void ensurePoolAndPick(true)}
+            >
+              {shuffleStrings.another}
+            </button>
+          </div>
+        )}
+        <span className="visually-hidden" aria-live="polite">
+          {shuffleAnnouncement}
+        </span>
+      </div>
+    ) : null;
+
   if (unavailable || needsDesktop) {
     return (
       <div className="game-player" data-pagefind-ignore data-lang={lang}>
@@ -133,7 +310,7 @@ export default function GamePlayer({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => {
-                setHasPlayed(true);
+                markPlayed();
                 trackPlay(gameId, 'open_external', lang);
               }}
             >
@@ -146,7 +323,7 @@ export default function GamePlayer({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => {
-                setHasPlayed(true);
+                markPlayed();
                 trackPlay(gameId, 'open_external', lang);
               }}
             >
@@ -154,18 +331,7 @@ export default function GamePlayer({
             </a>
           )}
         </div>
-        {hasPlayed && upvoteStrings && (
-          <div className="player-postplay">
-            <span className="player-postplay-hint">{upvoteStrings.postPlayHint}</span>
-            <UpvoteButton
-              gameId={gameId}
-              lang={lang}
-              initialCount={initialUpvotes}
-              strings={upvoteStrings}
-              variant="toolbar"
-            />
-          </div>
-        )}
+        {renderPostPlay()}
       </div>
     );
   }
@@ -220,6 +386,13 @@ export default function GamePlayer({
           <button type="button" className="btn btn-on-dark" onClick={exit}>
             {strings.exit}
           </button>
+          {nextGame && shuffleStrings && (
+            <a className="btn btn-on-dark player-next-toolbar" href={nextGame.href}>
+              <span>{shuffleStrings.nextShort}</span>
+              <span className="player-next-title">{nextGame.title}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          )}
           {upvoteStrings && (
             <UpvoteButton
               gameId={gameId}
@@ -236,18 +409,7 @@ export default function GamePlayer({
         </div>
       )}
 
-      {!started && hasPlayed && upvoteStrings && (
-        <div className="player-postplay">
-          <span className="player-postplay-hint">{upvoteStrings.postPlayHint}</span>
-          <UpvoteButton
-            gameId={gameId}
-            lang={lang}
-            initialCount={initialUpvotes}
-            strings={upvoteStrings}
-            variant="toolbar"
-          />
-        </div>
-      )}
+      {!started && renderPostPlay()}
     </div>
   );
 }

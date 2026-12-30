@@ -16,6 +16,7 @@ play:
   mirror_url: null
 media:
   cover: media/petergostev--rome-ad-320-opus--web/cover.webp
+  preview: media/petergostev--rome-ad-320-opus--web/preview.webp
 genre: showcase
 tags: [rome, history, city, threejs, webgl, procedural, 3d, model-duel]
 controls: [keyboard, mouse]

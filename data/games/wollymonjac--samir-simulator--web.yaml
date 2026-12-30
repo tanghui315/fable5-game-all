@@ -19,6 +19,7 @@ play:
   mirror_url: null
 media:
   cover: media/wollymonjac--samir-simulator--web/cover.webp
+  preview: media/wollymonjac--samir-simulator--web/preview.webp
 genre: racing
 tags:
   - racing

@@ -43,6 +43,9 @@
 /catalog.json
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
+/shuffle.json
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
 /llms.txt
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
