@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jstar269--hst-decomp--hst-decomp
+slug: hst-decomp-decompilation-progress-bytematch
+kind: game
+status: published
+title:
+  zh: hst-decomp decompilation progress · ByteMatch
+  en: hst-decomp decompilation progress · ByteMatch
+summary:
+  zh: "Matching decompilation of Hot Shots Tennis: Get a Grip (PSP). Source only: bring your own disc; no game data, keys or compilers."
+  en: "Matching decompilation of Hot Shots Tennis: Get a Grip (PSP). Source only: bring your own disc; no game data, keys or compilers."
+author: jstar269
+repo:
+  url: https://github.com/jstar269/hst-decomp
+  path: Jstar269/hst-decomp
+  license: CC0-1.0
+play:
+  url: https://bytematch.dev/Jstar269/hst-decomp/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jstar269--hst-decomp--hst-decomp/cover.webp
+genre: arcade
+tags:
+  - allegrex
+  - codewarrior
+  - decomp
+  - decompilation
+  - everybodys-golf
+  - everybodys-tennis
+  - game-preservation
+  - hot-shots-golf
+  - hot-shots-tennis
+  - matching-decompilation
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/jstar269/hst-decomp/blob/main/docs/LANE-PROMPT-TEMPLATE.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
