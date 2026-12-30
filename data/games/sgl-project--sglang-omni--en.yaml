@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sgl-project--sglang-omni--en
+slug: voxt-tutorials-sglang
+kind: demo
+status: published
+title:
+  zh: Voxt tutorials — SGLang
+  en: Voxt tutorials — SGLang
+summary:
+  zh: High Performance Serving Runtime For Interactive Super Intelligence System
+  en: High Performance Serving Runtime For Interactive Super Intelligence System
+author: sgl-project
+repo:
+  url: https://github.com/sgl-project/sglang-omni
+  path: get_started/voxt-tutorials/en
+  license: Apache-2.0
+play:
+  url: https://sgl-project.github.io/sglang-omni/get_started/voxt-tutorials/en/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sgl-project--sglang-omni--en/cover.webp
+genre: audio-demo
+tags:
+  - asr
+  - audio-generation
+  - cuda
+  - distributed-inference
+  - inference
+  - interactive
+  - model-serving
+  - multimodal
+  - music-generation
+  - openai-api
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/sgl-project/sglang-omni/blob/main/Voxt/testdata/legacy/prompts/en-rewrite.txt
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
