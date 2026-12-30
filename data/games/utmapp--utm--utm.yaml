@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: utmapp--utm--utm
+slug: utm-virtual-machines-on-apple-devices
+kind: demo
+status: published
+title:
+  zh: UTM | Virtual machines on Apple devices
+  en: UTM | Virtual machines on Apple devices
+summary:
+  zh: Virtual machines for iOS and macOS
+  en: Virtual machines for iOS and macOS
+author: utmapp
+repo:
+  url: https://github.com/utmapp/utm
+  license: Apache-2.0
+play:
+  url: https://getutm.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/utmapp--utm--utm/cover.webp
+genre: tech-demo
+tags:
+  - apple
+  - emulation
+  - ios
+  - jailbreak
+  - macos
+  - qemu
+  - utm
+  - virtual-machines
+  - vm
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+generation:
+  prompt_url: https://github.com/utmapp/utm/blob/main/.agents/skills/utm-release/SKILL.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: utmapp
+name: utmapp
+github: utmapp
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/49966544?v=4
+claimed: false
