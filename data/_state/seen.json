@@ -95,6 +95,12 @@
     "pushed_at": "2026-11-13T04:45:07Z",
     "last_pr": 4
   },
+  "bryanedds/nu": {
+    "repo": "bryanedds/nu",
+    "last_seen": "2026-12-30T10:52:31.423Z",
+    "pushed_at": "2026-12-30T07:02:47Z",
+    "last_pr": 105
+  },
   "buildstarted/linksfordevs": {
     "repo": "buildstarted/linksfordevs",
     "last_seen": "2026-12-26T10:08:10.383Z",
@@ -467,6 +473,18 @@
     "pushed_at": "2026-12-23T03:51:41Z",
     "last_pr": 98
   },
+  "jstar269/hst-decomp": {
+    "repo": "jstar269/hst-decomp",
+    "last_seen": "2026-12-30T10:56:11.721Z",
+    "pushed_at": "2026-12-29T23:54:01Z",
+    "last_pr": 108
+  },
+  "jstar269/lbp-psp-decomp": {
+    "repo": "jstar269/lbp-psp-decomp",
+    "last_seen": "2026-12-30T10:55:52.559Z",
+    "pushed_at": "2026-12-29T21:28:47Z",
+    "last_pr": 107
+  },
   "juliamath/doublefloats.jl": {
     "repo": "juliamath/doublefloats.jl",
     "last_seen": "2026-12-20T09:31:07.234Z",
@@ -552,6 +570,11 @@
     "last_seen": "2026-11-20T11:45:48.741Z",
     "pushed_at": "2026-11-14T00:10:01Z",
     "last_pr": 55
+  },
+  "makepad/makepad": {
+    "repo": "makepad/makepad",
+    "last_seen": "2026-12-30T10:52:06.763Z",
+    "pushed_at": "2026-12-22T20:29:16Z"
   },
   "markcastle/hopper": {
     "repo": "markcastle/hopper",
@@ -663,6 +686,11 @@
     "last_seen": "2026-11-14T10:35:21.758Z",
     "pushed_at": "2026-09-01T19:58:17Z",
     "last_pr": 18
+  },
+  "nixos/nixpkgs": {
+    "repo": "nixos/nixpkgs",
+    "last_seen": "2026-12-30T10:55:33.194Z",
+    "pushed_at": "2026-12-30T10:50:12Z"
   },
   "noclipepe/red-clay-chase": {
     "repo": "noclipepe/red-clay-chase",
@@ -802,6 +830,12 @@
     "last_seen": "2026-11-23T13:45:53.577Z",
     "pushed_at": "2026-11-16T18:52:32Z"
   },
+  "sgl-project/sglang-omni": {
+    "repo": "sgl-project/sglang-omni",
+    "last_seen": "2026-12-30T10:55:22.332Z",
+    "pushed_at": "2026-12-30T10:51:17Z",
+    "last_pr": 106
+  },
   "sharpwizard/ironvale": {
     "repo": "sharpwizard/ironvale",
     "last_seen": "2026-11-13T04:12:35Z",
@@ -910,6 +944,12 @@
     "last_seen": "2026-11-14T10:30:41.333Z",
     "pushed_at": "2026-11-14T10:29:05Z",
     "last_pr": 11
+  },
+  "utmapp/utm": {
+    "repo": "utmapp/utm",
+    "last_seen": "2026-12-30T10:56:32.520Z",
+    "pushed_at": "2026-11-18T09:02:56Z",
+    "last_pr": 109
   },
   "vibefin/wormhole": {
     "repo": "vibefin/wormhole",
