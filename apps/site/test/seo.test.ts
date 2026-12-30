@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { afterAll, describe, expect, it } from 'vitest';
 import {
+  arenaPath,
   authorPath,
   comparePath,
   duelDetailPath,
@@ -12,6 +13,7 @@ import {
   localePath,
   modelPath,
   receiptsPath,
+  reportPath,
   tagLabel,
   tagPath,
 } from '../src/i18n';
@@ -38,6 +40,7 @@ import {
 } from '../src/lib/models.mjs';
 import {
   aboutJsonLd,
+  arenaJsonLd,
   collectionJsonLd,
   compareJsonLd,
   duelDetailJsonLd,
@@ -46,6 +49,7 @@ import {
   homeJsonLd,
   leaderboardJsonLd,
   receiptsJsonLd,
+  reportJsonLd,
   safeJsonLd,
 } from '../src/lib/seo';
 import { collectHashes } from '../src/integrations/headers.mjs';
@@ -82,6 +86,10 @@ describe('SEO helpers & JSON-LD', () => {
     );
     expect(localePath('en', leaderboardPath())).toBe('/leaderboard/');
     expect(localePath('zh', leaderboardPath())).toBe('/zh/leaderboard/');
+    expect(localePath('en', arenaPath())).toBe('/arena/');
+    expect(localePath('zh', arenaPath())).toBe('/zh/arena/');
+    expect(localePath('en', reportPath())).toBe('/report/');
+    expect(localePath('zh', reportPath())).toBe('/zh/report/');
     expect(localePath('en', '/rss.xml')).toBe('/rss.xml');
     expect(localePath('zh', '/rss.xml')).toBe('/zh/rss.xml');
   });
@@ -288,6 +296,33 @@ describe('SEO helpers & JSON-LD', () => {
     });
     expect(lbLd.map((item) => item['@type'])).toEqual([
       'CollectionPage',
+      'FAQPage',
+      'BreadcrumbList',
+    ]);
+
+    const aLd = arenaJsonLd('en', {
+      title: 'Blind AI game arena',
+      description: 'desc',
+      url: 'https://stubhall.com/arena/',
+      matchupCount: 52,
+      faqs: [{ question: 'Q?', answer: 'A.' }],
+    });
+    expect(aLd.map((item) => item['@type'])).toEqual([
+      'CollectionPage',
+      'FAQPage',
+      'BreadcrumbList',
+    ]);
+
+    const rLd = reportJsonLd('zh', {
+      title: 'AI 网页游戏数据基准报告',
+      description: 'desc',
+      url: 'https://stubhall.com/zh/report/',
+      dateModified: '2026-12-30',
+      faqs: [{ question: 'Q?', answer: 'A.' }],
+    });
+    expect(rLd.map((item) => item['@type'])).toEqual([
+      'TechArticle',
+      'Dataset',
       'FAQPage',
       'BreadcrumbList',
     ]);

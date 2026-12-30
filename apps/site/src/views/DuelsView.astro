@@ -13,6 +13,7 @@ import {
 } from '../lib/data';
 import { modelShortName } from '../lib/models.mjs';
 import {
+  arenaPath,
   authorPath,
   comparePath,
   duelDetailPath,
@@ -129,6 +130,9 @@ const description = t(lang, 'duels.description');
     {
       comparisons.length > 0 && (
         <nav class="collection-links" aria-label={t(lang, 'duels.comparisonsHeading')}>
+          <a class="tag arena-cta-pill" href={localePath(lang, arenaPath())}>
+            {t(lang, 'duels.arenaCta')}
+          </a>
           {comparisons.map((pair) => (
             <a class="tag" href={localePath(lang, comparePath(pair.slug))}>
               {modelShortName(pair.modelA)} vs {modelShortName(pair.modelB)} ({pair.duels.length})

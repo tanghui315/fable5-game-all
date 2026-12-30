@@ -511,3 +511,92 @@ export function leaderboardJsonLd(
     ]),
   ];
 }
+
+export function arenaJsonLd(
+  lang: Lang,
+  opts: {
+    title: string;
+    description: string;
+    url: string;
+    matchupCount: number;
+    faqs: FaqEntry[];
+  },
+): JsonLdObject[] {
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      url: opts.url,
+      name: opts.title,
+      description: opts.description,
+      inLanguage: HTML_LANG[lang],
+      numberOfItems: opts.matchupCount,
+    },
+    faqJsonLd(lang, opts.faqs),
+    breadcrumbJsonLd([
+      { name: t(lang, 'breadcrumb.home'), url: `${SITE_URL}${localePath(lang, '/')}` },
+      { name: t(lang, 'duels.title'), url: `${SITE_URL}${localePath(lang, duelsPath())}` },
+      { name: t(lang, 'arena.title'), url: opts.url },
+    ]),
+  ];
+}
+
+export function reportJsonLd(
+  lang: Lang,
+  opts: {
+    title: string;
+    description: string;
+    url: string;
+    dateModified: string;
+    faqs: FaqEntry[];
+  },
+): JsonLdObject[] {
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: opts.title,
+      description: opts.description,
+      url: opts.url,
+      dateModified: opts.dateModified,
+      datePublished: '2026-12-30',
+      inLanguage: HTML_LANG[lang],
+      author: {
+        '@type': 'Organization',
+        name: 'Stub',
+        url: `${SITE_URL}/`,
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Stub',
+        url: `${SITE_URL}/`,
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Dataset',
+      name: opts.title,
+      description: opts.description,
+      url: opts.url,
+      inLanguage: HTML_LANG[lang],
+      license: 'https://opensource.org/licenses/MIT',
+      creator: {
+        '@type': 'Organization',
+        name: 'Stub',
+        url: `${SITE_URL}/`,
+      },
+      distribution: [
+        {
+          '@type': 'DataDownload',
+          encodingFormat: 'application/json',
+          contentUrl: `${SITE_URL}/catalog.json`,
+        },
+      ],
+    },
+    faqJsonLd(lang, opts.faqs),
+    breadcrumbJsonLd([
+      { name: t(lang, 'breadcrumb.home'), url: `${SITE_URL}${localePath(lang, '/')}` },
+      { name: t(lang, 'report.title'), url: opts.url },
+    ]),
+  ];
+}

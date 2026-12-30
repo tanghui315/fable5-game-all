@@ -93,6 +93,16 @@ export function leaderboardPath(): string {
   return '/leaderboard/';
 }
 
+/** Locale-neutral path for the Blind AI Model Arena page. */
+export function arenaPath(): string {
+  return '/arena/';
+}
+
+/** Locale-neutral path for the AI Browser Games benchmark report. */
+export function reportPath(): string {
+  return '/report/';
+}
+
 function lookup(lang: Lang, key: string, fallback: string): string {
   const dictionary = DICTIONARIES[lang] as Record<string, string | undefined>;
   return dictionary[key] ?? fallback;

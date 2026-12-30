@@ -117,6 +117,10 @@ function buildLastmodMap() {
     map.set('/zh/', siteLatest);
     map.set('/leaderboard/', siteLatest);
     map.set('/zh/leaderboard/', siteLatest);
+    map.set('/arena/', siteLatest);
+    map.set('/zh/arena/', siteLatest);
+    map.set('/report/', siteLatest);
+    map.set('/zh/report/', siteLatest);
   }
   if (receiptsLatest) {
     map.set('/receipts/', receiptsLatest);

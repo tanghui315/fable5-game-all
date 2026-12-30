@@ -285,6 +285,8 @@ export default function feedsIntegration() {
           `- [Home (EN)](${SITE}/): Browse, filter, and sort all ${listed.length} listed AI browser games`,
           `- [首页 (中文)](${SITE}/zh/): 中文版 AI 网页游戏收录首页`,
           `- [AI Browser Games Leaderboard](${SITE}/leaderboard/): Live model rankings by builds, weekly plays, L3 receipts, and same-prompt duels`,
+          `- [Blind AI Game Arena](${SITE}/arena/): Play same-prompt AI games with model names hidden until you vote`,
+          `- [AI Browser Games Benchmark Report](${SITE}/report/): Empirical dataset report covering costs, turns, build times, genres, and real player telemetry`,
           `- [Model Duels](${SITE}/duels/): ${sortedDuels.length} same-prompt multi-model browser game benchmarks with live voting`,
           `- [Generation Receipts & Cost Benchmarks](${SITE}/receipts/): Aggregate cost, turns, duration stats, receipt maker and prompt links`,
           `- [About, Criteria & Sponsorship](${SITE}/about/): Inclusion criteria, L1/L2/L3 verification tiers and Game Jam partnerships`,

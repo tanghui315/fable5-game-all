@@ -1,0 +1,502 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GameCard from '../components/GameCard.astro';
+import {
+  PLAYABLE_GENRE_SLUGS,
+  SITE_URL,
+  allDuels,
+  formatCost,
+  formatCount,
+  formatDuration,
+  hasGenerationReceipt,
+  latestPublishedDate,
+  listedGames,
+  modelBenchmarkSummary,
+  modelComparisonPairs,
+  qualifyingTags,
+  receiptStats,
+  toolStackSummary,
+} from '../lib/data';
+import { selectArenaContenders } from '../lib/arena';
+import { modelDisplayName, modelVendor } from '../lib/models.mjs';
+import {
+  arenaPath,
+  leaderboardPath,
+  localePath,
+  modelPath,
+  reportPath,
+  t,
+  tagLabel,
+  tagPath,
+  type Lang,
+} from '../i18n';
+import { reportJsonLd, type FaqEntry } from '../lib/seo';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const games = listedGames();
+const total = Math.max(games.length, 1);
+const modelRows = modelBenchmarkSummary();
+const stats = receiptStats();
+const duels = allDuels();
+const comparisons = modelComparisonPairs();
+const tools = toolStackSummary().slice(0, 8);
+const asOfDate = latestPublishedDate(games) ?? new Date().toISOString().slice(0, 10);
+const totalModels = new Set(games.map((v) => v.game.model.name)).size;
+const blindCount = duels.filter((d) => selectArenaContenders(d.contenders, 4).length >= 2).length;
+
+const totalPlays = games.reduce((sum, v) => sum + (v.popularity?.plays_total ?? 0), 0);
+const totalPlays7d = games.reduce((sum, v) => sum + (v.popularity?.plays_7d ?? 0), 0);
+const pct = (part: number, whole = total) => Math.round((part / Math.max(whole, 1)) * 100);
+
+const openSourceCount = games.filter((v) => Boolean(v.game.repo?.url)).length;
+const mobileCount = games.filter((v) => v.game.mobile).length;
+const threeCount = games.filter((v) => v.game.tags.includes('threejs')).length;
+const webgpuCount = games.filter((v) => v.game.tags.includes('webgpu')).length;
+const onePromptCount = games.filter((v) => v.game.tags.includes('one-prompt')).length;
+const singleFileCount = games.filter((v) => v.game.tags.includes('single-file')).length;
+const receiptsCount = games.filter(hasGenerationReceipt).length;
+
+const topModelRow = modelRows[0] ?? null;
+const maxBuilds = Math.max(...modelRows.map((r) => r.count), 1);
+const maxPlays7d = Math.max(...modelRows.map((r) => r.plays7d), 1);
+const maxToolCount = Math.max(...tools.map((tool) => tool.count), 1);
+
+const genreRows = qualifyingTags()
+  .filter((entry) => PLAYABLE_GENRE_SLUGS.has(entry.tag))
+  .slice(0, 12);
+const maxGenreCount = Math.max(...genreRows.map((g) => g.games.length), 1);
+const top3Genres = genreRows
+  .slice(0, 3)
+  .map((g) => tagLabel(lang, g.tag))
+  .join(lang === 'zh' ? '、' : ', ');
+
+const showcaseTop = [...games]
+  .filter((v) => v.popularScore > 0)
+  .sort(
+    (a, b) =>
+      b.popularScore - a.popularScore ||
+      (b.popularity?.plays_7d ?? 0) - (a.popularity?.plays_7d ?? 0) ||
+      b.date.localeCompare(a.date),
+  )
+  .slice(0, 8);
+
+const title = t(lang, 'report.title');
+const seoTitle = t(lang, 'report.seoTitle', { count: formatCount(games.length, lang) });
+const description = t(lang, 'report.description', {
+  count: formatCount(games.length, lang),
+  models: formatCount(totalModels, lang),
+  duels: formatCount(duels.length, lang),
+});
+const canonicalUrl = `${SITE_URL}${localePath(lang, reportPath())}`;
+const homeHref = localePath(lang, '/');
+
+const findings = [
+  topModelRow
+    ? {
+        heading: t(lang, 'report.f1Title'),
+        body: t(lang, 'report.f1Body', {
+          topModel: modelDisplayName(topModelRow.model),
+          topCount: formatCount(topModelRow.count, lang),
+          topShare: pct(topModelRow.count),
+          total: formatCount(games.length, lang),
+          topPlayShare: pct(topModelRow.plays7d, Math.max(totalPlays7d, 1)),
+          topPlays7d: formatCount(topModelRow.plays7d, lang),
+          totalPlays7d: formatCount(totalPlays7d, lang),
+        }),
+      }
+    : null,
+  stats.cost && stats.duration && stats.turns
+    ? {
+        heading: t(lang, 'report.f2Title'),
+        body: t(lang, 'report.f2Body', {
+          costN: formatCount(stats.cost.count, lang),
+          medianCost: formatCost(stats.cost.median),
+          minCost: formatCost(stats.cost.min),
+          maxCost: formatCost(stats.cost.max),
+          durN: formatCount(stats.duration.count, lang),
+          medianDur: formatDuration(stats.duration.median, lang),
+          medianTurns: formatCount(Math.round(stats.turns.median), lang),
+          turnsN: formatCount(stats.turns.count, lang),
+        }),
+      }
+    : null,
+  {
+    heading: t(lang, 'report.f3Title'),
+    body: t(lang, 'report.f3Body', {
+      osPct: pct(openSourceCount),
+      osCount: formatCount(openSourceCount, lang),
+      mobilePct: pct(mobileCount),
+      mobileCount: formatCount(mobileCount, lang),
+      threePct: pct(threeCount),
+      threeCount: formatCount(threeCount, lang),
+      singlePct: pct(singleFileCount),
+      singleCount: formatCount(singleFileCount, lang),
+    }),
+  },
+  genreRows[0]
+    ? {
+        heading: t(lang, 'report.f4Title'),
+        body: t(lang, 'report.f4Body', {
+          topGenres: top3Genres,
+          firstGenre: tagLabel(lang, genreRows[0].tag),
+          firstGenreCount: formatCount(genreRows[0].games.length, lang),
+          onePromptCount: formatCount(onePromptCount, lang),
+          onePromptPct: pct(onePromptCount),
+        }),
+      }
+    : null,
+  {
+    heading: t(lang, 'report.f5Title'),
+    body: t(lang, 'report.f5Body', {
+      duels: formatCount(duels.length, lang),
+      pairs: formatCount(comparisons.length, lang),
+      blindCount: formatCount(blindCount, lang),
+    }),
+  },
+].filter((item): item is { heading: string; body: string } => item !== null);
+
+const techCards = [
+  { label: t(lang, 'report.techOpenSource'), count: openSourceCount, showPct: true },
+  { label: t(lang, 'report.techMobile'), count: mobileCount, showPct: true },
+  { label: t(lang, 'report.techThreejs'), count: threeCount, showPct: true },
+  { label: t(lang, 'report.techSingleFile'), count: singleFileCount, showPct: true },
+  { label: t(lang, 'report.techOnePrompt'), count: onePromptCount, showPct: true },
+  { label: t(lang, 'report.techWebgpu'), count: webgpuCount, showPct: true },
+];
+
+const faqs: FaqEntry[] = [
+  {
+    question: t(lang, 'report.faqUpdateQ'),
+    answer: t(lang, 'report.faqUpdateA', { date: asOfDate }),
+  },
+  { question: t(lang, 'report.faqReproQ'), answer: t(lang, 'report.faqReproA') },
+  { question: t(lang, 'report.faqCostQ'), answer: t(lang, 'report.faqCostA') },
+];
+---
+
+<BaseLayout
+  title={title}
+  seoTitle={seoTitle}
+  description={description}
+  lang={lang}
+  path={reportPath()}
+  jsonLd={reportJsonLd(lang, {
+    title,
+    description,
+    url: canonicalUrl,
+    dateModified: asOfDate,
+    faqs,
+  })}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href={homeHref}>{t(lang, 'breadcrumb.home')}</a>
+    <span aria-hidden="true">/</span>
+    <span>{title}</span>
+  </nav>
+
+  <header class="collection-head">
+    <h1 class="page-title">{title}</h1>
+    <p class="lede">
+      {
+        t(lang, 'report.answerLead', {
+          date: asOfDate,
+          count: formatCount(games.length, lang),
+          models: formatCount(totalModels, lang),
+          duels: formatCount(duels.length, lang),
+          receipts: formatCount(receiptsCount, lang),
+          l3: formatCount(stats.l3Count, lang),
+          plays: formatCount(totalPlays, lang),
+        })
+      }
+    </p>
+    <nav class="collection-links" aria-label={title}>
+      <a class="tag" href="#findings">{t(lang, 'report.jumpFindings')}</a>
+      <a class="tag" href="#models">{t(lang, 'report.jumpModels')}</a>
+      <a class="tag" href="#economics">{t(lang, 'report.jumpEconomics')}</a>
+      <a class="tag" href="#tech">{t(lang, 'report.jumpTech')}</a>
+      <a class="tag" href="#genres">{t(lang, 'report.jumpGenres')}</a>
+      {showcaseTop.length > 0 && <a class="tag" href="#showcase">{t(lang, 'report.jumpShowcase')}</a>}
+      <a class="tag" href="#methodology">{t(lang, 'report.jumpMethodology')}</a>
+      <a class="tag" href={localePath(lang, arenaPath())}>{t(lang, 'leaderboard.arenaCta')}</a>
+      <a class="tag" href={localePath(lang, leaderboardPath())}>{t(lang, 'header.leaderboard')}</a>
+    </nav>
+  </header>
+
+  <section class="receipt-stats-grid" aria-label={title}>
+    <div class="receipt-stat">
+      <p class="receipt-stat-label">{t(lang, 'report.statBuilds')}</p>
+      <p class="receipt-stat-value">{formatCount(games.length, lang)}</p>
+      <p class="receipt-stat-sub">{totalModels} models</p>
+    </div>
+    <div class="receipt-stat">
+      <p class="receipt-stat-label">{t(lang, 'report.statDuels')}</p>
+      <p class="receipt-stat-value">{formatCount(duels.length, lang)}</p>
+      <p class="receipt-stat-sub">{blindCount} blind</p>
+    </div>
+    <div class="receipt-stat">
+      <p class="receipt-stat-label">{t(lang, 'report.statReceipts')}</p>
+      <p class="receipt-stat-value">
+        {formatCount(receiptsCount, lang)} / {formatCount(stats.l3Count, lang)}
+      </p>
+      <p class="receipt-stat-sub">L3: {pct(stats.l3Count)}%</p>
+    </div>
+    <div class="receipt-stat">
+      <p class="receipt-stat-label">{t(lang, 'report.statPlays')}</p>
+      <p class="receipt-stat-value">{formatCount(totalPlays, lang)}</p>
+      <p class="receipt-stat-sub">7d: {formatCount(totalPlays7d, lang)}</p>
+    </div>
+  </section>
+
+  <section class="report-section" id="findings" aria-labelledby="report-findings-title">
+    <h2 class="section-title" id="report-findings-title">{t(lang, 'report.findingsHeading')}</h2>
+    <div class="report-findings-grid">
+      {findings.map((item, idx) => (
+        <article class="report-finding-card">
+          <span class="report-finding-num mono">0{idx + 1}</span>
+          <h3>{item.heading}</h3>
+          <p>{item.body}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="report-section" id="models" aria-labelledby="report-models-title">
+    <div class="receipt-tools-head">
+      <h2 class="section-title" id="report-models-title">{t(lang, 'report.modelsHeading')}</h2>
+      <p class="receipt-tools-note">{t(lang, 'report.modelsNote')}</p>
+    </div>
+
+    <div class="report-bars">
+      {modelRows.map((row) => (
+        <div class="report-bar-row">
+          <a class="report-bar-name" href={localePath(lang, modelPath(row.model))}>
+            {modelDisplayName(row.model)}
+          </a>
+          <div class="report-bar-pair">
+            <div class="report-bar-line">
+              <div class="report-bar-track" aria-hidden="true">
+                <div class="report-bar-fill" style={`width: ${Math.round((row.count / maxBuilds) * 100)}%`} />
+              </div>
+              <span class="report-bar-val mono">
+                {t(lang, 'report.barBuildsLabel')}: {formatCount(row.count, lang)}
+              </span>
+            </div>
+            <div class="report-bar-line">
+              <div class="report-bar-track" aria-hidden="true">
+                <div class="report-bar-fill report-bar-fill-alt" style={`width: ${Math.round((row.plays7d / maxPlays7d) * 100)}%`} />
+              </div>
+              <span class="report-bar-val mono">
+                {t(lang, 'report.barPlaysLabel')}: {formatCount(row.plays7d, lang)}
+              </span>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div
+      class="receipt-table-wrap"
+      tabindex="0"
+      role="region"
+      aria-labelledby="report-models-title"
+    >
+      <table class="receipt-table">
+        <caption class="visually-hidden">{t(lang, 'report.modelsHeading')}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{t(lang, 'leaderboard.colModel')}</th>
+            <th scope="col">{t(lang, 'leaderboard.colVendor')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colBuilds')}</th>
+            <th scope="col" class="num">{t(lang, 'report.colBuildsShare')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colPlays7d')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colPlaysTotal')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colMobile')}</th>
+            <th scope="col" class="num">{t(lang, 'report.colThreejs')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colL3')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colDuels')}</th>
+            <th scope="col" class="num">{t(lang, 'leaderboard.colMedianCost')}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {modelRows.map((row) => (
+            <tr>
+              <th scope="row">
+                <a class="receipt-table-game" href={localePath(lang, modelPath(row.model))}>
+                  {modelDisplayName(row.model)}
+                </a>
+              </th>
+              <td>{modelVendor(row.model) ?? '—'}</td>
+              <td class="num mono">{formatCount(row.count, lang)}</td>
+              <td class="num mono">{pct(row.count)}%</td>
+              <td class="num mono">{formatCount(row.plays7d, lang)}</td>
+              <td class="num mono">{formatCount(row.playsTotal, lang)}</td>
+              <td class="num mono">{Math.round((row.mobileCount / row.count) * 100)}%</td>
+              <td class="num mono">{Math.round((row.threejsCount / row.count) * 100)}%</td>
+              <td class="num mono">{formatCount(row.l3Count, lang)}</td>
+              <td class="num mono">{formatCount(row.duelCount, lang)}</td>
+              <td class="num mono">{row.cost ? formatCost(row.cost.median) : '—'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="report-section" id="economics" aria-labelledby="report-econ-title">
+    <h2 class="section-title" id="report-econ-title">{t(lang, 'report.economicsHeading')}</h2>
+    <div class="receipt-stats-grid">
+      {stats.cost && (
+        <div class="receipt-stat">
+          <p class="receipt-stat-label">{t(lang, 'report.econCost')}</p>
+          <p class="receipt-stat-value">{formatCost(stats.cost.median)}</p>
+          <p class="receipt-stat-sub">
+            {formatCost(stats.cost.min)} – {formatCost(stats.cost.max)} (n={stats.cost.count})
+          </p>
+        </div>
+      )}
+      {stats.turns && (
+        <div class="receipt-stat">
+          <p class="receipt-stat-label">{t(lang, 'report.econTurns')}</p>
+          <p class="receipt-stat-value">{formatCount(Math.round(stats.turns.median), lang)}</p>
+          <p class="receipt-stat-sub">
+            {stats.turns.min} – {stats.turns.max} (n={stats.turns.count})
+          </p>
+        </div>
+      )}
+      {stats.duration && (
+        <div class="receipt-stat">
+          <p class="receipt-stat-label">{t(lang, 'report.econDuration')}</p>
+          <p class="receipt-stat-value">{formatDuration(stats.duration.median, lang)}</p>
+          <p class="receipt-stat-sub">
+            {formatDuration(stats.duration.min, lang)} – {formatDuration(stats.duration.max, lang)} (n={stats.duration.count})
+          </p>
+        </div>
+      )}
+      <div class="receipt-stat">
+        <p class="receipt-stat-label">{t(lang, 'report.econL3')}</p>
+        <p class="receipt-stat-value">{formatCount(stats.l3Count, lang)}</p>
+        <p class="receipt-stat-sub">{pct(stats.l3Count)}%</p>
+      </div>
+    </div>
+
+    {tools.length > 0 && (
+      <div class="report-subsection">
+        <h3 class="report-subheading">{t(lang, 'report.toolsHeading')}</h3>
+        <div class="report-bars">
+          {tools.map((tool) => (
+            <div class="report-bar-row">
+              <span class="report-bar-name">{tool.name}</span>
+              <div class="report-bar-line">
+                <div class="report-bar-track" aria-hidden="true">
+                  <div class="report-bar-fill" style={`width: ${Math.round((tool.count / maxToolCount) * 100)}%`} />
+                </div>
+                <span class="report-bar-val mono">{formatCount(tool.count, lang)}</span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+  </section>
+
+  <section class="report-section" id="tech" aria-labelledby="report-tech-title">
+    <h2 class="section-title" id="report-tech-title">{t(lang, 'report.techHeading')}</h2>
+    <div class="report-tech-grid">
+      {techCards.map((card) => (
+        <div class="report-tech-card">
+          <p class="receipt-stat-label">{card.label}</p>
+          <p class="receipt-stat-value">{pct(card.count)}%</p>
+          <p class="receipt-stat-sub">
+            {formatCount(card.count, lang)} / {formatCount(games.length, lang)}
+          </p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="report-section" id="genres" aria-labelledby="report-genres-title">
+    <div class="receipt-tools-head">
+      <h2 class="section-title" id="report-genres-title">{t(lang, 'report.genresHeading')}</h2>
+      <p class="receipt-tools-note">{t(lang, 'report.genresNote')}</p>
+    </div>
+    <div class="report-bars">
+      {genreRows.map((genre) => (
+        <div class="report-bar-row">
+          <a class="report-bar-name" href={localePath(lang, tagPath(genre.tag))}>
+            {tagLabel(lang, genre.tag)}
+          </a>
+          <div class="report-bar-line">
+            <div class="report-bar-track" aria-hidden="true">
+              <div class="report-bar-fill" style={`width: ${Math.round((genre.games.length / maxGenreCount) * 100)}%`} />
+            </div>
+            <span class="report-bar-val mono">{formatCount(genre.games.length, lang)}</span>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {showcaseTop.length > 0 && (
+    <section class="collection-popular" id="showcase" aria-labelledby="report-showcase-title">
+      <div class="collection-popular-head">
+        <h2 class="section-title" id="report-showcase-title">{t(lang, 'report.showcaseHeading')}</h2>
+        <a class="home-duels-all" href={localePath(lang, leaderboardPath())}>
+          {t(lang, 'home.leaderboardLink')}
+        </a>
+      </div>
+      <div class="game-grid" data-popular-strip>
+        {showcaseTop.map((view) => <GameCard view={view} lang={lang} />)}
+      </div>
+    </section>
+  )}
+
+  <section class="report-section" id="methodology" aria-labelledby="report-method-title">
+    <h2 class="section-title" id="report-method-title">{t(lang, 'report.methodologyHeading')}</h2>
+    <p class="report-method-copy">{t(lang, 'report.methodologyBody')}</p>
+    <div class="collection-links">
+      <a class="tag" href="/catalog.json">catalog.json</a>
+      <a class="tag" href="/llms.txt">llms.txt</a>
+      <a class="tag" href="/llms-full.txt">llms-full.txt</a>
+      <a class="tag" href={localePath(lang, arenaPath())}>{t(lang, 'leaderboard.arenaCta')}</a>
+      <a class="tag" href={localePath(lang, leaderboardPath())}>{t(lang, 'home.leaderboardLink')}</a>
+    </div>
+  </section>
+
+  <section class="geo-faq" aria-labelledby="report-faq-title">
+    <h2 class="section-title" id="report-faq-title">{t(lang, 'report.faqTitle')}</h2>
+    <div class="geo-faq-list">
+      {faqs.map((faq) => (
+        <article class="geo-faq-item">
+          <h3>{faq.question}</h3>
+          <p>{faq.answer}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  if (finePointer.matches && !reduceMotion.matches) {
+    document.querySelectorAll<HTMLElement>('[data-preview-src]').forEach((preview) => {
+      const card = preview.closest<HTMLElement>('.game-card');
+      if (!card) return;
+      card.addEventListener('pointerenter', () => {
+        if (!preview.getAttribute('src')) {
+          const source = preview.dataset.previewSrc;
+          if (source) preview.setAttribute('src', source);
+        }
+        card.classList.add('is-previewing');
+      });
+      card.addEventListener('pointerleave', () => {
+        card.classList.remove('is-previewing');
+      });
+    });
+  }
+</script>

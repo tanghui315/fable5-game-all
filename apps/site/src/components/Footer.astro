@@ -10,12 +10,14 @@ import {
 } from '../lib/data';
 import { modelDisplayName } from '../lib/models.mjs';
 import {
+  arenaPath,
   comparePath,
   duelsPath,
   leaderboardPath,
   localePath,
   modelPath,
   receiptsPath,
+  reportPath,
   t,
   type Lang,
 } from '../i18n';
@@ -39,7 +41,9 @@ const topCompare = modelComparisonPairs()[0] ?? null;
         <a href={localePath(lang, modelPath(entry.model))}>{modelDisplayName(entry.model)}</a>
       ))}
       <a href={localePath(lang, duelsPath())}>{t(lang, 'footer.duels')}</a>
+      <a href={localePath(lang, arenaPath())}>{t(lang, 'footer.arena')}</a>
       <a href={localePath(lang, leaderboardPath())}>{t(lang, 'footer.leaderboard')}</a>
+      <a href={localePath(lang, reportPath())}>{t(lang, 'footer.report')}</a>
       {topCompare && (
         <a href={localePath(lang, comparePath(topCompare.slug))}>{t(lang, 'footer.comparisons')}</a>
       )}

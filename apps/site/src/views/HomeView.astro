@@ -20,6 +20,7 @@ import {
 import { buildFilterStrings, buildModelFacets, buildTagFacets } from '../lib/filter-facets';
 import { modelDisplayName, modelShortName } from '../lib/models.mjs';
 import {
+  arenaPath,
   comparePath,
   duelDetailPath,
   duelsPath,
@@ -28,6 +29,7 @@ import {
   localePath,
   modelPath,
   receiptsPath,
+  reportPath,
   t,
   tagLabel,
   tagPath,
@@ -277,9 +279,14 @@ const filterStrings = buildFilterStrings(lang);
             </h2>
             <p class="home-duels-lede">{t(lang, 'home.duelsLede')}</p>
           </div>
-          <a class="home-duels-all" href={duelsHref}>
-            {t(lang, 'home.duelsAll', { count: allDuelList.length })}
-          </a>
+          <div class="home-duels-links">
+            <a class="home-duels-all" href={localePath(lang, arenaPath())}>
+              {t(lang, 'home.arenaCta')}
+            </a>
+            <a class="home-duels-all" href={duelsHref}>
+              {t(lang, 'home.duelsAll', { count: allDuelList.length })}
+            </a>
+          </div>
         </div>
         <ul class="home-duel-grid" role="list">
           {featuredDuels.map((duel) => {
@@ -362,6 +369,12 @@ const filterStrings = buildFilterStrings(lang);
                     ))}
                     <a class="home-dir-link home-dir-more" href={localePath(lang, leaderboardPath())}>
                       {t(lang, 'home.leaderboardLink')}
+                    </a>
+                    <a class="home-dir-link home-dir-more" href={localePath(lang, arenaPath())}>
+                      {t(lang, 'home.arenaCta')}
+                    </a>
+                    <a class="home-dir-link home-dir-more" href={localePath(lang, reportPath())}>
+                      {t(lang, 'home.reportLink')}
                     </a>
                   </div>
                 </div>

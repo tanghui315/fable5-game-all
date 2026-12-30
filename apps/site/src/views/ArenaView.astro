@@ -1,0 +1,178 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlindArena, { type BlindDuelItem } from '../components/BlindArena.tsx';
+import {
+  SITE_URL,
+  allDuels,
+  formatCost,
+  formatCount,
+  formatDuration,
+  getSiteData,
+} from '../lib/data';
+import { sanitizeBlindTitle, selectArenaContenders } from '../lib/arena';
+import {
+  arenaPath,
+  authorPath,
+  duelDetailPath,
+  duelsPath,
+  gamePath,
+  leaderboardPath,
+  localePath,
+  reportPath,
+  t,
+  type Lang,
+} from '../i18n';
+import { arenaJsonLd, type FaqEntry } from '../lib/seo';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const siteData = getSiteData();
+const fallbackTitle = t(lang, 'arena.fallbackTitle');
+
+const blindDuels: BlindDuelItem[] = allDuels()
+  .map((duel) => {
+    const picked = selectArenaContenders(duel.contenders, 4);
+    if (picked.length < 2) return null;
+    const author = siteData.authorById.get(duel.author);
+    const fullTitle = duel.title[lang] || duel.title.en;
+    return {
+      id: duel.id,
+      blindTitle: sanitizeBlindTitle(fullTitle, fallbackTitle),
+      fullTitle,
+      promptSummary: duel.prompt_summary[lang] || duel.prompt_summary.en,
+      summary: duel.summary[lang] || duel.summary.en,
+      date: duel.date,
+      detailHref: localePath(lang, duelDetailPath(duel.id)),
+      authorName: author?.name ?? duel.author,
+      authorHref: localePath(lang, authorPath(duel.author)),
+      contenders: picked.map((contender) => {
+        const linked = contender.game_id ? siteData.byId.get(contender.game_id) : undefined;
+        return {
+          id: contender.id,
+          model: contender.model,
+          title: contender.title[lang] || contender.title.en,
+          playUrl: contender.play_url,
+          gameId: contender.game_id,
+          detailHref: linked ? localePath(lang, gamePath(linked.game.slug)) : undefined,
+          turnsLabel:
+            contender.turns !== undefined ? t(lang, 'common.turns', { turns: contender.turns }) : undefined,
+          durationLabel:
+            contender.duration_min !== undefined
+              ? formatDuration(contender.duration_min, lang)
+              : undefined,
+          costLabel: contender.cost_usd !== undefined ? formatCost(contender.cost_usd) : undefined,
+        };
+      }),
+    };
+  })
+  .filter((item): item is BlindDuelItem => item !== null);
+
+const title = t(lang, 'arena.title');
+const description = t(lang, 'arena.description');
+const canonicalUrl = `${SITE_URL}${localePath(lang, arenaPath())}`;
+const homeHref = localePath(lang, '/');
+const duelsHref = localePath(lang, duelsPath());
+
+const faqs: FaqEntry[] = [
+  { question: t(lang, 'arena.faqHowQ'), answer: t(lang, 'arena.faqHowA') },
+  {
+    question: t(lang, 'arena.faqCountQ'),
+    answer: t(lang, 'arena.faqCountA', { count: formatCount(blindDuels.length, lang) }),
+  },
+  { question: t(lang, 'arena.faqVotesQ'), answer: t(lang, 'arena.faqVotesA') },
+];
+
+const arenaStrings = {
+  buildLabel: t(lang, 'arena.buildLabel'),
+  promptLabel: t(lang, 'duels.promptLabel'),
+  byAuthor: t(lang, 'common.byAuthor'),
+  progress: t(lang, 'arena.progress'),
+  roundsLabel: t(lang, 'arena.roundsLabel'),
+  copyScore: t(lang, 'arena.copyScore'),
+  copiedScore: t(lang, 'arena.copiedScore'),
+  resetScore: t(lang, 'arena.resetScore'),
+  nextDuel: t(lang, 'arena.nextDuel'),
+  prevDuel: t(lang, 'arena.prevDuel'),
+  playBlind: t(lang, 'arena.playBlind'),
+  blindStageHint: t(lang, 'arena.blindStageHint'),
+  blindToolbarHint: t(lang, 'arena.blindToolbarHint'),
+  skipReveal: t(lang, 'arena.skipReveal'),
+  fullscreen: t(lang, 'action.fullscreen'),
+  exit: t(lang, 'action.exitGame'),
+  openNewTab: t(lang, 'action.openNewTab'),
+  viewOnStub: t(lang, 'duels.viewOnStub'),
+  openDuelDetail: t(lang, 'arena.openDuelDetail'),
+  votePrompt: t(lang, 'arena.votePrompt'),
+  voteBuild: t(lang, 'arena.voteBuild'),
+  votedBuild: t(lang, 'arena.votedBuild'),
+  revealPicked: t(lang, 'arena.revealPicked'),
+  revealNeutral: t(lang, 'arena.revealNeutral'),
+  communityVotes: t(lang, 'arena.communityVotes'),
+  totalVotes: t(lang, 'duels.totalVotes'),
+  votesUnit: t(lang, 'duels.votesUnit'),
+  iframeBlindTitle: t(lang, 'arena.iframeBlindTitle'),
+  iframeRevealedTitle: t(lang, 'arena.iframeRevealedTitle'),
+  tablistLabel: t(lang, 'arena.tablistLabel'),
+  voteRecorded: t(lang, 'duels.voteRecorded'),
+  voteAlready: t(lang, 'duels.voteAlready'),
+  scoreboardLabel: t(lang, 'arena.scoreboardLabel'),
+};
+---
+
+<BaseLayout
+  title={title}
+  seoTitle={t(lang, 'arena.seoTitle')}
+  description={description}
+  lang={lang}
+  path={arenaPath()}
+  jsonLd={arenaJsonLd(lang, {
+    title,
+    description,
+    url: canonicalUrl,
+    matchupCount: blindDuels.length,
+    faqs,
+  })}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href={homeHref}>{t(lang, 'breadcrumb.home')}</a>
+    <span aria-hidden="true">/</span>
+    <a href={duelsHref}>{t(lang, 'duels.title')}</a>
+    <span aria-hidden="true">/</span>
+    <span>{title}</span>
+  </nav>
+
+  <header class="collection-head">
+    <h1 class="page-title">{title}</h1>
+    <p class="lede">
+      {t(lang, 'arena.lede', { count: formatCount(blindDuels.length, lang) })}
+    </p>
+    <nav class="collection-links" aria-label={title}>
+      <a class="tag" href={duelsHref}>{t(lang, 'arena.backToDuels')}</a>
+      <a class="tag" href={localePath(lang, leaderboardPath())}>{t(lang, 'header.leaderboard')}</a>
+      <a class="tag" href={localePath(lang, reportPath())}>{t(lang, 'footer.report')}</a>
+    </nav>
+  </header>
+
+  <BlindArena
+    client:load
+    lang={lang}
+    duels={blindDuels}
+    siteUrl={SITE_URL}
+    strings={arenaStrings}
+  />
+
+  <section class="geo-faq" aria-labelledby="arena-faq-title">
+    <h2 class="section-title" id="arena-faq-title">{t(lang, 'arena.faqTitle')}</h2>
+    <div class="geo-faq-list">
+      {faqs.map((faq) => (
+        <article class="geo-faq-item">
+          <h3>{faq.question}</h3>
+          <p>{faq.answer}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

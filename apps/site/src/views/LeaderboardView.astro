@@ -15,11 +15,13 @@ import {
 } from '../lib/data';
 import { modelDisplayName, modelShortName, modelVendor } from '../lib/models.mjs';
 import {
+  arenaPath,
   comparePath,
   gamePath,
   leaderboardPath,
   localePath,
   modelPath,
+  reportPath,
   t,
   type Lang,
 } from '../i18n';
@@ -136,6 +138,12 @@ const faqs: FaqEntry[] = [
       {comparisons.length > 0 && (
         <a class="tag" href="#comparisons">{t(lang, 'leaderboard.jumpComparisons')}</a>
       )}
+      <a class="tag arena-cta-pill" href={localePath(lang, arenaPath())}>
+        {t(lang, 'leaderboard.arenaCta')}
+      </a>
+      <a class="tag" href={localePath(lang, reportPath())}>
+        {t(lang, 'leaderboard.reportCta')}
+      </a>
     </nav>
   </header>
 
