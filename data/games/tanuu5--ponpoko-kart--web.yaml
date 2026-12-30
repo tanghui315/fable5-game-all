@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tanuu5--ponpoko-kart--web
+slug: ponpoko-kart
+kind: game
+status: published
+title:
+  zh: "ぽんぽこカート · 和风 3D 卡丁车"
+  en: "Ponpoko Kart"
+summary:
+  zh: "Claude Code × Opus 5.5（MAX）单提示词耗时约 1 小时 55 分钟生成的和风 3D 卡丁车竞速：3 条全程序化赛道（田んぼ道、千本鳥居、夏祭り夜市）、8 名角色、和伞滑翔与 Web Audio 实时合成音乐。"
+  en: "A Japanese-themed 3D kart racer built from one prompt with Claude Code and Opus 5.5 (MAX) in ~115 minutes: three procedural tracks, eight racers, umbrella gliding, drifting boosts, and Web Audio synth music."
+author: tanuu5
+repo:
+  url: https://github.com/tanuu5/ponpoko-kart
+  license: MIT
+play:
+  url: https://tanuu5.github.io/ponpoko-kart/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tanuu5--ponpoko-kart--web/cover.webp
+  preview: media/tanuu5--ponpoko-kart--web/preview.webp
+genre: racing
+tags: [3d, racing, kart, threejs, procedural, one-prompt, web-audio, webgl]
+controls: [keyboard, gamepad]
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "README 公开原始单条提示词、制作耗时（约 1 小时 55 分）、6 个并行子 Agent 的 API 调用与 Token 用量表，且提交包含 Co-Authored-By: Claude Opus 5.5。"
+generation:
+  tool: "Claude Code"
+  prompt_url: "https://github.com/tanuu5/ponpoko-kart#制作について"
+  turns: 1
+  duration_min: 115
+  notes: "841 API calls (222 main + 6 subagents: 619), ~368.5M tokens processed (98% cached), ~32,500 LOC."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-09-25

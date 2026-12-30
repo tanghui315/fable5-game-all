@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dontcryme--elderia-qwen4-game--web
+slug: elderia
+kind: game
+status: published
+title:
+  zh: "ELDERIA · 手绘风幻想岛骑行"
+  en: "ELDERIA"
+summary:
+  zh: "使用 Qwen4 35B A3B 构建的 Three.js WebGPU（自动回退 WebGL2）单文件幻想岛骑行实验：采用 16 色板烘焙、三阶卡通着色与屏幕空间墨线勾边，配程序化 Web Audio 音效与多轮 VLM 视觉自检流程。"
+  en: "A Three.js WebGPU island cycling experiment (with WebGL2 fallback) built with Qwen4 35B A3B: 16-color palette baking, three-step toon shading, screen-space ink outlines, procedural Web Audio, and a single-file index.html build."
+author: dontcryme
+repo:
+  url: https://github.com/dontcryme/elderia-qwen4-game
+play:
+  url: https://dontcryme.github.io/elderia-qwen4-game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/dontcryme--elderia-qwen4-game--web/cover.webp
+genre: simulation
+tags: [3d, cycling, exploration, threejs, webgpu, webgl2, single-file, cel-shading]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: qwen-4
+  evidence: L1
+  evidence_notes: "仓库名与 README 明确标注为 Qwen4 35B A3B 构建，并附带分步验证工作流文档。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-27

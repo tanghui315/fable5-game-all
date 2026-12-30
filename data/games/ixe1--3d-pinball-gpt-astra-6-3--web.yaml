@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ixe1--3d-pinball-gpt-astra-6-3--web
+slug: riptide-pinball
+kind: game
+status: published
+title:
+  zh: "Riptide Pinball · 深海 3D 弹球"
+  en: "Riptide Pinball"
+summary:
+  zh: "GPT-6.3 Astra 制作的深海主题 Three.js 3D 弹球游戏，包含蓄力发球技巧奖励、三重橙靶多球模式、右侧斜坡大奖与移动端触屏分侧击球。"
+  en: "A deep-sea 3D pinball table built with Three.js and GPT-6.3 Astra, featuring skill-shot launches, Deep Rescue three-target multiball, right-ramp jackpots, nudge recovery, and tap-to-flip touch controls."
+author: ixe1
+repo:
+  url: https://github.com/Ixe1/3d-pinball-gpt-astra-6-3
+play:
+  url: https://ixe1.github.io/3d-pinball-gpt-astra-6-3/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ixe1--3d-pinball-gpt-astra-6-3--web/cover.webp
+genre: arcade
+tags: [3d, arcade, pinball, threejs, webgl, single-player]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库名为 3d-pinball-gpt-astra-6-3，标注使用 GPT-6.3 Astra 构建。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-12

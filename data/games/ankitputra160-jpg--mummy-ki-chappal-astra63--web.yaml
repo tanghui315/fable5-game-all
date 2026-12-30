@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ankitputra160-jpg--mummy-ki-chappal-astra63--web
+slug: mummy-ki-chappal
+kind: game
+status: published
+title:
+  zh: "Mummy Ki Chappal · 客厅弹反飞鞋"
+  en: "Mummy Ki Chappal: Matrix Parry"
+summary:
+  zh: "为 Astra 6.3 Game Builders Challenge 制作的 Three.js 搞笑 3D 动作游戏：在客厅里看准时机用弹反、跳跃与冲刺躲避并反弹飞来的拖鞋，支持 PC 键鼠与手机虚拟摇杆操作。"
+  en: "A comedic 3D Three.js parry-action game built for the Astra 6.3 Game Builders Challenge: dodge, jump, dash, and matrix-parry incoming flying slippers inside a living room with full keyboard and mobile touch controls."
+author: ankitputra160-jpg
+repo:
+  url: https://github.com/ankitputra160-jpg/mummy-ki-chappal-astra63
+play:
+  url: https://ankitputra160-jpg.github.io/mummy-ki-chappal-astra63/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ankitputra160-jpg--mummy-ki-chappal-astra63--web/cover.webp
+genre: action
+tags: [3d, action, parody, parry, threejs, webgl, single-player]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库名与简介标注为 Astra 6.3 Game Builders Challenge 参赛作品。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-27

@@ -125,6 +125,13 @@ export const MODEL_CATALOG = {
     vendor: 'Meta',
     aliases: ['muse spark 1.3', 'muse-spark-1.3', 'muse spark', 'muse-spark'],
   },
+  'qwen-4': {
+    id: 'qwen-4',
+    displayName: 'Qwen4 35B A3B',
+    shortName: 'Qwen4 35B',
+    vendor: 'Alibaba',
+    aliases: ['qwen4 35b a3b', 'qwen4 35b', 'qwen4', 'qwen-4', 'qwen 4'],
+  },
   'mistral-5': {
     id: 'mistral-5',
     displayName: 'Mistral 5 Nano',
@@ -154,6 +161,7 @@ export const MODEL_COMPARE_ORDER = [
   'gemini-argon-4',
   'kimi-3.1',
   'muse-spark-1.3',
+  'qwen-4',
   'mistral-5',
   'haiku-5.5',
   'gemini-3.8',

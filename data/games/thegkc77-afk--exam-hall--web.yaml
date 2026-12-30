@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: thegkc77-afk--exam-hall--web
+slug: exam-hall
+kind: game
+status: published
+title:
+  zh: "Exam Hall · 考场潜行抄答案"
+  en: "Exam Hall"
+summary:
+  zh: "为 Astra 6.3 Game Builders Challenge 制作的单文件潜行街机小游戏：趁监考老师巡逻背身时抄同桌答案、适时装作认真答题降低怀疑值，同时提防同桌越来越不靠谱的错题。"
+  en: "A single-file stealth arcade game for the Astra 6.3 Game Builders Challenge: copy answers from your neighbor while the patrolling invigilator looks away, hold WRITE to drop suspicion, and check illegible answers before banking streaks."
+author: thegkc77-afk
+repo:
+  url: https://github.com/thegkc77-afk/exam-hall
+play:
+  url: https://thegkc77-afk.github.io/exam-hall/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/thegkc77-afk--exam-hall--web/cover.webp
+genre: arcade
+tags: [stealth, arcade, single-file, casual, single-player]
+controls: [keyboard, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库简介标注为 Astra 6.3 Game Builders Challenge 参赛作品。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

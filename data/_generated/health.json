@@ -4582,5 +4582,101 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://tanuu5.github.io/nova-lancer/": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 2,
+    "consecutive_failures": 0
+  },
+  "https://tanuu5.github.io/ponpoko-kart/": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://tanuu5.github.io/ink-arcade/": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://sharpwizard.github.io/dropzone-99/": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 1,
+    "consecutive_failures": 0
+  },
+  "https://aeneasr.github.io/astra6.3-game/": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://escape-the-island-roan.vercel.app/": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 2,
+    "consecutive_failures": 0
+  },
+  "https://ixe1.github.io/3d-pinball-gpt-astra-6-3/": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://thegkc77-afk.github.io/exam-hall/": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 2,
+    "consecutive_failures": 0
+  },
+  "https://milan8115.github.io/neon-monsoon-rickshaw-rush/": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 2,
+    "consecutive_failures": 0
+  },
+  "https://ankitputra160-jpg.github.io/mummy-ki-chappal-astra63/": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 2,
+    "consecutive_failures": 0
+  },
+  "https://dontcryme.github.io/elderia-qwen4-game/": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 13,
+    "consecutive_failures": 0
+  },
+  "https://stickmanstartup.itch.io/they-gave-me-a-rocket": {
+    "checked_at": "2026-12-30T13:33:04.035Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "console_errors": 0,
+    "consecutive_failures": 0
   }
 }

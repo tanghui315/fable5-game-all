@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: milan8115--neon-monsoon-rickshaw-rush--web
+slug: neon-monsoon-rickshaw-rush
+kind: game
+status: published
+title:
+  zh: "Neon Monsoon · 霓虹雨夜三轮车"
+  en: "Neon Monsoon: Rickshaw Rush"
+summary:
+  zh: "为 Astra 6.3 Game Builders Challenge 打造的单文件霓虹雨夜街机驾驶游戏：在 60 秒内接送 8 名乘客抵达对应颜色站点，避开水坑与车流，喝奶茶延时并使用涡轮加速。"
+  en: "A single-file neon monsoon arcade driving game built for the Astra 6.3 Game Builders Challenge: pick up and drop off eight passengers at color-matched stops in 60 seconds while dodging traffic, cones, and puddles."
+author: milan8115
+repo:
+  url: https://github.com/Milan8115/neon-monsoon-rickshaw-rush
+play:
+  url: https://milan8115.github.io/neon-monsoon-rickshaw-rush/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/milan8115--neon-monsoon-rickshaw-rush--web/cover.webp
+genre: racing
+tags: [arcade, racing, neon, single-file, single-player]
+controls: [keyboard, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库简介与 README 标注为 Astra 6.3 Game Builders Challenge 参赛作品。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

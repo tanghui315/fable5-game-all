@@ -312,8 +312,8 @@ function existingIndex(rootDir: string): { repos: Set<string>; playUrls: Set<str
   for (const file of listYamlFiles(path.join(rootDir, 'data', 'games'))) {
     try {
       const game = loadGameFile(file);
-      playUrls.add(normalizeUrl(game.play.url));
-      if (game.repo !== undefined) repos.add(normalizeUrl(game.repo.url));
+      playUrls.add(normalizeUrl(game.play.url).toLowerCase());
+      if (game.repo !== undefined) repos.add(normalizeUrl(game.repo.url).toLowerCase());
     } catch {
       // Ignore invalid data; validate reports it separately.
     }
@@ -324,7 +324,7 @@ function existingIndex(rootDir: string): { repos: Set<string>; playUrls: Set<str
 function rejectedRepos(rootDir: string): Set<string> {
   const file = path.join(rootDir, 'data', 'rejected.yaml');
   if (!existsSync(file)) return new Set();
-  return new Set(loadRejectedFile(file).map((item) => normalizeUrl(item.repo)));
+  return new Set(loadRejectedFile(file).map((item) => normalizeUrl(item.repo).toLowerCase()));
 }
 
 /**
@@ -558,7 +558,8 @@ export async function collectCandidates(options: DiscoverOptions): Promise<Candi
 
   const all = [...map.values()].filter(
     (item) =>
-      !existing.repos.has(normalizeUrl(item.url)) && !rejected.has(normalizeUrl(item.url)),
+      !existing.repos.has(normalizeUrl(item.url).toLowerCase()) &&
+      !rejected.has(normalizeUrl(item.url).toLowerCase()),
   );
   const hydratePriority = (item: MutableCandidate): number => {
     const listOrToolPenalty =

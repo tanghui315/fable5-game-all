@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: calmaetvince-tech--they-gave-me-a-rocket--web
+slug: they-gave-me-a-rocket
+kind: game
+status: published
+title:
+  zh: "They Gave Me a Rocket · 雨夜霓虹火箭筒"
+  en: "They Gave Me a Rocket"
+summary:
+  zh: "OpenAI 72 小时 GPT-6.3 Astra 挑战赛 980 个作品中获赞第一（44 赞）：在雨夜霓虹都市手持火箭筒制造五星通缉破坏，击落直升机、炸塌整栋高楼并支持确定性物理回放。"
+  en: "The #1 most-liked entry among 980 worlds in OpenAI's 72-hour GPT-6.3 Astra challenge (44 likes): a rainy neon-city first-person destruction game with Rapier physics, 5-star police chases, a collapsing tower, and deterministic replays."
+author: calmaetvince-tech
+repo:
+  url: https://github.com/calmaetvince-tech/they-gave-me-a-rocket
+play:
+  url: https://stickmanstartup.itch.io/they-gave-me-a-rocket
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/calmaetvince-tech--they-gave-me-a-rocket--web/cover.webp
+genre: action
+tags: [3d, fps, destruction, sandbox, threejs, physics, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README 与仓库简介明确说明由作者导演、Codex + GPT-6.3 Astra 编写代码完成（注：itch.io 宿主页面禁止第三方 iframe 嵌入，需新窗口打开试玩）。"
+generation:
+  tool: "Codex"
+  duration_min: 3000
+  notes: "OpenAI 72-hour GPT-6.3 Astra challenge build (~50h including usage-limit waits), #1 most-liked of 980 worlds (44 likes); 16 versions, ~4,600 LOC."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-22

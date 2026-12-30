@@ -751,6 +751,7 @@ export const en = {
     'One-shot demos often finish in a single turn for under $2, while ambitious multi-day 3D worlds and multiplayer games iterate across hundreds of turns and large context windows.',
 
   'tag.webgl': 'WebGL',
+  'tag.webgl2': 'WebGL2',
   'tag.webgpu': 'WebGPU',
   'tag.action': 'Action',
   'tag.adventure': 'Adventure',

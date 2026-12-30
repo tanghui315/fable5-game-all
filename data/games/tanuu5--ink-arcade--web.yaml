@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tanuu5--ink-arcade--web
+slug: ink-arcade
+kind: game
+status: published
+title:
+  zh: "Ink Arcade · 双合一墨水射击街机"
+  en: "Ink Arcade"
+summary:
+  zh: "Claude Opus 5.5（Claude Code）打造的浏览器墨水射击合集，包含节拍自动射击 3D 轨道打靶《INK RAIL》与 90 秒阵地涂色对战《INK DASH》，每款均单 HTML 文件零构建运行。"
+  en: "A double-feature browser ink-shooter pack built with Claude Opus 5.5 in Claude Code: beat-synced 3D rail shooter INK RAIL and 90-second turf-painting arena INK DASH, each shipped as a single HTML file."
+author: tanuu5
+repo:
+  url: https://github.com/tanuu5/ink-arcade
+  license: MIT
+play:
+  url: https://tanuu5.github.io/ink-arcade/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tanuu5--ink-arcade--web/cover.webp
+genre: arcade
+tags: [3d, shooter, arcade, threejs, single-file, web-audio, webgl]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "README 注明由 Claude Opus 5.5（Claude Code）实现，且提交记录包含 Co-Authored-By: Claude Opus 5.5。"
+generation:
+  tool: "Claude Code"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-09-23

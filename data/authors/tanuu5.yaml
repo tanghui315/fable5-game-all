@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: tanuu5
+name: "たぬ（tanu）"
+github: tanuu5
+x: null
+website: https://note.com/tank_ai/
+avatar: https://avatars.githubusercontent.com/u/134081795?v=4
+claimed: false

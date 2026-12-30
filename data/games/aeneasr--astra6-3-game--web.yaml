@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: aeneasr--astra6-3-game--web
+slug: breakwater-astra
+kind: game
+status: published
+title:
+  zh: "Breakwater · 海岸街区物理破坏"
+  en: "Breakwater (Astra 6.3)"
+summary:
+  zh: "GPT-6.3 Astra 构建的自定义 WebGL2 刚体破坏动作游戏：在列车行驶、潮水上涨且建筑会因失去支撑而倒塌的海岸街区中，用脉冲枪、抓钩、引爆标签和牵引索夺回三块能源电池。"
+  en: "A custom WebGL2 rigid-body destruction game built with GPT-6.3 Astra: recover three power cells across a coastal district with moving freight trains, rising tides, collapsing buildings, pulse cannon, grapple, and tether tools."
+author: aeneasr
+repo:
+  url: https://github.com/aeneasr/astra6.3-game
+play:
+  url: https://aeneasr.github.io/astra6.3-game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/aeneasr--astra6-3-game--web/cover.webp
+  preview: media/aeneasr--astra6-3-game--web/preview.webp
+genre: action
+tags: [3d, action, sandbox, physics, destruction, webgl2, single-file, single-player]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库名为 astra6.3-game，对应 GPT-6.3 Astra 网页游戏作品。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-12

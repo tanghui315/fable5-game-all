@@ -738,6 +738,7 @@ export const zh: Record<MessageKey, string> = {
     '单提示词小游戏常在几轮内以低于 $2 的成本完成，而多日迭代的大型 3D 开放世界或联机项目往往包含数百轮对话与长上下文开销。',
 
   'tag.webgl': 'WebGL',
+  'tag.webgl2': 'WebGL2',
   'tag.webgpu': 'WebGPU',
   'tag.action': '动作',
   'tag.adventure': '冒险',

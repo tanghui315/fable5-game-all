@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tanuu5--nova-lancer--web
+slug: nova-lancer
+kind: game
+status: published
+title:
+  zh: "NOVA LANCER · 星狐风 3D 轨道射击"
+  en: "NOVA LANCER"
+summary:
+  zh: "Claude Code × Opus 5.5（MAX）单提示词耗时约 1 小时 40 分钟生成的原创 3D 轨道射击游戏：全程序化 Three.js 场景与 Web Audio 合成配乐，穿越晚霞海面、红色峡谷与霓虹要塞迎战海龙 Boss。"
+  en: "A Star Fox-inspired 3D rail shooter built from one prompt with Claude Code and Opus 5.5 (MAX) in ~100 minutes: all-procedural Three.js terrain, enemies, Web Audio synth soundtrack, and a mechanical sea-dragon boss."
+author: tanuu5
+repo:
+  url: https://github.com/tanuu5/nova-lancer
+  license: MIT
+play:
+  url: https://tanuu5.github.io/nova-lancer/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tanuu5--nova-lancer--web/cover.webp
+genre: shooter
+tags: [3d, shooter, rail-shooter, threejs, procedural, single-file, one-prompt, web-audio, webgl]
+controls: [keyboard, mouse, touch, gamepad]
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "README 公开原始单条提示词、制作耗时（约 1 小时 40 分）、API 调用次数与 Token 用量表，且提交记录包含 Co-Authored-By: Claude Opus 5.5。"
+generation:
+  tool: "Claude Code"
+  prompt_url: "https://github.com/tanuu5/nova-lancer#制作について"
+  turns: 1
+  duration_min: 100
+  notes: "312 API calls (219 main + 2 subagents: 51 audio, 42 portraits), ~148M tokens processed (98% cached), ~9,600 LOC."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-09-23

@@ -2542,5 +2542,77 @@
     "last_commit": "2026-12-30T12:18:55Z",
     "alive": true,
     "checked_at": "2026-12-30T13:18:27.814Z"
+  },
+  "https://github.com/tanuu5/nova-lancer": {
+    "stars": 12,
+    "last_commit": "2026-11-01T15:25:59Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
+  },
+  "https://github.com/tanuu5/ponpoko-kart": {
+    "stars": 3,
+    "last_commit": "2026-12-17T01:39:03Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
+  },
+  "https://github.com/tanuu5/ink-arcade": {
+    "stars": 2,
+    "last_commit": "2026-11-01T15:26:36Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
+  },
+  "https://github.com/SharpWizard/dropzone-99": {
+    "stars": 1,
+    "last_commit": "2026-11-19T17:10:10Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
+  },
+  "https://github.com/aeneasr/astra6.3-game": {
+    "stars": 1,
+    "last_commit": "2026-12-12T09:03:46Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
+  },
+  "https://github.com/devanshbanger/escape-the-island": {
+    "stars": 1,
+    "last_commit": "2026-12-28T16:44:34Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
+  },
+  "https://github.com/Ixe1/3d-pinball-gpt-astra-6-3": {
+    "stars": 1,
+    "last_commit": "2026-12-12T17:25:25Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
+  },
+  "https://github.com/thegkc77-afk/exam-hall": {
+    "stars": 0,
+    "last_commit": "2026-12-30T13:07:28Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
+  },
+  "https://github.com/Milan8115/neon-monsoon-rickshaw-rush": {
+    "stars": 0,
+    "last_commit": "2026-12-30T12:02:49Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
+  },
+  "https://github.com/ankitputra160-jpg/mummy-ki-chappal-astra63": {
+    "stars": 0,
+    "last_commit": "2026-12-27T11:23:53Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
+  },
+  "https://github.com/dontcryme/elderia-qwen4-game": {
+    "stars": 0,
+    "last_commit": "2026-12-27T06:11:21Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
+  },
+  "https://github.com/calmaetvince-tech/they-gave-me-a-rocket": {
+    "stars": 0,
+    "last_commit": "2026-12-22T22:10:31Z",
+    "alive": true,
+    "checked_at": "2026-12-30T13:33:04.035Z"
   }
 }

@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sharpwizard--dropzone-99--web
+slug: dropzone-99
+kind: game
+status: published
+title:
+  zh: "DROPZONE 99 · 网页 3D 大逃杀"
+  en: "DROPZONE 99"
+summary:
+  zh: "Claude Opus 5.5（Claude Code）构建的单页 3D 第三人称大逃杀与剧情战役游戏：跳伞登陆 10 大区域海岛、搜刮 7 类枪械、驾驶吉普与坦克对抗 98 名 AI 机器人并支持昼夜天气变化。"
+  en: "A third-person 3D browser battle royale built with Claude Opus 5.5 in Claude Code: skydive onto a 10-zone island, loot 7 guns, drive jeeps and tanks against 98 AI bots, or play a 6-mission campaign."
+author: sharpwizard
+repo:
+  url: https://github.com/SharpWizard/dropzone-99
+play:
+  url: https://sharpwizard.github.io/dropzone-99/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sharpwizard--dropzone-99--web/cover.webp
+genre: shooter
+tags: [3d, shooter, battle-royale, threejs, webgl, webgl2, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "README 徽章与正文说明使用 Claude Opus 5.5 构建，且提交记录包含 Co-Authored-By: Claude Opus 5.5。"
+generation:
+  tool: "Claude Code"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-11-13

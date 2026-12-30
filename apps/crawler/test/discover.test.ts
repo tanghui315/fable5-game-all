@@ -735,4 +735,71 @@ describe('collectCandidates', () => {
     expect(getRepo).toHaveBeenCalledTimes(1);
     expect(getRepo).toHaveBeenCalledWith({ owner: 'fresh', repo: 'game' });
   });
+
+  it('deduplicates mixed-case GitHub repo URLs in data/games and rejected.yaml', async () => {
+    const root = tempRoot();
+    writeFileSync(
+      path.join(root, 'data', 'games', 'mixedcaseowner--mygame--web.yaml'),
+      stringifyYaml(oldGame('https://github.com/MixedCaseOwner/MyGame')),
+    );
+    writeFileSync(
+      path.join(root, 'data', 'rejected.yaml'),
+      stringifyYaml([
+        {
+          repo: 'https://github.com/RejectedOwner/BadRepo',
+          reason: 'not-a-game',
+          date: '2026-12-30',
+        },
+      ]),
+    );
+    const client = {
+      search: {
+        repos: vi.fn(async () => ({
+          data: {
+            items: [
+              {
+                full_name: 'mixedcaseowner/mygame',
+                html_url: 'https://github.com/mixedcaseowner/mygame',
+                homepage: 'https://mixedcaseowner.github.io/mygame/',
+                has_pages: true,
+                stargazers_count: 5,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'Browser game built with Claude Opus 5.6',
+                topics: [],
+              },
+              {
+                full_name: 'rejectedowner/badrepo',
+                html_url: 'https://github.com/rejectedowner/badrepo',
+                homepage: null,
+                has_pages: false,
+                stargazers_count: 5,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'Browser game built with Claude Opus 5.6',
+                topics: [],
+              },
+              {
+                full_name: 'newowner/freshgame',
+                html_url: 'https://github.com/newowner/freshgame',
+                homepage: 'https://newowner.github.io/freshgame/',
+                has_pages: true,
+                stargazers_count: 5,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'Browser game built with Claude Opus 5.6',
+                topics: [],
+              },
+            ],
+          },
+        })),
+      },
+    } as unknown as Octokit;
+
+    const candidates = await collectCandidates({
+      rootDir: root,
+      client,
+      queries: { code_search: [], repo_search: ['opus 5.6 game'], hn: [] },
+      logger: () => undefined,
+    });
+
+    expect(candidates.map((c) => c.repo)).toEqual(['newowner/freshgame']);
+  });
 });
