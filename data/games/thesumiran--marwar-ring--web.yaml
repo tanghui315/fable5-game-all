@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: thesumiran--marwar-ring--web
+slug: marwar-ring
+kind: game
+status: published
+title:
+  zh: "Marwar Ring · 拉贾斯坦沙漠方程式竞速"
+  en: "Marwar Ring"
+summary:
+  zh: "Claude Opus 5.6 在一天内写出全部代码的 3D 沙漠方程式赛车游戏：驾驶开轮赛车绕拉贾斯坦堡垒赛道跑完 3 圈，与 5 名对手竞速，支持手机横屏触控转向与油门刹车（非官方作品，与 F1 无关）。"
+  en: "A 3D open-wheel desert racing game coded entirely by Claude Opus 5.6 in one day: run three laps against five rivals around a Rajasthan fort circuit, with steering, throttle and brake controls for touch screens (unofficial, not affiliated with Formula 1)."
+author: thesumiran
+repo:
+  url: https://github.com/thesumiran/marwar-ring
+play:
+  url: https://thesumiran.github.io/marwar-ring/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/thesumiran--marwar-ring--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - racing
+  - driving
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README states that Claude Opus 5.6 wrote all of the code on 29 December 2026 across eight iterations, with the author testing each build and giving feedback."
+generation:
+  notes: "Built in one day across v01-v08 on 2026-12-29; every version remains playable via URL hash."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

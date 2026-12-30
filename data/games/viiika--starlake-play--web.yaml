@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: viiika--starlake-play--web
+slug: starlake
+kind: game
+status: published
+title:
+  zh: "星落湖畔 · Starlake"
+  en: "Starlake"
+summary:
+  zh: "GPT-6.3 Astra Ultra 制作的单人田园冒险试玩版 v0.12.1：在星落湖畔种田、钓鱼、护送商队、重建白露城，支持 3D 探索与手绘 2D 视角随时切换，共用同一份浏览器存档。"
+  en: "A single-player farming and adventure demo (v0.12.1) made with GPT-6.3 Astra Ultra: grow crops, fish, escort caravans and rebuild a lakeside castle town, switching freely between a 3D exploration view and a hand-drawn 2D view with a shared browser save."
+author: viiika
+repo:
+  url: https://github.com/viiika/starlake-play
+play:
+  url: https://viiika.github.io/starlake-play/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/viiika--starlake-play--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - simulation
+  - low-poly
+  - fantasy
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README and the in-game title screen state the build was made with GPT-6.3 Astra Ultra in late December 2026; the repository hosts the playable Three.js web build."
+generation:
+  notes: "Browser demo v0.12.1; 3D view requires WebGL 2 and both views share one local save."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

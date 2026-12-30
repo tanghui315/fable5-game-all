@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: toxicode--image-to-world--web
+slug: image-to-world
+kind: demo
+status: published
+title:
+  zh: "Image to World · Opus 5.6 把插画变成可探索 3D 世界"
+  en: "Image to World"
+summary:
+  zh: "Pierre Lancien（Toxicode）让 Claude Opus 5.6 仅凭 Midjourney 参考图、不用任何图生 3D 工具，直接写出约 30 个可自由探索的 Three.js 迷你 3D 世界；画廊可并排对照原图与 3D 场景，并阅读 Claude 的构建笔记。"
+  en: "Pierre Lancien (Toxicode) had Claude Opus 5.6 turn Midjourney images into roughly thirty explorable Three.js mini-worlds by code alone, with no image-to-3D tools; compare each source image side by side with its 3D scene and read Claude's build notes."
+author: toxicode
+play:
+  url: https://lab.toxicode.fr/image-to-world/gallery.html?world=sunny_forest
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/toxicode--image-to-world--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - procedural
+  - atmospheric
+  - single-player
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "The published article documents that Claude Opus 5.6 analysed each Midjourney image, deduced camera and object placement, wrote the Three.js scene directly, then screenshotted and fixed it; each world took 15-30 minutes and $5-15 at API prices, and the prompt plus session details are linked."
+generation:
+  tool: "Claude Opus 5.6"
+  notes: "About thirty mini-worlds in one gallery; no image-to-3D tools or imported 3D models were used."
+source:
+  discovered_by: hn
+  discovered_at: 2026-12-30
+  published_at: 2026-12-27

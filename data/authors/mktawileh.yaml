@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: mktawileh
+name: "Mohamed Tawileh"
+github: mktawileh
+x: null
+website: null
+avatar: https://github.com/mktawileh.png
+claimed: false

@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: burconsult--oslosnowglobe--web
+slug: oslo-snow-globe
+kind: demo
+status: published
+title:
+  zh: "Oslo in a Snow Globe · 奥斯陆冬日雪景球"
+  en: "Oslo in a Snow Globe"
+summary:
+  zh: "由 Claude Opus 5.6 起稿、GPT-6.3 Astra 在 Codex 中扩展为可交互 3D 导览的奥斯陆冬日雪景球：拖动透过玻璃折射看微缩城市，乘坐蓝电车、挑战霍尔门科伦跳台滑雪、摇雪并生成明信片，全程单 HTML 文件运行。"
+  en: "An interactive Oslo winter snow globe first built with Claude Opus 5.6 and expanded with GPT-6.3 Astra in Codex: drag to orbit the glass, ride the blue tram, try the Holmenkollen ski jump, shake the snow into a Selbu rose and compose a postcard, all in one HTML file."
+author: burconsult
+repo:
+  url: https://github.com/burconsult/oslosnowglobe
+play:
+  url: https://oslosnowglobe.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/burconsult--oslosnowglobe--web/cover.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - procedural
+  - lighting
+  - materials
+  - webaudio
+  - single-file
+  - touch
+  - single-player
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "The author states the original globe and room were built with Opus 5.6, then GPT-6.3 Astra in Codex turned it into a film and worked on the interactive 3D tour; competition/astra/prompts.md publishes selected prompts."
+generation:
+  tool: Codex
+  prompt_url: https://github.com/burconsult/oslosnowglobe/blob/main/competition/astra/prompts.md
+  notes: "Single offline HTML file with Three.js, three-mesh-bvh and three-gpu-pathtracer; original globe and room started with Claude Opus 5.6."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: toxicode
+name: "Pierre Lancien (Toxicode)"
+github: Toxicode
+x: null
+website: https://lab.toxicode.fr/
+avatar: https://github.com/Toxicode.png
+claimed: false

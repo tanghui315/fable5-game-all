@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shioa2006-game--finn-the-word-mage--web
+slug: finn-the-word-mage
+kind: game
+status: published
+title:
+  zh: "言语魔法师芬 · 第一章 六座塔与七道影"
+  en: "Finn the Word Mage — Chapter 1"
+summary:
+  zh: "《ONE PROMPT WORLDS》第 62 作《塔は六つ、影は七つ》的第一章增强移植版：原作文本、玩法与魔法设计出自 Claude Opus 5.6，Beyond 版由 GPT-6.3 Astra 移植并强化人物表情、学院场景与魔法演出，是一款纯代码绘制的日语魔法语言冒险 RPG。"
+  en: "A Beyond-edition port of ONE PROMPT WORLDS game 62: an all-code Japanese language-magic adventure RPG whose story and spell logic were designed by Claude Opus 5.6, with the port, character expression work and academy scenes enhanced by GPT-6.3 Astra."
+author: shioa2006-game
+repo:
+  url: https://github.com/shioa2006-game/FINN_THE_WORD_MAGE
+play:
+  url: https://shioa2006-game.github.io/FINN_THE_WORD_MAGE/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shioa2006-game--finn-the-word-mage--web/cover.webp
+genre: rpg
+tags:
+  - rpg
+  - fantasy
+  - puzzle
+  - procedural
+  - webaudio
+  - single-player
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README credits original game design and story to Claude Opus 5.6 and the Beyond-edition port plus visual enhancement to GPT-6.3 Astra; environment object and spell animation work is credited to Claude Opus 5.6."
+generation:
+  tool: "GPT-6.3 Astra"
+  notes: "Beyond9 v0.4.0 port of game62; all visuals and audio are drawn and synthesized in code with no external assets."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

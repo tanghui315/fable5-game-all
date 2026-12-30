@@ -2747,3 +2747,45 @@
       note:
         zh: "同一概念下由 Claude Fable 5.2 自由设计的天文台音乐会门票版本。"
         en: "Free-design observatory concert ticket created by Claude Fable 5.2 from the same idea."
+
+- id: ai-models-benchmarks-opus-5-6-vs-deepseek-4-1
+  title:
+    zh: "Low & Daughters vs Morse Mantle：Opus 5.6 vs DeepSeek 4.1 同题单文件落地页与迷你游戏"
+    en: "Low & Daughters vs Morse Mantle: Claude Opus 5.6 vs DeepSeek 4.1"
+  summary:
+    zh: "同一份「单文件创意落地页 + 可玩迷你游戏」高压提示词分别交给 Claude Opus 5.6（Claude Code, low）与 DeepSeek V4.1 Flash 1214（opencode, max）：前者做出雾号工坊守夜游戏 Low & Daughters，后者带来远洋打捞电码解谜 Morse Mantle，两版都可直接页内试玩。"
+    en: "The same zero-clarification landing-page-plus-mini-game prompt given to Claude Opus 5.6 (Claude Code, low effort) and DeepSeek V4.1 Flash 1214 (opencode, max effort): the first built the foghorn workshop night-watch game Low & Daughters, the second the pelagic salvage signal game Morse Mantle. Both run live in-page."
+  prompt_summary:
+    zh: "设计一个虚构创意工作室或未来产品的单文件创意落地页，并在首屏无缝内置一款可玩的迷你游戏；零外部资源、全程序化画面与 Web Audio 音效、现代浏览器零控制台报错，所有品牌与玩法决策由模型自主完成。"
+    en: "Design a single-file award-caliber landing page for a fictional creative studio or futuristic product with a tightly engineered mini-game seamlessly built into the hero; zero external assets, procedural visuals and Web Audio sound, zero console errors, with all brand and gameplay decisions made autonomously."
+  prompt_url: https://github.com/mktawileh/ai-models-benchmarks/blob/main/prompt.txt
+  repo_url: https://github.com/mktawileh/ai-models-benchmarks
+  author: mktawileh
+  date: "2026-12-30"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "Low & Daughters, Foghorn Makers（Opus 5.6）"
+        en: "Low & Daughters, Foghorn Makers (Opus 5.6)"
+      play_url: https://mktawileh.github.io/ai-models-benchmarks/claude/
+      embeddable: true
+      repo_path: claude
+      duration_min: 14.13
+      cost_usd: 2.2
+      note:
+        zh: "Claude Code low 档，耗时 14 分 08 秒，API 标价 $2.20，输出单文件 57.6 KB。"
+        en: "Claude Code at low effort: 14m 8s, $2.20 at API list price, single 57.6 KB file."
+    - id: deepseek-4-1-flash
+      model: DeepSeek V4.1 Flash 1214
+      title:
+        zh: "Morse Mantle — Pelagic Salvage Signal Recovery（DeepSeek 4.1）"
+        en: "Morse Mantle — Pelagic Salvage Signal Recovery (DeepSeek 4.1)"
+      play_url: https://mktawileh.github.io/ai-models-benchmarks/deepseek/
+      embeddable: true
+      repo_path: deepseek
+      duration_min: 36.02
+      cost_usd: 0.3
+      note:
+        zh: "opencode max 档，耗时 36 分 01 秒，报告成本 $0.30，单文件 195.9 KB。"
+        en: "opencode at max effort: 36m 1s, $0.30 reported by opencode, single 195.9 KB file."

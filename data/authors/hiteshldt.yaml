@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: hiteshldt
+name: "Hitesh Gupta"
+github: Hiteshldt
+x: hit3sh3d
+website: https://hiteshgupta.xyz/
+avatar: https://github.com/Hiteshldt.png
+claimed: false

@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rohitkr2510--apni-gully--web
+slug: apni-gully
+kind: game
+status: published
+title:
+  zh: "Apni Gully · 德里街巷五合一小游戏合集"
+  en: "Apni Gully"
+summary:
+  zh: "为 Astra 6.3 Game Builders Challenge 制作的德里社区主题街机合集：一条街区里塞进 5 个 60 秒小游戏——躲狗护饼干、跑腿采购、洒红节色彩对战、偷玩游戏与婚宴盛盘，支持三档难度与本地最高分。"
+  en: "A Delhi mohalla-themed arcade collection made for the Astra 6.3 Game Builders Challenge: five 60-second mini-games in one neighbourhood, from outrunning Sharma Ji's dog and Holi colour battles to sneaking game time past Mum, with three difficulty tiers and local best scores."
+author: rohitkr2510
+repo:
+  url: https://github.com/Rohitkr2510/Apni-Gully
+play:
+  url: https://apni-gully-party.outstandinglyric16.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rohitkr2510--apni-gully--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - canvas
+  - webaudio
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README credits Rohit Kumar Mahato for creating the game for the Astra 6.3 Game Builders Challenge; the repository includes the full Canvas 2D source, how-to-play guide and credits."
+generation:
+  notes: "Plain HTML, CSS and JavaScript with Canvas 2D and Web Audio; no build step, backend or login."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

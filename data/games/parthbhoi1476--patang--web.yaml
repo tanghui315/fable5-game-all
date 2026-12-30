@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: parthbhoi1476--patang--web
+slug: patang
+kind: game
+status: published
+title:
+  zh: "Patang · 斋浦尔纸鸢追萤"
+  en: "Patang"
+summary:
+  zh: "为 Astra 6.3 Game Builders Challenge 制作的 2D 街机风筝游戏：在斋浦尔黄昏天际操控纸鸢，60 秒内用尾迹圈住 30 只萤火虫，可解锁四款风筝并支持每日挑战与触控操作。"
+  en: "A colorful 2D arcade kite game made for the Astra 6.3 Game Builders Challenge: steer a paper kite over Jaipur at dusk, loop 30 fireflies in 60 seconds, unlock four kite designs and take on daily seeded flights with keyboard, mouse or touch controls."
+author: parthbhoi1476
+repo:
+  url: https://github.com/parthbhoi1476/Patang
+play:
+  url: https://patang-sky-loops.giftedheron3.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/parthbhoi1476--patang--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - canvas
+  - webaudio
+  - mobile
+  - touch
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README credits Parth Bhoi for creating Patang for the Astra 6.3 Game Builders Challenge, with artwork generated with ChatGPT and sound effects synthesized via Web Audio."
+generation:
+  notes: "Single-page HTML/CSS/JavaScript game built for the Astra 6.3 Game Builders Challenge, with a 28-second demo and unit tests in the repo."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

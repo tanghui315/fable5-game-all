@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: drewpatel724--null-divinity-extended--web
+slug: null-divinity-extended
+kind: game
+status: published
+title:
+  zh: "NULL//DIVINITY Extended · 倒转时间的超能力者"
+  en: "NULL//DIVINITY — Extended"
+summary:
+  zh: "由 GPT-6.3 Astra 在 Codex 中主导开发的第一人称 3D 时间操控冒险：完整 20 章战役中冻结、倒放并借出时间，穿越倒悬城市、黑洞与 2,048 艘难民飞船，并含独立支线飞行 Penumbra 与公开开发记录。"
+  en: "A first-person 3D time-manipulation adventure directed with GPT-6.3 Astra in Codex: play the full 20-chapter campaign, freezing, rewinding and lending time across an inverted city, a black hole and a 2,048-skiff refugee exodus, plus the standalone Penumbra rescue flight."
+author: drewpatel724
+repo:
+  url: https://github.com/Drewpatel724/null-divinity-extended
+  license: MIT
+play:
+  url: https://null-divinity-extended.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/drewpatel724--null-divinity-extended--web/cover.webp
+  preview: media/drewpatel724--null-divinity-extended--web/preview.webp
+genre: adventure
+tags:
+  - 3d
+  - threejs
+  - first-person
+  - puzzle
+  - space
+  - physics
+  - shaders
+  - gamepad
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - gamepad
+  - touch
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "The author build record HOW_IT_WAS_BUILT.md states the project was directed with Astra 6.3 in Codex, and publishes PROMPTS.md, the original plan and BUILD-PROVENANCE.md."
+generation:
+  tool: Codex
+  prompt_url: https://github.com/Drewpatel724/null-divinity-extended/blob/main/PROMPTS.md
+  notes: "Directed with GPT-6.3 Astra in Codex using parallel agents for voyages, mechanics, rendering and automation; built for the YC Astra Games showcase."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

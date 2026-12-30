@@ -4505,5 +4505,82 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://thesumiran.github.io/marwar-ring/": {
+    "checked_at": "2026-12-30T13:18:27.814Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://cold-orbit-dawnline.sandy-candy-8630.chatgpt.site/": {
+    "checked_at": "2026-12-30T13:18:27.814Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://null-divinity-extended.vercel.app/": {
+    "checked_at": "2026-12-30T13:18:27.814Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://nine-lives-fm.vercel.app/": {
+    "checked_at": "2026-12-30T13:18:27.814Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://patang-sky-loops.giftedheron3.chatgpt.site/": {
+    "checked_at": "2026-12-30T13:18:27.814Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://apni-gully-party.outstandinglyric16.chatgpt.site/": {
+    "checked_at": "2026-12-30T13:18:27.814Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://viiika.github.io/starlake-play/": {
+    "checked_at": "2026-12-30T13:18:27.814Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://shioa2006-game.github.io/FINN_THE_WORD_MAGE/": {
+    "checked_at": "2026-12-30T13:18:27.814Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://lab.toxicode.fr/image-to-world/gallery.html?world=sunny_forest": {
+    "checked_at": "2026-12-30T13:18:27.814Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://tijnschouten.github.io/lasers_infinite_reactor/": {
+    "checked_at": "2026-12-30T13:18:27.814Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://oslosnowglobe.vercel.app/": {
+    "checked_at": "2026-12-30T13:18:27.814Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

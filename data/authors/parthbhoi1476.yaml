@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: parthbhoi1476
+name: "Parth Bhoi"
+github: parthbhoi1476
+x: null
+website: https://parthbhoi.netlify.app
+avatar: https://github.com/parthbhoi1476.png
+claimed: false

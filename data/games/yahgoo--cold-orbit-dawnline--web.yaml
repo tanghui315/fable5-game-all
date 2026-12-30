@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: yahgoo--cold-orbit-dawnline--web
+slug: cold-orbit-dawnline
+kind: game
+status: published
+title:
+  zh: "Cold Orbit Dawnline · 轨道数据中心三分钟生存"
+  en: "Cold Orbit Dawnline"
+summary:
+  zh: "GPT-6.3 Astra 在 Codex 中为 YC 与 OpenAI「12 Days of Astra」打造的 Three.js 轨道数据中心游戏：三分钟内接单赚钱并旋转散热翼，把太空站核心温度维持在 0 到 60 摄氏度之间，含每日排行榜与回放校验。"
+  en: "A Three.js orbital data-centre survival game built with GPT-6.3 Astra in Codex for YC and OpenAI's 12 Days of Astra: accept compute jobs, rotate radiator fins and keep the station core between 0 and 60 degrees Celsius for three minutes, with a replay-verified daily leaderboard."
+author: yahgoo
+repo:
+  url: https://github.com/yahgoo/cold-orbit-dawnline
+  license: MIT
+play:
+  url: https://cold-orbit-dawnline.sandy-candy-8630.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/yahgoo--cold-orbit-dawnline--web/cover.webp
+  preview: media/yahgoo--cold-orbit-dawnline--web/preview.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - simulation
+  - space
+  - physics
+  - webaudio
+  - mobile
+  - single-player
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README states the game was built with GPT-6.3 Astra in Codex for YC and OpenAI's 12 Days of Astra, documenting the thermal model and replay-verified daily leaderboard."
+generation:
+  tool: Codex
+  notes: "Built with GPT-6.3 Astra in Codex; Three.js and GLSL render the station and Earth, with a Cloudflare Worker verifying daily scores."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: burconsult
+name: "Ionut John Burchi"
+github: burconsult
+x: burconsult
+website: https://www.burconsult.com
+avatar: https://github.com/burconsult.png
+claimed: false

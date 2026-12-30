@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: viiika
+name: "Jinbin Bai"
+github: viiika
+x: Jinbin_Bai
+website: https://noyii.github.io
+avatar: https://github.com/viiika.png
+claimed: false

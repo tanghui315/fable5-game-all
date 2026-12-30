@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: hiteshldt--nine-lives-fm--web
+slug: wrath-of-tuna
+kind: game
+status: published
+title:
+  zh: "Wrath of Tuna · 猫咪动作 RPG"
+  en: "Wrath of Tuna"
+summary:
+  zh: "Claude Opus 5.6 在 Claude Code 中编写的像素风俯视角动作 RPG：扮演神庙猫 Tuna，从海边村庄一路闯过美杜莎花园、冥界与独眼巨人熔炉，支持单人及最多三人联机合作。"
+  en: "A top-down pixel-art action RPG written by Claude Opus 5.6 in Claude Code: play Tuna the temple cat across Greek-myth stages from a seaside village to Medusa's garden and the Cyclops' forge, solo or with up to two friends."
+author: hiteshldt
+repo:
+  url: https://github.com/Hiteshldt/nine-lives-fm
+play:
+  url: https://nine-lives-fm.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/hiteshldt--nine-lives-fm--web/cover.webp
+genre: rpg
+tags:
+  - pixel-art
+  - rpg
+  - top-down
+  - fantasy
+  - boss-fight
+  - multiplayer
+  - webaudio
+  - single-player
+controls:
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README credits Claude Code (VS Code extension) with Claude Opus 5.6 for the design, story, code, shaders, procedural art scripts, tests and play-testing; AI_LOG.md publishes the prompts and decisions. Earlier radio-game art was redrawn with GPT-6."
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/Hiteshldt/nine-lives-fm/blob/main/AI_LOG.md
+  notes: "Built for the Ultimate AI Game Hackathon; solo or up to three-player co-op, with no runtime AI calls."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

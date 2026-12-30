@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tijnschouten--lasers-infinite-reactor--web
+slug: lasers-infinite-reactor
+kind: game
+status: published
+title:
+  zh: "LASERS // Infinite Reactor · 单提示词霓虹激光防塔"
+  en: "LASERS // Infinite Reactor"
+summary:
+  zh: "本地运行的 Mistral 5 Nano 仅凭一条提示词一次生成的增量激光防御游戏：在霓虹反应堆核心周围拖动光束熔毁来袭目标，管理热量与连击，用能量升级炮塔与过载强化，进度自动保存在浏览器。"
+  en: "An incremental neon laser-defense game generated in a single prompt by a locally run Mistral 5 Nano: drag the beam around the reactor core to melt incoming targets while managing heat and combos, spend energy on permanent upgrades, and auto-save progress in the browser."
+author: tijnschouten
+repo:
+  url: https://github.com/tijnschouten/lasers_infinite_reactor
+play:
+  url: https://tijnschouten.github.io/lasers_infinite_reactor/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tijnschouten--lasers-infinite-reactor--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - canvas
+  - idle
+  - webaudio
+  - single-player
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: mistral-5
+  evidence: L3
+  evidence_notes: "README publishes the single original prompt and the local Mistral 5 NemoChonk Nano setup (high reasoning, RTX 3090); the game files were left unchanged after the first run."
+generation:
+  tool: "Strata"
+  notes: "First and only prompt run with Mistral 5 NemoChonk Nano locally at high reasoning effort; three unedited game files, no follow-up prompts."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
+  published_at: 2026-12-30

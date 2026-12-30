@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: drewpatel724
+name: "Dhroom (Drew) Patel"
+github: Drewpatel724
+x: null
+website: null
+avatar: https://github.com/Drewpatel724.png
+claimed: false
