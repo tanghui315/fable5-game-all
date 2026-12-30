@@ -496,4 +496,243 @@ describe('collectCandidates', () => {
     // repo-search hit (+10) minus the tool penalty (-45); no model id, no stars.
     expect(candidate?.score).toBe(-35);
   });
+
+  it('recognises multi-model hits (Opus 5.6, GPT-6.3 Astra) and has_pages=true', async () => {
+    const root = tempRoot();
+    const client = {
+      search: {
+        repos: vi.fn(async () => ({
+          data: {
+            items: [
+              {
+                full_name: 'dev/monsoon-metro-rush',
+                html_url: 'https://github.com/dev/monsoon-metro-rush',
+                homepage: null,
+                has_pages: true,
+                stargazers_count: 10,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'Browser arcade game built with GPT-6.3 Astra',
+                topics: ['threejs'],
+              },
+              {
+                full_name: 'dev/perigee',
+                html_url: 'https://github.com/dev/perigee',
+                homepage: 'https://perigee.vercel.app',
+                has_pages: false,
+                stargazers_count: 25,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: '3D space game built by 184 Claude Opus 5.6 agents',
+                topics: ['webgl'],
+              },
+            ],
+          },
+        })),
+      },
+      repos: {
+        get: vi.fn(async ({ owner, repo }: { owner: string; repo: string }) => ({
+          data: repoData(`${owner}/${repo}`),
+        })),
+        getPages: vi.fn(async () => ({ data: { html_url: null, source: { branch: 'main' } } })),
+      },
+      git: {
+        getTree: vi.fn(async () => ({ data: { tree: [{ path: 'index.html', type: 'blob' }] } })),
+      },
+    } as unknown as Octokit;
+
+    const candidates = await collectCandidates({
+      rootDir: root,
+      client,
+      queries: { code_search: [], repo_search: ['opus 5.6 game'], hn: [] },
+      logger: () => undefined,
+    });
+
+    expect(candidates).toHaveLength(2);
+    for (const candidate of candidates) {
+      expect(candidate.signals.modelIdHit).toBe(true);
+      expect(candidate.signals.hasPagesUrl).toBe(true);
+      expect(candidate.signals.gameHint).toBe(true);
+      expect(candidate.signals.toolHint).toBe(false);
+    }
+    expect(candidates.map((c) => c.repo)).toEqual(['dev/perigee', 'dev/monsoon-metro-rush']);
+  });
+
+  it('penalises hard tool/engine/guide disqualifiers even when game is mentioned', async () => {
+    const root = tempRoot();
+    const client = {
+      search: {
+        repos: vi.fn(async () => ({
+          data: {
+            items: [
+              {
+                full_name: 'nexu-io/opengame',
+                html_url: 'https://github.com/nexu-io/opengame',
+                homepage: null,
+                has_pages: false,
+                stargazers_count: 500,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'The Super Game Agent for Unity & Unreal across 20+ coding agents',
+                topics: [],
+              },
+              {
+                full_name: 'framequill-dev/ai-game-development-workflow',
+                html_url: 'https://github.com/framequill-dev/ai-game-development-workflow',
+                homepage: null,
+                has_pages: false,
+                stargazers_count: 100,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'Structured workflow for building games with Claude',
+                topics: [],
+              },
+              {
+                full_name: 'alice/horror-games-godot',
+                html_url: 'https://github.com/alice/horror-games-godot',
+                homepage: null,
+                has_pages: false,
+                stargazers_count: 80,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'Claude Fable 5.2 vs Opus 5.5 horror games built in Godot',
+                topics: [],
+              },
+              {
+                full_name: 'bob/fable-study-guide',
+                html_url: 'https://github.com/bob/fable-study-guide',
+                homepage: null,
+                has_pages: false,
+                stargazers_count: 60,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'Study guide and exam prep for game certification',
+                topics: [],
+              },
+              {
+                full_name: 'carol/soccer-referee-eval',
+                html_url: 'https://github.com/carol/soccer-referee-eval',
+                homepage: null,
+                has_pages: false,
+                stargazers_count: 40,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'Evaluation suite for a soccer game referee',
+                topics: [],
+              },
+            ],
+          },
+        })),
+      },
+      repos: {
+        get: vi.fn(async ({ owner, repo }: { owner: string; repo: string }) => ({
+          data: repoData(`${owner}/${repo}`, { has_pages: false, homepage: null }),
+        })),
+      },
+      git: {
+        getTree: vi.fn(async () => ({ data: { tree: [] } })),
+      },
+    } as unknown as Octokit;
+
+    const candidates = await collectCandidates({
+      rootDir: root,
+      client,
+      queries: { code_search: [], repo_search: ['game'], hn: [] },
+      logger: () => undefined,
+    });
+
+    expect(candidates).toHaveLength(5);
+    for (const candidate of candidates) {
+      expect(candidate.signals.toolHint).toBe(true);
+      expect(candidate.signals.gameHint).toBe(false);
+      expect(candidate.reasons).toContain('tool/library repo');
+    }
+  });
+
+  it('flags showcase/repo-count aggregators as lists', async () => {
+    const root = tempRoot();
+    const client = {
+      search: {
+        repos: vi.fn(async () => ({
+          data: {
+            items: [
+              {
+                full_name: 'racerlind/fable-game-showcase',
+                html_url: 'https://github.com/racerlind/fable-game-showcase',
+                homepage: null,
+                has_pages: true,
+                stargazers_count: 120,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: '16 open-source repos of playable Fable 5.2 browser games',
+                topics: [],
+              },
+            ],
+          },
+        })),
+      },
+    } as unknown as Octokit;
+
+    const candidates = await collectCandidates({
+      rootDir: root,
+      client,
+      queries: { code_search: [], repo_search: ['fable game'], hn: [] },
+      logger: () => undefined,
+    });
+
+    expect(candidates).toHaveLength(1);
+    expect(candidates[0]?.signals.listHint).toBe(true);
+    expect(candidates[0]?.signals.gameHint).toBe(false);
+  });
+
+  it('skips already-ingested repos before hydration', async () => {
+    const root = tempRoot();
+    writeFileSync(
+      path.join(root, 'data', 'games', 'old--repo--root.yaml'),
+      stringifyYaml(oldGame('https://github.com/old/repo')),
+    );
+    const getRepo = vi.fn(async ({ owner, repo }: { owner: string; repo: string }) => ({
+      data: repoData(`${owner}/${repo}`),
+    }));
+    const client = {
+      search: {
+        code: vi.fn(async () => ({
+          data: {
+            items: [
+              {
+                path: 'index.html',
+                repository: {
+                  full_name: 'old/repo',
+                  html_url: 'https://github.com/old/repo',
+                  name: 'repo',
+                  owner: { login: 'old' },
+                },
+              },
+              {
+                path: 'index.html',
+                repository: {
+                  full_name: 'fresh/game',
+                  html_url: 'https://github.com/fresh/game',
+                  name: 'game',
+                  owner: { login: 'fresh' },
+                },
+              },
+            ],
+          },
+        })),
+      },
+      repos: {
+        get: getRepo,
+        getPages: vi.fn(async ({ owner, repo }: { owner: string; repo: string }) => ({
+          data: { html_url: `https://${owner}.github.io/${repo}/`, source: { branch: 'main' } },
+        })),
+      },
+      git: {
+        getTree: vi.fn(async () => ({ data: { tree: [{ path: 'index.html', type: 'blob' }] } })),
+      },
+    } as unknown as Octokit;
+
+    const candidates = await collectCandidates({
+      rootDir: root,
+      client,
+      queries: { code_search: ['claude-opus-5-6 game'], repo_search: [], hn: [] },
+      logger: () => undefined,
+    });
+
+    expect(candidates.map((c) => c.repo)).toEqual(['fresh/game']);
+    expect(getRepo).toHaveBeenCalledTimes(1);
+    expect(getRepo).toHaveBeenCalledWith({ owner: 'fresh', repo: 'game' });
+  });
 });

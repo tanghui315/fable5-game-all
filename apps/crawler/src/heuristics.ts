@@ -43,8 +43,104 @@ export interface HeuristicContext {
   submissionEvidence?: string | null;
 }
 
-const MODEL_ID = /claude-fable-5-(\d+(?:[.-]\d+)*)/i;
-const FABLE_VERSION = /fable[ -]?5[.\s-](\d+(?:[.-]\d+)*)/i;
+interface ModelMatcher {
+  pattern: RegExp;
+  canonical: (match: RegExpExecArray) => string;
+}
+
+const MODEL_ID_MATCHERS: readonly ModelMatcher[] = [
+  {
+    pattern: /\bclaude-fable-5-(\d+(?:[.-]\d+)*)\b/i,
+    canonical: (m) => `fable-5.${(m[1] ?? '2').replace(/-/g, '.')}`,
+  },
+  {
+    pattern: /\bclaude-opus-5-(\d+(?:[.-]\d+)*)\b/i,
+    canonical: (m) => `opus-5.${(m[1] ?? '6').replace(/-/g, '.')}`,
+  },
+  {
+    pattern: /\bclaude-sonnet-5-(\d+(?:[.-]\d+)*)\b/i,
+    canonical: (m) => `sonnet-5.${(m[1] ?? '6').replace(/-/g, '.')}`,
+  },
+  {
+    pattern: /\bclaude-haiku-5-(\d+(?:[.-]\d+)*)\b/i,
+    canonical: (m) => `haiku-5.${(m[1] ?? '5').replace(/-/g, '.')}`,
+  },
+  {
+    pattern: /\bgpt-6[.-](2|3)[.-]astra\b/i,
+    canonical: (m) => `gpt-6.${m[1] ?? '3'}`,
+  },
+  {
+    pattern: /\bgpt-6-(2|3)\b/i,
+    canonical: (m) => `gpt-6.${m[1] ?? '3'}`,
+  },
+  {
+    pattern: /\bgemini-neon-4\b/i,
+    canonical: () => 'gemini-neon-4',
+  },
+  {
+    pattern: /\bgemini-argon-4\b/i,
+    canonical: () => 'gemini-argon-4',
+  },
+  {
+    pattern: /\bdeepseek-v?4[.-]1(?:-flash)?\b/i,
+    canonical: () => 'deepseek-4.1',
+  },
+  {
+    pattern: /\bkimi-k?3[.-]1\b/i,
+    canonical: () => 'kimi-3.1',
+  },
+];
+
+const NATURAL_MODEL_MATCHERS: readonly ModelMatcher[] = [
+  {
+    pattern: /\bfable[ -]?5[.\s-](\d+(?:[.-]\d+)*)\b/i,
+    canonical: (m) => `fable-5.${(m[1] ?? '2').replace(/[.-]/g, '.')}`,
+  },
+  {
+    pattern: /\bopus[ -]?5[.\s-](\d+(?:[.-]\d+)*)\b/i,
+    canonical: (m) => `opus-5.${(m[1] ?? '6').replace(/[.-]/g, '.')}`,
+  },
+  {
+    pattern: /\bsonnet[ -]?5[.\s-](\d+(?:[.-]\d+)*)\b/i,
+    canonical: (m) => `sonnet-5.${(m[1] ?? '6').replace(/[.-]/g, '.')}`,
+  },
+  {
+    pattern: /\bhaiku[ -]?5[.\s-](\d+(?:[.-]\d+)*)\b/i,
+    canonical: (m) => `haiku-5.${(m[1] ?? '5').replace(/[.-]/g, '.')}`,
+  },
+  {
+    pattern: /\bgpt[\s.-]?6[.\s-](2|3)\b/i,
+    canonical: (m) => `gpt-6.${m[1] ?? '3'}`,
+  },
+  {
+    pattern: /\bastra[\s.-]?6[.\s-](2|3)\b/i,
+    canonical: (m) => `gpt-6.${m[1] ?? '3'}`,
+  },
+  {
+    pattern: /\bgemini[\s.-]?4[\s.-]?neon\b/i,
+    canonical: () => 'gemini-neon-4',
+  },
+  {
+    pattern: /\bgemini[\s.-]?4[\s.-]?argon\b/i,
+    canonical: () => 'gemini-argon-4',
+  },
+  {
+    pattern: /\bgemini[\s.-]?4\b/i,
+    canonical: () => 'gemini-4',
+  },
+  {
+    pattern: /\bdeepseek[\s.-]?v?4\.1\b/i,
+    canonical: () => 'deepseek-4.1',
+  },
+  {
+    pattern: /\bkimi[\s.-]?k?3\.1\b/i,
+    canonical: () => 'kimi-3.1',
+  },
+];
+
+const MODEL_QUOTE_RE =
+  /\b(?:fable|opus|sonnet|haiku|gpt[\s.-]?6|astra[\s.-]?6|gemini[\s.-]?(?:neon|argon|4)|deepseek[\s.-]?v?4|kimi[\s.-]?k?3)\b/i;
+
 const GAME_WORDS =
   /\b(fps|shooter|platformer|puzzle|rogue(?:lite)?|runner|racer|racing|rpg|game|games)\b/i;
 const SUSPICIOUS_IP =
@@ -55,17 +151,44 @@ const CHINA_POLITICAL_RISK =
 const WORLD_MAP_COUNTRY_RISK =
   /\b(world\s*map|earth\s*atlas|globe|country\s*(?:quiz|list|guess\w*)|countries|capitals?|geoguess\w*)\b|(世界地图|地球仪|全球国家|国家列表|猜国家|各国首都)/i;
 
+function matchModel(text: string, matchers: readonly ModelMatcher[]): string | null {
+  for (const matcher of matchers) {
+    const match = matcher.pattern.exec(text);
+    if (match !== null) return matcher.canonical(match);
+  }
+  return null;
+}
+
+function modelLabel(canonical: string): string {
+  const labels: Record<string, string> = {
+    'fable-5.2': 'Fable 5.2',
+    'fable-5.1': 'Fable 5.1',
+    'opus-5.6': 'Opus 5.6',
+    'opus-5.5': 'Opus 5.5',
+    'sonnet-5.6': 'Sonnet 5.6',
+    'sonnet-5.5': 'Sonnet 5.5',
+    'haiku-5.5': 'Haiku 5.5',
+    'gpt-6.3': 'GPT-6.3 Astra',
+    'gpt-6.2': 'GPT-6.2 Astra',
+    'gemini-neon-4': 'Gemini 4 Neon',
+    'gemini-argon-4': 'Gemini 4 Argon',
+    'gemini-4': 'Gemini 4',
+    'deepseek-4.1': 'DeepSeek 4.1',
+    'kimi-3.1': 'Kimi 3.1',
+  };
+  return labels[canonical] ?? canonical;
+}
+
 export function detectModelName(text: string): string {
-  const id = MODEL_ID.exec(text);
-  if (id?.[1] !== undefined) return `fable-5.${id[1].replace(/-/g, '.')}`;
-  const version = FABLE_VERSION.exec(text);
-  if (version?.[1] !== undefined) return `fable-5.${version[1].replace(/[.-]/g, '.')}`;
-  return 'fable-5.2';
+  return (
+    matchModel(text, MODEL_ID_MATCHERS) ??
+    matchModel(text, NATURAL_MODEL_MATCHERS) ??
+    'fable-5.2'
+  );
 }
 
 export function detectEvidence(text: string): EvidenceLevel {
-  if (MODEL_ID.test(text)) return 'L2';
-  if (FABLE_VERSION.test(text) || /\bfable-5\b/i.test(text)) return 'L1';
+  if (matchModel(text, MODEL_ID_MATCHERS) !== null) return 'L2';
   return 'L1';
 }
 
@@ -75,7 +198,13 @@ export function extractEvidenceQuotes(text: string, limit = 3): string[] {
   for (const rawLine of text.split(/\r?\n/)) {
     const line = rawLine.replace(/^[\s#>*_-]+/, '').trim();
     if (line.length < 6 || line.length > 240) continue;
-    if (!/fable/i.test(line) && !MODEL_ID.test(line)) continue;
+    if (
+      !MODEL_QUOTE_RE.test(line) &&
+      matchModel(line, MODEL_ID_MATCHERS) === null &&
+      matchModel(line, NATURAL_MODEL_MATCHERS) === null
+    ) {
+      continue;
+    }
     quotes.push(line);
     if (quotes.length >= limit) break;
   }
@@ -182,10 +311,13 @@ export function heuristicReview(context: HeuristicContext): EntryReview {
       : context.repoName,
   );
   const titleEn = hasLatinScript(title) ? title : fallbackTitleEn;
+  const detectedModel =
+    matchModel(evidenceText, MODEL_ID_MATCHERS) ?? matchModel(evidenceText, NATURAL_MODEL_MATCHERS);
+  const displayModel = detectedModel !== null ? modelLabel(detectedModel) : 'AI';
   const summaryParts =
     context.description !== null && context.description.trim() !== ''
       ? splitSummary(context.description)
-      : { zh: `Fable 5.x 网页作品：${title}` };
+      : { zh: `${displayModel} 网页作品：${title}` };
   const summary: LocalizedDraft = {
     zh: summaryParts.zh,
     en:
@@ -193,7 +325,7 @@ export function heuristicReview(context: HeuristicContext): EntryReview {
         ? summaryParts.en
         : hasLatinScript(summaryParts.zh)
           ? summaryParts.zh
-          : `A browser ${kind === 'game' ? 'game' : 'technical demo'} built with Fable 5.x — ${titleEn}.`,
+          : `A browser ${kind === 'game' ? 'game' : 'technical demo'} built with ${displayModel} — ${titleEn}.`,
   };
   const tags = dedupeStrings([
     ...context.topics.map((topic) => slugify(topic, 'topic', 30)),
@@ -202,8 +334,8 @@ export function heuristicReview(context: HeuristicContext): EntryReview {
   ]).slice(0, 10);
 
   const risks: string[] = [];
-  if (!MODEL_ID.test(evidenceText) && !FABLE_VERSION.test(evidenceText)) {
-    risks.push('README 与描述里没有明确的 Fable 5.x 证据，需要人工确认（暂按 L1）。');
+  if (detectedModel === null && !/\bfable-5\b/i.test(evidenceText)) {
+    risks.push('README 与描述里没有明确的 AI 模型证据，需要人工确认（暂按 L1）。');
   }
   if (!context.probe.reachable) risks.push('Playwright 探测未能访问该入口。');
   if (context.probe.reachable && !context.probe.embeddable) {

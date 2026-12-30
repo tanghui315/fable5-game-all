@@ -258,6 +258,7 @@ export interface RepoSearchHit {
   fullName: string;
   htmlUrl: string;
   homepage: string | null;
+  hasPages: boolean;
   stars: number;
   pushedAt: string | null;
   description: string | null;
@@ -272,6 +273,7 @@ export async function searchRepos(octokit: OctokitLike, query: string): Promise<
     fullName: item.full_name,
     htmlUrl: item.html_url,
     homepage: item.homepage ?? null,
+    hasPages: Boolean(item.has_pages),
     stars: item.stargazers_count ?? 0,
     pushedAt: item.pushed_at ?? null,
     description: item.description ?? null,

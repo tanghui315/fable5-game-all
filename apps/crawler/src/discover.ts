@@ -41,7 +41,7 @@ export interface CandidateScore {
   reasons: string[];
 }
 
-/** Rank by evidence of a Fable-generated, playable web game. */
+/** Rank by evidence of an AI-generated, playable web game. */
 export function scoreCandidate(signals: CandidateSignals): CandidateScore {
   let score = 0;
   const reasons: string[] = [];
@@ -72,7 +72,7 @@ export function scoreCandidate(signals: CandidateSignals): CandidateScore {
     score += 10;
     reasons.push('index.html');
   }
-  if (signals.gameHint === true && signals.listHint !== true) {
+  if (signals.gameHint === true && signals.listHint !== true && signals.toolHint !== true) {
     score += 20;
     reasons.push('game/webgl hint');
   }
@@ -204,6 +204,7 @@ interface MutableCandidate {
   repo: string;
   url: string;
   homepage: string | null;
+  hasPages: boolean;
   stars: number;
   pushedAt: string | null;
   description: string | null;
@@ -213,6 +214,18 @@ interface MutableCandidate {
   repoSearchHit: boolean;
   hnHit: boolean;
   hasIndexHtml: boolean;
+}
+
+const MODEL_HINT_RE =
+  /\b(?:claude-fable-5-[12]|fable[\s._-]?5[.\s-][12]|fable52|claude-opus-5-[56]|opus[\s._-]?5[.\s-][56]|opus56|claude-sonnet-5-[56]|sonnet[\s._-]?5[.\s-][56]|gpt[\s._-]?6[.\s-][23](?:[\s._-]?astra)?|astra[\s._-]?6[.\s-]?[23]|gemini[\s._-]?(?:neon|argon)[\s._-]?4|gemini[\s._-]?4(?:[\s._-]?(?:neon|argon))?|deepseek[\s._-]?v?4\.1|kimi[\s._-]?3\.1)\b/i;
+
+const PAGES_HOST_RE =
+  /\.(?:github\.io|vercel\.app|pages\.dev|netlify\.app|surge\.sh|itch\.io|workers\.dev)(?:\/|$)/i;
+
+function nonEmptyUrl(value: string | null | undefined): string | null {
+  if (typeof value !== 'string') return null;
+  const trimmed = value.trim();
+  return trimmed === '' ? null : trimmed;
 }
 
 function canonicalRepo(fullName: string): string | null {
@@ -325,7 +338,7 @@ function looksLikeList(repo: string, description: string | null): boolean {
   // words so the English markers respect word boundaries (`playlist` != `list`).
   const nameWords = name.replace(/[^a-z0-9]+/g, ' ');
   if (
-    /\b(?:awesome|collection|collections|curated|index|directory|list|catalog|hub)\b/.test(
+    /\b(?:awesome|collection|collections|curated|index|directory|list|catalog|hub|showcase|gallery)\b/.test(
       nameWords,
     )
   ) {
@@ -335,13 +348,72 @@ function looksLikeList(repo: string, description: string | null): boolean {
   if (description === null) return false;
   const text = description.toLowerCase();
   if (/\b(?:awesome|curated)\b/.test(text)) return true;
-  if (/\b(?:collection|list|index|catalog|directory)\s+of\b/.test(text)) return true;
+  if (/\b(?:collection|list|index|catalog|directory|showcase|gallery)\s+of\b/.test(text))
+    return true;
+  if (/\b\d+\+?\s+(?:open[- ]source\s+)?(?:repos?|repositories|prompts?)\b/i.test(text))
+    return true;
+  if (/\bprompts?\s+with\s+real\s+results\b/i.test(text)) return true;
   if (/合集|大全|汇总|索引|收录/.test(description)) return true;
   // Aggregate claims such as "3031 source-verified games from 2724 repos".
   if (/\b\d[\d,]*\b[^.]{0,60}?\bgames?\b[^.]{0,20}?\bfrom\b[^.]{0,20}?\b\d[\d,]*\b/i.test(text)) {
     return true;
   }
   return false;
+}
+
+function repoNameOf(repo: string): string {
+  const slash = repo.lastIndexOf('/');
+  return (slash === -1 ? repo : repo.slice(slash + 1)).toLowerCase().replace(/[^a-z0-9]+/g, ' ');
+}
+
+function isHardToolHint(repo: string, description: string | null): boolean {
+  const text = `${repo} ${description ?? ''}`;
+  const nameWords = repoNameOf(repo);
+  if (
+    /\b(?:unity|unreal|godot|blender|roblox|minecraft\s+mod|snes|rom\s+hack|localization\s+mod|mod\s+bahasa)\b/i.test(
+      text,
+    )
+  ) {
+    return true;
+  }
+  if (
+    /\b(?:study\s+guide|certification|exam\s+prep|benchmark|eval(?:uation)?s?|counterexample|research\s+paper|arxiv)\b/i.test(
+      text,
+    )
+  ) {
+    return true;
+  }
+  if (
+    /\b(?:mcp\s+server|coding\s+agents?|game\s+agents?|multi-agent\s+workflow|development\s+workflow|methodology|claude\s+skills?|agent\s+skills?|cursor\s+rules|system\s+prompts?|prompt\s+library|plugin\s+for|vscode|neovim|orchestrator|api\s+gateway|reverse\s+proxy|game\s+studio)\b/i.test(
+      text,
+    )
+  ) {
+    return true;
+  }
+  if (
+    /\b(?:study|exam|certification|workflow|methodology|skills?|plugin|eval|evals|counterexample|toolkit|mcp|gateway|proxy|2api|advisor)\b/.test(
+      nameWords,
+    )
+  ) {
+    return true;
+  }
+  return false;
+}
+
+function isSoftToolHint(repo: string, description: string | null): boolean {
+  const text = `${repo} ${description ?? ''}`;
+  return (
+    /\b(agents?|assistants?|tools?|toolkit|editors?|coding|sdk|library|framework|documentation|docs|cli|compiler|proxy|api|gateway|tokens?|infrastructure|databases?|harness(?:es)?|terminals?|\bide\b|prompts?|leaks?|engineering|chatbots?)\b/i.test(
+      text,
+    ) ||
+    /notebook|robotics|research|skills|\btil\b|yolo|segmentation|classification|detection|tracking|benchmark|dataset|awesome/i.test(
+      text,
+    ) ||
+    // Chinese-language tooling repos (API gateways, cracked clients, account
+    // pools) share no English markers; these words are specific enough to
+    // stay clear of game descriptions.
+    /逆向|网关|中转|号池|破解|抓包|注册机|协议兼容|上游服务|接口兼容/.test(text)
+  );
 }
 
 function toCandidate(item: MutableCandidate): Candidate {
@@ -351,22 +423,14 @@ function toCandidate(item: MutableCandidate): Candidate {
       text,
     );
   const listHint = looksLikeList(item.repo, item.description);
-  // An awesome-list about games is still a list: it gets the list penalty,
-  // not game-hint credit (and `scoreCandidate` also enforces this).
-  const gameHint = rawGameHint && !listHint;
-  const toolHint =
-    (/\b(agents?|assistants?|tools?|toolkit|editors?|coding|sdk|library|framework|documentation|docs|cli|compiler|proxy|api|gateway|tokens?|infrastructure|databases?|harness(?:es)?|terminals?|\bide\b|prompts?|leaks?|engineering|chatbots?)\b/i.test(
-      text,
-    ) ||
-      /notebook|robotics|research|skills|\btil\b|yolo|segmentation|classification|detection|tracking|benchmark|dataset|awesome/i.test(
-        text,
-      ) ||
-      // Chinese-language tooling repos (API gateways, cracked clients, account
-      // pools) share no English markers; these words are specific enough to
-      // stay clear of game descriptions.
-      /逆向|网关|中转|号池|破解|抓包|注册机|协议兼容|上游服务|接口兼容/.test(text)) &&
-    !rawGameHint &&
-    !listHint;
+  const hardToolHint = isHardToolHint(item.repo, item.description);
+  const softToolHint = isSoftToolHint(item.repo, item.description);
+  // Strong non-web-game disqualifiers (Unity/Godot/Unreal, study guides,
+  // evals, agent/workflow repos) override `game` keyword credit.
+  const toolHint = !listHint && (hardToolHint || (softToolHint && !rawGameHint));
+  // An awesome-list or tool repo mentioning games gets its penalty, not
+  // game-hint credit (and `scoreCandidate` also enforces this).
+  const gameHint = rawGameHint && !listHint && !toolHint;
   const signals: CandidateSignals = {
     sources: [...item.sources].sort(),
     modelIdHit: item.modelIdHit,
@@ -374,7 +438,7 @@ function toCandidate(item: MutableCandidate): Candidate {
     hnHit: item.hnHit,
     codeHit: item.codeHit,
     homepage: item.homepage,
-    hasPagesUrl: item.homepage !== null && /\.github\.io\//i.test(item.homepage),
+    hasPagesUrl: item.hasPages || (item.homepage !== null && PAGES_HOST_RE.test(item.homepage)),
     hasIndexHtml: item.hasIndexHtml,
     stars: item.stars,
     gameHint,
@@ -412,6 +476,7 @@ export async function collectCandidates(options: DiscoverOptions): Promise<Candi
       repo: key,
       url: repoUrl(...(key.split('/') as [string, string])),
       homepage: null,
+      hasPages: false,
       stars: 0,
       pushedAt: null,
       description: null,
@@ -436,7 +501,7 @@ export async function collectCandidates(options: DiscoverOptions): Promise<Candi
         const candidate = ensure(repo);
         candidate.codeHit = true;
         candidate.sources.add('github-code');
-        if (/fable-?5|claude-fable/i.test(term) || /claude-fable-5-\d|fable-5-\d/i.test(hit.path)) {
+        if (MODEL_HINT_RE.test(term) || MODEL_HINT_RE.test(hit.path)) {
           candidate.modelIdHit = true;
         }
         if (/index\.html$/i.test(hit.path)) candidate.hasIndexHtml = true;
@@ -458,11 +523,12 @@ export async function collectCandidates(options: DiscoverOptions): Promise<Candi
         const candidate = ensure(repo);
         candidate.repoSearchHit = true;
         candidate.sources.add('github-repo');
-        candidate.homepage = candidate.homepage ?? hit.homepage;
+        candidate.homepage = candidate.homepage ?? nonEmptyUrl(hit.homepage);
+        candidate.hasPages = candidate.hasPages || hit.hasPages;
         candidate.stars = Math.max(candidate.stars, hit.stars);
         candidate.pushedAt = candidate.pushedAt ?? hit.pushedAt;
         candidate.description = candidate.description ?? hit.description;
-        if (/fable/i.test(`${hit.fullName} ${hit.description ?? ''} ${hit.topics.join(' ')}`)) {
+        if (MODEL_HINT_RE.test(`${hit.fullName} ${hit.description ?? ''} ${hit.topics.join(' ')}`)) {
           candidate.modelIdHit = true;
         }
       }
@@ -490,13 +556,29 @@ export async function collectCandidates(options: DiscoverOptions): Promise<Candi
   const rejected = rejectedRepos(rootDir);
   const seen = loadSeen(rootDir);
 
-  const all = [...map.values()];
+  const all = [...map.values()].filter(
+    (item) =>
+      !existing.repos.has(normalizeUrl(item.url)) && !rejected.has(normalizeUrl(item.url)),
+  );
+  const hydratePriority = (item: MutableCandidate): number => {
+    const listOrToolPenalty =
+      looksLikeList(item.repo, item.description) || isHardToolHint(item.repo, item.description)
+        ? 10
+        : 0;
+    return (
+      Number(item.hasPages) * 2 +
+      Number(item.codeHit) +
+      Number(item.modelIdHit) +
+      Number(item.hnHit) -
+      listOrToolPenalty
+    );
+  };
   const hydrate = all
-    .filter((candidate) => candidate.pushedAt === null || candidate.homepage === null)
-    .sort(
-      (a, b) =>
-        Number(b.codeHit) + Number(b.modelIdHit) - (Number(a.codeHit) + Number(a.modelIdHit)),
+    .filter(
+      (candidate) =>
+        candidate.pushedAt === null || (candidate.homepage === null && !candidate.hasPages),
     )
+    .sort((a, b) => hydratePriority(b) - hydratePriority(a))
     .slice(0, 30);
 
   for (const candidate of hydrate) {
@@ -504,10 +586,15 @@ export async function collectCandidates(options: DiscoverOptions): Promise<Candi
       const [owner, repo] = candidate.repo.split('/');
       if (owner === undefined || repo === undefined) continue;
       const metadata = await getRepoMetadata(octokit, owner, repo);
-      candidate.homepage = candidate.homepage ?? metadata.homepage;
+      candidate.hasPages = candidate.hasPages || metadata.hasPages;
+      candidate.homepage =
+        candidate.homepage ?? nonEmptyUrl(metadata.homepage) ?? nonEmptyUrl(metadata.pagesUrl);
       candidate.stars = Math.max(candidate.stars, metadata.stars);
       candidate.pushedAt = candidate.pushedAt ?? metadata.pushedAt;
       candidate.description = candidate.description ?? metadata.description;
+      if (MODEL_HINT_RE.test(`${metadata.description ?? ''} ${metadata.topics.join(' ')}`)) {
+        candidate.modelIdHit = true;
+      }
       const files = await getTreeFiles(octokit, owner, repo, metadata.defaultBranch);
       if (files.some((entry) => /(^|\/)index\.html$/i.test(entry.path))) {
         candidate.hasIndexHtml = true;
@@ -521,8 +608,6 @@ export async function collectCandidates(options: DiscoverOptions): Promise<Candi
 
   const kept: Candidate[] = [];
   for (const item of all) {
-    if (existing.repos.has(normalizeUrl(item.url))) continue;
-    if (rejected.has(normalizeUrl(item.url))) continue;
     if (!needsReevaluation(seen[item.repo], item.pushedAt)) continue;
     kept.push(toCandidate(item));
   }

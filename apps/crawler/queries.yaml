@@ -1,32 +1,42 @@
 # Search terms for `crawler discover`. Add terms here, never in code.
 # GitHub code search is limited to about 10 requests/minute.
 code_search:
-  - claude-fable-5-2
-  - '"Fable 5.2"'
-  - fable52
-  - fable-5-2
-  - 'claude-fable-5-1'
-  - '"made with Fable 5.2"'
-  - 'fable52 game'
-  - 'fable-5-2 index.html'
+  - claude-fable-5-2 game
+  - fable-5-2 index.html
+  - claude-opus-5-6 game
+  - opus-5-6 index.html
+  - '"Opus 5.6" canvas'
+  - '"GPT-6.3" game'
+  - '"Astra 6.3" game'
+  - gpt-6-3 index.html
 
 repo_search:
   - 'fable52 in:name,description'
-  - '"Fable 5.2" in:name,description,readme'
-  - 'fable-5-2 in:name,description,readme'
-  - 'fable-5-1 in:name,description,readme'
+  - '"Fable 5.2" game in:name,description,readme'
+  - 'fable-5-2 game in:name,description,readme'
+  - 'fable-5-1 game in:name,description,readme'
   - 'topic:claude-code topic:webgl-game'
   - 'topic:claude-code topic:threejs game'
   - 'topic:claude-code game webgl'
   - 'fable 5.2 game in:name,description'
   - 'claude-fable-5-2 game in:name,description'
   - 'one prompt game fable in:name,description'
-  - 'awesome fable games in:name,description'
   - 'fable game threejs in:name,description'
+  - '"Opus 5.6" game in:name,description'
+  - 'opus-5-6 game in:name,description,readme'
+  - '"opus 5.6" threejs in:name,description,readme'
+  - '"opus 5.6" webgl in:name,description,readme'
+  - '"GPT-6.3" game in:name,description'
+  - '"Astra 6.3" game in:name,description'
+  - 'gpt-6-3 game in:name,description,readme'
+  - '"Sonnet 5.6" game in:name,description'
+  - '"Gemini 4" webgl game in:name,description,readme'
+  - '"one-shot" game threejs in:name,description'
 
 hn:
-  - fable 5.2
-  - claude-fable-5-2
-  - fable52
   - fable 5.2 game
-  - claude fable game
+  - claude-fable-5-2
+  - opus 5.6 game
+  - claude opus 5.6 game
+  - gpt-6.3 game
+  - astra 6.3 game

@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 import { execFileSync } from 'node:child_process';
-import { existsSync } from 'node:fs';
+import { existsSync, readdirSync, statSync } from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const DB_NAME = process.env.STUB_D1_DB || 'stubhall-events';
-const CACHED_WRANGLER =
-  '/Users/tanghui/Library/Caches/pnpm/dlx/twpvtwopl3cdnv5zus74n4rr5m/1a24ac94660-a391/node_modules/.bin/wrangler';
 
 function printHelp() {
   console.log(`Usage: pnpm analytics:report [--help]
@@ -17,9 +17,52 @@ Environment variables:
   STUB_D1_DB     D1 database name (defaults to 'stubhall-events')`);
 }
 
+function dlxCacheRoots() {
+  const home = os.homedir();
+  const roots = [
+    path.join(home, 'Library', 'Caches', 'pnpm', 'dlx'),
+    path.join(home, '.cache', 'pnpm', 'dlx'),
+  ];
+  if (process.env.XDG_CACHE_HOME) {
+    roots.push(path.join(process.env.XDG_CACHE_HOME, 'pnpm', 'dlx'));
+  }
+  return [...new Set(roots)];
+}
+
 function resolveWranglerBin() {
   if (process.env.WRANGLER_BIN) return process.env.WRANGLER_BIN;
-  if (existsSync(CACHED_WRANGLER)) return CACHED_WRANGLER;
+  const candidates = [];
+  for (const root of dlxCacheRoots()) {
+    if (!existsSync(root)) continue;
+    let hashDirs;
+    try {
+      hashDirs = readdirSync(root, { withFileTypes: true }).filter((entry) => entry.isDirectory());
+    } catch {
+      continue;
+    }
+    for (const hashDir of hashDirs) {
+      const hashPath = path.join(root, hashDir.name);
+      let subDirs;
+      try {
+        subDirs = readdirSync(hashPath, { withFileTypes: true }).filter(
+          (entry) => entry.isDirectory() || entry.isSymbolicLink(),
+        );
+      } catch {
+        continue;
+      }
+      for (const subDir of subDirs) {
+        const binPath = path.join(hashPath, subDir.name, 'node_modules', '.bin', 'wrangler');
+        if (!existsSync(binPath)) continue;
+        try {
+          candidates.push({ binPath, mtimeMs: statSync(binPath).mtimeMs });
+        } catch {
+          // Skip unreadable entries.
+        }
+      }
+    }
+  }
+  candidates.sort((a, b) => b.mtimeMs - a.mtimeMs);
+  if (candidates[0]) return candidates[0].binPath;
   return 'wrangler';
 }
 

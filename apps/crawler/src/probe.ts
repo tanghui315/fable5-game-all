@@ -64,7 +64,7 @@ async function bounded<T>(work: Promise<T>, ms: number): Promise<T | null> {
  * (e.g. the package was upgraded without `playwright install`). Fall back to
  * any Chromium build already present instead of failing the whole run.
  */
-export function findChromiumExecutable(): string | undefined {
+export function findChromiumExecutable(headless = true): string | undefined {
   const explicit = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE;
   if (explicit !== undefined && explicit !== '' && existsSync(explicit)) return explicit;
 
@@ -83,7 +83,7 @@ export function findChromiumExecutable(): string | undefined {
       : [path.join(os.homedir(), '.cache', 'ms-playwright')]),
   ].filter((root): root is string => typeof root === 'string' && root !== '');
 
-  const relatives = [
+  const chromiumRelatives = [
     [
       'chrome-mac-arm64',
       'Google Chrome for Testing.app',
@@ -97,18 +97,40 @@ export function findChromiumExecutable(): string | undefined {
     ['chrome-headless-shell-linux64', 'chrome-headless-shell'],
   ];
 
-  for (const root of roots) {
-    if (!existsSync(root)) continue;
-    const revisions = readdirSync(root)
-      .map((name) => /^chromium-(\d+)$/.exec(name))
-      .filter((match): match is RegExpExecArray => match !== null)
-      .sort((a, b) => Number(b[1]) - Number(a[1]));
-    for (const revision of revisions) {
-      for (const relative of relatives) {
-        const candidate = path.join(root, revision[0], ...relative);
-        if (existsSync(candidate)) return candidate;
+  const headlessShellRelatives = [
+    ['chrome-headless-shell-mac-arm64', 'chrome-headless-shell'],
+    ['chrome-headless-shell-mac-x64', 'chrome-headless-shell'],
+    ['chrome-headless-shell-linux64', 'chrome-headless-shell'],
+  ];
+
+  const findInCache = (prefix: RegExp, relatives: string[][]): string | undefined => {
+    for (const root of roots) {
+      if (!existsSync(root)) continue;
+      const revisions = readdirSync(root)
+        .map((name) => prefix.exec(name))
+        .filter((match): match is RegExpExecArray => match !== null)
+        .sort((a, b) => Number(b[1]) - Number(a[1]));
+      for (const revision of revisions) {
+        for (const relative of relatives) {
+          const candidate = path.join(root, revision[0], ...relative);
+          if (existsSync(candidate)) return candidate;
+        }
       }
     }
+    return undefined;
+  };
+
+  const fullChromium = findInCache(/^chromium-(\d+)$/, chromiumRelatives);
+  if (fullChromium !== undefined) return fullChromium;
+
+  if (headless) {
+    const shell = findInCache(/^chromium_headless_shell-(\d+)$/, headlessShellRelatives);
+    if (shell !== undefined) return shell;
+  }
+
+  if (process.platform === 'darwin') {
+    const systemChrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+    if (existsSync(systemChrome)) return systemChrome;
   }
   return undefined;
 }
@@ -124,7 +146,7 @@ async function getBrowser(headless = true): Promise<Browser> {
     await cachedBrowser.close().catch(() => undefined);
     cachedBrowser = null;
   }
-  const executablePath = findChromiumExecutable();
+  const executablePath = findChromiumExecutable(headless);
   cachedBrowser = await chromium.launch({
     headless,
     ...(executablePath !== undefined ? { executablePath } : {}),
