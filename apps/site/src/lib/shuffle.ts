@@ -17,6 +17,7 @@ export interface ShuffleItem {
 
 export interface PickShuffleOptions {
   currentId?: string | undefined;
+  excludeIds?: readonly string[] | undefined;
   visitedIds?: readonly string[] | undefined;
   preferredGenre?: string | undefined;
   preferMobile?: boolean | undefined;
@@ -82,14 +83,14 @@ export function pickNextShuffleGame(
   pool: readonly ShuffleItem[],
   options: PickShuffleOptions = {},
 ): ShuffleItem | null {
-  const nonCurrent = options.currentId
-    ? pool.filter((item) => item.id !== options.currentId)
-    : [...pool];
-  if (nonCurrent.length === 0) return null;
+  const excluded = new Set(options.excludeIds ?? []);
+  if (options.currentId) excluded.add(options.currentId);
+  const eligible = excluded.size > 0 ? pool.filter((item) => !excluded.has(item.id)) : [...pool];
+  if (eligible.length === 0) return null;
 
   const visited = new Set(options.visitedIds ?? []);
-  const unvisited = visited.size > 0 ? nonCurrent.filter((item) => !visited.has(item.id)) : nonCurrent;
-  let candidates = unvisited.length > 0 ? unvisited : nonCurrent;
+  const unvisited = visited.size > 0 ? eligible.filter((item) => !visited.has(item.id)) : eligible;
+  let candidates = unvisited.length > 0 ? unvisited : eligible;
 
   if (options.preferGames !== false) {
     const gamesOnly = candidates.filter((item) => item.kind === 'game');

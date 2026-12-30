@@ -84,6 +84,7 @@ export default function GamePlayer({
   const timerRef = useRef<number | null>(null);
   const poolRef = useRef<ShuffleItem[]>([]);
   const seenSuggestionsRef = useRef<Set<string>>(new Set());
+  const initialPickedRef = useRef(false);
 
   const toTarget = useCallback(
     (item: ShuffleItem): NextGameTarget => ({
@@ -96,13 +97,18 @@ export default function GamePlayer({
   );
 
   const pickFromPool = useCallback(
-    (pool: readonly ShuffleItem[], extraExclude: readonly string[] = []): NextGameTarget | null => {
+    (
+      pool: readonly ShuffleItem[],
+      extraVisited: readonly string[] = [],
+      extraExclude: readonly string[] = [],
+    ): NextGameTarget | null => {
       if (pool.length === 0) return null;
       const preferMobile =
         typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
-      const visited = [...readPlayedIds(), ...extraExclude];
+      const visited = [...readPlayedIds(), ...extraVisited];
       const picked = pickNextShuffleGame(pool, {
         currentId: gameId,
+        excludeIds: extraExclude,
         visitedIds: visited,
         preferredGenre: genre,
         preferMobile,
@@ -114,38 +120,44 @@ export default function GamePlayer({
 
   const ensurePoolAndPick = useCallback(
     async (reroll = false) => {
+      if (!reroll && initialPickedRef.current) return;
       let pool = poolRef.current;
       if (pool.length === 0) {
         pool = await loadShufflePool();
         poolRef.current = pool;
       }
       if (pool.length === 0) return;
+      if (!reroll && initialPickedRef.current) return;
 
-      const extraExclude: string[] = reroll ? [...seenSuggestionsRef.current] : [];
-      if (reroll && nextGame?.id) {
-        seenSuggestionsRef.current.add(nextGame.id);
-        extraExclude.push(nextGame.id);
+      const prevId = nextGame?.id;
+      const hardExclude = reroll && prevId ? [prevId] : [];
+      const extraVisited = reroll ? [...seenSuggestionsRef.current] : [];
+      if (reroll && prevId && !extraVisited.includes(prevId)) {
+        extraVisited.push(prevId);
       }
 
-      let candidate = pickFromPool(pool, extraExclude);
-      if (!candidate && reroll) {
-        seenSuggestionsRef.current.clear();
-        candidate = pickFromPool(pool, nextGame?.id ? [nextGame.id] : []);
-      }
+      const candidate = pickFromPool(pool, extraVisited, hardExclude);
       if (!candidate) return;
 
-      if (reroll && nextGame && candidate.id === nextGame.id) {
-        const alternate = pool.find((item) => item.id !== gameId && item.id !== nextGame.id);
-        if (alternate) candidate = toTarget(alternate);
+      if (reroll) {
+        if (seenSuggestionsRef.current.has(candidate.id)) {
+          seenSuggestionsRef.current = new Set([candidate.id]);
+          if (prevId) seenSuggestionsRef.current.add(prevId);
+        } else {
+          if (prevId) seenSuggestionsRef.current.add(prevId);
+          seenSuggestionsRef.current.add(candidate.id);
+        }
+      } else {
+        initialPickedRef.current = true;
+        seenSuggestionsRef.current.add(candidate.id);
       }
 
-      seenSuggestionsRef.current.add(candidate.id);
       setNextGame(candidate);
       if (reroll && shuffleStrings) {
         setShuffleAnnouncement(shuffleStrings.announced.split('{title}').join(candidate.title));
       }
     },
-    [gameId, nextGame, pickFromPool, shuffleStrings, toTarget],
+    [nextGame, pickFromPool, shuffleStrings],
   );
 
   useEffect(() => {
@@ -160,12 +172,13 @@ export default function GamePlayer({
     if (!shuffleStrings) return;
     let cancelled = false;
     const warm = () => {
-      if (cancelled || poolRef.current.length > 0) return;
+      if (cancelled || initialPickedRef.current || poolRef.current.length > 0) return;
       void loadShufflePool().then((pool) => {
-        if (cancelled || pool.length === 0) return;
+        if (cancelled || initialPickedRef.current || pool.length === 0) return;
         poolRef.current = pool;
         const picked = pickFromPool(pool);
-        if (picked && !cancelled) {
+        if (picked && !cancelled && !initialPickedRef.current) {
+          initialPickedRef.current = true;
           seenSuggestionsRef.current.add(picked.id);
           setNextGame(picked);
         }
@@ -247,6 +260,11 @@ export default function GamePlayer({
     void stage.requestFullscreen?.().catch(() => {});
   };
 
+  const recordNextClick = (targetId: string) => {
+    recordPlayedId(gameId);
+    recordPlayedId(targetId);
+  };
+
   const showPostPlay = Boolean(hasPlayed && (upvoteStrings || (nextGame && shuffleStrings)));
   const renderPostPlay = () =>
     showPostPlay ? (
@@ -265,7 +283,11 @@ export default function GamePlayer({
         )}
         {nextGame && shuffleStrings && (
           <div className="player-postplay-next">
-            <a className="btn btn-primary player-next-cta" href={nextGame.href}>
+            <a
+              className="btn btn-primary player-next-cta"
+              href={nextGame.href}
+              onClick={() => recordNextClick(nextGame.id)}
+            >
               <span>{shuffleStrings.nextPrefix}</span>
               <span className="player-next-title">{nextGame.title}</span>
               <span aria-hidden="true">→</span>
@@ -330,6 +352,21 @@ export default function GamePlayer({
               {strings.openAnyway}
             </a>
           )}
+          {nextGame && shuffleStrings && (
+            <a
+              className={
+                needsDesktop
+                  ? 'btn btn-primary player-next-cta'
+                  : 'btn btn-ghost player-next-cta'
+              }
+              href={nextGame.href}
+              onClick={() => recordNextClick(nextGame.id)}
+            >
+              <span>{shuffleStrings.nextPrefix}</span>
+              <span className="player-next-title">{nextGame.title}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          )}
         </div>
         {renderPostPlay()}
       </div>
@@ -387,7 +424,11 @@ export default function GamePlayer({
             {strings.exit}
           </button>
           {nextGame && shuffleStrings && (
-            <a className="btn btn-on-dark player-next-toolbar" href={nextGame.href}>
+            <a
+              className="btn btn-on-dark player-next-toolbar"
+              href={nextGame.href}
+              onClick={() => recordNextClick(nextGame.id)}
+            >
               <span>{shuffleStrings.nextShort}</span>
               <span className="player-next-title">{nextGame.title}</span>
               <span aria-hidden="true">→</span>

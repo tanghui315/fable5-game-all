@@ -116,4 +116,31 @@ describe('shuffle helpers', () => {
     expect(shuffleItemTitle(item, 'en')).toBe('Bike Around NYC');
     expect(shuffleItemTitle(item, 'zh')).toBe('骑行纽约');
   });
+
+  it('strictly respects excludeIds even when visitedIds forces wrap-around', () => {
+    const pool = [
+      makeItem({ id: 'curr', kind: 'game', mobile: true, score: 100 }),
+      makeItem({ id: 'prev-next', kind: 'game', mobile: true, score: 90 }),
+      makeItem({ id: 'alt-game', kind: 'game', mobile: true, score: 10 }),
+      makeItem({ id: 'demo-other', kind: 'demo', mobile: false, score: 500 }),
+    ];
+
+    const picked = pickNextShuffleGame(pool, {
+      currentId: 'curr',
+      excludeIds: ['prev-next'],
+      visitedIds: ['alt-game', 'demo-other'],
+      preferGames: true,
+      preferMobile: true,
+      random: () => 0,
+    });
+    expect(picked?.id).toBe('alt-game');
+
+    expect(
+      pickNextShuffleGame([makeItem({ id: 'curr' }), makeItem({ id: 'prev-next' })], {
+        currentId: 'curr',
+        excludeIds: ['prev-next'],
+        visitedIds: ['prev-next'],
+      }),
+    ).toBeNull();
+  });
 });

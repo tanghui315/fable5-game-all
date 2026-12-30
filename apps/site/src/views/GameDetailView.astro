@@ -91,10 +91,14 @@ const upvoteStrings = {
   postPlayHint: t(lang, 'upvote.postPlayHint'),
 };
 const initialUpvotes = view.popularity?.upvotes_total ?? 0;
+const isShuffleCandidate = (candidate: GameView) =>
+  candidate.embeddable &&
+  candidate.health?.embeddable !== false &&
+  candidate.game.id !== game.id;
 const fallbackNextView =
-  similar.find((candidate) => candidate.embeddable && candidate.game.id !== game.id) ??
-  related.find((candidate) => candidate.embeddable && candidate.game.id !== game.id) ??
-  listedGames().find((candidate) => candidate.embeddable && candidate.game.id !== game.id) ??
+  similar.find(isShuffleCandidate) ??
+  related.find(isShuffleCandidate) ??
+  listedGames().find(isShuffleCandidate) ??
   null;
 const fallbackNext = fallbackNextView
   ? {

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState, type MouseEvent } from 'react';
 import {
   loadShufflePool,
   pickNextShuffleGame,
@@ -33,6 +33,12 @@ export default function ShuffleButton({
 }: ShuffleButtonProps) {
   const [loading, setLoading] = useState(false);
 
+  useEffect(() => {
+    const reset = () => setLoading(false);
+    window.addEventListener('pageshow', reset);
+    return () => window.removeEventListener('pageshow', reset);
+  }, []);
+
   const preload = () => {
     void loadShufflePool();
   };
@@ -40,6 +46,7 @@ export default function ShuffleButton({
   const handleClick = async () => {
     if (loading) return;
     setLoading(true);
+    let navigated = false;
     try {
       const pool = await loadShufflePool();
       const preferMobile =
@@ -53,31 +60,25 @@ export default function ShuffleButton({
       if (picked) {
         if (currentId) recordPlayedId(currentId);
         recordPlayedId(picked.id);
+        navigated = true;
         window.location.assign(shuffleHref(picked.slug, lang));
         return;
       }
       if (fallbackHref) {
+        navigated = true;
         window.location.assign(fallbackHref);
         return;
       }
     } finally {
-      setLoading(false);
+      if (!navigated) setLoading(false);
     }
   };
 
   const classes = ['btn', variant === 'primary' ? 'btn-primary' : 'btn-ghost', 'shuffle-btn'];
   if (className) classes.push(className);
 
-  return (
-    <button
-      type="button"
-      className={classes.join(' ')}
-      aria-label={ariaLabel}
-      aria-busy={loading || undefined}
-      onPointerEnter={preload}
-      onFocus={preload}
-      onClick={() => void handleClick()}
-    >
+  const content = (
+    <>
       <svg
         className="shuffle-icon"
         viewBox="0 0 20 20"
@@ -97,6 +98,48 @@ export default function ShuffleButton({
         <path d="M3 14h2.8l2.5-3" />
       </svg>
       <span>{loading ? loadingLabel : label}</span>
+    </>
+  );
+
+  if (fallbackHref) {
+    return (
+      <a
+        href={fallbackHref}
+        className={classes.join(' ')}
+        aria-label={ariaLabel}
+        aria-busy={loading || undefined}
+        onPointerEnter={preload}
+        onFocus={preload}
+        onClick={(event: MouseEvent<HTMLAnchorElement>) => {
+          if (
+            event.metaKey ||
+            event.ctrlKey ||
+            event.shiftKey ||
+            event.altKey ||
+            event.button !== 0
+          ) {
+            return;
+          }
+          event.preventDefault();
+          void handleClick();
+        }}
+      >
+        {content}
+      </a>
+    );
+  }
+
+  return (
+    <button
+      type="button"
+      className={classes.join(' ')}
+      aria-label={ariaLabel}
+      aria-busy={loading || undefined}
+      onPointerEnter={preload}
+      onFocus={preload}
+      onClick={() => void handleClick()}
+    >
+      {content}
     </button>
   );
 }

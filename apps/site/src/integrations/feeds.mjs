@@ -428,7 +428,7 @@ export default function feedsIntegration() {
               title: game.title,
               model: game.model.name,
               genre: game.genre,
-              mobile: Boolean(game.mobile),
+              mobile: Boolean(game.mobile && game.controls.includes('touch')),
               score,
               hasPreview: Boolean(game.media?.preview),
               _date: game.source.published_at ?? game.source.discovered_at,
