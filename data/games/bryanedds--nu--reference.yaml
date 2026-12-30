@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: bryanedds--nu--reference
+slug: nu-api-reference-nu
+kind: game
+status: published
+title:
+  zh: Nu (API Reference) | Nu
+  en: Nu (API Reference) | Nu
+summary:
+  zh: Repository hosting the functional Nu Game Engine and related projects.
+  en: Repository hosting the functional Nu Game Engine and related projects.
+author: bryanedds
+repo:
+  url: https://github.com/bryanedds/nu
+  path: reference
+  license: NOASSERTION
+play:
+  url: http://bryanedds.github.io/Nu/reference/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/bryanedds--nu--reference/cover.webp
+genre: graphics-demo
+tags:
+  - reference
+  - game
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-30
