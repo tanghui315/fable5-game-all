@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: hahzterry
+name: hahzterry
+github: hahzterry
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/72976560?v=4
+claimed: false

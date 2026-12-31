@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: hahzterry--liejing-tiga--liejing-tiga-2
+slug: titanz-city-takeover-hahz-fun
+kind: game
+status: published
+title:
+  zh: TITANZ — City Takeover | HAHZ.FUN
+  en: TITANZ — City Takeover | HAHZ.FUN
+summary:
+  zh: Fan-made Tiga vs Golza fighting game, built with GPT 6.3 Astra. Non-commercial fan work, Ultraman belongs to Tsuburaya.
+  en: Fan-made Tiga vs Golza fighting game, built with GPT 6.3 Astra. Non-commercial fan work, Ultraman belongs to Tsuburaya.
+author: hahzterry
+repo:
+  url: https://github.com/hahzterry/liejing-tiga
+play:
+  url: https://liejing-tiga.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/hahzterry--liejing-tiga--liejing-tiga-2/cover.webp
+genre: arcade
+tags:
+  - liejing
+  - tiga
+  - game
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: README/描述引用：Fan-made Tiga vs Golza fighting game, built with GPT 6.3 Astra. Non-commercial fan work, Ultraman belongs to Tsuburaya. | 《裂境》的灵感来自《奥特曼格斗进化3》。等了十几年，没等到心里的续作，我就用 GPT 6.3 Astra 做了《裂境》，把这场对决搬进了浏览器。
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
