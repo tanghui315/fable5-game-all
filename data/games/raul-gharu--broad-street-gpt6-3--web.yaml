@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: raul-gharu--broad-street-gpt6-3--web
+slug: broad-street
+kind: game
+status: published
+title:
+  zh: "Broad Street · 伯明翰横版清版动作"
+  en: "Broad Street"
+summary:
+  zh: "以伯明翰三处地标为舞台的 2.5D 横版清版动作游戏：从汉兹沃斯公园、斗牛场到迪格贝斯，操控奶油色西装主角 Kade，融合拳击、泰拳与跆拳道连段、枪斗桥段、可蓄力的 Focus 必杀和会随战斗染血的西装，支持键盘与手机触控。"
+  en: "A three-district 2.5D arcade beat 'em up set across Birmingham — Handsworth Park, the Bullring and Digbeth — with boxing, muay thai and taekwondo combos, gun-fu set pieces, a blood-reactive cream suit, a Focus meter and touch controls."
+author: raul-gharu
+repo:
+  url: https://github.com/raul-gharu/broad-street-gpt6.3
+play:
+  url: https://raul-gharu.github.io/broad-street-gpt6.3/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/raul-gharu--broad-street-gpt6-3--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - fighting
+  - action
+  - pixel-art
+  - city
+  - model-duel
+  - one-prompt
+  - mobile
+  - touch
+  - single-player
+controls: [keyboard, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库名与 package.json 均为 broad-street-gpt6.3，是同一作者用同一份 Broad Street 提示词进行的多模型对照分支，以 gpt6.3 后缀标注 GPT-6.3（L1 作者命名自述）。"
+generation:
+  prompt_url: https://github.com/raul-gharu/broad-street-gpt6.3/blob/main/docs/broad-street-master-prompt.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

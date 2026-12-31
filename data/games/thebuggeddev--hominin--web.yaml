@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: thebuggeddev--hominin--web
+slug: hominin-atlas
+kind: demo
+status: published
+title:
+  zh: "Hominin Atlas · 人类演化 3D 头骨图谱"
+  en: "Hominin Atlas"
+summary:
+  zh: "可旋转缩放的 3D 人类演化互动图谱：收录从地猿始祖种到智人的 8 个灵长类头骨模型，可标注解剖学地标、两两对比物种差异、跟随插图课程与测验了解化石证据，并支持离线单文件打开。"
+  en: "An interactive 3D human-evolution atlas with eight rotatable hominin skulls from Ardipithecus ramidus to Homo sapiens: inspect anatomical landmarks, compare two species, follow illustrated lessons and quizzes, and browse the fossil evidence."
+author: thebuggeddev
+repo:
+  url: https://github.com/thebuggeddev/hominin
+play:
+  url: https://hominin-atlas.thebuggeddev.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/thebuggeddev--hominin--web/cover.webp
+genre: showcase
+tags: [3d, threejs, webgl, interactive, history, showcase, mobile, touch]
+controls: [mouse, keyboard, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "GitHub 仓库描述写明 'An interactive 3D human evolution explorer built using threejs with GPT 6.3 Astra'；README 附模型与化石证据说明。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

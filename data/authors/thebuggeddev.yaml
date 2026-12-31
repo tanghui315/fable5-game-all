@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: thebuggeddev
+name: The Bugged Dev
+github: thebuggeddev
+x: null
+website: https://hominin-atlas.thebuggeddev.chatgpt.site/
+avatar: https://avatars.githubusercontent.com/u/228721029?v=4
+claimed: false

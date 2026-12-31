@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: raul-gharu
+name: raul-gharu
+github: raul-gharu
+x: null
+website: https://raul-gharu.github.io/broad-street-gpt6.3/
+avatar: https://avatars.githubusercontent.com/u/182518361?v=4
+claimed: false

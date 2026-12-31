@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: raul-gharu--broad-street-neon--web
+slug: broad-street-neon
+kind: game
+status: published
+title:
+  zh: "Broad Street · Neon 像素版"
+  en: "Broad Street (Gemini 4 Neon)"
+summary:
+  zh: "同一位作者用同一份 Broad Street 提示词交给 Gemini 4 Neon 生成的另一套 2.5D 伯明翰清版动作游戏：三关 Handsworth Park、The Bullring 与 Digbeth，四档血染奶油色西装、Focus 怒气槽、三流派连段、枪斗桥段与手机虚拟摇杆。"
+  en: "Gemini 4 Neon's take on the same Broad Street prompt: a three-stage Birmingham belt-scroller with hand-keyed Hi-Bit pixel art, a four-tier blood-stained cream suit, martial-arts combos, gun-fu set pieces and a mobile touch pad."
+author: raul-gharu
+repo:
+  url: https://github.com/raul-gharu/broad-street-neon
+play:
+  url: https://raul-gharu.github.io/broad-street-neon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/raul-gharu--broad-street-neon--web/cover.webp
+genre: arcade
+tags:
+  - arcade
+  - fighting
+  - action
+  - pixel-art
+  - city
+  - model-duel
+  - one-prompt
+  - mobile
+  - touch
+  - single-player
+controls: [keyboard, touch]
+mobile: true
+model:
+  name: gemini-neon-4
+  evidence: L1
+  evidence_notes: "仓库名与 package.json 为 broad-street-neon，与 broad-street-gpt6.3 同日使用同一份 docs/broad-street-master-prompt.md 生成，以 neon 后缀对应 Gemini 4 Neon（L1 作者命名自述）。"
+generation:
+  prompt_url: https://github.com/raul-gharu/broad-street-neon/blob/main/docs/broad-street-master-prompt.md
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

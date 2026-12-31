@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: astronomer-alkor--new-year-globe--web
+slug: new-year-globe
+kind: demo
+status: published
+title:
+  zh: "新年越过地球 · 跨时区 3D 地球仪"
+  en: "New Year Crosses the Planet"
+summary:
+  zh: "用 Three.js 实时渲染的地球，看 2027 年的零点按时区一波波点亮城市：可搜索约 4000 个城市对比跨年倒计时，呈现真实太阳位置、3216 颗亮星与昼夜分界线，并能拖动时间轴或一键重放 26 小时的跨年浪潮。"
+  en: "A live Three.js globe that watches 2027 arrive time zone by time zone: search about 4,000 cities, see the real Sun, 3,216 Bright Star Catalogue stars and the day-night terminator, scrub the timeline, or replay the 26-hour midnight wave."
+author: astronomer-alkor
+repo:
+  url: https://github.com/astronomer-alkor/new-year-globe
+  license: MIT
+play:
+  url: https://astronomer-alkor.github.io/new-year-globe/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/astronomer-alkor--new-year-globe--web/cover.webp
+  preview: media/astronomer-alkor--new-year-globe--web/preview.webp
+genre: showcase
+tags: [3d, threejs, webgl, space, interactive, showcase, mobile, touch]
+controls: [mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "仓库描述标明 'By Claude Opus 5.6'，README 写明 'The code is written by Claude Opus 5.6' 并采用 MIT 许可。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-31

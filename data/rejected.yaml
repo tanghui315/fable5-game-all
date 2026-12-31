@@ -502,3 +502,11 @@
   reason: not-a-game
   note: "iOS/macOS 虚拟机应用（PR #109），非网页游戏作品。"
   date: 2026-12-31
+- repo: https://github.com/ayebear/scavenger-hunt-2026
+  reason: not-a-game
+  note: "Winter Forge 是需打印 9 张 AR 标记卡、开启 Chrome 实验性 WebXR image-tracking 标志并在支持 ARCore 的安卓手机上运行的 WebXR 寻宝游戏，桌面浏览器打开仅报 Unsupported feature requested: image-tracking，不属于可直接在线试玩的网页游戏（PR #113）。"
+  date: 2026-12-31
+- repo: https://github.com/hahzterry/liejing-tiga
+  reason: no-evidence
+  note: "README 与仓库描述沿用站内已收录的 Kevin11Kaikai/liejing-tiga《裂境》同人作品，但实际部署页面已替换为无模型归属说明的 TITANZ — City Takeover（HAHZ.FUN），无法确认实际作品由何模型生成（PR #114）。"
+  date: 2026-12-31

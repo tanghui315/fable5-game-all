@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: satish2004
+name: Satish Chandra
+github: Satish2004
+x: null
+website: https://luxury-gnome-a87226.netlify.app/
+avatar: https://avatars.githubusercontent.com/u/138468549?v=4
+claimed: false

@@ -4821,5 +4821,54 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://astronomer-alkor.github.io/new-year-globe/": {
+    "checked_at": "2026-12-31T12:28:32.013Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://raul-gharu.github.io/broad-street-gpt6.3/": {
+    "checked_at": "2026-12-31T12:28:32.013Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://raul-gharu.github.io/broad-street-neon/": {
+    "checked_at": "2026-12-31T12:28:32.013Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://luxury-gnome-a87226.netlify.app/": {
+    "checked_at": "2026-12-31T12:28:32.013Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://pinewood-3d-night-shift.cocoa-elk-3694.chatgpt.site/": {
+    "checked_at": "2026-12-31T12:28:32.013Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://hominin-atlas.thebuggeddev.chatgpt.site/": {
+    "checked_at": "2026-12-31T12:28:32.013Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://lida408.github.io/yingxian-1056/": {
+    "checked_at": "2026-12-31T12:28:32.013Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

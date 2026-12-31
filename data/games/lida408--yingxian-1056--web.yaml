@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: lida408--yingxian-1056--web
+slug: yingxian-1056
+kind: demo
+status: published
+title:
+  zh: "应县木塔 · 1056 纯代码 3D 重建"
+  en: "Yingxian · 1056 Wooden Pagoda"
+summary:
+  zh: "以 Python、Three.js 与 Blender 纯代码重建的 1056 年应县佛宫寺释迦塔互动展览：可在 2026 现状、1056 复原与 120° X 光剖面间切换，漫游五层明层与四层暗层，查看 54 种斗拱与 1257 根可点选木构件，并触发 M7.0 地震模拟。"
+  en: "A pure-code Three.js reconstruction of the 1056 Sakyamuni Pagoda of Fogong Temple in Yingxian: walk or fly through five visible storeys and four concealed truss mezzanines, switch between 2026, 1056-restored and 120-degree X-ray views, inspect 54 dougong bracket types and 1,257 selectable timbers, and trigger an M7.0 seismic simulation."
+author: lida408
+repo:
+  url: https://github.com/lida408/yingxian-1056
+  license: MIT
+play:
+  url: https://lida408.github.io/yingxian-1056/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/lida408--yingxian-1056--web/cover.webp
+  preview: media/lida408--yingxian-1056--web/preview.webp
+genre: showcase
+tags: [3d, threejs, webgl, history, interactive, showcase, exploration]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "README 标明由 GPT-6.3 Astra 构建，并公开 6 段 gpt-6.3-astra CLI 会话的 ID、时间、工具调用数与 SHA-256 校验档案（docs/YINGXIAN_1056_ASTRA63_TRANSCRIPT_PUBLIC.md，L3）。"
+generation:
+  notes: "Python 生成几何 + Three.js/WebGL 互动展览（约 587 万三角面）与 Blender Cycles 73 秒渲染短片，均来自公开记录的 GPT-6.3 Astra 会话。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

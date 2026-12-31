@@ -2888,3 +2888,41 @@
       note:
         zh: "第 3 名：花费最低（$13.31），5 只玩偶各需不同应对手段。"
         en: "3rd place: lowest budget spend ($13.31), five mascots with distinct counters."
+
+- id: broad-street
+  title:
+    zh: "Broad Street：GPT-6.3 Astra vs Gemini 4 Neon 同题清版格斗"
+    en: "Broad Street: GPT-6.3 Astra vs Gemini 4 Neon"
+  summary:
+    zh: "同一位作者把同一份三关伯明翰横版清版动作提示词分别交给 GPT-6.3 与 Gemini 4 Neon，各自完成可独立游玩的 2.5D 街机格斗，可并排比较像素美术、连段手感与完成度；同系列的 Opus 分支因未写明具体版本号暂未收录。"
+    en: "One author handed the identical three-stage Birmingham beat 'em up brief to GPT-6.3 Astra and Gemini 4 Neon; both shipped standalone 2.5D arcade brawlers to compare art, combat feel and finish. An Opus variant without a stated version is not listed."
+  prompt_summary:
+    zh: "用 Phaser 4、TypeScript 与 Vite 制作三关伯明翰 2.5D 横版清版动作游戏：Handsworth Park、The Bullring 与 Digbeth，包含拳击/泰拳/跆拳道三流派连段、枪斗桥段、会随战斗染血的奶油色西装、Focus 怒气槽、三场 Boss 战与手机触控。"
+    en: "Build a three-stage Birmingham 2.5D belt-scroller in Phaser 4, TypeScript and Vite — Handsworth Park, the Bullring and Digbeth — with boxing, muay thai and taekwondo combos, gun-fu set pieces, a blood-reactive cream suit, a Focus meter, three bosses and mobile touch controls."
+  prompt_url: https://github.com/raul-gharu/broad-street-gpt6.3/blob/main/docs/broad-street-master-prompt.md
+  repo_url: https://github.com/raul-gharu/broad-street-gpt6.3
+  author: raul-gharu
+  date: "2026-12-30"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: raul-gharu--broad-street-gpt6-3--web
+      title:
+        zh: "Broad Street（GPT-6.3 Astra）"
+        en: "Broad Street (GPT-6.3 Astra)"
+      play_url: https://raul-gharu.github.io/broad-street-gpt6.3/
+      embeddable: true
+      note:
+        zh: "仓库名以 gpt6.3 标注；较晚发布，包含完整主提示词与实机通关测试记录。"
+        en: "Published under the gpt6.3 repo suffix with the full master prompt and a recorded keyboard playthrough."
+    - id: gemini-4-neon
+      model: Gemini 4 Neon
+      game_id: raul-gharu--broad-street-neon--web
+      title:
+        zh: "Broad Street（Gemini 4 Neon）"
+        en: "Broad Street (Gemini 4 Neon)"
+      play_url: https://raul-gharu.github.io/broad-street-neon/
+      embeddable: true
+      note:
+        zh: "仓库名以 neon 标注，Hi-Bit 像素风更粗粝，支持三关起选与手机虚拟摇杆。"
+        en: "Published under the neon repo suffix, with grittier Hi-Bit pixel art, stage select and a mobile touch pad."

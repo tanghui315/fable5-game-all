@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: evgeny2008--pinewood-3d-night-shift--web
+slug: pinewood-3d-night-shift
+kind: game
+status: published
+title:
+  zh: "Pinewood 3D · 夜间值守"
+  en: "Pinewood 3D · Night Shift"
+summary:
+  zh: "用 GPT-6.3 Astra 打造的可交互 3D 铁路电气培训模拟：在日落后的七秒内判断 20 盏站台灯亮起、4 台充电机断电时读卡器为何仍工作，再排查漏电跳闸与清晨未能恢复的充电机。含三步评分任务与可自由操作的电路实验台，单文件离线可玩。"
+  en: "An interactive 3D railway electrical-training simulation built with GPT-6.3 Astra: work out why four card readers stay alive when the platform lights switch on and the chargers switch off, then diagnose a tripping circuit and the one charger that fails to return at dawn. Includes a scored guided shift and a free lab in one offline HTML file."
+author: evgeny2008
+repo:
+  url: https://github.com/Evgeny2008/Pinewood-3D-Night-Shift
+  license: MIT
+play:
+  url: https://pinewood-3d-night-shift.cocoa-elk-3694.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/evgeny2008--pinewood-3d-night-shift--web/cover.webp
+genre: simulation
+tags: [3d, threejs, webgl, simulation, interactive, lighting, single-file, single-player]
+controls: [mouse]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README 明确写明 'With GPT-6.3 Astra in ChatGPT, I finally could'，PROMPTS.md 公开构建过程与提示词片段，并附测试说明（MIT）。"
+generation:
+  notes: "单文件离线 HTML 应用；README 与 PROMPTS.md 记录如何在 ChatGPT 中用 GPT-6.3 Astra 构建并测试 730 次日落/日出切换。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

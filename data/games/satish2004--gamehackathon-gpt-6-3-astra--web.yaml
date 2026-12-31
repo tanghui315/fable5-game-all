@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: satish2004--gamehackathon-gpt-6-3-astra--web
+slug: raipur-rumble
+kind: game
+status: published
+title:
+  zh: "Raipur Rumble · 3D 格斗与街头赛车"
+  en: "Raipur Rumble"
+summary:
+  zh: "以印度赖布尔为舞台的 Three.js 3D 浏览器街机：可在五局三胜的街头格斗与 3.14 公里夜景街道赛车之间切换，支持自由漫游、手机触控、多档难度以及天气、画质与镜头选项。"
+  en: "A Three.js 3D browser arcade set in Raipur: swap between best-of-five street fights and a 3.14 km floodlit circuit race, with free roam, touch controls, selectable arenas, difficulty, weather and graphics settings."
+author: satish2004
+repo:
+  url: https://github.com/Satish2004/GameHackathon_GPT-6.3-AStra
+play:
+  url: https://luxury-gnome-a87226.netlify.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/satish2004--gamehackathon-gpt-6-3-astra--web/cover.webp
+genre: arcade
+tags: [3d, threejs, webgl, racing, fighting, driving, action, mobile, touch, single-player]
+controls: [keyboard, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库名 GameHackathon_GPT-6.3-AStra 明确标注 GPT-6.3 Astra 黑客松作品，README 未重复模型名（L1 作者仓库命名自述）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-31
