@@ -53,6 +53,12 @@
     "pushed_at": null,
     "last_pr": 40
   },
+  "ammosu/opus56-meadow-ride": {
+    "repo": "ammosu/opus56-meadow-ride",
+    "last_seen": "2026-12-31T11:04:42.034Z",
+    "pushed_at": "2026-12-31T10:48:56Z",
+    "last_pr": 111
+  },
   "andreteow/farm-ca": {
     "repo": "andreteow/farm-ca",
     "last_seen": "2026-11-13T04:12:35Z",
@@ -78,6 +84,18 @@
     "repo": "arjunreddy91100/bumblebee-echo-garden",
     "last_seen": "2026-12-21T07:14:53.693Z",
     "pushed_at": "2026-12-03T19:54:20Z"
+  },
+  "astronomer-alkor/new-year-globe": {
+    "repo": "astronomer-alkor/new-year-globe",
+    "last_seen": "2026-12-31T11:05:16.252Z",
+    "pushed_at": "2026-12-31T10:57:13Z",
+    "last_pr": 112
+  },
+  "ayebear/scavenger-hunt-2026": {
+    "repo": "ayebear/scavenger-hunt-2026",
+    "last_seen": "2026-12-31T11:05:33.600Z",
+    "pushed_at": "2026-12-16T20:11:13Z",
+    "last_pr": 113
   },
   "basemazab/tuktuk": {
     "repo": "basemazab/tuktuk",
@@ -397,6 +415,12 @@
     "last_seen": "2026-12-18T09:40:40.253Z",
     "pushed_at": null
   },
+  "hahzterry/liejing-tiga": {
+    "repo": "hahzterry/liejing-tiga",
+    "last_seen": "2026-12-31T11:05:58.669Z",
+    "pushed_at": "2026-12-17T10:08:28Z",
+    "last_pr": 114
+  },
   "harleycoops/math-to-manim": {
     "repo": "harleycoops/math-to-manim",
     "last_seen": "2026-12-13T17:46:09.942Z",
@@ -466,6 +490,11 @@
     "repo": "jbang2004/long-wind",
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-02T08:02:55Z"
+  },
+  "jimmuji/ai-daily-digest": {
+    "repo": "jimmuji/ai-daily-digest",
+    "last_seen": "2026-12-31T11:03:05.962Z",
+    "pushed_at": "2026-12-31T01:15:30Z"
   },
   "johkuuu/simpletune": {
     "repo": "johkuuu/simpletune",
@@ -689,8 +718,8 @@
   },
   "nixos/nixpkgs": {
     "repo": "nixos/nixpkgs",
-    "last_seen": "2026-12-30T10:55:33.194Z",
-    "pushed_at": "2026-12-30T10:50:12Z"
+    "last_seen": "2026-12-31T11:03:15.186Z",
+    "pushed_at": "2026-12-31T11:01:12Z"
   },
   "noclipepe/red-clay-chase": {
     "repo": "noclipepe/red-clay-chase",
