@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ammosu--opus56-meadow-ride--web
+slug: meadow-ride
+kind: game
+status: published
+title:
+  zh: "草原骑行 · 顺风行与岛影之下"
+  en: "Meadow Ride: Downwind & Under the Island's Shadow"
+summary:
+  zh: "基于 Three.js 与自写单车物理的 3D 草原骑行冒险：在起伏草原、溪谷与巨型漂浮岛阴影下送货漫游，含第一章《顺风行》、第二章《岛影之下》（巨像攀爬）及 4 条风景骑行路线；支持中英切换（?lang=en）、键鼠/手柄/触屏，并公开 PROMPT.md 原始规格。"
+  en: "A 3D grassland cycling adventure built with Three.js, custom bike physics, and an IK-animated rider beneath colossal floating islands. Includes Chapter 1 (Downwind courier story), Chapter 2 (Under the Island's Shadow colossus climbing), four scenic rides, EN/ZH language switching (?lang=en), keyboard/gamepad/touch support, and the published PROMPT.md specification."
+author: ammosu
+repo:
+  url: https://github.com/ammosu/opus56-meadow-ride
+play:
+  url: https://ammosu.github.io/opus56-meadow-ride/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ammosu--opus56-meadow-ride--web/cover.webp
+  preview: media/ammosu--opus56-meadow-ride--web/preview.webp
+genre: adventure
+tags: [3d, threejs, adventure, exploration, open-world, physics, procedural, narrative, gamepad, mobile, touch]
+controls: [keyboard, mouse, gamepad, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README 说明主体由 Claude Opus 5.6 编写（第二章移植自同作者 opus56-island-shadow），第一章开场/对白与城内场景由 Codex (gpt-6.3-astra 持续模式约 6 小时) 补充，并公开原始规格 PROMPT.md 与素材说明 ASSETS.md。"
+generation:
+  prompt_url: https://github.com/ammosu/opus56-meadow-ride/blob/main/PROMPT.md
+  notes: "Claude Opus 5.6 主体 + Codex (gpt-6.3-astra 持续模式约 6 小时) 补充第一章开场与对白；公开 PROMPT.md 与 ASSETS.md。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-25
