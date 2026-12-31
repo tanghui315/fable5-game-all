@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: helperpravin-ship-it
+name: helperpravin-ship-it
+github: helperpravin-ship-it
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/288559424?v=4
+claimed: false

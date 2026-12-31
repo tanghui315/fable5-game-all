@@ -4782,5 +4782,85 @@
     "embeddable": true,
     "console_errors": 0,
     "consecutive_failures": 0
+  },
+  "https://effective-brick.modestglove128.chatgpt.site/": {
+    "checked_at": "2026-12-31T02:19:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://snowrally3d.vercel.app/": {
+    "checked_at": "2026-12-31T02:19:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 1,
+    "consecutive_failures": 0
+  },
+  "https://ninaji.github.io/Frosty-tatics-opus-edition/": {
+    "checked_at": "2026-12-31T02:19:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 2,
+    "consecutive_failures": 0
+  },
+  "https://martydill.github.io/Open-Court/play/": {
+    "checked_at": "2026-12-31T02:19:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 2,
+    "consecutive_failures": 0
+  },
+  "https://play.aliceljy.xyz/muke-zhai/": {
+    "checked_at": "2026-12-31T02:19:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 2,
+    "consecutive_failures": 0
+  },
+  "https://play.aliceljy.xyz/datai-teahouse/": {
+    "checked_at": "2026-12-31T02:19:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 1,
+    "consecutive_failures": 0
+  },
+  "https://play.aliceljy.xyz/coal-breakout/": {
+    "checked_at": "2026-12-31T02:19:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://echo-shift-game-builder.redcoast128.chatgpt.site/": {
+    "checked_at": "2026-12-31T02:19:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://helperpravin-ship-it.github.io/kai-po-che/": {
+    "checked_at": "2026-12-31T02:19:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 1,
+    "consecutive_failures": 0
+  },
+  "https://claude-glitcher.rhpidfyre.io/": {
+    "checked_at": "2026-12-31T02:19:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
   }
 }

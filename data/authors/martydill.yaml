@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: martydill
+name: Marty Dill
+github: martydill
+x: null
+website: http://code-ninja.org
+avatar: https://avatars.githubusercontent.com/u/405422?v=4
+claimed: false

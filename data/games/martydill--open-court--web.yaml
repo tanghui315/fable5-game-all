@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: martydill--open-court--web
+slug: open-court
+kind: game
+status: published
+title:
+  zh: "Open Court · 3D 5v5 篮球赛"
+  en: "Open Court"
+summary:
+  zh: "基于 Three.js 的浏览器 3D 五对五篮球游戏，含快速比赛、生涯模式、联赛俱乐部管理、投篮练习、战术板与球队编辑功能，支持多机位与回放镜头（MIT 开源，键鼠操作）。"
+  en: "A Three.js 3D five-on-five basketball game in the browser featuring quick play, career and league modes, practice court, playbook diagrams, team editor, and replay camera angles. MIT licensed, keyboard and mouse."
+author: martydill
+repo:
+  url: https://github.com/martydill/Open-Court
+  license: MIT
+play:
+  url: https://martydill.github.io/Open-Court/play/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/martydill--open-court--web/cover.webp
+  preview: media/martydill--open-court--web/preview.webp
+genre: sports
+tags: [3d, threejs, sports, simulation, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "仓库 README 的 AI usage 章节明确说明 \"Most of this project was written with AI, primarily Opus 5.6 and Astra 6.3.\""
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-24

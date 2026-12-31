@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: aliceljy--playground--datai-teahouse
+slug: datai-teahouse
+kind: game
+status: published
+title:
+  zh: "搭台 · 茶楼早市"
+  en: "Shared Table: Teahouse Morning"
+summary:
+  zh: "广州茶楼早市「搭台」氛围小品：与陌生人共坐一张圆桌，无文字聊天，只能做落座、选茶烫杯、斟茶叩指、揭盖翻报、喊「唔该」点心及抢点心车等八件事。五分钟从 7 点走到 11 点收市，离席生成茶单。"
+  en: "A cozy Guangzhou morning teahouse canvas experience built around shared tables (daap toi). With no chat, perform eight quiet actions—sit, pick and rinse tea, pour, tap thanks, lift the lid, turn the paper, order from fourteen dim sum, and vie for the passing cart across a five-minute morning."
+author: aliceljy
+repo:
+  url: https://github.com/AliceLJY/playground
+  path: datai-teahouse
+play:
+  url: https://play.aliceljy.xyz/datai-teahouse/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/aliceljy--playground--datai-teahouse/cover.webp
+genre: simulation
+tags: [simulation, cozy, canvas, casual, atmospheric, mobile]
+controls: [mouse, touch]
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库 datai-teahouse 子目录 git 提交历史多处包含 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-20

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: aliceljy
+name: "安闲静雅"
+github: AliceLJY
+x: null
+website: https://play.aliceljy.xyz/paper-house/
+avatar: https://avatars.githubusercontent.com/u/136287420?v=4
+claimed: false

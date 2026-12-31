@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: unixtensor
+name: rhpidfyre
+github: unixtensor
+x: null
+website: https://rhpidfyre.io
+avatar: https://avatars.githubusercontent.com/u/80614657?v=4
+claimed: false

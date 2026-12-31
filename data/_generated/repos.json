@@ -2674,5 +2674,53 @@
     "last_commit": "2026-12-30T23:27:55Z",
     "alive": true,
     "checked_at": "2026-12-31T01:43:55.944Z"
+  },
+  "https://github.com/collatzy/game": {
+    "stars": 0,
+    "last_commit": "2026-12-30T13:36:49Z",
+    "alive": true,
+    "checked_at": "2026-12-31T02:19:00.000Z"
+  },
+  "https://github.com/GH0STH4CKER/SnowRally": {
+    "stars": 0,
+    "last_commit": "2026-12-29T14:25:19Z",
+    "alive": true,
+    "checked_at": "2026-12-31T02:19:00.000Z"
+  },
+  "https://github.com/Ninaji/Frosty-tatics-opus-edition": {
+    "stars": 0,
+    "last_commit": "2026-12-31T01:57:57Z",
+    "alive": true,
+    "checked_at": "2026-12-31T02:19:00.000Z"
+  },
+  "https://github.com/martydill/Open-Court": {
+    "stars": 1,
+    "last_commit": "2026-12-31T02:14:59Z",
+    "alive": true,
+    "checked_at": "2026-12-31T02:19:00.000Z"
+  },
+  "https://github.com/AliceLJY/playground": {
+    "stars": 1,
+    "last_commit": "2026-12-30T20:37:10Z",
+    "alive": true,
+    "checked_at": "2026-12-31T02:19:00.000Z"
+  },
+  "https://github.com/shreykeshari26-ops/Eco-Shift-Game-": {
+    "stars": 0,
+    "last_commit": "2026-12-30T18:01:35Z",
+    "alive": true,
+    "checked_at": "2026-12-31T02:19:00.000Z"
+  },
+  "https://github.com/helperpravin-ship-it/kai-po-che": {
+    "stars": 0,
+    "last_commit": "2026-12-29T16:26:08Z",
+    "alive": true,
+    "checked_at": "2026-12-31T02:19:00.000Z"
+  },
+  "https://github.com/unixtensor/claude-glitcher": {
+    "stars": 0,
+    "last_commit": "2026-12-30T18:44:02Z",
+    "alive": true,
+    "checked_at": "2026-12-31T02:19:00.000Z"
   }
 }

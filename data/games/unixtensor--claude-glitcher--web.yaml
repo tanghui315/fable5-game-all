@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: unixtensor--claude-glitcher--web
+slug: star-glitcher
+kind: demo
+status: published
+title:
+  zh: "Star Glitcher · 浏览器 WebGL2 复刻"
+  en: "Star Glitcher"
+summary:
+  zh: "用 Opus 5.6 将经典 Roblox 脚本 Star Glitcher 逐行转译为浏览器 WebGL2 演示：内置类 Roblox 实例、焊接、CFrame 物理与九个靶子人偶，支持多种形态切换、三段连击与全部原创合成音乐音效。"
+  en: "A browser WebGL2 recreation of OG Star Glitcher built with Opus 5.6, translating the Luau script line-for-line onto a custom lightweight engine with instances, welds, CFrame physics, training dummies, form transformations, and synthesized original music and SFX."
+author: unixtensor
+repo:
+  url: https://github.com/unixtensor/claude-glitcher
+play:
+  url: https://claude-glitcher.rhpidfyre.io/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/unixtensor--claude-glitcher--web/cover.webp
+  preview: media/unixtensor--claude-glitcher--web/preview.webp
+genre: sandbox
+tags: [3d, webgl2, sandbox, action, webaudio, experimental, mobile]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "仓库描述明确写明 \"OG Star Glitcher recreated in the browser using Opus 5.6\"，通过 tools/luau2js.py 转译运行于自研 WebGL2 引擎。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

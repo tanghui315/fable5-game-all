@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: gh0sth4cker--snowrally--web
+slug: snow-rally
+kind: game
+status: published
+title:
+  zh: "Snow Rally · 3D 雪地拉力赛"
+  en: "Snow Rally"
+summary:
+  zh: "单文件 Three.js 与 Web Audio 制作的 3D 雪地拉力赛车游戏：4 辆赛车、4 条高山雪道、漂移氮气物理与 4 种视角（含驾驶舱），支持单人、AI 对战与本地双人分屏，并配备移动端触控操作。"
+  en: "A single-file 3D snow rally racer built with Three.js and Web Audio: 4 cars, 4 alpine tracks, drift and nitro physics, 4 camera views including cockpit, 1P/AI/2P local split-screen modes, procedural audio, and mobile touch controls."
+author: gh0sth4cker
+repo:
+  url: https://github.com/GH0STH4CKER/SnowRally
+play:
+  url: https://snowrally3d.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/gh0sth4cker--snowrally--web/cover.webp
+  preview: media/gh0sth4cker--snowrally--web/preview.webp
+genre: racing
+tags: [3d, threejs, racing, driving, snow, single-file, webaudio, multiplayer, mobile]
+controls: [keyboard, touch]
+mobile: true
+model:
+  name: sonnet-5.6
+  evidence: L1
+  evidence_notes: "仓库描述与 README 明确标注为 Made with Claude Sonnet 5.6，单文件 Three.js + Web Audio 实现，含移动端屏幕触控。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-29

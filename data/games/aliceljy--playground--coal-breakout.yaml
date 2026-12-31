@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: aliceljy--playground--coal-breakout
+slug: coal-breakout
+kind: game
+status: published
+title:
+  zh: "煤球突围"
+  en: "Coal Breakout"
+summary:
+  zh: "像素风幸存者/肉鸽小游戏：小黑煤球带着环绕的 AI 小助手闯过假宝石幻觉怪、收缩墙与配额断流三道关卡，单指拖动走位自动射击，升级三选一工作流卡并击败关底 Boss。代码合成像素图集与芯片音乐。"
+  en: "A pixel-art survivor/roguelite game where a tiny coal creature and orbiting AI helpers survive three original disasters: deceptive gems, shrinking context walls, and quota outages. Drag to move with auto-fire, pick workflow upgrades, defeat each boss, and hear synthesized chip music."
+author: aliceljy
+repo:
+  url: https://github.com/AliceLJY/playground
+  path: coal-breakout
+play:
+  url: https://play.aliceljy.xyz/coal-breakout/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/aliceljy--playground--coal-breakout/cover.webp
+genre: action
+tags: [action, roguelike, survival, pixel-art, canvas, boss-fight, webaudio, mobile]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库 coal-breakout 子目录 git 提交历史多处包含 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-20

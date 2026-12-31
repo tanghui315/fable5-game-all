@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: shreykeshari26-ops--eco-shift-game--web
+slug: echo-shift
+kind: game
+status: published
+title:
+  zh: "Echo Shift · 回声时移解谜"
+  en: "Echo Shift"
+summary:
+  zh: "时间回溯协同解谜游戏：先录制最多 32 步路线，再释放「回声」分身按节拍重放，配合三种压板机关与定时红色光束收集全部水晶逃离密室。含 6 个手工关卡与每日重混模式，支持键盘、鼠标点击与屏幕方向键。"
+  en: "A time-rewind puzzle game where you record up to 32 moves, release an Echo clone that replays your route on beat, and coordinate across three pressure-plate mechanics and timed beams to collect crystals and escape. Includes 6 handcrafted chambers, Daily Remix, and keyboard/touch controls."
+author: shreykeshari26-ops
+repo:
+  url: https://github.com/shreykeshari26-ops/Eco-Shift-Game-
+play:
+  url: https://echo-shift-game-builder.redcoast128.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/shreykeshari26-ops--eco-shift-game--web/cover.webp
+genre: puzzle
+tags: [puzzle, logic, single-player, mobile]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 与描述明确标注为 Built with ChatGPT for the Astra 6.3 Game Builders Challenge。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

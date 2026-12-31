@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ninaji--frosty-tatics-opus-edition--web
+slug: frosty-tatics
+kind: game
+status: published
+title:
+  zh: "Frost Tatics · 冰封之秒 JRPG"
+  en: "Frost Tatics: The Frozen Second"
+summary:
+  zh: "支持葡英双语切换与日文语音的浏览器 JRPG，包含完整主线《冰封之秒》与无尽回响模式。战斗采用队列指令与手势画符机制，支持键盘、鼠标与触屏点击及划线防御反击。"
+  en: "A browser JRPG in Portuguese and English with Japanese voice acting, featuring the full story campaign 'The Frozen Second' and Endless Echoes mode. Combat blends queued actions with gesture-drawing attacks and timed guard/parry inputs across keyboard, mouse, and touch."
+author: ninaji
+repo:
+  url: https://github.com/Ninaji/Frosty-tatics-opus-edition
+play:
+  url: https://ninaji.github.io/Frosty-tatics-opus-edition/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ninaji--frosty-tatics-opus-edition--web/cover.webp
+  preview: media/ninaji--frosty-tatics-opus-edition--web/preview.webp
+genre: rpg
+tags: [rpg, fantasy, japanese, narrative, action, single-player, mobile]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库多次提交附带 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>，且标题画面与 README 均标注为 Opus 5.6 Edition。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

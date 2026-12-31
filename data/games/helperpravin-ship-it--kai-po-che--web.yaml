@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: helperpravin-ship-it--kai-po-che--web
+slug: kai-po-che
+kind: game
+status: published
+title:
+  zh: "KAI PO CHE! · 天台风筝大战"
+  en: "KAI PO CHE! Rooftop Kite Wars"
+summary:
+  zh: "单文件 Three.js 制作的 3D 天台风筝对战游戏：拖动鼠标或手指操控风筝绕线交错，在绿区判定中精准点击连击割断对手风筝线；含 90 秒日落对战、每日天空与闯关模式，并可解锁多款风筝涂装。"
+  en: "A single-file 3D rooftop kite-fighting game built with Three.js: drag with mouse or touch to cross rival strings and tap on the green timing zone to cut them down. Features 90-second Sunset Match, Today's Sky, Campaign mode, and unlockable kite designs."
+author: helperpravin-ship-it
+repo:
+  url: https://github.com/helperpravin-ship-it/kai-po-che
+play:
+  url: https://helperpravin-ship-it.github.io/kai-po-che/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/helperpravin-ship-it--kai-po-che--web/cover.webp
+genre: arcade
+tags: [3d, threejs, arcade, single-file, casual, mobile]
+controls: [mouse, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库描述与 README 明确标注为 made with ChatGPT for the Astra Game Builders Challenge；单文件 Three.js HTML 实现。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-29

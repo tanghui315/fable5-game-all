@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: collatzy
+name: Vipul Mittal
+github: collatzy
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/352051862?v=4
+claimed: false

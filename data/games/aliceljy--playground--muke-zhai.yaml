@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: aliceljy--playground--muke-zhai
+slug: muke-zhai
+kind: game
+status: published
+title:
+  zh: "穆柯寨 · 不打不相识"
+  en: "Muke Zhai: Fight First, Friends After"
+summary:
+  zh: "改编自京剧《穆柯寨》的横版动作小游戏：扮演穆桂英先打落孟良三格金盔，再与杨宗保对枪直到「心动」攒满并肩亮相。读预警择机架开、闪避或反刺，一局两三分钟，支持手机竖屏与键盘。"
+  en: "A Peking opera side-view action mini-game adapted from Muke Zhai: play Mu Guiying, read enemy telegraphs to parry, dodge, or counter-strike—first knocking three helmet plates off Meng Liang, then filling Yang Zongbao's heart meter until the two pose side by side."
+author: aliceljy
+repo:
+  url: https://github.com/AliceLJY/playground
+  path: muke-zhai
+play:
+  url: https://play.aliceljy.xyz/muke-zhai/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/aliceljy--playground--muke-zhai/cover.webp
+  preview: media/aliceljy--playground--muke-zhai/preview.webp
+genre: action
+tags: [action, fighting, canvas, narrative, history, single-player, mobile]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库 muke-zhai 子目录 git 提交历史多处包含 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-20

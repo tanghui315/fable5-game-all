@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: gh0sth4cker
+name: Dimuth De Zoysa
+github: GH0STH4CKER
+x: null
+website: https://www.youtube.com/@ghostacademy
+avatar: https://avatars.githubusercontent.com/u/62290930?v=4
+claimed: false

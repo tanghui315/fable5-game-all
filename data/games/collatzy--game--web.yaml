@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: collatzy--game--web
+slug: effective-brick
+kind: game
+status: published
+title:
+  zh: "Effective Brick · 子午湾卡牌建城"
+  en: "Effective Brick"
+summary:
+  zh: "用十张卡牌发出一座像素城市，再亲身走上街头拜访会记住你的居民。含子午湾建造、自由漫游、寄信、Club 88 唱机、12:12 末班车与 16 回合宪章模式；公开全部 32 条 Codex 提示词实录。"
+  en: "Deal a pixel-art city out of ten cards, then walk its streets and meet residents who remember your choices. Includes city building, free roam, night post letters, Club 88 records, the 12:12 last train, and Meridian Charter mode, with all 32 Codex prompts published."
+author: collatzy
+repo:
+  url: https://github.com/collatzy/game
+play:
+  url: https://effective-brick.modestglove128.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/collatzy--game--web/cover.webp
+  preview: media/collatzy--game--web/preview.webp
+genre: simulation
+tags: [pixel-art, card, city, narrative, exploration, simulation, cozy, single-player]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库 prompts/README.md 与 prompts/transcript.txt 完整公开 2026-12-19 至 12-30 在 Codex 中使用 GPT-6.3 Astra 制作 YC Astra Games 参赛作品的全部 32 条创作者提示词。"
+generation:
+  tool: Codex
+  prompt_url: https://github.com/collatzy/game/blob/main/prompts/README.md
+  turns: 32
+  notes: "公开 2026-12-19 至 12-30 全部 32 条创作者提示词（prompts/README.md 与 transcript.txt）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30
