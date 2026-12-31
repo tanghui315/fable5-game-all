@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mohammedkhadirkhadrijk8-max--afterburn--web
+slug: afterburn-hornet
+kind: game
+status: published
+title:
+  zh: "Afterburn · F/A-18 大黄蜂空战模拟"
+  en: "Afterburn: Air Combat"
+summary:
+  zh: "为 Astra 6.3 Game Builders Challenge 打造的硬核浏览器空战模拟器：Three.js + Ammo.js 物理，从冷启动座舱点火起飞、巡航 120 公里群岛地图，支持人机缠斗与 WebSocket 双人联机。"
+  en: "A browser F/A-18 flight combat simulator built with ChatGPT and Codex for the Astra 6.3 Game Builders Challenge: cold-start cockpit procedures, a 120 km archipelago, Three.js + Ammo.js physics, AI dogfights, and 1v1 multiplayer."
+author: mohammedkhadirkhadrijk8-max
+repo:
+  url: https://github.com/mohammedkhadirkhadrijk8-max/Afterburn
+play:
+  url: https://afterburn-hornet.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mohammedkhadirkhadrijk8-max--afterburn--web/cover.webp
+genre: simulation
+tags: [3d, flight, simulation, threejs, physics, multiplayer, webgl2, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 与简介说明使用 ChatGPT / Codex 为 Astra 6.3 Game Builders Challenge 制作。"
+generation:
+  tool: "Codex"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

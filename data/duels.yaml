@@ -2789,3 +2789,102 @@
       note:
         zh: "opencode max 档，耗时 36 分 01 秒，报告成本 $0.30，单文件 195.9 KB。"
         en: "opencode at max effort: 36m 1s, $0.30 reported by opencode, single 195.9 KB file."
+
+- id: saint-vaire-opus-5-6-vs-astra-6-3
+  title:
+    zh: "Saint Vaire：Opus 5.6 vs Astra 6.3 同题纸面折叠哥特大教堂"
+    en: "Saint Vaire: Claude Opus 5.6 vs GPT-6.3 Astra"
+  summary:
+    zh: "同一个「三张平面建筑图纸折叠成立体哥特大教堂并步入彩窗主殿」创意，分别交给 Claude Opus 5.6（Claude Code）与 GPT-6.3 Astra（Codex）各自独立打磨约 10 小时，两版均为零外部资产的单文件 Three.js 作品。"
+    en: "The same Gothic cathedral concept — three flat architectural drawings fold up into stone, then you walk inside — given to Claude Opus 5.6 (Claude Code) and GPT-6.3 Astra (Codex) for ~10 hours each, both shipped as single-file Three.js builds."
+  prompt_summary:
+    zh: "从纸面上的三张平面哥特大教堂图纸开始，折叠竖立为完整石构建筑与彩色玻璃主殿，并允许观众滚动推进叙事、进入殿内拖拽环视；纯代码 Three.js 生成，零外部图片与模型。"
+    en: "Start from three flat Gothic cathedral drawings on paper, fold them upright into stone architecture with stained-glass lighting, and let viewers scroll through the story and look around inside — pure procedural Three.js with zero external assets."
+  repo_url: https://github.com/Sam1983Aing/saint-vaire
+  author: sam1983aing
+  date: "2026-12-30"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      game_id: sam1983aing--saint-vaire--opus-5-6
+      title:
+        zh: "Saint Vaire（Claude Opus 5.6）"
+        en: "Saint Vaire (Claude Opus 5.6)"
+      play_url: https://sam1983aing.github.io/saint-vaire/opus-5-6/
+      embeddable: true
+      repo_path: opus-5-6
+      duration_min: 600
+      note:
+        zh: "Claude Code 构建约 10 小时，单文件 423 KB。"
+        en: "Built in Claude Code (~10 hours), single 423 KB HTML file."
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: sam1983aing--saint-vaire--astra-6-3
+      title:
+        zh: "Saint Vaire（GPT-6.3 Astra）"
+        en: "Saint Vaire (GPT-6.3 Astra)"
+      play_url: https://sam1983aing.github.io/saint-vaire/astra-6-3/
+      embeddable: true
+      repo_path: astra-6-3
+      duration_min: 600
+      note:
+        zh: "Codex 构建约 10 小时，单文件 849 KB。"
+        en: "Built in Codex (~10 hours), single 849 KB HTML file."
+
+- id: ai-horror-five-nights-argon-vs-opus-vs-kimi
+  title:
+    zh: "南瓜皮特夜班：Gemini 4 Argon vs Opus 5.5 vs Kimi 3.1 同题恐怖夜班"
+    en: "Night Shift at Pumpkin Pete's: Gemini 4 Argon vs Opus 5.5 vs Kimi 3.1"
+  summary:
+    zh: "三款模型在同一份《玩具熊的五夜后宫》风格提示词、统一 $25 预算和 3 小时时限下各自独立做出《Night Shift at Pumpkin Pete's》：Argon 夺冠（体量最大 5 晚+改装工坊），Opus 5.5 亚军（最精致清晰），Kimi 3.1 花费最少（$13.31）。"
+    en: "Three models received the same Five Nights at Freddy's-inspired prompt with a strict $25 and 3-hour cap to build Night Shift at Pumpkin Pete's: Gemini 4 Argon took 1st ($20.41), Claude Opus 5.5 2nd ($22.30), and Kimi K3.1 Pro 3rd ($13.31)."
+  prompt_summary:
+    zh: "在废弃万圣节披萨店里扮演夜班保安，靠监控摄像头、双门与有限电力熬过 12 AM 到 6 AM，至少设计 3 种行为各异的原创机械玩偶；总预算（含代码与生成素材）上限 $25、限时 3 小时。"
+    en: "Play a night guard in an abandoned Halloween pizzeria surviving 12 AM to 6 AM with cameras, two doors, limited power, and at least three original animatronics with distinct behaviors — strict $25 total budget and 3-hour cap."
+  prompt_url: https://github.com/KostiKoNeuro/ai-horror-games/blob/main/episode-2-five-nights/prompt.md
+  repo_url: https://github.com/KostiKoNeuro/ai-horror-games
+  author: kostikoneuro
+  date: "2026-12-21"
+  contenders:
+    - id: gemini-4-argon
+      model: Gemini 4 Argon
+      game_id: kostikoneuro--ai-horror-games--ep2-argon
+      title:
+        zh: "南瓜皮特夜班（Gemini 4 Argon）"
+        en: "Night Shift at Pumpkin Pete's (Gemini 4 Argon)"
+      play_url: https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/
+      embeddable: true
+      repo_path: episode-2-five-nights/gemini-4-argon
+      duration_min: 180
+      cost_usd: 20.41
+      note:
+        zh: "第 1 名：5 只玩偶、5 晚+加时赛、录音与地下室天赋，花费 $20.41。"
+        en: "1st place: five animatronics, five nights plus overtime, story tapes, and salvage perks ($20.41)."
+    - id: claude-opus-5-5
+      model: Claude Opus 5.5
+      game_id: kostikoneuro--ai-horror-games--ep2-opus
+      title:
+        zh: "南瓜皮特夜班（Claude Opus 5.5）"
+        en: "Night Shift at Pumpkin Pete's (Claude Opus 5.5)"
+      play_url: https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/claude-opus-5.5/
+      embeddable: true
+      repo_path: episode-2-five-nights/claude-opus-5.5
+      duration_min: 180
+      cost_usd: 22.3
+      note:
+        zh: "第 2 名：最清晰打磨最精良，唯一被作者实况通关，花费 $22.30。"
+        en: "2nd place: cleanest and most polished build, the only one beaten live on camera ($22.30)."
+    - id: kimi-k3-1-pro
+      model: Kimi K3.1 Pro
+      game_id: kostikoneuro--ai-horror-games--ep2-kimi
+      title:
+        zh: "南瓜皮特夜班（Kimi K3.1 Pro）"
+        en: "Night Shift at Pumpkin Pete's (Kimi K3.1 Pro)"
+      play_url: https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/kimi-k3.1-pro/
+      embeddable: true
+      repo_path: episode-2-five-nights/kimi-k3.1-pro
+      duration_min: 180
+      cost_usd: 13.31
+      note:
+        zh: "第 3 名：花费最低（$13.31），5 只玩偶各需不同应对手段。"
+        en: "3rd place: lowest budget spend ($13.31), five mascots with distinct counters."

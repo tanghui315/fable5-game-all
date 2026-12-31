@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: danielvasiliev--parking-game-v0--web
+slug: roman-parking-game
+kind: game
+status: published
+title:
+  zh: "Parking game · 罗马老街 3D 停车"
+  en: "Parking game"
+summary:
+  zh: "完全通过 Claude Code + Opus 5.6（最多 6 个并行 Agent、累计 8.54 亿 Token、4 天迭代）打造的 3D 罗马老街驾驶停车游戏：两辆风格各异的小车、四时段天气变化、有轨电车与平滑评分系统，兼顾手机与电脑。"
+  en: "A 3D Roman old-town driving and parking game built over 4 days in Claude Code with Opus 5.6 (up to 6 parallel agents, 854M tokens): two cars, four times of day, dynamic weather, trams, and smooth-ride scoring."
+author: danielvasiliev
+repo:
+  url: https://github.com/DanielVasiliev/Parking-Game-v0
+play:
+  url: https://danielvasiliev.github.io/Parking-Game-v0/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/danielvasiliev--parking-game-v0--web/cover.webp
+genre: driving
+tags: [3d, driving, simulation, threejs, city, webgl, single-player]
+controls: [keyboard, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "README 注明全程使用 Claude Opus 5.6（6 个并行 Agent，累计 8.54 亿 Token），且提交包含 Co-Authored-By: Claude Opus 5.6。"
+generation:
+  tool: "Claude Code"
+  notes: "Built Dec 26–29, 2026 across up to 6 parallel Opus 5.6 agents (~854M tokens total, version 186+)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-26

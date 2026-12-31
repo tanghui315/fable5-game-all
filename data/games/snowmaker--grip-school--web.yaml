@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: snowmaker--grip-school--web
+slug: grip-school
+kind: game
+status: published
+title:
+  zh: "Grip School · 旧金山铛铛车驾驶考试"
+  en: "Grip School"
+summary:
+  zh: "GPT-6.3 Astra（Persistent 模式）结合 OpenStreetMap 测绘数据打造的旧金山 Powell–Hyde 线 3D 缆车模拟：握紧钢索爬上 Nob Hill、冲下 21% 海德街坡道、雨雾撒沙制动并在终点考试争取高分评级。"
+  en: "A 3D San Francisco Powell–Hyde cable car simulator built with GPT-6.3 Astra (Persistent mode) from OpenStreetMap and survey data: grip the moving rope, brake down the 21% Hyde Street drop, sand wet rails, and pass the Final Exam."
+author: snowmaker
+repo:
+  url: https://github.com/snowmaker/grip-school
+  license: MIT
+play:
+  url: https://cablecardriver.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/snowmaker--grip-school--web/cover.webp
+  preview: media/snowmaker--grip-school--web/preview.webp
+genre: simulation
+tags: [3d, driving, simulation, city, threejs, webgl, single-player]
+controls: [keyboard]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库公开 prompts/history/README.md（近 6 万字符真实多轮提示词记录），注明使用 Astra 6.3 Persistent 模式与 OpenAI Codex 构建。"
+generation:
+  tool: "Codex"
+  prompt_url: "https://github.com/snowmaker/grip-school/blob/main/prompts/history/README.md"
+  notes: "Full verbatim multi-turn prompt history published in prompts/history/README.md (59.8 KB)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-23

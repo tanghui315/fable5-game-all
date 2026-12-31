@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--ai-horror-games--ep2-opus
+slug: pumpkin-petes-opus-5-5
+kind: game
+status: published
+title:
+  zh: "南瓜皮特夜班 · 披萨店监控恐怖（Opus 5.5）"
+  en: "Night Shift at Pumpkin Pete's (Opus 5.5)"
+summary:
+  zh: "三模型 $25 / 3 小时同题恐怖挑战赛亚军（花费 $22.30）：机制最清晰打磨最精良的一版，3 只各具规则的玩偶、全程语音讲解员、监控地图与双门灯光系统，是作者唯一实况通关的作品。"
+  en: "2nd-place entry ($22.30 of $25 / 3h cap) in the three-model horror challenge: the cleanest and most polished build, with three distinct animatronics, phone-guy briefing, doors, lights, and an interactive camera map."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/ai-horror-games
+  path: episode-2-five-nights/claude-opus-5.5
+play:
+  url: https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/claude-opus-5.5/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--ai-horror-games--ep2-opus/cover.webp
+  preview: media/kostikoneuro--ai-horror-games--ep2-opus/preview.webp
+genre: horror
+tags: [horror, survival, strategy, model-duel, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "仓库公开完整 prompt.md、ASSET_MANIFEST.md 与预算耗时明细（$22.30 / 3 小时上限），且提交包含 Co-Authored-By: Claude Opus 5.5。"
+generation:
+  tool: "Claude Code"
+  prompt_url: "https://github.com/KostiKoNeuro/ai-horror-games/blob/main/episode-2-five-nights/prompt.md"
+  cost_usd: 22.3
+  duration_min: 180
+  notes: "2nd place in Episode 2 Five Nights challenge; only build the host beat live on camera."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-21

@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mrbubbles-src--einmal-licht-an-koeln--web
+slug: einmal-licht-an-koeln
+kind: game
+status: published
+title:
+  zh: "Einmal Licht an, Köln · 毛毡科隆缝补解谜"
+  en: "Einmal Licht an, Köln"
+summary:
+  zh: "GPT-6.3 Astra 打造的温暖毛毡与毛线风 3D 剧情解谜：驾驶纸飞机牵引毛线飞过莱茵河与科隆大教堂，在德英双语配音与华尔兹伴奏中一针一线缝回被大风吹散的科隆街区。"
+  en: "A cozy felt-and-yarn 3D puzzle game built with GPT-6.3 Astra: fly a paper plane trailing yarn across Cologne to stitch unravelled rooftops, bridges, and the cathedral back together with voiced English/German narration."
+author: mrbubbles-src
+repo:
+  url: https://github.com/mrbubbles-src/einmal-licht-an-koeln
+play:
+  url: https://licht-an.mrbubbles-src.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mrbubbles-src--einmal-licht-an-koeln--web/cover.webp
+  preview: media/mrbubbles-src--einmal-licht-an-koeln--web/preview.webp
+genre: puzzle
+tags: [3d, puzzle, cozy, narrative, atmospheric, webgl, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库简介明确标注使用 Astra 6.3 构建，提供德英双语配音开场与 60 道解谜关卡。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

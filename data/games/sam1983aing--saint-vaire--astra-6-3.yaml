@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sam1983aing--saint-vaire--astra-6-3
+slug: saint-vaire-astra-6-3
+kind: demo
+status: published
+title:
+  zh: "Saint Vaire · 纸面折叠哥特大教堂（Astra 6.3）"
+  en: "Saint Vaire (Astra 6.3)"
+summary:
+  zh: "同题十小时双模型建造实验的 GPT-6.3 Astra 版本：在木质绘图桌上展开三张古典立面图纸，随后折成立体哥特式主殿与彩色玻璃光影，纯 Three.js 单文件（849 KB）运行。"
+  en: "GPT-6.3 Astra's ~10-hour take on the same concept: three architectural drawings on a wooden drafting desk fold up into a lit Gothic nave and stained-glass hall inside a single 849 KB Three.js HTML file."
+author: sam1983aing
+repo:
+  url: https://github.com/Sam1983Aing/saint-vaire
+  path: astra-6-3
+  license: MIT
+play:
+  url: https://sam1983aing.github.io/saint-vaire/astra-6-3/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sam1983aing--saint-vaire--astra-6-3/cover.webp
+  preview: media/sam1983aing--saint-vaire--astra-6-3/preview.webp
+genre: showcase
+tags: [3d, threejs, webgl2, single-file, showcase, procedural, model-duel, atmospheric]
+controls: [mouse]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 与入口页面明确标注本版本由 GPT-6.3 Astra 在 Codex 中独立构建约 10 小时。"
+generation:
+  tool: "Codex"
+  duration_min: 600
+  notes: "Single-file HTML (849 KB), procedural stone vaulting & refracted stained-glass floor lighting."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--ai-horror-games--ep2-kimi
+slug: pumpkin-petes-kimi-3-1
+kind: game
+status: published
+title:
+  zh: "南瓜皮特夜班 · 披萨店监控恐怖（Kimi 3.1）"
+  en: "Night Shift at Pumpkin Pete's (Kimi 3.1)"
+summary:
+  zh: "三模型 $25 / 3 小时同题恐怖挑战赛第三名（仅花费 $13.31）：五只玩偶各自需要不同应对手段（关门、走廊灯或通风管诱饵），并附带加时赛与自定义夜班。"
+  en: "3rd-place entry ($13.31 of $25 / 3h cap) in the three-model horror challenge: five mascots requiring distinct counters (doors, hall light, and vent lure) plus Overtime and Custom Shift modes."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/ai-horror-games
+  path: episode-2-five-nights/kimi-k3.1-pro
+play:
+  url: https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/kimi-k3.1-pro/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--ai-horror-games--ep2-kimi/cover.webp
+  preview: media/kostikoneuro--ai-horror-games--ep2-kimi/preview.webp
+genre: horror
+tags: [horror, survival, strategy, model-duel, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: kimi-3.1
+  evidence: L3
+  evidence_notes: "仓库公开完整 prompt.md、follow-up-prompt.md、ASSET_MANIFEST.md 与预算耗时明细（$13.31 / 3 小时上限）。"
+generation:
+  tool: "Kimi Code"
+  prompt_url: "https://github.com/KostiKoNeuro/ai-horror-games/blob/main/episode-2-five-nights/prompt.md"
+  cost_usd: 13.31
+  duration_min: 180
+  notes: "3rd place in Episode 2 Five Nights challenge; lowest budget spend of the three contenders ($13.31)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-21

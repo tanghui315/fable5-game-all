@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: tessika
+name: Tessika
+github: tessika
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/195657494?v=4
+claimed: false

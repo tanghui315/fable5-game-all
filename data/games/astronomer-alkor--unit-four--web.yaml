@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: astronomer-alkor--unit-four--web
+slug: unit-four
+kind: game
+status: published
+title:
+  zh: "Unit Four · 切尔诺贝利 4 号机组控制室"
+  en: "Unit Four"
+summary:
+  zh: "Claude Opus 5.6 制作的写实物理模拟作品：坐进 1986 年 4 月 26 日夜里的切尔诺贝利 4 号反应堆主控台，按纸条指令操作控制棒或随时按下 AZ-5 停堆，结局完全由 IAEA 公开参数的反应堆方程实时演算。"
+  en: "A physics-driven browser simulation built by Claude Opus 5.6: sit at Chernobyl Unit 4's control console on April 26, 1986, follow shift slips or hit AZ-5, and see the outcome computed live from simplified IAEA INSAG-7 equations."
+author: astronomer-alkor
+repo:
+  url: https://github.com/astronomer-alkor/unit-four
+  license: MIT
+play:
+  url: https://astronomer-alkor.github.io/unit-four/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/astronomer-alkor--unit-four--web/cover.webp
+genre: simulation
+tags: [simulation, physics, history, single-file, narrative, single-player]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "仓库描述与 README 明确标注由 Claude Opus 5.6 编写，提供英文与俄语界面及自由模式。"
+generation:
+  tool: "Claude Code"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

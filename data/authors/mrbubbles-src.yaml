@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: mrbubbles-src
+name: Manuel Fahrenholz
+github: mrbubbles-src
+x: _MstrBubbles
+website: https://www.mrbubbles-src.dev/
+avatar: https://avatars.githubusercontent.com/u/110739808?v=4
+claimed: false

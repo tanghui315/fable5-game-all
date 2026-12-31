@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: anushkasharma38--you-taught-me-to-lie--web
+slug: you-taught-me-to-lie
+kind: game
+status: published
+title:
+  zh: "You Taught Me to Lie · 会说谎的房子"
+  en: "You Taught Me to Lie"
+summary:
+  zh: "为 Astra 6.3 Game Builders Challenge 制作的第一人称 3D 叙事解谜/喜剧恐怖游戏：房子会欺骗你、趁你不看改变房间，敲击油画钻进超现实画中世界收集信件并反击屋子的谎言。"
+  en: "A first-person 3D narrative puzzle / horror-comedy game built for the Astra 6.3 Game Builders Challenge: explore a house that lies to you and shifts behind your back, knock on paintings, collect letters, and talk back."
+author: anushkasharma38
+repo:
+  url: https://github.com/anushkasharma38/you-taught-me-to-lie
+play:
+  url: https://anushkasharma38.github.io/you-taught-me-to-lie/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/anushkasharma38--you-taught-me-to-lie--web/cover.webp
+  preview: media/anushkasharma38--you-taught-me-to-lie--web/preview.webp
+genre: horror
+tags: [3d, horror, puzzle, narrative, first-person, webgl, single-player]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 明确标注为 Astra 6.3 Game Builders Challenge 参赛作品，支持键盘鼠与移动端虚拟摇杆。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

@@ -377,7 +377,7 @@ function isHardToolHint(repo: string, description: string | null): boolean {
     return true;
   }
   if (
-    /\b(?:study\s+guide|certification|exam\s+prep|benchmark|eval(?:uation)?s?|counterexample|research\s+paper|arxiv)\b/i.test(
+    /\b(?:study\s+guide|certification|exam\s+prep|benchmark|eval(?:uation)?s?|counterexample|research\s+paper|arxiv|decompilation|virtual\s+machines?|emulators?|game\s+engine|inference\s+engine|serving\s+framework|daily\s+news|rss\s+news|knowledge\s+archive)\b/i.test(
       text,
     )
   ) {
@@ -391,7 +391,7 @@ function isHardToolHint(repo: string, description: string | null): boolean {
     return true;
   }
   if (
-    /\b(?:study|exam|certification|workflow|methodology|skills?|plugin|eval|evals|counterexample|toolkit|mcp|gateway|proxy|2api|advisor)\b/.test(
+    /\b(?:study|exam|certification|workflow|methodology|skills?|plugin|eval|evals|counterexample|toolkit|mcp|gateway|proxy|2api|advisor|decomp|emulators?|blog|news)\b/.test(
       nameWords,
     )
   ) {

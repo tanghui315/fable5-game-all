@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: tessika--gtams-wasm--web
+slug: gtams-wasm
+kind: game
+status: published
+title:
+  zh: "GTAmsterdam · 零依赖 WASM 阿姆斯特丹漫游"
+  en: "GTAmsterdam: Vibe City"
+summary:
+  zh: "基于 GRIDLOCK '02 分支、由 Qwen4 等开源模型重建并在浏览器通过 WebAssembly + WebGL2 零依赖运行的阿姆斯特丹开放世界：步行、骑荷兰自行车、运送跑腿任务，全城几何与音频均由 C++17 实时生成。"
+  en: "An open-world Amsterdam WASM/WebGL2 browser game forked from GRIDLOCK '02 and rebuilt with Qwen4 and open models: zero third-party libraries or external assets, ride Dutch bikes, explore canals, and run coffeeshop deliveries."
+author: tessika
+repo:
+  url: https://github.com/tessika/gtams-wasm
+  license: Unlicense
+play:
+  url: https://tessika.github.io/gtams-wasm/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/tessika--gtams-wasm--web/cover.webp
+  preview: media/tessika--gtams-wasm--web/preview.webp
+genre: sandbox
+tags: [3d, open-world, sandbox, wasm, city, webgl2, procedural, single-player]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: qwen-4
+  evidence: L3
+  evidence_notes: "仓库 README 说明使用 Qwen4 等开源模型重建阿姆斯特丹街区并移植为 WebAssembly，且公开 docs/briefs/BUILDER_PROMPT.md。"
+generation:
+  prompt_url: "https://github.com/tessika/gtams-wasm/blob/main/docs/briefs/BUILDER_PROMPT.md"
+  notes: "Zero-dependency C++17 Emscripten WASM + WebGL2 build derived from GRIDLOCK '02; includes touch controls and procedural audio."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-27

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--ai-horror-games--ep2-argon
+slug: pumpkin-petes-gemini-argon-4
+kind: game
+status: published
+title:
+  zh: "南瓜皮特夜班 · 披萨店监控恐怖（Gemini 4 Argon）"
+  en: "Night Shift at Pumpkin Pete's (Gemini 4 Argon)"
+summary:
+  zh: "三模型 $25 / 3 小时同题恐怖挑战赛冠军（花费 $20.41）：在废弃万圣节披萨店里熬到清晨 6 点，含 5 只机械玩偶、5 晚战役、加时赛、录音磁带与地下室改造天赋。"
+  en: "1st-place entry ($20.41 of $25 / 3h cap) in the three-model horror challenge: survive until 6 AM in an abandoned Halloween pizzeria with five animatronics, five nights plus overtime, story tapes, and salvage perks."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/ai-horror-games
+  path: episode-2-five-nights/gemini-4-argon
+play:
+  url: https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--ai-horror-games--ep2-argon/cover.webp
+  preview: media/kostikoneuro--ai-horror-games--ep2-argon/preview.webp
+genre: horror
+tags: [horror, survival, strategy, model-duel, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: gemini-argon-4
+  evidence: L3
+  evidence_notes: "仓库公开完整 prompt.md、follow-up-prompt.md、ASSET_MANIFEST.md 与预算耗时明细（$20.41 / 3 小时上限）。"
+generation:
+  tool: "Google Agent"
+  prompt_url: "https://github.com/KostiKoNeuro/ai-horror-games/blob/main/episode-2-five-nights/prompt.md"
+  cost_usd: 20.41
+  duration_min: 180
+  notes: "1st place in Episode 2 Five Nights challenge; includes 5 nights, overtime, custom night, blueprints, and salvage workshop."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-21

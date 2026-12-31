@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sam1983aing--saint-vaire--opus-5-6
+slug: saint-vaire-opus-5-6
+kind: demo
+status: published
+title:
+  zh: "Saint Vaire · 纸面折叠哥特大教堂（Opus 5.6）"
+  en: "Saint Vaire (Opus 5.6)"
+summary:
+  zh: "同题十小时双模型建造实验的 Claude Opus 5.6 版本：三张平面建筑图纸在浏览器里自行折叠立起成整座哥特大教堂，纯 Three.js 单 HTML 文件（423 KB），零外部模型与贴图，可自由步入彩窗殿堂。"
+  en: "Claude Opus 5.6's ~10-hour take on the same concept: three flat architectural drawings fold up into a complete Gothic cathedral in a single 423 KB Three.js HTML file with zero external textures or models."
+author: sam1983aing
+repo:
+  url: https://github.com/Sam1983Aing/saint-vaire
+  path: opus-5-6
+  license: MIT
+play:
+  url: https://sam1983aing.github.io/saint-vaire/opus-5-6/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sam1983aing--saint-vaire--opus-5-6/cover.webp
+  preview: media/sam1983aing--saint-vaire--opus-5-6/preview.webp
+genre: showcase
+tags: [3d, threejs, webgl2, single-file, showcase, procedural, model-duel, atmospheric]
+controls: [mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "仓库 README 与入口页面明确标注本版本由 Claude Opus 5.6 在 Claude Code 中独立构建约 10 小时。"
+generation:
+  tool: "Claude Code"
+  duration_min: 600
+  notes: "Single-file HTML (423 KB), procedural geometry & stained glass shaders with Three.js."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-30

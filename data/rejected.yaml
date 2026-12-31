@@ -482,3 +482,23 @@
   reason: ip-clone
   note: "以拉斯维加斯大奖赛围场为卖点的 F1 头盔镜头复刻，直接使用 F1/车队商标与真实赛事转播画面素材，并公开搬运原始 YouTube 录像，涉及商业体育 IP 与版权素材。"
   date: 2026-12-29
+- repo: https://github.com/bryanedds/nu
+  reason: not-a-game
+  note: "F# 游戏引擎/框架（PR #105），不是单个可直接试玩的 AI 网页游戏。"
+  date: 2026-12-31
+- repo: https://github.com/sgl-project/sglang-omni
+  reason: not-a-game
+  note: "LLM 多模态推理服务框架（PR #106），非网页游戏作品。"
+  date: 2026-12-31
+- repo: https://github.com/jstar269/lbp-psp-decomp
+  reason: not-a-game
+  note: "LittleBigPlanet (PSP) 反编译工程（PR #107），非 AI 网页游戏。"
+  date: 2026-12-31
+- repo: https://github.com/jstar269/hst-decomp
+  reason: not-a-game
+  note: "Hot Shots Tennis (PSP) 反编译工程（PR #108），非 AI 网页游戏。"
+  date: 2026-12-31
+- repo: https://github.com/utmapp/utm
+  reason: not-a-game
+  note: "iOS/macOS 虚拟机应用（PR #109），非网页游戏作品。"
+  date: 2026-12-31

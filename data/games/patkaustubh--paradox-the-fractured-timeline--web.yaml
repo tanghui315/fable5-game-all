@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: patkaustubh--paradox-the-fractured-timeline--web
+slug: paradox-fractured-timeline
+kind: game
+status: published
+title:
+  zh: "PARADOX · 断裂时间线残影解谜"
+  en: "PARADOX: The Fractured Timeline"
+summary:
+  zh: "为 Astra 6.3 Game Builders Challenge 打造的第三人称时间循环科幻动作解谜：录制行动路径生成最多 5 个过去残影协作踩点开门与对抗敌人，含 4 幕 11 个任务并打包为离线单 HTML 文件。"
+  en: "A third-person sci-fi time-loop action-puzzle game built for the Astra Game Builders Challenge: record routes to spawn up to five cooperative echoes across 11 missions and four acts inside a standalone WebGL2 HTML build."
+author: patkaustubh
+repo:
+  url: https://github.com/PatKaustubh/paradox-the-fractured-timeline
+play:
+  url: https://paradox-the-fractured-timeline.pages.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/patkaustubh--paradox-the-fractured-timeline--web/cover.webp
+  preview: media/patkaustubh--paradox-the-fractured-timeline--web/preview.webp
+genre: action
+tags: [3d, action, puzzle, third-person, webgl2, single-file, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库简介明确标注为 Astra Game Builders Challenge 参赛作品。"
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
+  published_at: 2026-12-27

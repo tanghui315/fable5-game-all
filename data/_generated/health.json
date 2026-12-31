@@ -4678,5 +4678,109 @@
     "embeddable": false,
     "console_errors": 0,
     "consecutive_failures": 0
+  },
+  "https://sam1983aing.github.io/saint-vaire/opus-5-6/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://sam1983aing.github.io/saint-vaire/astra-6-3/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 1,
+    "consecutive_failures": 0
+  },
+  "https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/claude-opus-5.5/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 2,
+    "consecutive_failures": 0
+  },
+  "https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/kimi-k3.1-pro/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 1,
+    "consecutive_failures": 0
+  },
+  "https://astronomer-alkor.github.io/unit-four/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://danielvasiliev.github.io/Parking-Game-v0/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 1,
+    "consecutive_failures": 0
+  },
+  "https://cablecardriver.com/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://licht-an.mrbubbles-src.dev/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://afterburn-hornet.vercel.app/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://paradox-the-fractured-timeline.pages.dev/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://tessika.github.io/gtams-wasm/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://anushkasharma38.github.io/you-taught-me-to-lie/": {
+    "checked_at": "2026-12-31T01:43:55.944Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
   }
 }

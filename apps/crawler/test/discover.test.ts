@@ -802,4 +802,69 @@ describe('collectCandidates', () => {
 
     expect(candidates.map((c) => c.repo)).toEqual(['newowner/freshgame']);
   });
+
+  it('penalises VMs, decompilations, and inference/serving engines even when game is mentioned', async () => {
+    const root = tempRoot();
+    const client = {
+      search: {
+        repos: vi.fn(async () => ({
+          data: {
+            items: [
+              {
+                full_name: 'utmapp/utm',
+                html_url: 'https://github.com/utmapp/utm',
+                homepage: 'https://mac.getutm.app',
+                has_pages: false,
+                stargazers_count: 37690,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'Virtual machines for iOS and macOS',
+                topics: [],
+              },
+              {
+                full_name: 'jstar269/lbp-psp-decomp',
+                html_url: 'https://github.com/jstar269/lbp-psp-decomp',
+                homepage: null,
+                has_pages: false,
+                stargazers_count: 9,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'Matching decompilation of LittleBigPlanet (PSP) game',
+                topics: [],
+              },
+              {
+                full_name: 'sgl-project/sglang-omni',
+                html_url: 'https://github.com/sgl-project/sglang-omni',
+                homepage: null,
+                has_pages: false,
+                stargazers_count: 500,
+                pushed_at: '2026-12-30T00:00:00Z',
+                description: 'Omni-modal inference engine and serving framework for AI demos',
+                topics: [],
+              },
+            ],
+          },
+        })),
+      },
+      repos: {
+        get: vi.fn(async ({ owner, repo }: { owner: string; repo: string }) => ({
+          data: repoData(`${owner}/${repo}`, { has_pages: false, homepage: null }),
+        })),
+      },
+      git: {
+        getTree: vi.fn(async () => ({ data: { tree: [] } })),
+      },
+    } as unknown as Octokit;
+
+    const candidates = await collectCandidates({
+      rootDir: root,
+      client,
+      queries: { code_search: [], repo_search: ['game'], hn: [] },
+      logger: () => undefined,
+    });
+
+    expect(candidates).toHaveLength(3);
+    for (const candidate of candidates) {
+      expect(candidate.signals.toolHint).toBe(true);
+      expect(candidate.signals.gameHint).toBe(false);
+    }
+  });
 });

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: anushkasharma38
+name: Anushka Sharma
+github: anushkasharma38
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/195328806?v=4
+claimed: false
