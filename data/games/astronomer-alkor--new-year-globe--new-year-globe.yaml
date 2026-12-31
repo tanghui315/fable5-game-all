@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: astronomer-alkor--new-year-globe--new-year-globe
+slug: new-year-crosses-the-planet
+kind: demo
+status: published
+title:
+  zh: New Year crosses the planet
+  en: New Year crosses the planet
+summary:
+  zh: "A live 3D globe: watch New Year 2027 cross the planet, time zone by time zone. three.js, real Sun and stars. By Claude Opus 5.6."
+  en: "A live 3D globe: watch New Year 2027 cross the planet, time zone by time zone. three.js, real Sun and stars. By Claude Opus 5.6."
+author: astronomer-alkor
+repo:
+  url: https://github.com/astronomer-alkor/new-year-globe
+  license: MIT
+play:
+  url: https://astronomer-alkor.github.io/new-year-globe/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/astronomer-alkor--new-year-globe--new-year-globe/cover.webp
+genre: platformer
+tags:
+  - astronomy
+  - claude
+  - globe
+  - new-year
+  - threejs
+  - timezones
+  - webgl
+  - new
+  - year
+  - demo
+controls:
+  - mouse
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README/描述引用：A live 3D globe: watch New Year 2027 cross the planet, time zone by time zone. three.js, real Sun and stars. By Claude Opus 5.6. | The code is written by Claude Opus 5.6 and is under the [MIT license](LICENSE)."
+source:
+  discovered_by: github-search
+  discovered_at: 2026-12-31
