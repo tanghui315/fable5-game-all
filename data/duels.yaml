@@ -2926,3 +2926,58 @@
       note:
         zh: "仓库名以 neon 标注，Hi-Bit 像素风更粗粝，支持三关起选与手机虚拟摇杆。"
         en: "Published under the neon repo suffix, with grittier Hi-Bit pixel art, stage select and a mobile touch pad."
+
+- id: pelican-postman
+  title:
+    zh: "鹈鹕邮差：GPT-6.3 Astra vs Gemini 4 Neon vs Claude Sonnet 5.6"
+    en: "The Pelican Postman: GPT-6.3 Astra vs Gemini 4 Neon vs Claude Sonnet 5.6"
+  summary:
+    zh: "Pelecanus 开源基准仓库用同一份英文提示词让三个前沿模型各自打造实时可交互 Three.js 巨鲸港口骑行场景，并公开提示词与实测耗时（GPT-6.3 Astra 3 小时、Gemini 4 Neon 28 分钟、Claude Sonnet 5.6 7 分钟）。"
+    en: "From the open-source Pelecanus benchmark: three frontier models built an interactive Three.js whale-back harbor ride from the exact same prompt, with published prompt text and recorded run times (GPT-6.3 Astra 3h, Gemini 4 Neon 28m, Claude Sonnet 5.6 7m)."
+  prompt_summary:
+    zh: "用 Three.js 创作《鹈鹕邮差》实时 3D 电影级交互动画：画面打开时观众就在骑车送信的鹈鹕身旁，可随时接管车把；收件人所在的整条街道建在迁徙巨鲸群的背上，晚到几秒整片港口都游走了。"
+    en: "Use Three.js to build The Pelican Postman, a real-time cinematic 3D scene opening beside a pelican on a bicycle where viewers can take the handlebars at any time — delivering a letter across a harbor built on the backs of a migrating pod of giant whales."
+  prompt_url: https://github.com/niaonao/pelecanus/blob/main/world/pelican-postman/prompt.en.md
+  repo_url: https://github.com/niaonao/pelecanus
+  author: niaonao
+  date: "2026-12-29"
+  contenders:
+    - id: gpt-6-3-astra
+      model: GPT-6.3 Astra
+      game_id: niaonao--pelecanus--pelican-postman-gpt63
+      title:
+        zh: "鹈鹕邮差（GPT-6.3 Astra）"
+        en: "The Pelican Postman (GPT-6.3 Astra)"
+      play_url: https://niaonao.github.io/pelecanus/world/pelican-postman/html/GPT-6.3-Community-22.html
+      embeddable: true
+      repo_path: world/pelican-postman/html/GPT-6.3-Community-22.html
+      duration_min: 180
+      note:
+        zh: "Persistent Codex 持续运行约 3 小时，包含导演/跟拍/车把镜头与 4K 导出。"
+        en: "Persistent Codex run (~3 hours) with director, follow and handlebar cams plus 4K export."
+    - id: gemini-4-neon
+      model: Gemini 4 Neon
+      game_id: niaonao--pelecanus--pelican-postman-neon
+      title:
+        zh: "鹈鹕邮差（Gemini 4 Neon）"
+        en: "The Pelican Postman (Gemini 4 Neon)"
+      play_url: https://niaonao.github.io/pelecanus/world/pelican-postman/html/Gemini-4-Neon-Extra-High-Antigravity.html
+      embeddable: true
+      repo_path: world/pelican-postman/html/Gemini-4-Neon-Extra-High-Antigravity.html
+      duration_min: 28
+      note:
+        zh: "Antigravity Extra High 约 28 分钟，支持 I–IV 幕镜头切换与 0.25× 慢放。"
+        en: "Antigravity Extra High (~28 min) with camera acts I–IV and 0.25× slow motion."
+    - id: claude-sonnet-5-6
+      model: Claude Sonnet 5.6
+      game_id: niaonao--pelecanus--pelican-postman-sonnet56
+      title:
+        zh: "鹈鹕邮差（Claude Sonnet 5.6）"
+        en: "The Pelican Postman (Claude Sonnet 5.6)"
+      play_url: https://niaonao.github.io/pelecanus/world/pelican-postman/html/Claude-Sonnet-5.6-Max-ClaudeCode.html
+      embeddable: true
+      repo_path: world/pelican-postman/html/Claude-Sonnet-5.6-Max-ClaudeCode.html
+      duration_min: 7
+      note:
+        zh: "Claude Code Max 仅用 7 分 7 秒，包含自动骑行、四机位切换、车铃与 4K 导出。"
+        en: "Claude Code Max in just 7m 7s with auto-ride, four hero shots, bell and 4K export."

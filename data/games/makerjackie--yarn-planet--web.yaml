@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: makerjackie--yarn-planet--web
+slug: yarn-planet
+kind: game
+status: published
+title:
+  zh: "毛线星球 · Yarn Planet"
+  en: "Yarn Planet"
+summary:
+  zh: "用 Claude Opus 5.5 制作的 Three.js + Cloudflare Durable Objects 小星球散步游戏：背着线轴走过铅笔手绘风星球，每一步都会化作彩线点亮世界；支持第一、第二章、真实玩家共享丝线与中/繁/英/日/韩五种语言。"
+  en: "A small-planet walking game built with Three.js, Cloudflare Durable Objects and Claude Opus 5.5: carry a giant spool across a pencil-sketch globe so every step becomes a colored thread restoring color, with Chapter 1 & 2, live shared threads from other players, and 5 languages (EN/ZH/JA/KO)."
+author: makerjackie
+repo:
+  url: https://github.com/makerjackie/yarn-planet
+  license: MIT
+play:
+  url: https://yarn.ynot.games/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/makerjackie--yarn-planet--web/cover.webp
+  preview: media/makerjackie--yarn-planet--web/preview.webp
+genre: adventure
+tags:
+  - 3d
+  - threejs
+  - multiplayer
+  - cozy
+  - procedural
+  - bilingual
+  - mobile-friendly
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L3
+  evidence_notes: "MIT 开源仓库 README 徽章与 docs/making-of.en.md 详细记录了使用 Claude Opus 5.5 制作的完整过程、提示词与迭代思路。"
+generation:
+  prompt_url: https://github.com/makerjackie/yarn-planet/blob/main/docs/making-of.en.md
+  notes: "First playable build completed in one evening with Claude Opus 5.5, followed by multiplayer Durable Objects and Chapter 2."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-01"
+  published_at: "2026-12-01"

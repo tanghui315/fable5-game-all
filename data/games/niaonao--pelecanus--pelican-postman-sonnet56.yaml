@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: niaonao--pelecanus--pelican-postman-sonnet56
+slug: pelican-postman-sonnet56
+kind: demo
+status: published
+title:
+  zh: "鹈鹕邮差 · Pelican Post（Claude Sonnet 5.6）"
+  en: "The Pelican Postman (Claude Sonnet 5.6)"
+summary:
+  zh: "来自 Pelecanus 开源基准仓库的同题作品（Claude Sonnet 5.6 · Max · Claude Code，7 分 7 秒）：实时渲染巨鲸港口骑行场景，支持 WASD/方向键控车、自动骑行、导演运镜、四个主视角机位、车铃、四分之一慢放与 4K 导出。"
+  en: "The Claude Sonnet 5.6 (Claude Code Max, 7m 7s) take on the shared Pelican Postman Three.js prompt: an interactive whale-back harbor ride with WASD handlebar control, auto-ride, director camera, four hero shots, quarter-speed slow motion, bell and 4K export."
+author: niaonao
+repo:
+  url: https://github.com/niaonao/pelecanus
+  path: world/pelican-postman/html/Claude-Sonnet-5.6-Max-ClaudeCode.html
+  license: Apache-2.0
+play:
+  url: https://niaonao.github.io/pelecanus/world/pelican-postman/html/Claude-Sonnet-5.6-Max-ClaudeCode.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/niaonao--pelecanus--pelican-postman-sonnet56/cover.webp
+  preview: media/niaonao--pelecanus--pelican-postman-sonnet56/preview.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - single-file
+  - procedural
+  - cinematic
+  - same-prompt
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: sonnet-5.6
+  evidence: L3
+  evidence_notes: "Pelecanus 开源基准仓库 WORKS.md 公开完整提示词与生成记录：Claude Sonnet 5.6 · Max · Claude Code，执行耗时 7 分 7 秒。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/niaonao/pelecanus/blob/main/world/pelican-postman/prompt.en.md
+  duration_min: 7
+  notes: "Claude Sonnet 5.6 · Max · Claude Code (7 min 7 sec)."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-01"
+  published_at: "2026-12-26"

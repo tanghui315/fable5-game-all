@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: niaonao--pelecanus--pelican-postman-neon
+slug: pelican-postman-neon
+kind: demo
+status: published
+title:
+  zh: "鹈鹕邮差 · Pelican Post（Gemini 4 Neon）"
+  en: "The Pelican Postman (Gemini 4 Neon)"
+summary:
+  zh: "来自 Pelecanus 开源基准仓库的同题作品（Gemini 4 Neon · Extra High · Antigravity，约 28 分钟）：在巨鲸脊背港口与送信鹈鹕同行，可切换 I–IV 幕镜头、0.25× 慢放或随时接管车把自由骑行。"
+  en: "The Gemini 4 Neon (Antigravity Extra High, ~28 min) take on the identical Pelican Postman Three.js prompt: ride right beside a pelican postman across a harbor built on migrating giant whales, switch camera acts I–IV, slow to 0.25×, or take control of the handlebars."
+author: niaonao
+repo:
+  url: https://github.com/niaonao/pelecanus
+  path: world/pelican-postman/html/Gemini-4-Neon-Extra-High-Antigravity.html
+  license: Apache-2.0
+play:
+  url: https://niaonao.github.io/pelecanus/world/pelican-postman/html/Gemini-4-Neon-Extra-High-Antigravity.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/niaonao--pelecanus--pelican-postman-neon/cover.webp
+  preview: media/niaonao--pelecanus--pelican-postman-neon/preview.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - single-file
+  - procedural
+  - cinematic
+  - same-prompt
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gemini-neon-4
+  evidence: L3
+  evidence_notes: "Pelecanus 开源基准仓库 WORKS.md 公开完整提示词与生成记录：Gemini 4 Neon · Extra High · Antigravity，执行耗时约 28 分钟。"
+generation:
+  tool: Antigravity
+  prompt_url: https://github.com/niaonao/pelecanus/blob/main/world/pelican-postman/prompt.en.md
+  duration_min: 28
+  notes: "Gemini 4 Neon · Extra High · Antigravity (~28 min)."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-01"
+  published_at: "2026-12-29"

@@ -1,5 +1,5 @@
 name: 投稿游戏
-description: 推荐一个用 Fable 5.x 做的可玩网页游戏（游戏或技术演示）
+description: 推荐一个用 AI 模型（Claude / GPT / Gemini / DeepSeek 等）做的可玩网页游戏（游戏或技术演示）
 title: '[投稿] '
 labels: [submission]
 body:
@@ -36,9 +36,9 @@ body:
     id: evidence
     attributes:
       label: 依据
-      description: 说明为什么判断它是用 Fable 5.x 做的（链接或文字）。例如 README 声明、模型徽章、提示词文件、成本数据。
+      description: 说明制作所用的具体 AI 模型（如 Claude Opus 5.6、GPT-6.3 Astra、Gemini 4 Neon、DeepSeek 4.1 等）以及判断依据（链接或文字，例如 README 声明、模型徽章、提示词文件、成本数据或作者自述）。
       placeholder: |
-        README 写着 "made with Fable 5.2"
+        README 写着 "made with Claude Opus 5.6" 或 "built with GPT-6.3 Astra"
         prompts/main.md 公开了提示词
         data/metrics.tsv 有轮数和成本
     validations:

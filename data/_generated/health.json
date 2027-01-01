@@ -4982,5 +4982,68 @@
     "embeddable": true,
     "console_errors": 0,
     "consecutive_failures": 0
+  },
+  "https://driftgoat.com/?mode=daily&src=platform": {
+    "checked_at": "2027-01-01T08:54:41.164Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kostikoneuro.github.io/hotwire-bay/": {
+    "checked_at": "2027-01-01T08:54:41.164Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://m-collect-07.vercel.app/": {
+    "checked_at": "2027-01-01T08:54:41.164Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://shobhahulmukh04-ux.github.io/celestial-vanguard-v2/": {
+    "checked_at": "2027-01-01T08:54:41.164Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://kalchakra-fractured-timeline.caringessay1024.chatgpt.site/": {
+    "checked_at": "2027-01-01T08:54:41.164Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://yarn.ynot.games/": {
+    "checked_at": "2027-01-01T08:54:41.164Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://niaonao.github.io/pelecanus/world/pelican-postman/html/GPT-6.3-Community-22.html": {
+    "checked_at": "2027-01-01T08:54:41.164Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://niaonao.github.io/pelecanus/world/pelican-postman/html/Gemini-4-Neon-Extra-High-Antigravity.html": {
+    "checked_at": "2027-01-01T08:54:41.164Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://niaonao.github.io/pelecanus/world/pelican-postman/html/Claude-Sonnet-5.6-Max-ClaudeCode.html": {
+    "checked_at": "2027-01-01T08:54:41.164Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

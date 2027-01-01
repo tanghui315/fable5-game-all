@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kostikoneuro--hotwire-bay--web
+slug: hotwire-bay
+kind: game
+status: published
+title:
+  zh: "Hotwire Bay · 热线海湾"
+  en: "Hotwire Bay"
+summary:
+  zh: "由 GPT-6.3 Astra（视觉与世界）与 Claude Opus 5.5（游戏逻辑）联合打造的日落海滨开放世界城市游戏：可偷车飙车、甩开警察追捕、接取剧情任务、竞速与特技跳跃，并内置车载电台及英俄双语配音。"
+  en: "A sunset ocean open-world city game co-built by GPT-6.3 Astra (visuals) and Claude Opus 5.5 (game logic): steal cars, outrun the police, take story missions, race, hit stunt jumps, and tune into the in-car radio with English and Russian voice acting."
+author: kostikoneuro
+repo:
+  url: https://github.com/KostiKoNeuro/hotwire-bay
+play:
+  url: https://kostikoneuro.github.io/hotwire-bay/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kostikoneuro--hotwire-bay--web/cover.webp
+  preview: media/kostikoneuro--hotwire-bay--web/preview.webp
+genre: action
+tags:
+  - 3d
+  - open-world
+  - driving
+  - missions
+  - voice-acting
+  - multi-model
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库 README 与演示视频明确标注由 GPT-6.3 Astra（画面与世界）和 Claude Opus 5.5（游戏逻辑）联合构建。"
+generation:
+  notes: "Co-built by GPT-6.3 Astra (visuals) and Claude Opus 5.5 (game logic)."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-01"
+  published_at: "2026-12-21"

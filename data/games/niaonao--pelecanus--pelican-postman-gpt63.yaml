@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: niaonao--pelecanus--pelican-postman-gpt63
+slug: pelican-postman-gpt63
+kind: demo
+status: published
+title:
+  zh: "鹈鹕邮差 · Pelican Post（GPT-6.3 Astra）"
+  en: "The Pelican Postman (GPT-6.3 Astra)"
+summary:
+  zh: "来自 Pelecanus 开源基准仓库的同题作品（GPT-6.3 Astra · Persistent · Codex，耗时 3 小时）：在迁徙巨鲸脊背筑成的港口中伴随送信鹈鹕骑行，支持接管车把、导演/跟拍/车把镜头、四分之一慢放与 4K 导出。"
+  en: "An interactive Three.js whale-back harbor scene generated from the shared Pelican Postman prompt by GPT-6.3 Astra (Persistent Codex, ~3h): follow or take over the handlebars beside a pelican delivering a letter across a harbor built on migrating giant whales, with director cam, handlebar cam, quarter-speed slow motion and 4K export."
+author: niaonao
+repo:
+  url: https://github.com/niaonao/pelecanus
+  path: world/pelican-postman/html/GPT-6.3-Community-22.html
+  license: Apache-2.0
+play:
+  url: https://niaonao.github.io/pelecanus/world/pelican-postman/html/GPT-6.3-Community-22.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/niaonao--pelecanus--pelican-postman-gpt63/cover.webp
+  preview: media/niaonao--pelecanus--pelican-postman-gpt63/preview.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - single-file
+  - procedural
+  - cinematic
+  - same-prompt
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "Pelecanus 开源基准仓库 WORKS.md 公开完整英文提示词（world/pelican-postman/prompt.en.md）与生成记录：GPT-6.3 Astra · Persistent · Codex，执行耗时 3 小时。"
+generation:
+  tool: Codex
+  prompt_url: https://github.com/niaonao/pelecanus/blob/main/world/pelican-postman/prompt.en.md
+  duration_min: 180
+  notes: "GPT-6.3 Astra · Persistent · Codex (3 hours total across generation and continuation runs)."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-01"
+  published_at: "2026-12-29"

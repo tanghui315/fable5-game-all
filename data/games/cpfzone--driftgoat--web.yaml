@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: cpfzone--driftgoat--web
+slug: driftgoat
+kind: game
+status: published
+title:
+  zh: "DriftGOAT 漂移车神"
+  en: "DriftGOAT"
+summary:
+  zh: "只需控制刹车的 3D WebGL 赛车游戏。「每日三弯」中赛车自动转向，黄灯按住屏幕或空格键入弯、绿灯松开加速出弯，每个弯无擦墙成功加速即可拿星；完赛后可分享轨迹挑战好友成绩，支持桌面与手机端及 6 种语言。"
+  en: "A one-button brake-only 3D WebGL racing game. In the Daily 3-Turn challenge, steering is automatic: hold Space or touch on yellow to brake in, release on green to boost out, earn up to three stars without brushing a wall, and share your ghost trajectory for friends to beat. Supports desktop, mobile, and 6 languages."
+author: cpfzone
+play:
+  url: https://driftgoat.com/?mode=daily&src=platform
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/cpfzone--driftgoat--web/cover.webp
+  preview: media/cpfzone--driftgoat--web/preview.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - webgl
+  - racing
+  - drifting
+  - daily-challenge
+  - one-button
+  - mobile-friendly
+controls:
+  - keyboard
+  - touch
+  - mouse
+mobile: true
+model:
+  name: gpt-6
+  evidence: L1
+  evidence_notes: "作者在 GitHub Issue #116 投稿自述使用 OpenAI Codex（基于 GPT-6）辅助开发与测试，基于 Three.js 与 WebGL 构建，作品未开源。"
+generation:
+  tool: OpenAI Codex
+  notes: "Author-submitted (Issue #116); OpenAI Codex (GPT-6) assisted development and testing."
+source:
+  discovered_by: submission
+  discovered_at: "2027-01-01"
+  published_at: "2027-01-01"

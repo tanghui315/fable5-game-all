@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: makerjackie
+name: MakerJackie
+github: makerjackie
+x: maker_jackie
+avatar: https://avatars.githubusercontent.com/u/18050469?v=4
+claimed: false

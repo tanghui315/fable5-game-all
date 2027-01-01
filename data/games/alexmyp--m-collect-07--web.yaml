@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: alexmyp--m-collect-07--web
+slug: m-collect-07
+kind: game
+status: published
+title:
+  zh: "M-COLLECT 07 · 活体地球"
+  en: "M-COLLECT 07: Living Earth"
+summary:
+  zh: "使用 Three.js、Vite 与 GPT-6.3 Astra 构建的 3D 废土地球回收履带车游戏：与 ARIA 协作恢复穹顶供电、收集废料、熔炼回收并管理电量与部件损耗，内置交互式导览与英俄双语切换。"
+  en: "A 3D abandoned-Earth waste-recycling tracked rover game built with Three.js, Vite and GPT-6.3 Astra: work alongside ARIA to restore dome power, gather scrap, smelt and recycle waste, manage battery and wear, and toggle between English and Russian with an interactive tour."
+author: alexmyp
+repo:
+  url: https://github.com/AlexMYP/M-collect-07
+play:
+  url: https://m-collect-07.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/alexmyp--m-collect-07--web/cover.webp
+  preview: media/alexmyp--m-collect-07--web/preview.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - vite
+  - rover
+  - recycling
+  - sci-fi
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库简介与源码标注使用 Three.js、Vite 与 GPT-6.3 Astra 构建。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-01"
+  published_at: "2026-12-31"

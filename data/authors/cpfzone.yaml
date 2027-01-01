@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: cpfzone
+name: cpfzone
+github: cpfzone
+website: https://driftgoat.com/
+avatar: https://avatars.githubusercontent.com/u/15782631?v=4
+claimed: false

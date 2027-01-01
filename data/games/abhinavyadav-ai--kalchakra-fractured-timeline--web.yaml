@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: abhinavyadav-ai--kalchakra-fractured-timeline--web
+slug: kalchakra-fractured-timeline
+kind: game
+status: published
+title:
+  zh: "KALCHAKRA · 时轮裂隙"
+  en: "KALCHAKRA: The Fractured Timeline"
+summary:
+  zh: "为 Astra 6.3 Game Builders Challenge 打造的移动端优先 3D 第三人称时空切换冒险：在 1024、2087 与 3087 年之间切换同一座山地神庙——在过去种下种子，在现在攀爬参天巨树，在未来找回三枚时间核心。"
+  en: "A phone-first 3D third-person time-shifting adventure built for the Astra 6.3 Game Builders Challenge: shift one mountain temple between 1024, 2087 and 3087 — plant a seed in the past, climb the giant tree in the present, and recover three Temporal Cores."
+author: abhinavyadav-ai
+repo:
+  url: https://github.com/abhinavyadav-ai/kalchakra-fractured-timeline
+play:
+  url: https://kalchakra-fractured-timeline.caringessay1024.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/abhinavyadav-ai--kalchakra-fractured-timeline--web/cover.webp
+  preview: media/abhinavyadav-ai--kalchakra-fractured-timeline--web/preview.webp
+genre: adventure
+tags:
+  - 3d
+  - time-travel
+  - puzzle
+  - mobile-friendly
+  - single-player
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库 README 与简介标注为 Astra 6.3 Game Builders Challenge 参赛的 3D 时空切换冒险作品。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-01"
+  published_at: "2026-12-31"
