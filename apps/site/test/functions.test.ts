@@ -231,6 +231,61 @@ describe('Pages Functions analytics', () => {
     expect(calls[0]?.params).toEqual(['2027-01-01', 'vibeasset:receipts', 'partner_click', 'zh']);
   });
 
+  it('records and deduplicates swipe_play events and rejects invalid game_ids', async () => {
+    const { db, calls } = createMockDb();
+    const cache = createMemoryCache();
+    const now = new Date('2027-01-01T09:00:00Z');
+
+    const badId = await handleEventPost(
+      postReq({ event: 'swipe_play', game_id: 'invalid id', lang: 'en' }),
+      { DB: db },
+      { cache, now },
+    );
+    expect(badId.status).toBe(400);
+    expect(await badId.text()).toBe('Invalid game_id');
+
+    const body = { event: 'swipe_play', game_id: 'cpfzone--driftgoat--web', lang: 'zh' };
+    const first = await handleEventPost(postReq(body), { DB: db }, { cache, now });
+    const second = await handleEventPost(postReq(body), { DB: db }, { cache, now });
+
+    expect(first.status).toBe(204);
+    expect(second.status).toBe(204);
+    expect(calls).toHaveLength(1);
+    expect(calls[0]?.sql).toContain('INSERT INTO game_daily');
+    expect(calls[0]?.params).toEqual(['2027-01-01', 'cpfzone--driftgoat--web', 'swipe_play', 'zh']);
+  });
+
+  it('records and deduplicates swipe_metric events and enforces the allowlist', async () => {
+    const { db, calls } = createMockDb();
+    const cache = createMemoryCache();
+    const now = new Date('2027-01-01T09:00:00Z');
+
+    for (const bad of ['', 'open_x', 'depth_99', 'swipe:open']) {
+      const res = await handleEventPost(
+        postReq({ event: 'swipe_metric', metric: bad, lang: 'en' }),
+        { DB: db },
+        { cache, now },
+      );
+      expect(res.status).toBe(400);
+      expect(await res.text()).toBe('Invalid metric');
+    }
+
+    for (const metric of ['open', 'depth_5', 'play_2']) {
+      const body = { event: 'swipe_metric', metric, lang: 'en' };
+      const first = await handleEventPost(postReq(body), { DB: db }, { cache, now });
+      const second = await handleEventPost(postReq(body), { DB: db }, { cache, now });
+      expect(first.status).toBe(204);
+      expect(second.status).toBe(204);
+    }
+
+    expect(calls).toHaveLength(3);
+    expect(calls.map((c) => c.params)).toEqual([
+      ['2027-01-01', 'swipe:open', 'swipe_metric', 'en'],
+      ['2027-01-01', 'swipe:depth_5', 'swipe_metric', 'en'],
+      ['2027-01-01', 'swipe:play_2', 'swipe_metric', 'en'],
+    ]);
+  });
+
   it('aggregates game_daily windows in handlePopularityGet without touching search_daily', async () => {
     const { db, calls } = createMockDb([
       {
@@ -248,6 +303,9 @@ describe('Pages Functions analytics', () => {
     expect(res.headers.get('Cache-Control')).toContain('s-maxage=3600');
     expect(calls).toHaveLength(1);
     expect(calls[0]?.sql).toContain('FROM game_daily');
+    expect(calls[0]?.sql).toContain("WHERE event IN ('play_start', 'open_external', 'upvote')");
+    expect(calls[0]?.sql).not.toContain('swipe_play');
+    expect(calls[0]?.sql).not.toContain('swipe_metric');
     expect(calls[0]?.sql).not.toContain('search_daily');
     expect(calls[0]?.params).toEqual(['2026-11-30', '2026-11-23', '2026-11-07']);
 

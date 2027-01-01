@@ -158,7 +158,72 @@ function main() {
      ORDER BY clicks_total DESC, game_id ASC, lang ASC;`,
   );
 
+  const dailyPlays = queryD1(
+    wranglerBin,
+    `SELECT day,
+            SUM(count) AS plays_total,
+            SUM(CASE WHEN lang = 'en' THEN count ELSE 0 END) AS en_plays,
+            SUM(CASE WHEN lang = 'zh' THEN count ELSE 0 END) AS zh_plays,
+            COUNT(DISTINCT game_id) AS unique_games
+     FROM game_daily
+     WHERE event IN ('play_start', 'open_external') AND day >= date('now', '-6 days')
+     GROUP BY day
+     ORDER BY day ASC;`,
+  );
+
+  const swipeShareRows = queryD1(
+    wranglerBin,
+    `SELECT
+       SUM(CASE WHEN event = 'swipe_play' AND day >= date('now', '-6 days') THEN count ELSE 0 END) AS swipe_7d,
+       SUM(CASE WHEN event = 'play_start' AND day >= date('now', '-6 days') THEN count ELSE 0 END) AS all_7d,
+       SUM(CASE WHEN event = 'swipe_play' AND day >= date('now', '-29 days') THEN count ELSE 0 END) AS swipe_30d,
+       SUM(CASE WHEN event = 'play_start' AND day >= date('now', '-29 days') THEN count ELSE 0 END) AS all_30d,
+       SUM(CASE WHEN event = 'swipe_play' THEN count ELSE 0 END) AS swipe_total,
+       SUM(CASE WHEN event = 'play_start' THEN count ELSE 0 END) AS all_total
+     FROM game_daily
+     WHERE event IN ('swipe_play', 'play_start');`,
+  );
+
+  const swipeFunnel = queryD1(
+    wranglerBin,
+    `SELECT game_id AS metric,
+            lang,
+            SUM(CASE WHEN day >= date('now', '-6 days') THEN count ELSE 0 END) AS count_7d,
+            SUM(CASE WHEN day >= date('now', '-29 days') THEN count ELSE 0 END) AS count_30d,
+            SUM(count) AS count_total
+     FROM game_daily
+     WHERE event = 'swipe_metric'
+     GROUP BY game_id, lang
+     ORDER BY game_id ASC, lang ASC;`,
+  );
+
+  const formatShare = (swipe, total) => {
+    const s = Number(swipe ?? 0);
+    const t = Number(total ?? 0);
+    return t > 0 ? `${((s / t) * 100).toFixed(1)}%` : '—';
+  };
+  const sRow = swipeShareRows[0] ?? {};
+
   console.log(`# Stub D1 Analytics Report (${new Date().toISOString()})`);
+  printSection(
+    'Daily Plays (Last 7d)',
+    ['day', 'plays_total', 'en', 'zh', 'unique_games'],
+    dailyPlays.map((r) => [r.day, r.plays_total, r.en_plays, r.zh_plays, r.unique_games]),
+  );
+  printSection(
+    'Swipe Play Share (/play/ vs All)',
+    ['window', 'swipe_plays', 'all_play_starts', 'share'],
+    [
+      ['7d', Number(sRow.swipe_7d ?? 0), Number(sRow.all_7d ?? 0), formatShare(sRow.swipe_7d, sRow.all_7d)],
+      ['30d', Number(sRow.swipe_30d ?? 0), Number(sRow.all_30d ?? 0), formatShare(sRow.swipe_30d, sRow.all_30d)],
+      ['total', Number(sRow.swipe_total ?? 0), Number(sRow.all_total ?? 0), formatShare(sRow.swipe_total, sRow.all_total)],
+    ],
+  );
+  printSection(
+    'Swipe Play Funnel (/play/)',
+    ['metric', 'lang', 'count_7d', 'count_30d', 'count_total'],
+    swipeFunnel.map((r) => [r.metric, r.lang, r.count_7d, r.count_30d, r.count_total]),
+  );
   printSection(
     'Top Played Games',
     ['game_id', 'plays_7d', 'plays_30d', 'plays_total'],

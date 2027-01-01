@@ -1,5 +1,17 @@
 export type Lang = 'en' | 'zh';
 export type PlayEvent = 'play_start' | 'open_external';
+export type SwipeMetric =
+  | 'open'
+  | 'play_1'
+  | 'play_2'
+  | 'play_3'
+  | 'depth_2'
+  | 'depth_3'
+  | 'depth_5'
+  | 'depth_10'
+  | 'depth_20'
+  | 'filter_mobile'
+  | 'share';
 
 const MAX_SEARCH_CHARS = 64;
 
@@ -61,4 +73,15 @@ export function trackPartnerClick(partnerId: string, placement: string, lang: La
   const target = `${cleanPartner}:${cleanPlacement}`;
   if (!claimSessionOnce(`stub:ev:partner_click:${lang}:${target}`)) return;
   postEvent({ event: 'partner_click', target, lang });
+}
+
+export function trackSwipePlay(gameId: string, lang: Lang): void {
+  if (!gameId) return;
+  if (!claimSessionOnce(`stub:ev:swipe_play:${lang}:${gameId}`)) return;
+  postEvent({ event: 'swipe_play', game_id: gameId, lang });
+}
+
+export function trackSwipeMetric(metric: SwipeMetric, lang: Lang): void {
+  if (!claimSessionOnce(`stub:ev:swipe_metric:${metric}`)) return;
+  postEvent({ event: 'swipe_metric', metric, lang });
 }

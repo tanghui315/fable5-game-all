@@ -1,5 +1,25 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { trackPlay, type Lang } from '../lib/analytics';
+import {
+  trackPlay,
+  trackSwipeMetric,
+  trackSwipePlay,
+  type Lang,
+  type SwipeMetric,
+} from '../lib/analytics';
+
+const DEPTH_MILESTONES: ReadonlyArray<readonly [number, SwipeMetric]> = [
+  [2, 'depth_2'],
+  [3, 'depth_3'],
+  [5, 'depth_5'],
+  [10, 'depth_10'],
+  [20, 'depth_20'],
+];
+
+const PLAY_MILESTONES: ReadonlyArray<readonly [number, SwipeMetric]> = [
+  [1, 'play_1'],
+  [2, 'play_2'],
+  [3, 'play_3'],
+];
 import { modelShortName } from '../lib/models.mjs';
 import {
   appendFeedBatch,
@@ -156,12 +176,28 @@ export default function PlayFeed({
   const pendingVotesRef = useRef<Set<string>>(new Set());
   const programmaticScrollRef = useRef(false);
   const initStartedRef = useRef(false);
+  const viewedIdsRef = useRef<Set<string>>(
+    new Set(initialItems[0] ? [initialItems[0].id] : []),
+  );
+  const playedInFeedRef = useRef<Set<string>>(new Set());
 
   itemsRef.current = items;
   filterRef.current = filter;
   activeIndexRef.current = activeIndex;
   activePlayIdRef.current = activePlayId;
   exhaustedRef.current = exhausted;
+
+  const recordViewedSlide = useCallback(
+    (gameId: string | undefined) => {
+      if (!gameId) return;
+      viewedIdsRef.current.add(gameId);
+      const count = viewedIdsRef.current.size;
+      for (const [threshold, metric] of DEPTH_MILESTONES) {
+        if (count >= threshold) trackSwipeMetric(metric, lang);
+      }
+    },
+    [lang],
+  );
 
   const stopPlaying = useCallback(() => {
     if (document.fullscreenElement) {
@@ -218,6 +254,7 @@ export default function PlayFeed({
       stopPlaying();
       setInfoOpenId(null);
       setActiveIndex(clamped);
+      recordViewedSlide(currentItems[clamped]?.id);
       syncUrlToItem(currentItems[clamped]);
       maybeAppendMore(clamped);
 
@@ -236,7 +273,7 @@ export default function PlayFeed({
         scrollTimerRef.current = null;
       }, reducedMotion ? 40 : 420);
     },
-    [maybeAppendMore, reducedMotion, stopPlaying, syncUrlToItem],
+    [maybeAppendMore, recordViewedSlide, reducedMotion, stopPlaying, syncUrlToItem],
   );
 
   // Detect pointer & reduced-motion media preferences and hydrate full pool.
@@ -254,6 +291,7 @@ export default function PlayFeed({
 
     if (!initStartedRef.current) {
       initStartedRef.current = true;
+      trackSwipeMetric('open', lang);
       const params = new URLSearchParams(window.location.search);
       const startSlug = params.get('g')?.trim() || undefined;
       const defaultFilter: FeedFilter = !startSlug && isCoarse ? 'mobile' : 'all';
@@ -277,6 +315,9 @@ export default function PlayFeed({
             initialSize: 12,
           });
           if (rebuilt.length > 0) {
+            if (viewedIdsRef.current.size <= 1) {
+              viewedIdsRef.current = new Set(rebuilt[0] ? [rebuilt[0].id] : []);
+            }
             setFilter(defaultFilter);
             setItems(rebuilt);
             setActiveIndex(0);
@@ -300,7 +341,7 @@ export default function PlayFeed({
         void document.exitFullscreen().catch(() => {});
       }
     };
-  }, [initialItems, maybeAppendMore, syncUrlToItem]);
+  }, [initialItems, lang, maybeAppendMore, syncUrlToItem]);
 
   // Synchronize active slide using native scrollsnapchange with IntersectionObserver fallback.
   useEffect(() => {
@@ -315,6 +356,7 @@ export default function PlayFeed({
       }
       setInfoOpenId(null);
       setActiveIndex(idx);
+      recordViewedSlide(itemsRef.current[idx]?.id);
       syncUrlToItem(itemsRef.current[idx]);
       maybeAppendMore(idx);
     };
@@ -355,7 +397,7 @@ export default function PlayFeed({
     );
     slides.forEach((slide) => observer.observe(slide));
     return () => observer.disconnect();
-  }, [items.length, maybeAppendMore, stopPlaying, syncUrlToItem]);
+  }, [items.length, maybeAppendMore, recordViewedSlide, stopPlaying, syncUrlToItem]);
 
   // Sync live upvote count & localStorage voted flag for the active slide.
   const activeItem = items[activeIndex];
@@ -421,6 +463,9 @@ export default function PlayFeed({
     setInfoOpenId(null);
     setFilter(nextFilter);
     setExhausted(false);
+    if (nextFilter === 'mobile') {
+      trackSwipeMetric('filter_mobile', lang);
+    }
 
     const pool = poolRef.current.length > 0 ? poolRef.current : initialItems;
     const rebuilt = buildInitialFeedQueue(pool, {
@@ -455,6 +500,12 @@ export default function PlayFeed({
     setInfoOpenId(null);
     recordPlayedId(item.id);
     trackPlay(item.id, 'play_start', lang);
+    trackSwipePlay(item.id, lang);
+    playedInFeedRef.current.add(item.id);
+    const playedCount = playedInFeedRef.current.size;
+    for (const [threshold, metric] of PLAY_MILESTONES) {
+      if (playedCount >= threshold) trackSwipeMetric(metric, lang);
+    }
     setActivePlayId(item.id);
     setStatusMessage(`${strings.playing}: ${itemTitle(item, lang)}`);
   };
@@ -493,6 +544,7 @@ export default function PlayFeed({
     const absUrl = `${window.location.origin}${buildPlayDeepLink(basePath, item.slug)}`;
     const ok = await copyText(absUrl);
     if (!ok) return;
+    trackSwipeMetric('share', lang);
     setCopiedId(item.id);
     setStatusMessage(strings.copied);
     if (copiedTimerRef.current !== null) window.clearTimeout(copiedTimerRef.current);

@@ -3,12 +3,15 @@ import type { DedupCache, PagesEnv } from './_types';
 export const ALLOWED_ORIGIN = 'https://stubhall.com';
 export const GAME_ID_RE = /^[a-z0-9][a-z0-9-]*--[a-z0-9][a-z0-9-]*--[a-z0-9][a-z0-9-]*$/;
 export const PARTNER_TARGET_RE = /^[a-z0-9][a-z0-9-]{0,31}:[a-z0-9][a-z0-9_-]{0,31}$/;
+export const SWIPE_METRIC_RE =
+  /^(?:open|play_1|play_2|play_3|depth_2|depth_3|depth_5|depth_10|depth_20|filter_mobile|share)$/;
 export const BOT_UA_RE =
   /bot|crawler|spider|headless|lighthouse|pingdom|uptime|curl|wget|python-requests|httpclient|scrapy|go-http-client|slurp|facebookexternalhit|twitterbot|discordbot|telegrambot|whatsapp/i;
 
 export const MAX_BODY_CHARS = 1024;
 export const MAX_GAME_ID_CHARS = 140;
 export const MAX_PARTNER_TARGET_CHARS = 64;
+export const MAX_SWIPE_METRIC_CHARS = 32;
 const MAX_SEARCH_CHARS = 64;
 
 export function utcDay(now: Date = new Date()): string {
@@ -130,7 +133,9 @@ export async function handleEventPost(
     event !== 'play_start' &&
     event !== 'open_external' &&
     event !== 'search' &&
-    event !== 'partner_click'
+    event !== 'partner_click' &&
+    event !== 'swipe_play' &&
+    event !== 'swipe_metric'
   ) {
     return noStore(400, 'Invalid event');
   }
@@ -140,7 +145,7 @@ export async function handleEventPost(
   let searchQuery = '';
   let zeroHits = 0;
 
-  if (event === 'play_start' || event === 'open_external') {
+  if (event === 'play_start' || event === 'open_external' || event === 'swipe_play') {
     const rawId = payload.game_id;
     if (typeof rawId !== 'string' || rawId.length > MAX_GAME_ID_CHARS || !GAME_ID_RE.test(rawId)) {
       return noStore(400, 'Invalid game_id');
@@ -158,6 +163,17 @@ export async function handleEventPost(
     }
     gameId = rawTarget;
     target = rawTarget;
+  } else if (event === 'swipe_metric') {
+    const rawMetric = payload.metric;
+    if (
+      typeof rawMetric !== 'string' ||
+      rawMetric.length > MAX_SWIPE_METRIC_CHARS ||
+      !SWIPE_METRIC_RE.test(rawMetric)
+    ) {
+      return noStore(400, 'Invalid metric');
+    }
+    gameId = `swipe:${rawMetric}`;
+    target = `swipe:${rawMetric}`;
   } else {
     if (typeof payload.query !== 'string') {
       return noStore(400, 'Invalid query');
@@ -197,7 +213,13 @@ export async function handleEventPost(
     }
   }
 
-  if (event === 'play_start' || event === 'open_external' || event === 'partner_click') {
+  if (
+    event === 'play_start' ||
+    event === 'open_external' ||
+    event === 'partner_click' ||
+    event === 'swipe_play' ||
+    event === 'swipe_metric'
+  ) {
     await env.DB.prepare(
       `INSERT INTO game_daily (day, game_id, event, lang, count)
        VALUES (?1, ?2, ?3, ?4, 1)
