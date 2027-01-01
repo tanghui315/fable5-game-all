@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: chahaliop--paanch-minute--web
+slug: paanch-minute
+kind: game
+status: published
+title:
+  zh: "Paanch Minute · 五分钟登塔拳击"
+  en: "Paanch Minute"
+summary:
+  zh: "为 Astra 6.3 Game Builders Challenge 制作的动画风 3D 动作登塔游戏：反派 Lucky 把弟弟抓到了 50 楼，每次挥拳就是升降机动力，在最后灯光熄灭前的 5 分钟里一路打上顶楼。"
+  en: "An anime-styled 3D vertical brawler made with GPT-6.3 Astra for the Astra 6.3 Game Builders Challenge: Lucky took your little brother to floor 50, and every punch powers the lift—climb all 50 floors in five minutes before the last light goes out."
+author: chahaliop
+repo:
+  url: https://github.com/Chahaliop/paanch-minute
+play:
+  url: https://chahaliop.github.io/paanch-minute/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/chahaliop--paanch-minute--web/cover.webp
+  preview: media/chahaliop--paanch-minute--web/preview.webp
+genre: action
+tags: [action, fighting, arcade, mobile, touch, single-player]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README 明确标注 Made in ChatGPT with GPT-6.3 Astra for the Astra 6.3 Game Builders Challenge（仓库提交另含 Claude Opus 5.6 协助记录）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-31

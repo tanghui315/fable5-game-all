@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: kar-ma
+name: Karthik Mahadevan
+github: Kar-Ma
+x: KarthikIO
+website: https://karthikmahadevan.com/
+avatar: https://avatars.githubusercontent.com/u/2187870?v=4
+claimed: false

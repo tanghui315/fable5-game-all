@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: branmuffn--frontline-squad--web
+slug: frontline-squad
+kind: game
+status: published
+title:
+  zh: "Frontline Squad · 浏览器多人 FPS"
+  en: "Frontline Squad"
+summary:
+  zh: "无需下载与账号的 Three.js 第一人称射击游戏：受 Combat Arms、Halo 与 CoD 启发，支持 P2P 联机对战、12 种游戏模式（死斗/夺旗/丧尸/感染等）、多档 AI 机器人、载具与地图编辑器，兼容桌面键鼠与横屏触控（MIT 开源）。"
+  en: "A browser-based Three.js FPS inspired by Combat Arms, Halo, and CoD with no install or account required: P2P multiplayer, 12 modes, bots, vehicles, loadout customization, and a map editor, playable on desktop or mobile landscape touch (MIT)."
+author: branmuffn
+repo:
+  url: https://github.com/branmuffn/frontline-squad
+  license: MIT
+play:
+  url: https://frontlinesquad.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/branmuffn--frontline-squad--web/cover.webp
+genre: shooter
+tags: [3d, threejs, fps, shooter, first-person, multiplayer, action, mobile, touch]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库描述标注 Built with Claude，且提交记录含 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>。"
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-31

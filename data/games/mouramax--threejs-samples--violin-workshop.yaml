@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mouramax--threejs-samples--violin-workshop
+slug: violin-workshop
+kind: demo
+status: published
+title:
+  zh: "The Violin-Maker's Workshop · 制琴师工作台"
+  en: "The Violin-Maker's Workshop"
+summary:
+  zh: "Claude Sonnet 5.6 (Medium) 单次单提示词约 31 分钟生成的 100% 程序化 Three.js WebGPU 场景（支持 WebGL2 回退，单文件 HTML）：午后斜阳下的制琴师工作台，上漆小提琴静卧绒布之上，刨刀、凿子、颜料罐与木屑纤毫毕现。"
+  en: "A 100% procedural Three.js WebGPURenderer scene (with WebGL2 fallback, single-file HTML) generated in one shot by Claude Sonnet 5.6 (Medium) in ~31 minutes: a varnished violin on velvet at a late-afternoon luthier workbench surrounded by hand planes, gouges, pigment jars, and wood shavings."
+author: mouramax
+repo:
+  url: https://github.com/mouramax/threejs-samples
+  path: violin-workshop
+  license: MIT
+play:
+  url: https://threejs-samples.web.app/violin-workshop/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mouramax--threejs-samples--violin-workshop/cover.webp
+genre: showcase
+tags: [3d, threejs, webgpu, webgl2, procedural, single-file, one-prompt, lighting, materials, showcase]
+controls: [mouse, touch]
+mobile: true
+model:
+  name: sonnet-5.6
+  evidence: L3
+  evidence_notes: "子目录 README 标注 Claude Sonnet 5.6 (Medium) 单次单提示词生成（约 31 分钟，100% 程序化几何与材质，MIT），并原文公开 prompt.md。"
+generation:
+  prompt_url: https://github.com/mouramax/threejs-samples/blob/main/violin-workshop/prompt.md
+  turns: 1
+  duration_min: 31
+  notes: "Claude Sonnet 5.6 (Medium) 单次无迭代生成，Three.js WebGPURenderer（支持 WebGL2 回退）单文件 HTML。"
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-30

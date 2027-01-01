@@ -4878,5 +4878,85 @@
     "embeddable": true,
     "console_errors": 0,
     "consecutive_failures": 0
+  },
+  "https://threejs-samples.web.app/violin-workshop/": {
+    "checked_at": "2027-01-01T01:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://threejs-samples.web.app/north-atlantic-lighthouse-storm/": {
+    "checked_at": "2027-01-01T01:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://dastari.github.io/spire-web/": {
+    "checked_at": "2027-01-01T01:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://frontlinesquad.vercel.app/": {
+    "checked_at": "2027-01-01T01:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://wanderer.husbandoutworld.com/": {
+    "checked_at": "2027-01-01T01:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://mishravinay112.github.io/wooden-army/": {
+    "checked_at": "2027-01-01T01:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://kevitreal.github.io/Golf-club-sim/": {
+    "checked_at": "2027-01-01T01:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://swing-and-a-miss.moka-9186.chatgpt.site/": {
+    "checked_at": "2027-01-01T01:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://chahaliop.github.io/rime-run/": {
+    "checked_at": "2027-01-01T01:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://chahaliop.github.io/paanch-minute/": {
+    "checked_at": "2027-01-01T01:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
   }
 }

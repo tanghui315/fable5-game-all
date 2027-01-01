@@ -2764,5 +2764,59 @@
     "last_commit": "2026-12-31T10:48:56Z",
     "alive": true,
     "checked_at": "2026-12-31T14:38:53.000Z"
+  },
+  "https://github.com/mouramax/threejs-samples": {
+    "stars": 0,
+    "last_commit": "2027-01-01T01:01:26Z",
+    "alive": true,
+    "checked_at": "2027-01-01T01:10:00.000Z"
+  },
+  "https://github.com/Dastari/spire-web": {
+    "stars": 0,
+    "last_commit": "2027-01-01T00:56:44Z",
+    "alive": true,
+    "checked_at": "2027-01-01T01:10:00.000Z"
+  },
+  "https://github.com/branmuffn/frontline-squad": {
+    "stars": 0,
+    "last_commit": "2027-01-01T00:59:01Z",
+    "alive": true,
+    "checked_at": "2027-01-01T01:10:00.000Z"
+  },
+  "https://github.com/Deovandski/Vraki-wanderer": {
+    "stars": 0,
+    "last_commit": "2027-01-01T01:01:50Z",
+    "alive": true,
+    "checked_at": "2027-01-01T01:10:00.000Z"
+  },
+  "https://github.com/mishravinay112/wooden-army": {
+    "stars": 0,
+    "last_commit": "2027-01-01T01:00:53Z",
+    "alive": true,
+    "checked_at": "2027-01-01T01:10:00.000Z"
+  },
+  "https://github.com/kevitreal/Golf-club-sim": {
+    "stars": 0,
+    "last_commit": "2027-01-01T01:01:30Z",
+    "alive": true,
+    "checked_at": "2027-01-01T01:10:00.000Z"
+  },
+  "https://github.com/Kar-Ma/swing-and-a-miss": {
+    "stars": 0,
+    "last_commit": "2026-12-31T12:21:17Z",
+    "alive": true,
+    "checked_at": "2027-01-01T01:10:00.000Z"
+  },
+  "https://github.com/Chahaliop/rime-run": {
+    "stars": 0,
+    "last_commit": "2026-12-31T17:34:41Z",
+    "alive": true,
+    "checked_at": "2027-01-01T01:10:00.000Z"
+  },
+  "https://github.com/Chahaliop/paanch-minute": {
+    "stars": 0,
+    "last_commit": "2026-12-31T17:34:36Z",
+    "alive": true,
+    "checked_at": "2027-01-01T01:10:00.000Z"
   }
 }

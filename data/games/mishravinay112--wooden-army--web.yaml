@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: mishravinay112--wooden-army--web
+slug: wooden-army
+kind: game
+status: published
+title:
+  zh: "The Wooden Army · 木偶军团攻城"
+  en: "The Wooden Army"
+summary:
+  zh: "清爽 3D 倍增门街机动作游戏：发射木雕小兵穿过 ×2/×3 倍增门汇成大军，攻破会反击的黏土堡垒；含无限关卡、5 种可解锁攻城武器与 7 种堡垒类型，支持键鼠、触屏与手柄。"
+  en: "A crisp 3D crowd-multiplier arcade game: launch carved wooden soldiers through multiplier gates to grow hundreds strong and topple clay forts that fight back. Features endless levels, five unlockable weapons, seven fort types, and mouse, keyboard, touch, or gamepad controls."
+author: mishravinay112
+repo:
+  url: https://github.com/mishravinay112/wooden-army
+play:
+  url: https://mishravinay112.github.io/wooden-army/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/mishravinay112--wooden-army--web/cover.webp
+  preview: media/mishravinay112--wooden-army--web/preview.webp
+genre: arcade
+tags: [3d, arcade, action, strategy, gamepad, mobile, touch, single-player]
+controls: [keyboard, mouse, touch, gamepad]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库提交记录含 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>。"
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2027-01-01

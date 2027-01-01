@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: deovandski--vraki-wanderer--web
+slug: vraki-wanderer
+kind: demo
+status: published
+title:
+  zh: "Vraki Wanderer · Rust 3D 奇幻城镇漫游"
+  en: "Vraki Wanderer"
+summary:
+  zh: "用 Rust（WebAssembly + WebGL 2）从零编写的《匕首雨》风格第一人称 3D 引擎，直接读取 Vraki Atlas 世界地图在浏览器中实时升起百余座奇幻城镇的街道与城堡，仓库附完整 AI-DISCLOSURE.md。"
+  en: "A Daggerfall-inspired first-person 3D engine written from scratch in Rust (WebAssembly + WebGL 2) that raises over a hundred towns from the Vraki Atlas directly in the browser, accompanied by an AI-DISCLOSURE.md."
+author: deovandski
+repo:
+  url: https://github.com/Deovandski/Vraki-wanderer
+play:
+  url: https://wanderer.husbandoutworld.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/deovandski--vraki-wanderer--web/cover.webp
+genre: showcase
+tags: [3d, wasm, webgl2, first-person, fantasy, exploration, procedural, showcase]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库含 AI-DISCLOSURE.md 披露引擎由 Claude 编写，提交记录含 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>。"
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-27

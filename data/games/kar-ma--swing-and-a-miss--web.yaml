@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kar-ma--swing-and-a-miss--web
+slug: swing-and-a-miss
+kind: game
+status: published
+title:
+  zh: "Swing & a Miss · 化身板球第一视角"
+  en: "Swing & a Miss"
+summary:
+  zh: "为 YC Astra Games 制作的 3D 板球逆向视角游戏：这次你扮演飞向击球手的红色板球！在六次投球内调整缝线弧度与落点诱骗击球手并夺取三柱门，内置 1200 Hz SI 物理积分与合成现场音效。"
+  en: "A 3D cricket game built with Codex and Three.js for YC Astra Games where you play as the cricket ball itself: angle the seam and adjust bounce across six deliveries to outsmart the batter and take a wicket, powered by a 1,200 Hz SI physics sim."
+author: kar-ma
+repo:
+  url: https://github.com/Kar-Ma/swing-and-a-miss
+play:
+  url: https://swing-and-a-miss.moka-9186.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kar-ma--swing-and-a-miss--web/cover.webp
+genre: sports
+tags: [3d, threejs, sports, physics, webaudio, mobile, touch, single-player]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 与描述明确写明使用 Codex + Three.js 为 YC Astra Games 制作（Astra 6.3 参赛作品）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-28

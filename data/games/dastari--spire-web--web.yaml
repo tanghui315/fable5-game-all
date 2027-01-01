@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dastari--spire-web--web
+slug: spire-lowtown
+kind: demo
+status: published
+title:
+  zh: "Lowtown · Spire Arcana 地下街区"
+  en: "Lowtown · Spire Arcana"
+summary:
+  zh: "纯代码烘焙的 WebGL 2 奇幻下城区漫游演示：可俯瞰整片运河码头、有轨电车长廊、高架桥与中央能量柱，也可自由穿行街头巷尾。网格、光照贴图、材质与字形全部由仓库代码程序化生成。"
+  en: "A walkable WebGL 2 fantasy district (Lowtown) baked entirely from code: overlook or stroll canal quays, covered concourses, tram promenades, galleries, and high bridges around a central power column. Every mesh, light atlas, texture, icon, and letter is procedurally generated."
+author: dastari
+repo:
+  url: https://github.com/Dastari/spire-web
+play:
+  url: https://dastari.github.io/spire-web/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/dastari--spire-web--web/cover.webp
+genre: showcase
+tags: [3d, webgl2, city, exploration, procedural, first-person, gamepad, showcase]
+controls: [keyboard, mouse, gamepad]
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库提交记录含 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>；城市网格、光照贴图与字形全部由代码生成。"
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-31

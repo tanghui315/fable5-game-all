@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: deovandski
+name: Deovandski Skibinski Junior
+github: Deovandski
+x: null
+website: https://deovandski.com
+avatar: https://avatars.githubusercontent.com/u/8684332?v=4
+claimed: false

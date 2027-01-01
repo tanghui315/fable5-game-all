@@ -22,13 +22,13 @@
 <!-- catalog:start -->
 ## 精选入口与代表作品
 
-共收录 **690 款可玩网页游戏**（其中 **186 款**使用 **Fable 5.2**），来自 **413** 位作者——**315 款**公开了生成小票（提示词、轮数或 API 成本）。
+共收录 **700 款可玩网页游戏**（其中 **186 款**使用 **Fable 5.2**），来自 **421** 位作者——**317 款**公开了生成小票（提示词、轮数或 API 成本）。
 
 - **全部作品试玩**：[stubhall.com/zh/](https://stubhall.com/zh/)（[English](https://stubhall.com/)）
 - **同题多模型擂台**：[模型对比试玩与投票（62 组）](https://stubhall.com/zh/duels/)
-- **模型合集**：[opus-5.6（225）](https://stubhall.com/zh/m/opus-5.6/) · [fable-5.2（186）](https://stubhall.com/zh/m/fable-5.2/) · [gpt-6.3（167）](https://stubhall.com/zh/m/gpt-6.3/) · [opus-5.5（42）](https://stubhall.com/zh/m/opus-5.5/) · [gemini-neon-4（13）](https://stubhall.com/zh/m/gemini-neon-4/) · [sonnet-5.6（13）](https://stubhall.com/zh/m/sonnet-5.6/) · [deepseek-4.1（10）](https://stubhall.com/zh/m/deepseek-4.1/) · [gemini-4（8）](https://stubhall.com/zh/m/gemini-4/) · [sonnet-5.5（8）](https://stubhall.com/zh/m/sonnet-5.5/) · [gpt-6.2（5）](https://stubhall.com/zh/m/gpt-6.2/)
-- **成本与小票工坊**：[生成小票汇总与卡片生成器（315）](https://stubhall.com/zh/receipts/#maker)
-- **热门标签专题**：[3D（469）](https://stubhall.com/zh/t/3d/) · [Three.js（307）](https://stubhall.com/zh/t/threejs/) · [手机（251）](https://stubhall.com/zh/t/mobile/) · [触屏（218）](https://stubhall.com/zh/t/touch/) · [单人（189）](https://stubhall.com/zh/t/single-player/) · [WebGL（189）](https://stubhall.com/zh/t/webgl/) · [单文件（139）](https://stubhall.com/zh/t/single-file/) · [模型对决（131）](https://stubhall.com/zh/t/model-duel/) · [街机（127）](https://stubhall.com/zh/t/arcade/) · [程序化（122）](https://stubhall.com/zh/t/procedural/) · [氛围（115）](https://stubhall.com/zh/t/atmospheric/) · [单提示词（113）](https://stubhall.com/zh/t/one-prompt/)
+- **模型合集**：[opus-5.6（230）](https://stubhall.com/zh/m/opus-5.6/) · [fable-5.2（186）](https://stubhall.com/zh/m/fable-5.2/) · [gpt-6.3（170）](https://stubhall.com/zh/m/gpt-6.3/) · [opus-5.5（42）](https://stubhall.com/zh/m/opus-5.5/) · [sonnet-5.6（15）](https://stubhall.com/zh/m/sonnet-5.6/) · [gemini-neon-4（13）](https://stubhall.com/zh/m/gemini-neon-4/) · [deepseek-4.1（10）](https://stubhall.com/zh/m/deepseek-4.1/) · [gemini-4（8）](https://stubhall.com/zh/m/gemini-4/) · [sonnet-5.5（8）](https://stubhall.com/zh/m/sonnet-5.5/) · [gpt-6.2（5）](https://stubhall.com/zh/m/gpt-6.2/)
+- **成本与小票工坊**：[生成小票汇总与卡片生成器（317）](https://stubhall.com/zh/receipts/#maker)
+- **热门标签专题**：[3D（477）](https://stubhall.com/zh/t/3d/) · [Three.js（311）](https://stubhall.com/zh/t/threejs/) · [手机（257）](https://stubhall.com/zh/t/mobile/) · [触屏（224）](https://stubhall.com/zh/t/touch/) · [单人（194）](https://stubhall.com/zh/t/single-player/) · [WebGL（189）](https://stubhall.com/zh/t/webgl/) · [单文件（140）](https://stubhall.com/zh/t/single-file/) · [模型对决（131）](https://stubhall.com/zh/t/model-duel/) · [街机（130）](https://stubhall.com/zh/t/arcade/) · [程序化（126）](https://stubhall.com/zh/t/procedural/) · [氛围（116）](https://stubhall.com/zh/t/atmospheric/) · [单提示词（115）](https://stubhall.com/zh/t/one-prompt/)
 - **订阅与 AI/数据接口**：[RSS 订阅](https://stubhall.com/zh/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | 作品 | 模型 | 简介 | 小票 / 源码 |

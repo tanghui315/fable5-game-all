@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: kevitreal--golf-club-sim--web
+slug: wrenfield-golf-club
+kind: game
+status: published
+title:
+  zh: "Wrenfield Golf Club · 3D 高尔夫俱乐部经营"
+  en: "Wrenfield Golf Club"
+summary:
+  zh: "主打竖屏手机体验的俯视 3D 高尔夫俱乐部模拟经营游戏：从 $40,000 和简陋六打位练习场起步，自由定价、听取顾客反馈、扩建三层练习场、殖民风会所、餐厅、18 洞球场直至承办巡回赛。"
+  en: "A portrait-first overhead 3D golf club business sim: start with $40,000 and a tired six-bay driving range, set prices, read guest feedback, and expand through a three-floor range, colonial clubhouse, grill, pro shop, 18 holes, and a tour event."
+author: kevitreal
+repo:
+  url: https://github.com/kevitreal/Golf-club-sim
+play:
+  url: https://kevitreal.github.io/Golf-club-sim/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/kevitreal--golf-club-sim--web/cover.webp
+genre: simulation
+tags: [3d, simulation, management, sports, cozy, mobile, touch, single-player]
+controls: [mouse, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库提交记录含 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>。"
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-31

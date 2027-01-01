@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: branmuffn
+name: Brian Tea
+github: branmuffn
+x: null
+website: https://briantea.vercel.app/
+avatar: https://avatars.githubusercontent.com/u/170994325?v=4
+claimed: false

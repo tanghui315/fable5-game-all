@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: chahaliop--rime-run--web
+slug: rime-run
+kind: game
+status: published
+title:
+  zh: "Rime Run · 雪坡雪橇追逐战"
+  en: "Rime Run"
+summary:
+  zh: "为 Astra 6.3 Game Builders Challenge 制作的雪地雪橇竞速游戏：Kai 抢走了你的围巾！在 40 秒一局的雪山速降中弹射出发、左右漂移、抓准时机闪避并反弹黑色裂缝，包含多关卡与手机触控操作。"
+  en: "A snow sled racing game made with GPT-6.3 Astra for the Astra 6.3 Game Builders Challenge: slingshot down the mountain to win back your scarf across fast 40-second descents, dodging and deflecting Kai's black crack attacks on desktop or mobile."
+author: chahaliop
+repo:
+  url: https://github.com/Chahaliop/rime-run
+play:
+  url: https://chahaliop.github.io/rime-run/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/chahaliop--rime-run--web/cover.webp
+  preview: media/chahaliop--rime-run--web/preview.webp
+genre: racing
+tags: [racing, snow, arcade, mobile, touch, single-player]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README 明确标注 Made in ChatGPT with GPT-6.3 Astra for the Astra 6.3 Game Builders Challenge（仓库提交另含 Claude Opus 5.6 协助记录）。"
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-31
