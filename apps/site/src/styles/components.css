@@ -2275,6 +2275,14 @@ a.report-bar-name:hover {
   margin: 18px 0 8px;
 }
 
+.home-charts + .catalogue {
+  margin-top: var(--space-6);
+}
+
+.catalogue + .home-duels {
+  margin: var(--space-7) 0 0;
+}
+
 .home-charts-head {
   display: flex;
   align-items: center;

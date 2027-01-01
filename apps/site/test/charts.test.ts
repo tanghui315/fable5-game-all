@@ -1,5 +1,10 @@
+import type { Duel } from '@fable5/schema';
 import { describe, expect, it } from 'vitest';
-import { selectHomeCharts, type ChartCandidate } from '../src/lib/charts';
+import {
+  selectFeaturedHomeDuels,
+  selectHomeCharts,
+  type ChartCandidate,
+} from '../src/lib/charts';
 
 function makeGame(
   id: string,
@@ -73,5 +78,94 @@ describe('selectHomeCharts', () => {
     ];
     const { risingTop } = selectHomeCharts(games, 5);
     expect(risingTop.map((g) => g.game.id)).toEqual(['valid']);
+  });
+});
+
+function makeDuel(
+  id: string,
+  contenders: Array<{ id: string; game_id?: string; embeddable?: boolean }>,
+): Duel {
+  return {
+    id,
+    title: { zh: id, en: id },
+    summary: { zh: id, en: id },
+    prompt_summary: { zh: id, en: id },
+    repo_url: 'https://github.com/example/repo',
+    author: 'tester',
+    date: '2026-12-30',
+    contenders: contenders.map((c, idx) => ({
+      id: c.id,
+      model: idx === 0 ? 'Claude Opus 5.6' : `GPT-6.${idx} Astra`,
+      title: { zh: c.id, en: c.id },
+      play_url: `https://example.com/${id}/${c.id}/`,
+      embeddable: c.embeddable ?? true,
+      game_id: c.game_id,
+    })),
+  };
+}
+
+describe('selectFeaturedHomeDuels', () => {
+  it('prioritizes blind-eligible game duels ahead of demo and non-blind duels', () => {
+    const duels = [
+      makeDuel('demo-blind-1', [
+        { id: 'a', game_id: 'd1', embeddable: true },
+        { id: 'b', game_id: 'd2', embeddable: true },
+      ]),
+      makeDuel('game-non-blind', [
+        { id: 'a', game_id: 'g1', embeddable: false },
+        { id: 'b', game_id: 'g2', embeddable: true },
+      ]),
+      makeDuel('game-blind-1', [
+        { id: 'a', game_id: 'g1', embeddable: true },
+        { id: 'b', game_id: 'g2', embeddable: true },
+      ]),
+      makeDuel('game-blind-2', [
+        { id: 'a', game_id: 'g3', embeddable: true },
+        { id: 'b', game_id: 'g4', embeddable: true },
+      ]),
+      makeDuel('demo-blind-2', [
+        { id: 'a', game_id: 'd3', embeddable: true },
+        { id: 'b', game_id: 'd4', embeddable: true },
+      ]),
+    ];
+    const kindByGameId = new Map<string, 'game' | 'demo'>([
+      ['d1', 'demo'],
+      ['d2', 'demo'],
+      ['d3', 'demo'],
+      ['d4', 'demo'],
+      ['g1', 'game'],
+      ['g2', 'game'],
+      ['g3', 'game'],
+      ['g4', 'game'],
+    ]);
+
+    expect(selectFeaturedHomeDuels(duels, kindByGameId, 3).map((d) => d.id)).toEqual([
+      'game-blind-1',
+      'game-blind-2',
+      'demo-blind-1',
+    ]);
+  });
+
+  it('backfills with non-blind duels if fewer than limit blind duels exist', () => {
+    const duels = [
+      makeDuel('non-blind-1', [
+        { id: 'a', game_id: 'g1', embeddable: false },
+        { id: 'b', game_id: 'g2', embeddable: false },
+      ]),
+      makeDuel('non-blind-2', [
+        { id: 'a', game_id: 'g3', embeddable: false },
+        { id: 'b', game_id: 'g4', embeddable: false },
+      ]),
+    ];
+    const kindByGameId = new Map<string, 'game' | 'demo'>([
+      ['g1', 'game'],
+      ['g2', 'game'],
+      ['g3', 'game'],
+      ['g4', 'game'],
+    ]);
+    expect(selectFeaturedHomeDuels(duels, kindByGameId, 3).map((d) => d.id)).toEqual([
+      'non-blind-1',
+      'non-blind-2',
+    ]);
   });
 });

@@ -1,3 +1,6 @@
+import type { Duel } from '@fable5/schema';
+import { isBlindDuelEligible } from './arena';
+
 export interface ChartCandidate {
   game: { id: string };
   popularScore: number;
@@ -42,4 +45,30 @@ export function selectHomeCharts<T extends ChartCandidate>(
   ].slice(0, limit);
 
   return { popularTop, risingTop };
+}
+
+export function selectFeaturedHomeDuels(
+  duels: readonly Duel[],
+  kindByGameId: ReadonlyMap<string, 'game' | 'demo'>,
+  limit = 3,
+): Duel[] {
+  const tier1: Duel[] = [];
+  const tier2: Duel[] = [];
+  const tier3: Duel[] = [];
+
+  for (const duel of duels) {
+    const blindEligible = isBlindDuelEligible(duel);
+    const hasPlayableGame = duel.contenders.some(
+      (c) => Boolean(c.game_id) && kindByGameId.get(c.game_id!) === 'game',
+    );
+    if (blindEligible && hasPlayableGame) {
+      tier1.push(duel);
+    } else if (blindEligible) {
+      tier2.push(duel);
+    } else {
+      tier3.push(duel);
+    }
+  }
+
+  return [...tier1, ...tier2, ...tier3].slice(0, limit);
 }
