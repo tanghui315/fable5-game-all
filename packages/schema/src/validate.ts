@@ -312,6 +312,12 @@ export async function validateData(options: ValidateOptions = {}): Promise<Valid
       if (!sponsor.url.startsWith('https://')) {
         addIssue(sponsorsFile, `sponsor "${sponsor.id}" url must use https://`);
       }
+      if (sponsor.localized_url?.en && !sponsor.localized_url.en.startsWith('https://')) {
+        addIssue(sponsorsFile, `sponsor "${sponsor.id}" localized_url.en must use https://`);
+      }
+      if (sponsor.localized_url?.zh && !sponsor.localized_url.zh.startsWith('https://')) {
+        addIssue(sponsorsFile, `sponsor "${sponsor.id}" localized_url.zh must use https://`);
+      }
     }
   }
 

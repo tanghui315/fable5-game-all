@@ -2260,6 +2260,38 @@ a.tool-stack-name:hover {
   font-size: var(--text-13);
 }
 
+.sponsor-slot--maker .sponsor-pill {
+  border-color: var(--signal);
+  color: var(--signal);
+}
+
+.prose + .sponsor-slot {
+  margin-top: var(--space-6);
+}
+
+.detail-maker-note {
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.detail-maker-note a {
+  color: var(--ink-bright);
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 2px;
+}
+
+.detail-maker-note a:hover {
+  color: var(--signal);
+  text-decoration-color: currentColor;
+}
+
 /* ---------- reduced motion ---------- */
 
 @media (prefers-reduced-motion: reduce) {

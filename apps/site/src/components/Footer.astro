@@ -10,6 +10,12 @@ import {
 } from '../lib/data';
 import { modelDisplayName } from '../lib/models.mjs';
 import {
+  VIBEASSET_BASE_URL,
+  VIBEASSET_PARTNER_ID,
+  buildPartnerHref,
+  buildPartnerTargetId,
+} from '../lib/partner';
+import {
   arenaPath,
   comparePath,
   duelsPath,
@@ -31,6 +37,11 @@ const rssPath = lang === 'zh' ? '/zh/rss.xml' : '/rss.xml';
 const rssAbsoluteUrl = `${SITE_URL}${rssPath}`;
 const models = qualifyingModels();
 const topCompare = modelComparisonPairs()[0] ?? null;
+const vibeAssetFooterHref = buildPartnerHref(VIBEASSET_BASE_URL, {
+  lang,
+  medium: 'footer',
+  campaign: 'sitewide',
+});
 ---
 
 <footer class="site-footer" data-pagefind-ignore>
@@ -56,6 +67,14 @@ const topCompare = modelComparisonPairs()[0] ?? null;
       <a href={rssPath}>{t(lang, 'footer.rss')}</a>
       <a href="/llms.txt">{t(lang, 'footer.llms')}</a>
       <a href={X_URL} target="_blank" rel="noopener noreferrer">{t(lang, 'common.x')}</a>
+      <a
+        href={vibeAssetFooterHref}
+        target="_blank"
+        rel="noopener"
+        data-partner-track={buildPartnerTargetId(VIBEASSET_PARTNER_ID, 'footer')}
+        data-partner-lang={lang}
+        >{t(lang, 'footer.vibeasset')}<span aria-hidden="true"> ↗</span></a
+      >
       <a class="footer-repo" href={GITHUB_REPO} rel="noopener noreferrer"
         >{t(lang, 'footer.repo')}<span aria-hidden="true"> ↗</span></a
       >
@@ -83,7 +102,28 @@ const topCompare = modelComparisonPairs()[0] ?? null;
 </footer>
 
 <script>
+  import { trackPartnerClick } from '../lib/analytics';
+
   const timers = new WeakMap<HTMLButtonElement, number>();
+
+  function handlePartnerEvent(event: MouseEvent): void {
+    if (event.type === 'auxclick' && event.button !== 1) return;
+    const targetEl =
+      event.target instanceof Element
+        ? event.target.closest<HTMLAnchorElement>('a[data-partner-track]')
+        : null;
+    if (!targetEl) return;
+    const raw = targetEl.dataset.partnerTrack ?? '';
+    const sep = raw.indexOf(':');
+    if (sep <= 0 || sep === raw.length - 1) return;
+    const partnerId = raw.slice(0, sep);
+    const placement = raw.slice(sep + 1);
+    const trackLang = targetEl.dataset.partnerLang === 'zh' ? 'zh' : 'en';
+    trackPartnerClick(partnerId, placement, trackLang);
+  }
+
+  document.addEventListener('click', handlePartnerEvent);
+  document.addEventListener('auxclick', handlePartnerEvent);
 
   async function copyRssUrl(text: string): Promise<boolean> {
     if (navigator.clipboard?.writeText) {

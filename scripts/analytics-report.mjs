@@ -145,6 +145,19 @@ function main() {
      LIMIT 20;`,
   );
 
+  const partnerClicks = queryD1(
+    wranglerBin,
+    `SELECT game_id AS target,
+            lang,
+            SUM(CASE WHEN day >= date('now', '-6 days') THEN count ELSE 0 END) AS clicks_7d,
+            SUM(CASE WHEN day >= date('now', '-29 days') THEN count ELSE 0 END) AS clicks_30d,
+            SUM(count) AS clicks_total
+     FROM game_daily
+     WHERE event = 'partner_click'
+     GROUP BY game_id, lang
+     ORDER BY clicks_total DESC, game_id ASC, lang ASC;`,
+  );
+
   console.log(`# Stub D1 Analytics Report (${new Date().toISOString()})`);
   printSection(
     'Top Played Games',
@@ -165,6 +178,11 @@ function main() {
     'Top Zero-Hit Searches (Last 30d)',
     ['query', 'lang', 'misses', 'searches', 'last_seen'],
     zeroHits.map((r) => [r.query, r.lang, r.misses, r.searches, r.last_seen]),
+  );
+  printSection(
+    'Partner Clicks',
+    ['target', 'lang', 'clicks_7d', 'clicks_30d', 'clicks_total'],
+    partnerClicks.map((r) => [r.target, r.lang, r.clicks_7d, r.clicks_30d, r.clicks_total]),
   );
 }
 

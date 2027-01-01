@@ -205,6 +205,32 @@ describe('Pages Functions analytics', () => {
     expect(calls).toHaveLength(1);
   });
 
+  it('records and deduplicates partner_click events and rejects invalid targets', async () => {
+    const { db, calls } = createMockDb();
+    const cache = createMemoryCache();
+    const now = new Date('2027-01-01T02:00:00Z');
+
+    for (const bad of ['vibeasset', 'BAD:TARGET', 'a:b c']) {
+      const res = await handleEventPost(
+        postReq({ event: 'partner_click', target: bad, lang: 'en' }),
+        { DB: db },
+        { cache, now },
+      );
+      expect(res.status).toBe(400);
+      expect(await res.text()).toBe('Invalid target');
+    }
+
+    const body = { event: 'partner_click', target: 'vibeasset:receipts', lang: 'zh' };
+    const first = await handleEventPost(postReq(body), { DB: db }, { cache, now });
+    const second = await handleEventPost(postReq(body), { DB: db }, { cache, now });
+
+    expect(first.status).toBe(204);
+    expect(second.status).toBe(204);
+    expect(calls).toHaveLength(1);
+    expect(calls[0]?.sql).toContain('INSERT INTO game_daily');
+    expect(calls[0]?.params).toEqual(['2027-01-01', 'vibeasset:receipts', 'partner_click', 'zh']);
+  });
+
   it('aggregates game_daily windows in handlePopularityGet without touching search_daily', async () => {
     const { db, calls } = createMockDb([
       {

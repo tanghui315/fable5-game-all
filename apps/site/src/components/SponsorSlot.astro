@@ -2,6 +2,7 @@
 import type { SponsorPlacement } from '@fable5/schema';
 import { t, type Lang } from '../i18n';
 import { activeSponsors } from '../lib/data';
+import { buildPartnerHref, buildPartnerTargetId } from '../lib/partner';
 
 interface Props {
   lang: Lang;
@@ -10,13 +11,27 @@ interface Props {
 
 const { lang, placement } = Astro.props;
 const sponsor = activeSponsors(placement)[0] ?? null;
+const isMaker = sponsor?.kind === 'maker';
+const label = isMaker ? t(lang, 'sponsor.makerLabel') : t(lang, 'sponsor.label');
+const href = sponsor
+  ? buildPartnerHref(sponsor.localized_url?.[lang] ?? sponsor.url, {
+      lang,
+      medium: isMaker ? 'maker_slot' : 'sponsor_slot',
+      campaign: placement,
+    })
+  : '';
+const rel = isMaker ? 'noopener' : 'sponsored noopener noreferrer';
 ---
 
 {
   sponsor && (
-    <aside class="sponsor-slot" aria-label={t(lang, 'sponsor.label')} data-pagefind-ignore>
+    <aside
+      class:list={['sponsor-slot', isMaker && 'sponsor-slot--maker']}
+      aria-label={label}
+      data-pagefind-ignore
+    >
       <div class="sponsor-copy">
-        <span class="sponsor-pill">{t(lang, 'sponsor.label')}</span>
+        <span class="sponsor-pill">{label}</span>
         <strong class="sponsor-name">{sponsor.name}</strong>
         <span class="sponsor-tagline">{sponsor.tagline[lang]}</span>
         {sponsor.disclosure?.[lang] && (
@@ -25,9 +40,11 @@ const sponsor = activeSponsors(placement)[0] ?? null;
       </div>
       <a
         class="btn btn-ghost sponsor-cta"
-        href={sponsor.url}
+        href={href}
         target="_blank"
-        rel="sponsored noopener noreferrer"
+        rel={rel}
+        data-partner-track={buildPartnerTargetId(sponsor.id, placement)}
+        data-partner-lang={lang}
       >
         {sponsor.cta[lang]}
       </a>

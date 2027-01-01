@@ -41,6 +41,13 @@ import {
   type Lang,
 } from '../i18n';
 import { buildArenaDuelHref, isBlindDuelEligible } from '../lib/arena';
+import {
+  VIBEASSET_BASE_URL,
+  VIBEASSET_PARTNER_ID,
+  buildPartnerHref,
+  buildPartnerTargetId,
+  isThreeDGameTags,
+} from '../lib/partner';
 import { modelDisplayName, modelShortName } from '../lib/models.mjs';
 import { buildGameSearchKeywords } from '../lib/search-keywords';
 import { gameJsonLd } from '../lib/seo';
@@ -82,6 +89,15 @@ const hasModelPage = qualifyingModelSet().has(game.model.name);
 const tagPages = qualifyingTagSet();
 const checkedAt = formatMonthDay(view.health?.checked_at, lang);
 const tags = game.tags;
+const showThreeDAssetNote = !isUnavailable && isThreeDGameTags(tags);
+const detailPartnerHref = showThreeDAssetNote
+  ? buildPartnerHref(VIBEASSET_BASE_URL, {
+      lang,
+      medium: 'detail_receipt',
+      campaign: '3d_game',
+      content: game.slug,
+    })
+  : null;
 const homeHref = localePath(lang, '/');
 const tagHref = (tag: string) =>
   tagPages.has(tag)
@@ -453,6 +469,24 @@ const playsSummary =
               copied: t(lang, 'receiptShare.copied'),
             }}
           />
+        )
+      }
+      {
+        detailPartnerHref && (
+          <p class="detail-maker-note" data-pagefind-ignore>
+            {t(lang, 'detail.makerNoteBefore')}
+            <a
+              href={detailPartnerHref}
+              target="_blank"
+              rel="noopener"
+              data-partner-track={buildPartnerTargetId(VIBEASSET_PARTNER_ID, 'detail_receipt')}
+              data-partner-lang={lang}
+            >
+              {t(lang, 'detail.makerNoteLink')}
+              <span aria-hidden="true"> ↗</span>
+            </a>
+            {t(lang, 'detail.makerNoteAfter')}
+          </p>
         )
       }
       {!isUnavailable && <BadgeCard lang={lang} slug={game.slug} />}

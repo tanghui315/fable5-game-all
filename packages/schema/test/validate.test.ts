@@ -254,6 +254,9 @@ describe('validateData', () => {
   tagline: { zh: 描述, en: Tagline }
   cta: { zh: 访问, en: Visit }
   url: https://secure.example.com/
+  localized_url:
+    en: https://secure.example.com/en
+    zh: http://insecure.example.com/zh
 `,
       );
       const result = await validateData({ rootDir: root });
@@ -261,6 +264,7 @@ describe('validateData', () => {
       expect(result.ok).toBe(false);
       expect(text).toContain('duplicate sponsor id "my-sponsor"');
       expect(text).toContain('must use https://');
+      expect(text).toContain('localized_url.zh must use https://');
     });
   });
 

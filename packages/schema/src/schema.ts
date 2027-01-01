@@ -189,17 +189,28 @@ export const DuelSchema = z
 
 export const DuelsFileSchema = z.array(DuelSchema);
 
-export const SponsorPlacementSchema = z.enum(['home', 'receipts', 'duels']);
+export const SponsorPlacementSchema = z.enum(['home', 'receipts', 'duels', 'submit', 'tag_3d']);
+
+export const SponsorKindSchema = z.enum(['sponsor', 'maker']);
+
+export const LocalizedUrlSchema = z
+  .object({
+    en: z.string().url(),
+    zh: z.string().url(),
+  })
+  .strict();
 
 export const SponsorSchema = z
   .object({
     id: z.string().regex(SLUG_PATTERN, 'must be kebab-case (a-z0-9 and single dashes)'),
     active: z.boolean().default(false),
+    kind: SponsorKindSchema.default('sponsor'),
     placement: z.array(SponsorPlacementSchema).min(1),
     name: z.string().min(1),
     tagline: LocalizedTextSchema,
     cta: LocalizedTextSchema,
     url: z.string().url(),
+    localized_url: LocalizedUrlSchema.optional(),
     disclosure: LocalizedTextSchema.optional(),
   })
   .strict();
@@ -276,6 +287,7 @@ export type DuelContender = z.infer<typeof DuelContenderSchema>;
 export type Duel = z.infer<typeof DuelSchema>;
 export type DuelsFile = z.infer<typeof DuelsFileSchema>;
 export type SponsorPlacement = z.infer<typeof SponsorPlacementSchema>;
+export type SponsorKind = z.infer<typeof SponsorKindSchema>;
 export type Sponsor = z.infer<typeof SponsorSchema>;
 export type SponsorsFile = z.infer<typeof SponsorsFileSchema>;
 export type RepoRecord = z.infer<typeof RepoRecordSchema>;

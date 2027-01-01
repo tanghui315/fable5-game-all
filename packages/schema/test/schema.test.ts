@@ -235,6 +235,27 @@ source: { discovered_by: manual, discovered_at: 2026-11-15 }
   url: https://example.com/
 `);
     expect(sponsors[0]?.active).toBe(true);
+    expect(sponsors[0]?.kind).toBe('sponsor');
     expect(sponsors[0]?.placement).toEqual(['home', 'duels']);
+
+    const makers = parseSponsorsYaml(`
+- id: sample-maker
+  active: true
+  kind: maker
+  placement: [receipts, submit, tag_3d]
+  name: Maker Tool
+  tagline: { zh: 工具说明, en: Tool tagline }
+  cta: { zh: 打开, en: Open }
+  url: https://example.com/tool
+  localized_url:
+    en: https://example.com/tool
+    zh: https://example.com/tool?lang=zh-CN
+`);
+    expect(makers[0]?.kind).toBe('maker');
+    expect(makers[0]?.placement).toEqual(['receipts', 'submit', 'tag_3d']);
+    expect(makers[0]?.localized_url).toEqual({
+      en: 'https://example.com/tool',
+      zh: 'https://example.com/tool?lang=zh-CN',
+    });
   });
 });

@@ -53,3 +53,12 @@ export function trackSearch(query: string, hits: number, lang: Lang): void {
   if (!claimSessionOnce(`stub:ev:search:${lang}:${normalized}`)) return;
   postEvent({ event: 'search', query: normalized, hits: Math.max(0, Math.trunc(hits)), lang });
 }
+
+export function trackPartnerClick(partnerId: string, placement: string, lang: Lang): void {
+  const cleanPartner = partnerId.trim().toLowerCase();
+  const cleanPlacement = placement.trim().toLowerCase();
+  if (!cleanPartner || !cleanPlacement) return;
+  const target = `${cleanPartner}:${cleanPlacement}`;
+  if (!claimSessionOnce(`stub:ev:partner_click:${lang}:${target}`)) return;
+  postEvent({ event: 'partner_click', target, lang });
+}

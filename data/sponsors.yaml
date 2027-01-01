@@ -17,4 +17,21 @@
 #     zh: 赞助合作伙伴 · 编辑独立收录，不影响排行与评测
 #     en: Sponsor · Curatorial decisions remain independent
 
-[]
+- id: vibeasset
+  active: true
+  kind: maker
+  placement: [receipts, submit, tag_3d]
+  name: VibeAsset
+  tagline:
+    zh: 给 Claude Code / Codex / Cursor 装上 25 工具 MCP，直接为 Three.js 游戏生成 6-Gate QA 校验的 .glb 道具、绑骨角色与可碎裂资产（失败 0 扣费）。
+    en: Give Claude Code, Codex, or Cursor a 25-tool MCP to generate 6-gate QA-verified .glb props, rigged characters & destructible assets for Three.js (0 charge on fail).
+  cta:
+    zh: 查看 Three.js 接入 ↗
+    en: Three.js & MCP guide ↗
+  url: https://vibeasset.dev/threejs-3d-assets
+  localized_url:
+    en: https://vibeasset.dev/threejs-3d-assets
+    zh: https://vibeasset.dev/threejs-3d-assets?lang=zh-CN
+  disclosure:
+    zh: 由 StubHall 同一作者打造的独立 3D 工具 · 不影响任何收录与榜单排行
+    en: Independent 3D tool built by the maker of Stub · Never affects listings or rankings

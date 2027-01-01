@@ -44,6 +44,7 @@ export const zh: Record<MessageKey, string> = {
   'footer.comparisons': '模型横评对比',
   'footer.llms': 'llms.txt',
   'footer.sponsor': '赞助与合作',
+  'footer.vibeasset': 'VibeAsset 3D 工具',
   'footer.submit': '提交游戏',
   'footer.takedown': '申请下架',
   'footer.form': '投稿表单',
@@ -493,6 +494,11 @@ export const zh: Record<MessageKey, string> = {
     '每款入库作品均经过链接可用性校验，并标注 L1（作者自述）、L2（仓库代码/提交模型签名）或 L3（公开完整 Prompt、轮数与费用日志）证据等级。',
 
   'sponsor.label': '赞助伙伴',
+  'sponsor.makerLabel': '姊妹工具',
+
+  'detail.makerNoteBefore': '在做类似 3D 网页游戏？试试同作者的 ',
+  'detail.makerNoteLink': 'VibeAsset Three.js MCP',
+  'detail.makerNoteAfter': '（6-Gate QA 校验 .glb、自动绑骨与可碎裂道具，失败 0 扣费）。',
 
   'submit.title': '提交游戏',
   'submit.description': '通过 GitHub Issue 向票根提交用 AI 模型生成的网页游戏。',

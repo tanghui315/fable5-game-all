@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GameCard from '../components/GameCard.astro';
 import FilterBar from '../components/FilterBar';
+import SponsorSlot from '../components/SponsorSlot.astro';
 import {
   SITE_URL,
   duelsForModel,
@@ -33,6 +34,7 @@ import {
   type Lang,
 } from '../i18n';
 import { buildArenaDuelHref, isBlindDuelEligible } from '../lib/arena';
+import { isThreeDCollectionTag } from '../lib/partner';
 import { collectionJsonLd, type FaqEntry } from '../lib/seo';
 
 interface Props {
@@ -78,6 +80,7 @@ const modelBlindLabel =
   kind === 'model'
     ? t(lang, 'collection.blindVoteCta', { model: modelShortName(value) })
     : '';
+const showThreeDMakerSlot = kind === 'tag' && isThreeDCollectionTag(value);
 const peerModels =
   kind === 'model' ? qualifyingModels().filter((entry) => entry.model !== value) : [];
 const asOfDate = latestPublishedDate(games) ?? new Date().toISOString().slice(0, 10);
@@ -351,6 +354,8 @@ const homeHref = localePath(lang, '/');
       {games.map((view) => <GameCard view={view} lang={lang} />)}
     </div>
   </section>
+
+  {showThreeDMakerSlot && <SponsorSlot lang={lang} placement="tag_3d" />}
 
   {
     featuredModelDuels.length > 0 && (

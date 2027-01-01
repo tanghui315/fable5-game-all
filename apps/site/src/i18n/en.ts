@@ -42,6 +42,7 @@ export const en = {
   'footer.comparisons': 'Model comparisons',
   'footer.llms': 'llms.txt',
   'footer.sponsor': 'Sponsor & Jams',
+  'footer.vibeasset': 'VibeAsset 3D',
   'footer.submit': 'Submit a game',
   'footer.takedown': 'Request removal',
   'footer.form': 'Submission form',
@@ -502,6 +503,12 @@ export const en = {
     'Every listed build is verified live and labeled L1 (author statement), L2 (repo/commit model trace), or L3 (public original prompt, turns, duration, or API cost).',
 
   'sponsor.label': 'Sponsor',
+  'sponsor.makerLabel': "Maker's Tool",
+
+  'detail.makerNoteBefore': 'Building a 3D web game? Try ',
+  'detail.makerNoteLink': 'VibeAsset Three.js MCP',
+  'detail.makerNoteAfter':
+    ' by the maker of Stub (QA-verified .glb, auto-rig & fracture, 0 charge on fail).',
 
   'submit.title': 'Submit a game',
   'submit.description':

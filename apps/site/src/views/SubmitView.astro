@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import SponsorSlot from '../components/SponsorSlot.astro';
 import { GITHUB_REPO, SUBMIT_URL } from '../lib/data';
 import { localePath, t, type Lang } from '../i18n';
 
@@ -34,4 +35,5 @@ const { lang } = Astro.props;
       >{t(lang, 'submit.repoAfter')}
     </p>
   </div>
+  <SponsorSlot lang={lang} placement="submit" />
 </BaseLayout>
