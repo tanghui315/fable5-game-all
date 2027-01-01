@@ -5,11 +5,11 @@ import {
   appendFeedBatch,
   buildInitialFeedQueue,
   buildPlayDeepLink,
-  shuffleItemToPlayFeedItem,
+  loadPlayFeedPool,
   type FeedFilter,
   type PlayFeedItem,
 } from '../lib/play-feed';
-import { loadShufflePool, readPlayedIds, recordPlayedId } from '../lib/shuffle';
+import { readPlayedIds, recordPlayedId } from '../lib/shuffle';
 
 export interface PlayFeedStrings {
   title: string;
@@ -36,6 +36,10 @@ export interface PlayFeedStrings {
   keysHint: string;
   receiptTurns: string;
   receiptDuration: string;
+  factModel: string;
+  factAuthor: string;
+  factReceipt: string;
+  plays7d: string;
   by: string;
   endNote: string;
   restart: string;
@@ -147,6 +151,8 @@ export default function PlayFeed({
   const exhaustedRef = useRef(false);
   const activeStageRef = useRef<HTMLDivElement | null>(null);
   const copiedTimerRef = useRef<number | null>(null);
+  const scrollTimerRef = useRef<number | null>(null);
+  const pendingVotesRef = useRef<Set<string>>(new Set());
   const programmaticScrollRef = useRef(false);
   const initStartedRef = useRef(false);
 
@@ -215,15 +221,18 @@ export default function PlayFeed({
       maybeAppendMore(clamped);
 
       if (!scroller) return;
+      scroller.classList.remove('is-playing');
       const slide = scroller.querySelector<HTMLElement>(`[data-feed-index="${clamped}"]`);
       if (!slide) return;
       programmaticScrollRef.current = true;
+      if (scrollTimerRef.current !== null) window.clearTimeout(scrollTimerRef.current);
       slide.scrollIntoView({
         block: 'start',
         behavior: reducedMotion ? 'auto' : 'smooth',
       });
-      window.setTimeout(() => {
+      scrollTimerRef.current = window.setTimeout(() => {
         programmaticScrollRef.current = false;
+        scrollTimerRef.current = null;
       }, reducedMotion ? 40 : 420);
     },
     [maybeAppendMore, reducedMotion, stopPlaying, syncUrlToItem],
@@ -248,19 +257,19 @@ export default function PlayFeed({
       const startSlug = params.get('g')?.trim() || undefined;
       const defaultFilter: FeedFilter = !startSlug && isCoarse ? 'mobile' : 'all';
 
-      void loadShufflePool().then((rawPool) => {
-        const normalized = rawPool
-          .map(shuffleItemToPlayFeedItem)
-          .filter((item): item is PlayFeedItem => item !== null);
-        if (normalized.length === 0) return;
-        poolRef.current = normalized;
+      void loadPlayFeedPool().then((rawPool) => {
+        if (rawPool.length === 0) return;
+        poolRef.current = rawPool;
 
-        const needsRebuild =
-          Boolean(startSlug && initialItems[0]?.slug !== startSlug) ||
-          defaultFilter === 'mobile';
+        const hasExplicitStart = Boolean(startSlug && initialItems[0]?.slug !== startSlug);
+        const canAutoMobile =
+          defaultFilter === 'mobile' &&
+          activeIndexRef.current === 0 &&
+          activePlayIdRef.current === null &&
+          filterRef.current === 'all';
 
-        if (needsRebuild) {
-          const rebuilt = buildInitialFeedQueue(normalized, {
+        if (hasExplicitStart || canAutoMobile) {
+          const rebuilt = buildInitialFeedQueue(rawPool, {
             startSlug,
             filter: defaultFilter,
             visitedIds: readPlayedIds(),
@@ -276,7 +285,8 @@ export default function PlayFeed({
             return;
           }
         }
-        syncUrlToItem(itemsRef.current[0]);
+        maybeAppendMore(activeIndexRef.current);
+        syncUrlToItem(itemsRef.current[activeIndexRef.current]);
       });
     }
 
@@ -284,11 +294,12 @@ export default function PlayFeed({
       motionMq.removeEventListener?.('change', onMotionChange);
       coarseMq.removeEventListener?.('change', onCoarseChange);
       if (copiedTimerRef.current !== null) window.clearTimeout(copiedTimerRef.current);
+      if (scrollTimerRef.current !== null) window.clearTimeout(scrollTimerRef.current);
       if (document.fullscreenElement) {
         void document.exitFullscreen().catch(() => {});
       }
     };
-  }, [initialItems, syncUrlToItem]);
+  }, [initialItems, maybeAppendMore, syncUrlToItem]);
 
   // Synchronize active slide using native scrollsnapchange with IntersectionObserver fallback.
   useEffect(() => {
@@ -450,8 +461,9 @@ export default function PlayFeed({
   const handleUpvote = async (item: PlayFeedItem) => {
     const gameId = item.id;
     const already = Boolean(votedIds[gameId]) || readUpvotedFlag(gameId);
-    if (already) return;
+    if (already || pendingVotesRef.current.has(gameId)) return;
 
+    pendingVotesRef.current.add(gameId);
     const currentCount = voteCounts[gameId] ?? item.upvotes;
     setVotedIds((prev) => ({ ...prev, [gameId]: true }));
     setVoteCounts((prev) => ({ ...prev, [gameId]: currentCount + 1 }));
@@ -471,6 +483,8 @@ export default function PlayFeed({
       }
     } catch {
       // Optimistic count stays visible.
+    } finally {
+      pendingVotesRef.current.delete(gameId);
     }
   };
 
@@ -530,7 +544,17 @@ export default function PlayFeed({
               {strings.filterMobile} <span className="play-filter-count">{totalMobile}</span>
             </button>
           </div>
-          <a className="play-lang-link" href={currentLangHref}>
+          <a
+            className="play-lang-link"
+            href={currentLangHref}
+            onClick={() => {
+              try {
+                window.localStorage.setItem('stub.lang', lang === 'en' ? 'zh' : 'en');
+              } catch {
+                // Ignore private-mode storage errors.
+              }
+            }}
+          >
             {strings.langToggleLabel}
           </a>
         </div>
@@ -573,7 +597,7 @@ export default function PlayFeed({
           return (
             <section
               key={item.id}
-              className="play-slide"
+              className={`play-slide${isPlayingThis ? ' is-playing' : ''}`}
               data-feed-slide
               data-feed-index={index}
               data-feed-slug={item.slug}
@@ -595,7 +619,7 @@ export default function PlayFeed({
                           <div className="play-playing-actions">
                             <button
                               type="button"
-                              className="play-bar-btn"
+                              className="play-bar-btn play-bar-btn-fullscreen"
                               onClick={handleFullscreen}
                               aria-label={strings.fullscreen}
                             >
@@ -706,7 +730,7 @@ export default function PlayFeed({
                             <span className="play-pill is-subtle">{item.evidence}</span>
                             {item.plays7d > 0 && (
                               <span className="play-pill is-subtle">
-                                {item.plays7d} / 7d
+                                {formatText(strings.plays7d, { count: item.plays7d })}
                               </span>
                             )}
                           </div>
@@ -739,18 +763,18 @@ export default function PlayFeed({
                         {summary && <p className="play-info-summary">{summary}</p>}
                         <dl className="play-info-facts">
                           <div>
-                            <dt>Model</dt>
+                            <dt>{strings.factModel}</dt>
                             <dd>{modelShortName(item.model)} ({item.evidence})</dd>
                           </div>
                           {item.author && (
                             <div>
-                              <dt>Author</dt>
+                              <dt>{strings.factAuthor}</dt>
                               <dd>{item.author}</dd>
                             </div>
                           )}
                           {receiptBits.length > 0 && (
                             <div>
-                              <dt>Receipt</dt>
+                              <dt>{strings.factReceipt}</dt>
                               <dd>{receiptBits.join(' · ')}</dd>
                             </div>
                           )}

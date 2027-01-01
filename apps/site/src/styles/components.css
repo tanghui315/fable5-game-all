@@ -2651,8 +2651,8 @@ body.is-immersive {
 }
 
 .play-slide {
-  block-size: calc(100vh - 54px);
-  block-size: calc(100dvh - var(--play-topbar-h));
+  block-size: 100%;
+  min-block-size: 100%;
   scroll-snap-align: start;
   scroll-snap-stop: always;
   display: flex;
@@ -3182,6 +3182,14 @@ body.is-immersive {
   .play-playing-bar {
     flex-wrap: wrap;
     padding: 6px 10px;
+  }
+
+  .play-slide.is-playing .play-rail {
+    display: none;
+  }
+
+  .play-bar-btn-fullscreen {
+    display: none;
   }
 }
 

@@ -418,7 +418,7 @@ export default function feedsIntegration() {
           return existsSync(path.join(dataRoot, clean)) ? `/${clean}` : fallback;
         };
 
-        const shuffleItems = listed
+        const playFeedItems = listed
           .filter(
             (game) =>
               game.play.embeddable !== false &&
@@ -471,9 +471,25 @@ export default function feedsIntegration() {
           )
           .map(({ _date, ...item }) => item);
 
+        const shuffleItems = playFeedItems.map((item) => ({
+          id: item.id,
+          slug: item.slug,
+          kind: item.kind,
+          title: item.title,
+          model: item.model,
+          genre: item.genre,
+          mobile: item.mobile,
+          score: item.score,
+          hasPreview: item.hasPreview,
+        }));
+
         writeFileSync(
           path.join(outDir, 'shuffle.json'),
           JSON.stringify({ generated_at: generatedAt, items: shuffleItems }),
+        );
+        writeFileSync(
+          path.join(outDir, 'play-feed.json'),
+          JSON.stringify({ generated_at: generatedAt, items: playFeedItems }),
         );
 
         writeFileSync(path.join(outDir, 'rss.xml'), buildRss('en', listed, authorMap));
@@ -482,7 +498,7 @@ export default function feedsIntegration() {
         writeFileSync(path.join(zhDir, 'rss.xml'), buildRss('zh', listed, authorMap));
 
         logger.info(
-          `feeds: wrote llms.txt, llms-full.txt, catalog.json, shuffle.json, and RSS (${listed.length} games, ${shuffleItems.length} shuffleable)`,
+          `feeds: wrote llms.txt, llms-full.txt, catalog.json, shuffle.json, play-feed.json, and RSS (${listed.length} games, ${shuffleItems.length} shuffleable)`,
         );
       },
     },

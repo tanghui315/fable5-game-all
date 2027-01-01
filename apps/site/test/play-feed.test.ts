@@ -99,6 +99,27 @@ describe('play feed helpers', () => {
     expect(queue.some((item) => item.id === 'prev-0')).toBe(false);
   });
 
+  it('always opens on an animated preview item when no startSlug is specified', () => {
+    const pool = [
+      makeItem('hot-static-1', { score: 5000, previewUrl: null, hasPreview: false }),
+      makeItem('hot-static-2', { score: 4000, previewUrl: null, hasPreview: false }),
+      makeItem('cold-preview', {
+        score: 1,
+        previewUrl: '/media/cold-preview/preview.webp',
+        hasPreview: true,
+      }),
+    ];
+    for (const seed of [1, 7, 42, 99, 20270101]) {
+      const queue = buildInitialFeedQueue(pool, {
+        initialSize: 3,
+        random: createSeededRandom(seed),
+      });
+      expect(queue[0]?.slug).toBe('cold-preview');
+      expect(Boolean(queue[0]?.previewUrl)).toBe(true);
+      expect(queue).toHaveLength(3);
+    }
+  });
+
   it('appends unseen items and returns [] when pool is exhausted', () => {
     const pool = [
       makeItem('a'),

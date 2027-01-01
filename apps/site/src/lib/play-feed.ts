@@ -1,7 +1,13 @@
 import type { GameView } from './data';
-import type { ShuffleItem, ShuffleItemReceipt } from './shuffle';
 
 export type FeedFilter = 'all' | 'mobile';
+
+export interface PlayFeedReceipt {
+  tool?: string | undefined;
+  turns?: number | undefined;
+  durationMin?: number | undefined;
+  costUsd?: number | undefined;
+}
 
 export interface PlayFeedItem {
   id: string;
@@ -28,7 +34,7 @@ export interface PlayFeedItem {
   upvotes: number;
   plays7d: number;
   evidence: 'L1' | 'L2' | 'L3';
-  receipt: ShuffleItemReceipt | null;
+  receipt: PlayFeedReceipt | null;
 }
 
 export interface BuildInitialFeedOptions {
@@ -99,29 +105,30 @@ export function gameViewToPlayFeedItem(view: GameView): PlayFeedItem {
   };
 }
 
-export function shuffleItemToPlayFeedItem(item: ShuffleItem): PlayFeedItem | null {
-  if (!item.playUrl) return null;
-  return {
-    id: item.id,
-    slug: item.slug,
-    kind: item.kind,
-    title: item.title,
-    summary: item.summary ?? { en: '', zh: '' },
-    model: item.model,
-    genre: item.genre,
-    mobile: item.mobile,
-    controls: item.controls ?? (item.mobile ? ['touch'] : []),
-    score: item.score,
-    hasPreview: item.hasPreview || Boolean(item.previewUrl),
-    playUrl: item.playUrl,
-    coverUrl: item.coverUrl ?? '/cover-placeholder.svg',
-    previewUrl: item.previewUrl ?? null,
-    author: item.author ?? '',
-    upvotes: item.upvotes ?? 0,
-    plays7d: item.plays7d ?? 0,
-    evidence: item.evidence ?? 'L1',
-    receipt: item.receipt ?? null,
-  };
+let cachedPlayFeedPromise: Promise<PlayFeedItem[]> | null = null;
+
+export function loadPlayFeedPool(): Promise<PlayFeedItem[]> {
+  if (typeof window === 'undefined' || typeof fetch !== 'function') {
+    return Promise.resolve([]);
+  }
+  if (cachedPlayFeedPromise) return cachedPlayFeedPromise;
+
+  const promise = fetch('/play-feed.json', { priority: 'low' } as RequestInit)
+    .then((res) => (res.ok ? res.json() : null))
+    .then((data: { items?: unknown } | null) => {
+      if (data && Array.isArray(data.items)) {
+        return data.items as PlayFeedItem[];
+      }
+      cachedPlayFeedPromise = null;
+      return [];
+    })
+    .catch(() => {
+      cachedPlayFeedPromise = null;
+      return [];
+    });
+
+  cachedPlayFeedPromise = promise;
+  return promise;
 }
 
 function itemWeight(item: PlayFeedItem): number {
@@ -196,14 +203,30 @@ export function buildInitialFeedQueue(
   const eligible = pool.filter(
     (item) => !usedIds.has(item.id) && (filter === 'mobile' ? item.mobile : true),
   );
-  const unvisited = visited.size > 0 ? eligible.filter((item) => !visited.has(item.id)) : eligible;
-  const visitedPool =
+  let unvisited = visited.size > 0 ? eligible.filter((item) => !visited.has(item.id)) : eligible;
+  let visitedPool =
     visited.size > 0 ? eligible.filter((item) => visited.has(item.id)) : [];
 
+  if (!opts.startSlug) {
+    const previewUnvisited = unvisited.filter((item) => Boolean(item.previewUrl));
+    const previewVisited = visitedPool.filter((item) => Boolean(item.previewUrl));
+    const previewCandidates = previewUnvisited.length > 0 ? previewUnvisited : previewVisited;
+    if (previewCandidates.length > 0) {
+      const idx = weightedPickIndex(previewCandidates.map(itemWeight), random);
+      const opening = previewCandidates[idx]!;
+      result.push(opening);
+      usedIds.add(opening.id);
+      unvisited = unvisited.filter((item) => !usedIds.has(item.id));
+      visitedPool = visitedPool.filter((item) => !usedIds.has(item.id));
+    }
+  }
+
   const need = initialSize - result.length;
-  const last = result[result.length - 1];
-  const firstBatch = pickDiverseSequence(unvisited, need, random, last?.author, last?.genre);
-  result.push(...firstBatch);
+  if (need > 0) {
+    const last = result[result.length - 1];
+    const firstBatch = pickDiverseSequence(unvisited, need, random, last?.author, last?.genre);
+    result.push(...firstBatch);
+  }
 
   if (result.length < initialSize && visitedPool.length > 0) {
     const tail = result[result.length - 1];

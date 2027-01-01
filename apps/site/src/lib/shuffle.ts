@@ -1,12 +1,5 @@
 export type Lang = 'en' | 'zh';
 
-export interface ShuffleItemReceipt {
-  tool?: string | undefined;
-  turns?: number | undefined;
-  durationMin?: number | undefined;
-  costUsd?: number | undefined;
-}
-
 export interface ShuffleItem {
   id: string;
   slug: string;
@@ -20,19 +13,6 @@ export interface ShuffleItem {
   mobile: boolean;
   score: number;
   hasPreview: boolean;
-  summary?: {
-    en: string;
-    zh: string;
-  };
-  playUrl?: string;
-  coverUrl?: string;
-  previewUrl?: string | null;
-  author?: string;
-  controls?: string[];
-  upvotes?: number;
-  plays7d?: number;
-  evidence?: 'L1' | 'L2' | 'L3';
-  receipt?: ShuffleItemReceipt | null;
 }
 
 export interface PickShuffleOptions {
