@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:53:56.418Z",
+  "updated_at": "2027-01-01T13:01:21.050Z",
   "games": {
     "0xcardie--opus-5-6-submarine--web": {
       "plays_7d": 1,
@@ -450,6 +450,12 @@
       "plays_total": 3,
       "upvotes_total": 1
     },
+    "collatzy--game--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
+    },
     "constechdev--kurogane--web": {
       "plays_7d": 7,
       "plays_prev_7d": 0,
@@ -871,10 +877,10 @@
       "plays_total": 4
     },
     "gerardreyes--devils-corner-marilaque--web": {
-      "plays_7d": 17,
+      "plays_7d": 19,
       "plays_prev_7d": 0,
-      "plays_30d": 17,
-      "plays_total": 17
+      "plays_30d": 19,
+      "plays_total": 19
     },
     "gerardreyes--kamote-express--web": {
       "plays_7d": 1,
@@ -937,10 +943,10 @@
       "plays_total": 3
     },
     "helperpravin-ship-it--kai-po-che--web": {
-      "plays_7d": 1,
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 1,
-      "plays_total": 1
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "hiteshldt--nine-lives-fm--web": {
       "plays_7d": 2,
@@ -1337,10 +1343,11 @@
       "plays_total": 2
     },
     "loreandlag--rift-downhill--web": {
-      "plays_7d": 22,
+      "plays_7d": 24,
       "plays_prev_7d": 0,
-      "plays_30d": 22,
-      "plays_total": 22
+      "plays_30d": 24,
+      "plays_total": 24,
+      "upvotes_total": 1
     },
     "luckeyfaraday--observable-universe--web": {
       "plays_7d": 5,
@@ -1501,11 +1508,17 @@
       "plays_30d": 1,
       "plays_total": 1
     },
-    "mr-igor-sanz--table-wars--web": {
+    "mouramax--threejs-samples--violin-workshop": {
       "plays_7d": 1,
       "plays_prev_7d": 0,
       "plays_30d": 1,
       "plays_total": 1
+    },
+    "mr-igor-sanz--table-wars--web": {
+      "plays_7d": 2,
+      "plays_prev_7d": 0,
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "mrandy--fjord-city--web": {
       "plays_7d": 4,
@@ -1849,10 +1862,10 @@
       "upvotes_total": 1
     },
     "rishabhjaiz--indiranagar-on-a-yulu--web": {
-      "plays_7d": 1,
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 1,
-      "plays_total": 1
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "robinduckett--boo-mas--boo-mas": {
       "plays_7d": 0,
@@ -1941,10 +1954,10 @@
       "plays_total": 4
     },
     "sanju3014--sanjay-city-life-2027--web": {
-      "plays_7d": 3,
+      "plays_7d": 5,
       "plays_prev_7d": 0,
-      "plays_30d": 3,
-      "plays_total": 3,
+      "plays_30d": 5,
+      "plays_total": 5,
       "upvotes_total": 1
     },
     "sashatchersunov6-rgb--lisenok-game--web": {
@@ -1996,10 +2009,10 @@
       "plays_total": 1
     },
     "shioa2006-game--finn-the-word-mage--web": {
-      "plays_7d": 3,
+      "plays_7d": 4,
       "plays_prev_7d": 0,
-      "plays_30d": 3,
-      "plays_total": 3,
+      "plays_30d": 4,
+      "plays_total": 4,
       "upvotes_total": 1
     },
     "shioa2006-game--one-prompt-worlds--game2": {
@@ -2167,10 +2180,10 @@
       "plays_total": 3
     },
     "suriadesign--descenso--web": {
-      "plays_7d": 11,
+      "plays_7d": 12,
       "plays_prev_7d": 0,
-      "plays_30d": 11,
-      "plays_total": 11
+      "plays_30d": 12,
+      "plays_total": 12
     },
     "swagatamsarkar--cricket-game--web": {
       "plays_7d": 0,
@@ -2331,11 +2344,11 @@
       "plays_total": 1
     },
     "tomcerdeira--trapitos--web": {
-      "plays_7d": 5,
+      "plays_7d": 7,
       "plays_prev_7d": 1,
-      "plays_30d": 6,
-      "plays_total": 6,
-      "upvotes_total": 1
+      "plays_30d": 8,
+      "plays_total": 8,
+      "upvotes_total": 2
     },
     "toxicode--image-to-world--web": {
       "plays_7d": 1,
@@ -2487,10 +2500,10 @@
       "plays_total": 5
     },
     "xzmzm--rolly-game--opus-5-6": {
-      "plays_7d": 36,
+      "plays_7d": 37,
       "plays_prev_7d": 3,
-      "plays_30d": 39,
-      "plays_total": 39,
+      "plays_30d": 40,
+      "plays_total": 40,
       "upvotes_total": 1
     },
     "yahgoo--cold-orbit-dawnline--web": {
@@ -2548,10 +2561,10 @@
       "plays_total": 4
     },
     "zhenzhenliu-propel--midnight-shift--web": {
-      "plays_7d": 8,
+      "plays_7d": 9,
       "plays_prev_7d": 10,
-      "plays_30d": 22,
-      "plays_total": 22
+      "plays_30d": 23,
+      "plays_total": 23
     },
     "zhenzhenliu-propel--neon-kaido--web": {
       "plays_7d": 0,
