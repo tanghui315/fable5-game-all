@@ -10,6 +10,7 @@ import {
   allDuels,
   cardMeta,
   duelsForGame,
+  formatCount,
   gameSummary,
   heroSlides,
   gameTitle,
@@ -19,6 +20,7 @@ import {
   qualifyingTags,
 } from '../lib/data';
 import { buildFilterStrings, buildModelFacets, buildTagFacets } from '../lib/filter-facets';
+import { selectHomeCharts } from '../lib/charts';
 import { modelDisplayName, modelShortName } from '../lib/models.mjs';
 import {
   arenaPath,
@@ -76,22 +78,29 @@ const modelFacets = buildModelFacets(games);
 const tagFacets = buildTagFacets(games, lang, tagLabel);
 const hasPopular = games.some((view) => view.popularScore > 0);
 const hasRising = games.some((view) => view.risingScore > 0);
-const popularTop = [...games]
-  .filter((view) => (view.popularity?.plays_7d ?? 0) >= 1)
-  .sort(
-    (a, b) =>
-      b.popularScore - a.popularScore ||
-      (b.popularity?.plays_7d ?? 0) - (a.popularity?.plays_7d ?? 0),
-  )
-  .slice(0, 5);
-const risingTop = [...games]
-  .filter((view) => view.risingScore > 0 && (view.popularity?.plays_7d ?? 0) >= 2)
-  .sort(
-    (a, b) =>
-      b.risingScore - a.risingScore ||
-      (b.popularity?.plays_7d ?? 0) - (a.popularity?.plays_7d ?? 0),
-  )
-  .slice(0, 5);
+const { popularTop, risingTop } = selectHomeCharts(games, 5);
+const chartTabs = [
+  ...(popularTop.length > 0
+    ? [
+        {
+          id: 'popular' as const,
+          label: t(lang, 'home.trendingPopular'),
+          href: `${localePath(lang, '/')}?sort=popular`,
+          items: popularTop,
+        },
+      ]
+    : []),
+  ...(risingTop.length > 0
+    ? [
+        {
+          id: 'rising' as const,
+          label: t(lang, 'home.trendingRising'),
+          href: `${localePath(lang, '/')}?sort=rising`,
+          items: risingTop,
+        },
+      ]
+    : []),
+];
 const filterStrings = buildFilterStrings(lang);
 const fallbackShuffleGame =
   popularTop.find((view) => view.embeddable) ??
@@ -221,58 +230,97 @@ const fallbackShuffleHref = fallbackShuffleGame
   }
 
   {
-    (popularTop.length > 0 || risingTop.length > 0) && (
-      <section class="home-trending" aria-label={t(lang, 'home.trendingPopular')}>
-        {popularTop.length > 0 && (
-          <div class="home-trending-col">
-            <div class="home-trending-head">
-              <h2 class="home-trending-title">{t(lang, 'home.trendingPopular')}</h2>
-              <a class="home-trending-all" href={`${localePath(lang, '/')}?sort=popular`}>
-                {t(lang, 'home.trendingAll')}
-              </a>
-            </div>
-            <ol class="home-trending-list">
-              {popularTop.map((view, index) => (
-                <li>
-                  <a class="home-trending-row" href={localePath(lang, gamePath(view.game.slug))}>
-                    <span class="trend-rank">{index + 1}</span>
-                    <span class="trend-name">{gameTitle(view, lang)}</span>
-                    <span class="trend-plays">
-                      {t(lang, 'common.plays', {
-                        count: String(view.popularity?.plays_7d ?? 0),
-                      })}
-                    </span>
-                  </a>
-                </li>
+    chartTabs.length > 0 && (
+      <section class="home-charts" data-home-charts aria-label={chartTabs[0].label}>
+        <div class="home-charts-head">
+          {chartTabs.length > 1 ? (
+            <div class="home-charts-tabs" role="tablist" aria-label={t(lang, 'home.trendingPopular')}>
+              {chartTabs.map((tab, index) => (
+                <button
+                  type="button"
+                  role="tab"
+                  id={`home-chart-tab-${tab.id}`}
+                  class="home-charts-tab"
+                  aria-selected={index === 0 ? 'true' : 'false'}
+                  aria-controls={`home-chart-panel-${tab.id}`}
+                  tabindex={index === 0 ? '0' : '-1'}
+                  data-chart-tab={tab.id}
+                  data-chart-href={tab.href}
+                >
+                  {tab.label}
+                </button>
               ))}
+            </div>
+          ) : (
+            <h2 class="home-charts-title">{chartTabs[0].label}</h2>
+          )}
+          <a class="home-charts-all" data-chart-all href={chartTabs[0].href}>
+            {t(lang, 'home.trendingAll')}
+          </a>
+        </div>
+        {chartTabs.map((tab, tabIndex) => (
+          <div
+            class="home-charts-panel"
+            id={`home-chart-panel-${tab.id}`}
+            role="tabpanel"
+            aria-labelledby={chartTabs.length > 1 ? `home-chart-tab-${tab.id}` : undefined}
+            data-chart-panel={tab.id}
+            hidden={tabIndex !== 0}
+          >
+            <ol class="home-charts-grid">
+              {tab.items.map((view, index) => {
+                const title = gameTitle(view, lang);
+                const plays7d = view.popularity?.plays_7d ?? 0;
+                return (
+                  <li class="trend-card-item">
+                    <a
+                      class="trend-card"
+                      href={localePath(lang, gamePath(view.game.slug))}
+                      title={title}
+                    >
+                      <span class="trend-card-media">
+                        <img
+                          class="trend-card-cover"
+                          src={view.coverUrl}
+                          alt={t(lang, 'common.coverAlt', { title })}
+                          width="800"
+                          height="500"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                        {view.previewUrl && (
+                          <img
+                            class="trend-card-preview"
+                            data-preview-src={view.previewUrl}
+                            alt=""
+                            width="800"
+                            height="500"
+                            loading="lazy"
+                            decoding="async"
+                          />
+                        )}
+                        <span class:list={['trend-card-rank', index === 0 && 'is-first']}>
+                          #{index + 1}
+                        </span>
+                      </span>
+                      <span class="trend-card-body">
+                        <span class="trend-card-title">{title}</span>
+                        <span class="trend-card-meta">
+                          <span class="trend-card-model">{modelShortName(view.game.model.name)}</span>
+                          <span class="trend-card-plays">
+                            {t(lang, plays7d === 1 ? 'common.playsOne' : 'common.plays', {
+                              count: formatCount(plays7d, lang),
+                            })}
+                          </span>
+                        </span>
+                      </span>
+                    </a>
+                  </li>
+                );
+              })}
             </ol>
           </div>
-        )}
-        {risingTop.length > 0 && (
-          <div class="home-trending-col">
-            <div class="home-trending-head">
-              <h2 class="home-trending-title">{t(lang, 'home.trendingRising')}</h2>
-              <a class="home-trending-all" href={`${localePath(lang, '/')}?sort=rising`}>
-                {t(lang, 'home.trendingAll')}
-              </a>
-            </div>
-            <ol class="home-trending-list">
-              {risingTop.map((view, index) => (
-                <li>
-                  <a class="home-trending-row" href={localePath(lang, gamePath(view.game.slug))}>
-                    <span class="trend-rank">{index + 1}</span>
-                    <span class="trend-name">{gameTitle(view, lang)}</span>
-                    <span class="trend-plays">
-                      {t(lang, 'common.plays', {
-                        count: String(view.popularity?.plays_7d ?? 0),
-                      })}
-                    </span>
-                  </a>
-                </li>
-              ))}
-            </ol>
-          </div>
-        )}
+        ))}
       </section>
     )
   }
@@ -563,9 +611,53 @@ const fallbackShuffleHref = fallbackShuffleGame
     }
   }
 
+  const chartsRoot = document.querySelector<HTMLElement>('[data-home-charts]');
+  if (chartsRoot) {
+    const tabs = Array.from(chartsRoot.querySelectorAll<HTMLButtonElement>('[data-chart-tab]'));
+    const panels = Array.from(chartsRoot.querySelectorAll<HTMLElement>('[data-chart-panel]'));
+    const allLink = chartsRoot.querySelector<HTMLAnchorElement>('[data-chart-all]');
+
+    const activateChart = (index: number, focusTab = false): void => {
+      const targetTab = tabs[index];
+      if (!targetTab) return;
+      const targetId = targetTab.dataset.chartTab;
+      tabs.forEach((tab, idx) => {
+        const active = idx === index;
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        tab.tabIndex = active ? 0 : -1;
+      });
+      panels.forEach((panel) => {
+        panel.hidden = panel.dataset.chartPanel !== targetId;
+      });
+      if (allLink && targetTab.dataset.chartHref) {
+        allLink.href = targetTab.dataset.chartHref;
+      }
+      if (focusTab) targetTab.focus();
+    };
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activateChart(index));
+      tab.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowRight') {
+          event.preventDefault();
+          activateChart((index + 1) % tabs.length, true);
+        } else if (event.key === 'ArrowLeft') {
+          event.preventDefault();
+          activateChart((index - 1 + tabs.length) % tabs.length, true);
+        } else if (event.key === 'Home') {
+          event.preventDefault();
+          activateChart(0, true);
+        } else if (event.key === 'End') {
+          event.preventDefault();
+          activateChart(tabs.length - 1, true);
+        }
+      });
+    });
+  }
+
   if (finePointer.matches && !reduceMotion.matches) {
     document.querySelectorAll<HTMLElement>('[data-preview-src]').forEach((preview) => {
-      const card = preview.closest<HTMLElement>('.game-card');
+      const card = preview.closest<HTMLElement>('.game-card, .trend-card');
       if (!card) return;
       card.addEventListener('pointerenter', () => {
         if (!preview.getAttribute('src')) {
