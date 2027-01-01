@@ -93,6 +93,7 @@ export const en = {
   'common.upvotes': '{count} votes',
   'common.upvotesOne': '{count} vote',
   'common.new': 'NEW',
+  'common.original': 'Stub Original',
   'common.playsLabel': 'Plays',
   'common.playsDetail': '{total} total ({weekly} this week)',
   'common.playsDetailTotalOnly': '{total} total',

@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: stub-originals--toybox-unjam-3d--web
+slug: toybox-unjam-3d
+kind: game
+status: published
+original: true
+title:
+  zh: 拆个潮玩 3D · ToyBox Unjam 3D
+  en: ToyBox Unjam 3D
+summary:
+  zh: "由 Stub Originals 基于 Gemini 4 Neon 打造的 3D 潮玩积木解耦消除游戏：6 向箭头弹出、Smart Chain Pop 同色连带消除、24 款原创可收集 3D 潮玩、60 关无头验关主线 + 每日地狱盲盒与双套视觉皮肤。"
+  en: "A 3D voxel toy-unjamming puzzle game built by Stub Originals with Gemini 4 Neon: 6-axis directional popping, Smart Chain Pop color combos, 24 collectible 3D figurines, 60 solver-verified levels plus a daily challenge, and dual visual themes (Chinese HUD)."
+author: stub-originals
+play:
+  url: https://stubhall.com/play/toybox/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/stub-originals--toybox-unjam-3d--web/cover.webp
+  preview: media/stub-originals--toybox-unjam-3d--web/preview.webp
+genre: puzzle
+tags:
+  - 3d
+  - threejs
+  - puzzle
+  - voxel
+  - casual
+  - single-player
+controls:
+  - touch
+  - mouse
+mobile: true
+model:
+  name: gemini-neon-4
+  evidence: L1
+  evidence_notes: "First-party Stub Originals build created with Gemini 4 Neon (Three.js WebGL2 + Canvas2D HUD + headless level solver)."
+generation:
+  tool: "Antigravity / Gemini 4 Neon"
+  notes: "Multi-session iterative build (60 solver-verified levels + 7-day daily challenge, 28 unit tests, 764 KB bundle, 7–11 draw calls)."
+source:
+  discovered_by: manual
+  discovered_at: 2027-01-01
+  published_at: 2027-01-01

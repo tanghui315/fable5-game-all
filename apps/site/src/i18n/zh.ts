@@ -95,6 +95,7 @@ export const zh: Record<MessageKey, string> = {
   'common.upvotes': '{count} 赞',
   'common.upvotesOne': '{count} 赞',
   'common.new': '新',
+  'common.original': '票根原创',
   'common.playsLabel': '游玩',
   'common.playsDetail': '累计 {total} 次（本周 {weekly} 次）',
   'common.playsDetailTotalOnly': '累计 {total} 次',

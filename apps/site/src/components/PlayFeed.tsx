@@ -40,6 +40,7 @@ export interface PlayFeedStrings {
   factAuthor: string;
   factReceipt: string;
   plays7d: string;
+  originalBadge: string;
   by: string;
   endNote: string;
   restart: string;
@@ -726,6 +727,11 @@ export default function PlayFeed({
                         </div>
                         <div className="play-meta-overlay">
                           <div className="play-badges">
+                            {item.original && (
+                              <span className="play-pill is-original">
+                                {strings.originalBadge}
+                              </span>
+                            )}
                             <span className="play-pill">{modelShortName(item.model)}</span>
                             <span className="play-pill is-subtle">{item.evidence}</span>
                             {item.plays7d > 0 && (

@@ -26,6 +26,9 @@
             "archived"
           ]
         },
+        "original": {
+          "type": "boolean"
+        },
         "title": {
           "type": "object",
           "properties": {

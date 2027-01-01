@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: stub-originals--prism-bastion--web
+slug: prism-bastion
+kind: game
+status: published
+original: true
+title:
+  zh: 棱镜壁垒 · PRISM BASTION
+  en: PRISM BASTION
+summary:
+  zh: "由 Stub Originals 基于 Gemini 4 Neon 打造的 3D 光学合并肉鸽塔防：支持 T1–T5 拖动合体、折射光束连锁、反白盾克制、三塔棱镜增伤三角区、T3+T3 神话融合与 30 秒交互式新手引导，内置中英双语。"
+  en: "A 3D optical merge roguelite tower defense game built by Stub Originals with Gemini 4 Neon: drag-merge T1–T5 towers, refractive beam chains, mirror-shield counters, prism bonus triangles, T3+T3 mythic fusions, and a 30-second interactive onboarding flow in English and Chinese."
+author: stub-originals
+play:
+  url: https://stubhall.com/play/prism/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/stub-originals--prism-bastion--web/cover.webp
+  preview: media/stub-originals--prism-bastion--web/preview.webp
+genre: strategy
+tags:
+  - 3d
+  - threejs
+  - tower-defense
+  - roguelike
+  - strategy
+  - lighting
+  - single-player
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: gemini-neon-4
+  evidence: L1
+  evidence_notes: "First-party Stub Originals build created with Gemini 4 Neon (Three.js + TypeScript + PMREM & selective bloom)."
+generation:
+  tool: "Antigravity / Gemini 4 Neon"
+  notes: "Multi-session iterative build with headless 1,000-run balance sim, interactive onboarding, 22 unit tests, and 980 KB WebGL bundle."
+source:
+  discovered_by: manual
+  discovered_at: 2027-01-01
+  published_at: 2027-01-01

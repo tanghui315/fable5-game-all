@@ -106,6 +106,7 @@ export const GameSchema = z
     slug: z.string().regex(SLUG_PATTERN, 'must be kebab-case (a-z0-9 and single dashes)'),
     kind: GameKindSchema,
     status: GameStatusSchema,
+    original: z.boolean().optional(),
     title: LocalizedTextSchema,
     summary: LocalizedTextSchema,
     author: z.string().regex(AUTHOR_ID_PATTERN, 'must be an author id (lowercase a-z0-9-)'),

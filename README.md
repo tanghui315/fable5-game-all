@@ -22,17 +22,18 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 <!-- catalog:start -->
 ## Browse & Featured Games
 
-**700 playable browser games** (**186** built with **Fable 5.2**) by **421** authors — **317** with published generation receipts (prompts, turns, or API cost).
+**703 playable browser games** (**186** built with **Fable 5.2**) by **422** authors — **320** with published generation receipts (prompts, turns, or API cost).
 
 - **Play all games**: [stubhall.com](https://stubhall.com/) ([中文版](https://stubhall.com/zh/))
 - **Model duels**: [Same-prompt AI game benchmarks & voting (62 duels)](https://stubhall.com/duels/)
-- **Model hubs**: [opus-5.6 (230)](https://stubhall.com/m/opus-5.6/) · [fable-5.2 (186)](https://stubhall.com/m/fable-5.2/) · [gpt-6.3 (170)](https://stubhall.com/m/gpt-6.3/) · [opus-5.5 (42)](https://stubhall.com/m/opus-5.5/) · [sonnet-5.6 (15)](https://stubhall.com/m/sonnet-5.6/) · [gemini-neon-4 (13)](https://stubhall.com/m/gemini-neon-4/) · [deepseek-4.1 (10)](https://stubhall.com/m/deepseek-4.1/) · [gemini-4 (8)](https://stubhall.com/m/gemini-4/) · [sonnet-5.5 (8)](https://stubhall.com/m/sonnet-5.5/) · [gpt-6.2 (5)](https://stubhall.com/m/gpt-6.2/)
-- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (317)](https://stubhall.com/receipts/#maker)
-- **Topic hubs**: [3D (477)](https://stubhall.com/t/3d/) · [Three.js (311)](https://stubhall.com/t/threejs/) · [Mobile (257)](https://stubhall.com/t/mobile/) · [Touch (224)](https://stubhall.com/t/touch/) · [Single-player (194)](https://stubhall.com/t/single-player/) · [WebGL (189)](https://stubhall.com/t/webgl/) · [Single file (140)](https://stubhall.com/t/single-file/) · [Model duel (131)](https://stubhall.com/t/model-duel/) · [Arcade (130)](https://stubhall.com/t/arcade/) · [Procedural (126)](https://stubhall.com/t/procedural/) · [Atmospheric (116)](https://stubhall.com/t/atmospheric/) · [One-prompt (115)](https://stubhall.com/t/one-prompt/)
+- **Model hubs**: [opus-5.6 (230)](https://stubhall.com/m/opus-5.6/) · [fable-5.2 (186)](https://stubhall.com/m/fable-5.2/) · [gpt-6.3 (170)](https://stubhall.com/m/gpt-6.3/) · [opus-5.5 (42)](https://stubhall.com/m/opus-5.5/) · [gemini-neon-4 (16)](https://stubhall.com/m/gemini-neon-4/) · [sonnet-5.6 (15)](https://stubhall.com/m/sonnet-5.6/) · [deepseek-4.1 (10)](https://stubhall.com/m/deepseek-4.1/) · [gemini-4 (8)](https://stubhall.com/m/gemini-4/) · [sonnet-5.5 (8)](https://stubhall.com/m/sonnet-5.5/) · [gpt-6.2 (5)](https://stubhall.com/m/gpt-6.2/)
+- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (320)](https://stubhall.com/receipts/#maker)
+- **Topic hubs**: [3D (480)](https://stubhall.com/t/3d/) · [Three.js (314)](https://stubhall.com/t/threejs/) · [Mobile (257)](https://stubhall.com/t/mobile/) · [Touch (224)](https://stubhall.com/t/touch/) · [Single-player (197)](https://stubhall.com/t/single-player/) · [WebGL (189)](https://stubhall.com/t/webgl/) · [Single file (140)](https://stubhall.com/t/single-file/) · [Model duel (131)](https://stubhall.com/t/model-duel/) · [Arcade (130)](https://stubhall.com/t/arcade/) · [Procedural (127)](https://stubhall.com/t/procedural/) · [Atmospheric (116)](https://stubhall.com/t/atmospheric/) · [One-prompt (115)](https://stubhall.com/t/one-prompt/)
 - **Feeds & AI/data endpoints**: [RSS](https://stubhall.com/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | Game | Model | Highlight | Receipt / Source |
 | --- | --- | --- | --- |
+| [Nighthaul 3D](https://stubhall.com/g/nighthaul-3d/) | `gemini-neon-4` | A 3D alpine freight driving game built by Stub Originals with Gemini 4 Neon: 7 seed-shuffled terrain zones… | L1 |
 | [Bike Around NYC](https://stubhall.com/g/bike-around-nyc/) | `opus-5.6` | A 3D Manhattan cycling experience synthesized by over 100 Claude Opus 5.6 sub-agents from real OpenStreetMap… | L1 |
 | [Changthang Drive](https://stubhall.com/g/changthang-drive/) | `gpt-6.3` | A 3D Three.js off-road crossing across 2.4 km of the Tibetan Plateau built with GPT-6.3 Astra, featuring chase… | 96★ · [Source](https://github.com/www222fff/changthang-drive) |
 | [Rome, AD 320 (Opus 5.6)](https://stubhall.com/g/rome-ad-320-opus/) | `opus-5.6` | Peter Gostev's Claude Opus 5.6 rebuild of AD 320 Rome as a walkable 3D city for $310 — roughly 88% cheaper… | $310.00 |
@@ -42,7 +43,6 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 | [Standing Rain](https://stubhall.com/g/standing-rain/) | `opus-5.6` | An ultra-realistic single-file FPS set on a storm-battered offshore gas rig: hold Q to freeze every raindrop… | 1,031★ · [Prompt](https://github.com/RezAIT00/agent-demos/blob/main/prompts/standing-rain/prompt.md) · [Source](https://github.com/RezAIT00/agent-demos) |
 | [Mist-Locked Mountain Gate](https://stubhall.com/g/wumen-gate/) | `fable-5.2` | A wuxia encounter at a snowbound mountain gate — three-hit combos, parries, sword flight and a "ten thousand… | 710★ · [Source](https://github.com/op7418/guizang-game-skill) |
 | [Cinderwatch](https://stubhall.com/g/cinderwatch/) | `fable-5.2` | A self-playing 3D isometric tower defense in a single HTML file: four upgradeable towers guard a ruined keep's… | 633★ · [Source](https://github.com/kevintngo/cinderwatch) |
-| [Claude of Tanks](https://stubhall.com/g/claude-of-tanks/) | `opus-5.5` | A World of Tanks-style 3D armored combat simulator built with Three.js and Vite: 316 vehicles, 33 destructible… | 597★ · [Source](https://github.com/Kevin-Liu-01/Claude-of-Tanks) |
 <!-- catalog:end -->
 
 ## Add a "Play on Stub" badge

@@ -13,6 +13,7 @@ export interface PlayFeedItem {
   id: string;
   slug: string;
   kind: 'game' | 'demo';
+  original?: boolean | undefined;
   title: {
     en: string;
     zh: string;
@@ -79,6 +80,7 @@ export function gameViewToPlayFeedItem(view: GameView): PlayFeedItem {
     id: game.id,
     slug: game.slug,
     kind: game.kind,
+    ...(game.original ? { original: true } : {}),
     title: game.title,
     summary: game.summary,
     model: game.model.name,

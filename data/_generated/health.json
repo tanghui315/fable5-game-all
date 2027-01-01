@@ -4958,5 +4958,29 @@
     "embeddable": true,
     "console_errors": 0,
     "consecutive_failures": 0
+  },
+  "https://stubhall.com/play/nighthaul/": {
+    "checked_at": "2027-01-01T04:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://stubhall.com/play/prism/": {
+    "checked_at": "2027-01-01T04:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
+  },
+  "https://stubhall.com/play/toybox/": {
+    "checked_at": "2027-01-01T04:10:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "console_errors": 0,
+    "consecutive_failures": 0
   }
 }

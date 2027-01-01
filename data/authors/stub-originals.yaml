@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: stub-originals
+name: Stub Originals
+github: tanghui315
+website: https://stubhall.com
+claimed: true

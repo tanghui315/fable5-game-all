@@ -6,13 +6,24 @@ import { fileURLToPath } from 'node:url';
 const SCRIPT_RE = /<script\b([^>]*)>([\s\S]*?)<\/script>/gi;
 const STYLE_RE = /<style\b([^>]*)>([\s\S]*?)<\/style>/gi;
 
-function walkHtml(dir) {
+const SKIPPED_PLAY_DIRS = new Set([
+  path.join('play', 'nighthaul'),
+  path.join('play', 'prism'),
+  path.join('play', 'toybox'),
+]);
+
+function walkHtml(dir, rootDir = dir) {
   const files = [];
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     if (entry.name.startsWith('.') || entry.name === 'pagefind') continue;
     const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) files.push(...walkHtml(full));
-    else if (entry.name.endsWith('.html')) files.push(full);
+    const rel = path.relative(rootDir, full);
+    if (entry.isDirectory()) {
+      if (SKIPPED_PLAY_DIRS.has(rel)) continue;
+      files.push(...walkHtml(full, rootDir));
+    } else if (entry.name.endsWith('.html')) {
+      files.push(full);
+    }
   }
   return files;
 }

@@ -144,7 +144,11 @@ const filterStrings = buildFilterStrings(lang);
               </a>
               <div class="hero-copy">
                 <p class="hero-kicker">
-                  <span>{t(lang, 'home.featured')}</span>
+                  {slide.view.game.original ? (
+                    <span class="hero-original-pill">{t(lang, 'common.original')}</span>
+                  ) : (
+                    <span>{t(lang, 'home.featured')}</span>
+                  )}
                   <span class="hero-kicker-separator" aria-hidden="true">·</span>
                   {slide.authorHref ? (
                     <a href={slide.authorHref}>

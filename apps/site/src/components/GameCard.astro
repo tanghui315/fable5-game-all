@@ -64,7 +64,13 @@ const isNew = Number.isFinite(dateValue) && Date.now() - dateValue <= 3 * 86_400
         />
       )
     }
-    {isNew && <span class="card-new">{t(lang, 'common.new')}</span>}
+    {
+      game.original ? (
+        <span class="card-original">{t(lang, 'common.original')}</span>
+      ) : (
+        isNew && <span class="card-new">{t(lang, 'common.new')}</span>
+      )
+    }
   </span>
   <span class="card-title">{title}</span>
   <span class="card-meta">

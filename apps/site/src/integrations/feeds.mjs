@@ -444,6 +444,7 @@ export default function feedsIntegration() {
               id: game.id,
               slug: game.slug,
               kind: game.kind,
+              ...(game.original ? { original: true } : {}),
               title: game.title,
               summary: game.summary,
               model: game.model.name,

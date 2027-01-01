@@ -243,6 +243,13 @@ const playsSummary =
 
   <div class="detail-layout">
     <div class="detail-main">
+      {
+        game.original && (
+          <p class="detail-original-row">
+            <span class="detail-original-badge">{t(lang, 'common.original')}</span>
+          </p>
+        )
+      }
       <h1 class="detail-title marquee" data-pagefind-meta="title">{title}</h1>
       <p class="detail-summary">{summary}</p>
 

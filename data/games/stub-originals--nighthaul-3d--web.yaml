@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: stub-originals--nighthaul-3d--web
+slug: nighthaul-3d
+kind: game
+status: published
+original: true
+title:
+  zh: 极限押运 · NIGHTHAUL 3D
+  en: Nighthaul 3D
+summary:
+  zh: "由 Stub Originals 基于 Gemini 4 Neon 打造的 3D 高山越野押运游戏：7 个种子洗牌区段（冰湖雪道、花岗岩峡谷、防雪廊道、悬索桥、金秋草甸、蓝冰冰洞、发卡弯），搭载实时双后轮车辙、雨刷泥雪特效、侧风物理与横竖屏触控自适应。"
+  en: "A 3D alpine freight driving game built by Stub Originals with Gemini 4 Neon: 7 seed-shuffled terrain zones (frozen lake, canyon, snow shed, suspension bridge, meadow, ice arch, hairpins) with live tire tracks, windshield wipers, crosswind physics, and adaptive landscape/portrait touch controls."
+author: stub-originals
+play:
+  url: https://stubhall.com/play/nighthaul/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/stub-originals--nighthaul-3d--web/cover.webp
+  preview: media/stub-originals--nighthaul-3d--web/preview.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - driving
+  - racing
+  - physics
+  - procedural
+  - weather
+  - single-player
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gemini-neon-4
+  evidence: L1
+  evidence_notes: "First-party Stub Originals build created with Gemini 4 Neon (Three.js + TypeScript + CC0 alpine PBR textures)."
+generation:
+  tool: "Antigravity / Gemini 4 Neon"
+  notes: "Multi-session iterative build (7-zone terrain director, live tire tracks, 24 unit tests, 2.7 MB WebGL bundle)."
+source:
+  discovered_by: manual
+  discovered_at: 2027-01-01
+  published_at: 2027-01-01

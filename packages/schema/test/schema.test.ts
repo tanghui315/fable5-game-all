@@ -258,4 +258,26 @@ source: { discovered_by: manual, discovered_at: 2026-11-15 }
       zh: 'https://example.com/tool?lang=zh-CN',
     });
   });
+
+  it('accepts optional original flag for first-party games', () => {
+    const game = parseGameYaml(`
+id: stub-originals--demo-game--web
+slug: demo-game
+kind: game
+status: published
+original: true
+title: { zh: 示例原创, en: Sample Original }
+summary: { zh: 原创简介, en: Original summary }
+author: stub-originals
+play: { url: "https://stubhall.com/play/demo/", embeddable: true }
+media: { cover: media/x/cover.webp }
+genre: arcade
+tags: [3d]
+controls: [touch]
+mobile: true
+model: { name: gemini-neon-4, evidence: L1 }
+source: { discovered_by: manual, discovered_at: 2027-01-01 }
+`);
+    expect(game.original).toBe(true);
+  });
 });
