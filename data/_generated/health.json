@@ -5035,5 +5035,68 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://belfry.tiiny.site/": {
+    "checked_at": "2027-01-01T13:35:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ipwntmario.github.io/flying-contraptions/": {
+    "checked_at": "2027-01-01T13:35:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://su-viet-dem-tu-phuc.kh-ng-gian-l-7910.chatgpt.site/": {
+    "checked_at": "2027-01-01T13:35:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://seethesystems.com/bleriot-calais-to-dover/": {
+    "checked_at": "2027-01-01T13:35:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://seethesystems.com/kite-fish-kelp-dive/": {
+    "checked_at": "2027-01-01T13:35:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rajaryan2731.github.io/negative-hotel-vesper-game-/": {
+    "checked_at": "2027-01-01T13:35:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ssttmkkw-hue.github.io/fable-hearth-1230/": {
+    "checked_at": "2027-01-01T13:35:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://starknightt.github.io/the-last-meatball/": {
+    "checked_at": "2027-01-01T13:35:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://xubosia.github.io/tetris-deepseek-4.1-1214/": {
+    "checked_at": "2027-01-01T13:35:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

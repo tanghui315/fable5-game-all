@@ -2981,3 +2981,268 @@
       note:
         zh: "Claude Code Max 仅用 7 分 7 秒，包含自动骑行、四机位切换、车铃与 4K 导出。"
         en: "Claude Code Max in just 7m 7s with auto-ride, four hero shots, bell and 4K export."
+
+- id: skyline-relay-opus-versions
+  title:
+    zh: "Skyline Relay · 八个 Claude Opus 版本同题 3D 屋顶跑酷"
+    en: "Skyline Relay: Eight Claude Opus Versions, One Prompt"
+  summary:
+    zh: "Make Bots Do It 把同一份 360 米屋顶跑酷提示词交给 8 个 Claude Opus 版本（Opus 3 到 Opus 5.6），各自一次生成单文件 3D 游戏：7 个可玩、Opus 3 版本始终未能运行，Opus 4.5 与 4.6 的转向为镜像方向；所有代码保持模型原始输出，未做人工修改，并公开每版耗时与估算 API 成本。"
+    en: "Make Bots Do It gave the same 360-metre rooftop parkour prompt to eight Claude Opus versions from Opus 3 to Opus 5.6, one run each: seven builds are playable, the Opus 3 page never loaded, and Opus 4.5 and 4.6 steer mirrored. Every build is kept exactly as generated, with per-version build times and estimated API costs published."
+  prompt_summary:
+    zh: "制作原创第三人称 3D 屋顶跑酷游戏《Skyline Relay》：停电黄昏，快递员背着最后一枚能量电池奔上屋顶，需在三车道间变道、跳过屋顶缺口、滑过低梁与跨栏，抵达 360 米外的信标并让城市恢复电力；单文件离线 HTML，固定赛道节点，通关后可进入无尽夜模式。"
+    en: "Build Skyline Relay, an original third-person 3D rooftop parkour game: at a blackout dusk a courier carrying the last power cell races across the roofs, switching lanes, jumping gaps, sliding under beams and vaulting a rail to reach a 360-metre beacon and bring the city back to life. Single offline HTML file, fixed course layout, then an Endless Night mode."
+  prompt_url: https://github.com/makebotsdoit/skyline-relay/blob/main/prompt.txt
+  repo_url: https://github.com/makebotsdoit/skyline-relay
+  author: makebotsdoit
+  date: "2026-12-30"
+  contenders:
+    - id: opus-5-6
+      model: Claude Opus 5.6
+      title:
+        zh: "Skyline Relay（Opus 5.6）"
+        en: "Skyline Relay (Opus 5.6)"
+      play_url: https://makebotsdoit.github.io/skyline-relay/opus-5.6/
+      embeddable: true
+      repo_path: opus-5.6/index.html
+      duration_min: 39.65
+      cost_usd: 8.69
+      note:
+        zh: "2026-12 发布；Claude Code high effort 单次生成，39 分 39 秒，估算 $8.69。"
+        en: "Released Dec 2026; one high-effort Claude Code run, 39m 39s, estimated $8.69."
+    - id: opus-5-5
+      model: Claude Opus 5.5
+      title:
+        zh: "Skyline Relay（Opus 5.5）"
+        en: "Skyline Relay (Opus 5.5)"
+      play_url: https://makebotsdoit.github.io/skyline-relay/opus-5.5/
+      embeddable: true
+      repo_path: opus-5.5/index.html
+      duration_min: 38.78
+      cost_usd: 12.44
+      note:
+        zh: "2026-09 发布；38 分 47 秒，估算 $12.44。"
+        en: "Released Sep 2026; 38m 47s, estimated $12.44."
+    - id: opus-5
+      model: Claude Opus 5
+      title:
+        zh: "Skyline Relay（Opus 5）"
+        en: "Skyline Relay (Opus 5)"
+      play_url: https://makebotsdoit.github.io/skyline-relay/opus-5/
+      embeddable: true
+      repo_path: opus-5/index.html
+      duration_min: 63.15
+      cost_usd: 26.14
+      note:
+        zh: "2026-07 发布；耗时最长的一版（63 分 09 秒），估算 $26.14。"
+        en: "Released Jul 2026; longest run at 63m 09s and the highest estimated cost at $26.14."
+    - id: opus-4-8
+      model: Claude Opus 4.8
+      title:
+        zh: "Skyline Relay（Opus 4.8）"
+        en: "Skyline Relay (Opus 4.8)"
+      play_url: https://makebotsdoit.github.io/skyline-relay/opus-4.8/
+      embeddable: true
+      repo_path: opus-4.8/index.html
+      duration_min: 25.58
+      cost_usd: 8.9
+      note:
+        zh: "2026-05 发布；25 分 35 秒，估算 $8.90。"
+        en: "Released May 2026; 25m 35s, estimated $8.90."
+    - id: opus-4-7
+      model: Claude Opus 4.7
+      title:
+        zh: "Skyline Relay（Opus 4.7）"
+        en: "Skyline Relay (Opus 4.7)"
+      play_url: https://makebotsdoit.github.io/skyline-relay/opus-4.7/
+      embeddable: true
+      repo_path: opus-4.7/index.html
+      duration_min: 24.37
+      cost_usd: 12.54
+      note:
+        zh: "2026-04 发布；24 分 22 秒，估算 $12.54。"
+        en: "Released Apr 2026; 24m 22s, estimated $12.54."
+    - id: opus-4-6
+      model: Claude Opus 4.6
+      title:
+        zh: "Skyline Relay（Opus 4.6）"
+        en: "Skyline Relay (Opus 4.6)"
+      play_url: https://makebotsdoit.github.io/skyline-relay/opus-4.6/
+      embeddable: true
+      repo_path: opus-4.6/index.html
+      duration_min: 19.83
+      cost_usd: 8.86
+      note:
+        zh: "2026-02 发布；19 分 50 秒，估算 $8.86；转向为镜像方向。"
+        en: "Released Feb 2026; 19m 50s, estimated $8.86; steering is mirrored as generated."
+    - id: opus-4-5
+      model: Claude Opus 4.5
+      title:
+        zh: "Skyline Relay（Opus 4.5）"
+        en: "Skyline Relay (Opus 4.5)"
+      play_url: https://makebotsdoit.github.io/skyline-relay/opus-4.5/
+      embeddable: true
+      repo_path: opus-4.5/index.html
+      duration_min: 24.12
+      cost_usd: 13.87
+      note:
+        zh: "2025-11 发布；24 分 07 秒，估算 $13.87；转向为镜像方向。"
+        en: "Released Nov 2025; 24m 07s, estimated $13.87; steering is mirrored as generated."
+    - id: opus-3
+      model: Claude Opus 3
+      title:
+        zh: "Skyline Relay（Opus 3，未能运行）"
+        en: "Skyline Relay (Opus 3, never loaded)"
+      play_url: https://makebotsdoit.github.io/skyline-relay/opus-3/
+      embeddable: true
+      repo_path: opus-3/index.html
+      note:
+        zh: "2024-03 在普通聊天中生成，约 9 分钟；模型无法保存运行文件，页面始终未加载出游戏。"
+        en: "Generated in a regular chat in Mar 2024 in about 9 minutes; it could not save or run its game and the page never loaded."
+- id: singapore-in-a-box
+  title:
+    zh: "Singapore in a Box · 13 款 AI 模型同题微缩新加坡"
+    en: "Singapore in a Box: 13 AI Models, One Prompt"
+  summary:
+    zh: "liwang2013 把同一份提示词交给 13 款 AI 模型：在单个离线 HTML 里用代码生成可环绕缩放、可切换四种天空与自动导览的微缩新加坡浮岛，含金沙酒店、滨海湾花园、鱼尾狮、摩天观景轮、艺术科学博物馆、滨水天际线、土生华人店屋与熟食中心，并让地铁、游船、汽车、飞机、摩天轮与喷水持续运动；13 款模型共交付 15 个场景，Claude Opus 5.6 与 GPT-6.3 Astra 各有第二版修订。对决页从 15 个版本中选取 12 个代表版本并排可玩，包含未提供规范数字版本号的 Gemini Helium 等模型。"
+    en: "liwang2013 gave one prompt to 13 AI models: build a miniature living Singapore on a floating island as a single offline HTML file, with Marina Bay Sands, Gardens by the Bay, the Merlion, Singapore Flyer, ArtScience Museum, downtown skyline, Peranakan shophouses and a hawker centre, all genuinely animated across four selectable skies. The 13 models produced 15 scenes, with Claude Opus 5.6 and GPT-6.3 Astra each making a second revision; this duel presents 12 representative builds from the 15 scenes side by side, including models without a numeric version string such as Gemini Helium."
+  prompt_summary:
+    zh: "制作名为《Singapore in a Box》的高细节可交互 3D 体素立体模型网页：浮岛上呈现金沙酒店、五棵以上擎天树与两座玻璃温室、鱼尾狮喷水、摩天观景轮与保持直立的观景舱、艺术科学博物馆、摩天楼群、土生华人店屋与熟食中心；海湾水面流动，地铁、游船、汽车、飞机、行人、摩天轮持续运动，提供热带清晨、黄金时刻、霓虹夜与热带雷暴四种可切换天空，支持轨道缩放平移、地标点击、导览镜头与隐藏界面。"
+    en: "Create a highly detailed interactive 3D voxel diorama titled Singapore in a Box: a miniature living Singapore on a floating island with Marina Bay Sands, Gardens by the Bay Supertrees and conservatories, a water-spouting Merlion, upright Singapore Flyer capsules, ArtScience Museum, downtown towers, Peranakan shophouses and a hawker centre; animated boats, MRT train, cars, aircraft, pedestrians, Flyer and water, four selectable skies including neon night and tropical thunderstorm, orbit/zoom/pan, clickable landmarks, guided camera tour and a hide-UI button."
+  prompt_url: https://github.com/liwang2013/singapore-in-a-box/blob/main/prompt.md
+  repo_url: https://github.com/liwang2013/singapore-in-a-box
+  author: liwang2013
+  date: "2027-01-01"
+  contenders:
+    - id: opus-5-6-v2
+      model: Claude Opus 5.6
+      title:
+        zh: "微缩新加坡（Claude Opus 5.6 v2）"
+        en: "Singapore in a Box (Claude Opus 5.6 v2)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/claude-opus-5.6-v2.html
+      embeddable: true
+      repo_path: claude-opus-5.6-v2.html
+      note:
+        zh: "427 KB，自研 WebGL；第二版修订，体素更小，鱼尾狮有鳞片与鬃毛，店屋带百叶窗，海湾波浪与船尾迹滚动。"
+        en: "427 KB, own WebGL renderer; second-pass revision with smaller voxels, scales and a mane on the Merlion, louvred shutters and rolling waves with boat wakes."
+    - id: gpt-6-3-astra-v2
+      model: GPT-6.3 Astra
+      title:
+        zh: "微缩新加坡（GPT-6.3 Astra v2）"
+        en: "Singapore in a Box (GPT-6.3 Astra v2)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/gpt-6.3-astra-v2.html
+      embeddable: true
+      repo_path: gpt-6.3-astra-v2.html
+      note:
+        zh: "583 KB，Three.js；第二版修订，建筑与岸线更平滑，植被更密，船只细节及浪涌、泡沫、尾迹更完整。"
+        en: "583 KB, Three.js; second-pass revision with smoother buildings and shorelines, fuller planting, detailed boats and moving swells, foam and wakes."
+    - id: claude-sonnet-5-6
+      model: Claude Sonnet 5.6
+      title:
+        zh: "微缩新加坡（Claude Sonnet 5.6）"
+        en: "Singapore in a Box (Claude Sonnet 5.6)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/claude-sonnet-5.6.html
+      embeddable: true
+      repo_path: claude-sonnet-5.6.html
+      note:
+        zh: "532 KB，Three.js；模型装在带专属铭牌的展示底座上。"
+        en: "532 KB, Three.js; mounted on a display stand with its own nameplate."
+    - id: gpt-6-2-sol
+      model: GPT-6.2 Sol
+      title:
+        zh: "微缩新加坡（GPT-6.2 Sol）"
+        en: "Singapore in a Box (GPT-6.2 Sol)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/gpt-6.2-sol.html
+      embeddable: true
+      repo_path: gpt-6.2-sol.html
+      note:
+        zh: "722 KB，Three.js；条纹游船绕着紧凑的海湾航行。"
+        en: "722 KB, Three.js; striped river boats circle a tightly packed bay."
+    - id: grok-bot
+      model: Grok Bot
+      title:
+        zh: "微缩新加坡（Grok Bot）"
+        en: "Singapore in a Box (Grok Bot)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/grok-bot.html
+      embeddable: true
+      repo_path: grok-bot.html
+      note:
+        zh: "645 KB，Three.js；马赛克高楼被完整的高架轨道环抱。"
+        en: "645 KB, Three.js; mosaic towers inside a full loop of elevated track."
+    - id: gemini-4-neon
+      model: Gemini 4 Neon
+      title:
+        zh: "微缩新加坡（Gemini 4 Neon）"
+        en: "Singapore in a Box (Gemini 4 Neon)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/gemini-4-neon.html
+      embeddable: true
+      repo_path: gemini-4-neon.html
+      note:
+        zh: "100 KB，自研 WebGL；提供将页面另存为离线文件的按钮。"
+        en: "100 KB, own WebGL renderer; includes a button to save the page as an offline file."
+    - id: gemini-helium
+      model: Gemini Helium
+      title:
+        zh: "微缩新加坡（Gemini Helium）"
+        en: "Singapore in a Box (Gemini Helium)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/gemini-helium.html
+      embeddable: true
+      repo_path: gemini-helium.html
+      note:
+        zh: "212 KB，自研 WebGL；藏着水獭一家与龙形游乐场；未提供数字版本号，仅列入对决。"
+        en: "212 KB, own WebGL renderer; hides an otter family and a dragon playground; no numeric version published, so it is listed in the duel only."
+    - id: deepseek-4-1-1214
+      model: DeepSeek V4.1 Flash · 1214
+      title:
+        zh: "微缩新加坡（DeepSeek V4.1 Flash · 1214）"
+        en: "Singapore in a Box (DeepSeek V4.1 Flash · 1214)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/deepseek-v4.1-flash-1214.html
+      embeddable: true
+      repo_path: deepseek-v4.1-flash-1214.html
+      note:
+        zh: "913 KB，Three.js；KOPI、TEA 与 HAWKER 店招会亮灯。"
+        en: "913 KB, Three.js; shop signs light up KOPI, TEA and a big HAWKER."
+    - id: deepseek-4-1-1017
+      model: DeepSeek V4.1 Flash · 1017
+      title:
+        zh: "微缩新加坡（DeepSeek V4.1 Flash · 1017）"
+        en: "Singapore in a Box (DeepSeek V4.1 Flash · 1017)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/deepseek-v4.1-flash-1017.html
+      embeddable: true
+      repo_path: deepseek-v4.1-flash-1017.html
+      note:
+        zh: "72 KB，自研 WebGL；漂浮标签标出每一处地标。"
+        en: "72 KB, own WebGL renderer; floating labels name every landmark."
+    - id: muse-ember-1-1
+      model: Muse Ember 1.1
+      title:
+        zh: "微缩新加坡（Muse Ember 1.1）"
+        en: "Singapore in a Box (Muse Ember 1.1)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/muse-ember-1.1.html
+      embeddable: true
+      repo_path: muse-ember-1.1.html
+      note:
+        zh: "711 KB，Three.js；擎天树长出宽阔茂密的绿色树冠。"
+        en: "711 KB, Three.js; Supertrees grow wide, leafy green canopies."
+    - id: muse-spark-1-3
+      model: Muse Spark 1.3
+      title:
+        zh: "微缩新加坡（Muse Spark 1.3）"
+        en: "Singapore in a Box (Muse Spark 1.3)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/muse-spark-1.3.html
+      embeddable: true
+      repo_path: muse-spark-1.3.html
+      note:
+        zh: "583 KB，Three.js；屋顶上方有缆车穿行。"
+        en: "583 KB, Three.js; a cable car runs above the rooftops."
+    - id: qwen4-35b
+      model: Qwen4-35B-A3B
+      title:
+        zh: "微缩新加坡（Qwen4-35B-A3B）"
+        en: "Singapore in a Box (Qwen4-35B-A3B)"
+      play_url: https://liwang2013.github.io/singapore-in-a-box/qwen4-35b-a3b.html
+      embeddable: true
+      repo_path: qwen4-35b-a3b.html
+      note:
+        zh: "745 KB，Three.js；圆形海湾被公路与铁路环抱。"
+        en: "745 KB, Three.js; a round bay ringed by road and railway."

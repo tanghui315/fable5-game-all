@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: virgilrenfroe
+name: Virgil Renfroe
+github: virgilrenfroe
+x: null
+website: https://seethesystems.com
+avatar: https://avatars.githubusercontent.com/u/77158182?v=4
+claimed: false

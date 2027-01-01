@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ipwntmario--flying-contraptions--web
+slug: flying-contraptions
+kind: game
+status: published
+title:
+  zh: "Flying Contraptions · 飞行器工坊"
+  en: "Flying Contraptions"
+summary:
+  zh: "用 GPT-6.3 Astra 制作的 3D 飞行器拼装与试飞沙盒：在巴黎工坊里组合机身、帆布翼、旋转引擎、螺旋桨和尾翼，设定飞行员后从机库起飞，记录飞行日志并挑战个人最佳距离；支持分享与导入设计，也可下载单文件离线版。"
+  en: "A 3D flying-machine workshop and flight sandbox created with GPT-6.3 Astra: assemble fuselages, canvas wings, rotary engines, propellers and tails in a Paris workshop, launch from the hangar, log flights, chase a personal best and share or import designs, with a standalone offline HTML build."
+author: ipwntmario
+repo:
+  url: https://github.com/ipwntmario/flying-contraptions
+play:
+  url: https://ipwntmario.github.io/flying-contraptions/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ipwntmario--flying-contraptions--web/cover.webp
+  preview: media/ipwntmario--flying-contraptions--web/preview.webp
+genre: sandbox
+tags: [3d, sandbox, flight, single-file, single-player, experimental]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库描述写明 A fully vibecoded project made to test out GPT-6.3 Astra's capabilities；README 提供在线工坊、离线单文件下载与分享功能说明。"
+generation:
+  notes: "Fully vibecoded with GPT-6.3 Astra; includes five premade machines, a hangar editor, share codes and an offline single-file release."
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-31

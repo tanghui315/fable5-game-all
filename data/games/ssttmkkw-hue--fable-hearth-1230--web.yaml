@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ssttmkkw-hue--fable-hearth-1230--web
+slug: windharbor-keepers
+kind: game
+status: published
+title:
+  zh: "Windharbor Keepers · 风暴港守卫"
+  en: "Windharbor Keepers"
+summary:
+  zh: "Claude Fable 5.2 多轮迭代、Codex 撰写提示词完成的原创单人卡牌对战：两位守港人、69 张原创卡牌、十二种关键词、24 张牌组与五格战场，对抗本地 AI 对手；纯静态文件、无外部请求、无账号，支持手机与桌面浏览器。"
+  en: "An original single-player card battler built across multiple Claude Fable 5.2 iterations with Codex-written prompts: two keepers, 69 original cards, twelve keywords, 24-card decks and a five-slot board against a local AI opponent, in static files with no external requests, accounts or build step."
+author: ssttmkkw-hue
+repo:
+  url: https://github.com/ssttmkkw-hue/fable-hearth-1230
+play:
+  url: https://ssttmkkw-hue.github.io/fable-hearth-1230/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ssttmkkw-hue--fable-hearth-1230--web/cover.webp
+genre: card-battle
+tags: [card, strategy, single-player, mobile, touch, fantasy]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: "仓库描述写明由 Codex 写提示词、Claude Fable 5.2 多轮迭代；README 提供 docs/每轮进展.md 与原创 69 张卡牌、24 张牌组说明。"
+generation:
+  tool: Codex
+  notes: "Codex wrote the prompts and Claude Fable 5.2 iterated across multiple rounds; per-round progress is documented in docs/每轮进展.md."
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-30

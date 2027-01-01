@@ -510,3 +510,15 @@
   reason: no-evidence
   note: "README 与仓库描述沿用站内已收录的 Kevin11Kaikai/liejing-tiga《裂境》同人作品，但实际部署页面已替换为无模型归属说明的 TITANZ — City Takeover（HAHZ.FUN），无法确认实际作品由何模型生成（PR #114）。"
   date: 2026-12-31
+- repo: https://github.com/michaelra/claudeminigameweb
+  reason: no-evidence
+  note: "游戏本体仅标注由 Claude（Anthropic）制作，未给出具体模型与版本号；GPT Astra 6.3 只用于角色模型 assets/jorge.glb，不能作为游戏生成模型归属（PR #118）。"
+  date: 2027-01-01
+- repo: https://github.com/onnipunnel-sudo/neon-coast-game
+  reason: broken
+  note: "仓库创建于 12-06（非近 1–3 天新增），且探测到 50+ 条 WebGL 着色器编译错误与 pageerror；虽可进入标题与场景，但运行时报错持续，未达收录质量门槛（PR #119）。"
+  date: 2027-01-01
+- repo: https://github.com/simofb21/game.fb-bike
+  reason: broken
+  note: "线上地址仅为下载宣传页，页面按钮 Gioca online 处于禁用状态并标注 In preparazione，浏览器内没有可玩的 Web 构建，仅提供 Windows/Linux 桌面包与 Android APK，无法直接在线试玩（PR #120）。"
+  date: 2027-01-01

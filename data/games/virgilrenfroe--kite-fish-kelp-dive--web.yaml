@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: virgilrenfroe--kite-fish-kelp-dive--web
+slug: kite-fish-kelp-dive
+kind: game
+status: published
+title:
+  zh: "Kite-Fish · 海藻林潜水"
+  en: "Kite-Fish · Kelp Dive"
+summary:
+  zh: "Astra 6.3 打造的单文件 3D 水下冒险：操控带有金色船长的风筝鱼，从阳光斑驳的海藻林出发，穿过灯笼礁与沉船，收集珍珠环和星星并一路潜入发光深海；支持键盘、鼠标开火与触控摇杆。"
+  en: "A single-file 3D underwater adventure built with Astra 6.3: steer the Kite-Fish and its golden captain from a sunlit kelp forest through a lantern reef and a sunken wreck to the glowing deep, collecting pearl rings and stars with keyboard, mouse or touch controls."
+author: virgilrenfroe
+repo:
+  url: https://github.com/virgilrenfroe/kite-fish-kelp-dive
+play:
+  url: https://seethesystems.com/kite-fish-kelp-dive/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/virgilrenfroe--kite-fish-kelp-dive--web/cover.webp
+  preview: media/virgilrenfroe--kite-fish-kelp-dive--web/preview.webp
+genre: adventure
+tags: [3d, adventure, exploration, single-file, webaudio, touch, mobile]
+controls: [keyboard, mouse, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 与游戏画面右下角均标注 Built with Astra 6.3。"
+generation:
+  notes: "Single self-contained HTML file built with Three.js and Astra 6.3; includes a joystick and boost button on phones."
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-31

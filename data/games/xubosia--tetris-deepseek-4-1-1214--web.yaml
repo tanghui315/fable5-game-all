@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: xubosia--tetris-deepseek-4-1-1214--web
+slug: deepseek-falling-block-ai
+kind: game
+status: published
+title:
+  zh: "纯算法方块 AI · DeepSeek V4.1 Flash"
+  en: "Pure-Algorithm Falling-Block AI"
+summary:
+  zh: "由 DeepSeek V4.1 Flash（1214）协助完成的单文件落地方块 AI 实验：不依赖神经网络，使用 11 维可解释手工特征、真实可达落点 BFS、自研束搜索前瞻与 (1+1)-ES 自演化权重；页面实时展示思考耗时、搜索节点、评分拆解与前三候选落点，可切换 AI 托管与手动游玩。"
+  en: "A single-file falling-block AI experiment built with help from DeepSeek V4.1 Flash (1214): no neural network, just 11 interpretable hand-tuned features, reachability BFS over legal rotations and drops, a custom beam-search lookahead and self-evolved weights, with a live panel showing thinking time, nodes, score breakdown and top candidate placements, plus AI autopilot or manual play."
+author: xubosia
+repo:
+  url: https://github.com/xubosia/tetris-deepseek-4.1-1214
+play:
+  url: https://xubosia.github.io/tetris-deepseek-4.1-1214/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/xubosia--tetris-deepseek-4-1-1214--web/cover.webp
+genre: puzzle
+tags: [puzzle, ai, single-file, canvas, logic, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: deepseek-4.1
+  evidence: L1
+  evidence_notes: "仓库 README 明确写明项目算法、代码与调参脚本由 DeepSeek-V4.1-Flash-1214 协助完成。"
+generation:
+  notes: "Algorithm, code and tuning scripts assisted by DeepSeek-V4.1-Flash-1214; single-file HTML with transparent AI telemetry."
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2027-01-01

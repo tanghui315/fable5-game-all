@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: udirobert--belfry--web
+slug: bellwake-flooded-belfry
+kind: game
+status: published
+title:
+  zh: "Bellwake · 淹没的钟楼"
+  en: "Bellwake — The Flooded Belfry"
+summary:
+  zh: "GPT-6.3 Astra（经 Devin）完成的拖钟 3D 章节：在洪水淹没的 Wick Sound，驾驶小艇拖着铜雾钟 Maud 穿过水门与黑暗塔楼；得分的不是船而是钟，声音是这里唯一的光，水位会随每次鸣钟不断上涨。"
+  en: "A bell-towing 3D chapter built with GPT-6.3 Astra via Devin: steer a skiff through flooded Wick Sound towing Maud, the brass fog bell, through gates and into the drowned tower where sound is the only light and the water rises with every bell you wake."
+author: udirobert
+repo:
+  url: https://github.com/udirobert/belfry
+play:
+  url: https://belfry.tiiny.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/udirobert--belfry--web/cover.webp
+genre: adventure
+tags: [3d, atmospheric, sound-design, single-player, keyboard]
+controls: [keyboard]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 明确写明 Built with GPT-6.3 Astra (via Devin), finished and deployed 2027-01-01。"
+generation:
+  tool: Devin
+  notes: "Built with GPT-6.3 Astra via Devin; README also links a 34s full-run autopilot film and ?auto=1 capture mode."
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2027-01-01

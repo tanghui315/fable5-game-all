@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: virgilrenfroe--bleriot-calais-to-dover--web
+slug: bleriot-calais-to-dover
+kind: game
+status: published
+title:
+  zh: "Blériot · 加莱到多佛 1909"
+  en: "Blériot · Calais to Dover"
+summary:
+  zh: "Astra 6.3 制作的单文件 3D 飞行小游戏：重演 1909 年 7 月 25 日路易·布莱里奥驾机飞越英吉利海峡，从加莱海滩起飞、穿过光环检查点并在多佛悬崖与红白灯塔旁降落；支持方向键/WASD、加速与触控操作。"
+  en: "A single-file 3D flight game built with Astra 6.3: recreate Louis Blériot's 25 July 1909 Channel crossing, taking off from the Calais beach, steering through light-ring checkpoints and landing beside the Dover cliffs and lighthouse, with keyboard or touch controls."
+author: virgilrenfroe
+repo:
+  url: https://github.com/virgilrenfroe/bleriot-calais-to-dover
+play:
+  url: https://seethesystems.com/bleriot-calais-to-dover/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/virgilrenfroe--bleriot-calais-to-dover--web/cover.webp
+genre: simulation
+tags: [3d, flight, history, single-file, webaudio, touch, mobile]
+controls: [keyboard, touch]
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 与游戏画面右下角均标注 Built with Astra 6.3。"
+generation:
+  notes: "Single self-contained HTML file built with Three.js and Astra 6.3, with keyboard, touch controls and Web Audio."
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-31

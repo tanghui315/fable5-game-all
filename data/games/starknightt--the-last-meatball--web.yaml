@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: starknightt--the-last-meatball--web
+slug: the-last-meatball
+kind: game
+status: published
+title:
+  zh: "The Last Meatball · 最后一颗肉丸"
+  en: "The Last Meatball"
+summary:
+  zh: "Claude Opus 5.6 在 Claude Code 中按公开提示词制作的 3D 滚球冒险：你是一颗从盘子里滚出的最后肉丸，要躲开叉子、刀、勺子、筷子和披萨滚轮，穿过餐桌、越过桌沿、躲过狗并逃进花园；支持 WebGL 2 与单指/键盘操作。"
+  en: "A 3D rolling adventure built by Claude Opus 5.6 in Claude Code from a published brief: you are the last meatball escaping the plate, dodging forks, knives, spoons, chopsticks and a pizza wheel across the table, over the edge, past the dog and out into the garden, with keyboard or one-finger steering."
+author: starknightt
+repo:
+  url: https://github.com/StarKnightt/the-last-meatball
+play:
+  url: https://starknightt.github.io/the-last-meatball/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/starknightt--the-last-meatball--web/cover.webp
+genre: arcade
+tags: [3d, threejs, arcade, single-player, touch, webaudio]
+controls: [keyboard, touch]
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L3
+  evidence_notes: "README 写明 Claude Opus 5.6 built it in Claude Code from the brief in PROMPT.md，并公开提示词原文与构建说明（L3）。"
+generation:
+  tool: Claude Code
+  prompt_url: https://github.com/StarKnightt/the-last-meatball/blob/main/PROMPT.md
+  notes: "Built and measured on an RTX 4060 in Chromium; code generated from the published PROMPT.md brief."
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-30

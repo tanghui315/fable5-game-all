@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: vanwtus09--games-historyvibe--hoi-an-2000
+slug: hoi-an-2000
+kind: game
+status: published
+title:
+  zh: "Hội An 2000 · 会安旧城漫步"
+  en: "Hoi An 2000"
+summary:
+  zh: "用 Astra 6.3 制作的越南会安 2000 年题材第一人称 3D 步行探索游戏：在会安古镇的河畔街巷步行或骑摩托车，与摊贩和居民互动，在离开故乡前用父亲的相机拍下最后三张胶片；附离线单文件版本，仓库还包含《Sử Việt》历史题材分支。"
+  en: "A first-person 3D walking exploration game set in Hoi An in 2000, made with Astra 6.3: wander the riverside lanes on foot or by motorbike, talk to vendors and residents, and shoot the last three frames of your father's film roll before leaving town. Includes a standalone offline HTML build and other Sử Việt history chapters in the same repository."
+author: vanwtus09
+repo:
+  url: https://github.com/VanwTus09/Games-HistoryVibe
+  license: MIT
+play:
+  url: https://su-viet-dem-tu-phuc.kh-ng-gian-l-7910.chatgpt.site/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/vanwtus09--games-historyvibe--hoi-an-2000/cover.webp
+genre: adventure
+tags: [3d, exploration, narrative, history, city, single-file, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库描述标注 VibeCode Game with Astra 6.3；README 提供 Hội An 2000 在线试玩、离线单文件版与开发笔记。"
+generation:
+  notes: "Vibecoded with Astra 6.3 in ChatGPT; Hội An 2000 is the main first-person chapter, with additional Sử Việt 3D/2D chapters and a port source in the repository."
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2026-12-30

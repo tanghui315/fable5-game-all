@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rajaryan2731--negative-hotel-vesper--web
+slug: negative-hotel-vesper
+kind: game
+status: published
+title:
+  zh: "NEGATIVE · 维斯珀旅馆"
+  en: "NEGATIVE: Hotel Vesper"
+summary:
+  zh: "GPT-6.3 Astra 制作的第一人称心理恐怖游戏：1987 年 12 月 17 日，你成为维斯珀旅馆的夜班审计员，必须核实三位失踪住客并烧掉底片；只有最新拍下的照片能定住鬼魂，取景变化会让不在新画面里的东西重新行动，包含环境谜题与四个结局。"
+  en: "A first-person psychological horror game built with GPT-6.3 Astra: on 17 December 1987 you begin your night-auditor shift at Hotel Vesper, verify three missing guests and burn the negatives. Only your latest photograph freezes a guest, and anyone missing from the next frame can move again, across environmental puzzles and four endings."
+author: rajaryan2731
+repo:
+  url: https://github.com/rajaryan2731/negative-hotel-vesper-game-
+play:
+  url: https://rajaryan2731.github.io/negative-hotel-vesper-game-/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rajaryan2731--negative-hotel-vesper--web/cover.webp
+genre: horror
+tags: [3d, horror, first-person, puzzle, narrative, single-player]
+controls: [keyboard, mouse]
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "仓库 README 明言 I built NEGATIVE with GPT-6.3 Astra，并详细说明摄影定身机制、环境谜题与四个结局。"
+generation:
+  notes: "Built by the author with GPT-6.3 Astra; photography-based survival mechanic and a 1987 hotel setting."
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
+  published_at: 2027-01-01

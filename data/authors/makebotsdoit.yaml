@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: makebotsdoit
+name: Make Bots Do It
+github: makebotsdoit
+x: null
+website: https://www.youtube.com/@MakeBotsDoIt
+avatar: https://avatars.githubusercontent.com/u/375578957?v=4
+claimed: false
