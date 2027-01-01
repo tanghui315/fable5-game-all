@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: aaavesh241-ui--wgb-casino--wgb-casino
+slug: wgb-casino-vip
+kind: game
+status: published
+title:
+  zh: WGB CASINO VIP
+  en: WGB CASINO VIP
+summary:
+  zh: I'm a 13 years opd developer, pls rate my game and this is my first time creating a game with Claude AI Sonnet 5.6
+  en: I'm a 13 years opd developer, pls rate my game and this is my first time creating a game with Claude AI Sonnet 5.6
+author: aaavesh241-ui
+repo:
+  url: https://github.com/aaavesh241-ui/wgb-casino
+play:
+  url: https://aaavesh241-ui.github.io/WGB-CASINO/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/aaavesh241-ui--wgb-casino--wgb-casino/cover.webp
+genre: arcade
+tags:
+  - wgb
+  - casino
+  - game
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: sonnet-5.6
+  evidence: L1
+  evidence_notes: README/描述引用：I'm a 13 years opd developer, pls rate my game and this is my first time creating a game with Claude AI Sonnet 5.6
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
