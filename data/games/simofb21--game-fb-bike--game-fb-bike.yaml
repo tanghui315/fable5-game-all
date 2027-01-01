@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: simofb21--game-fb-bike--game-fb-bike
+slug: fb-bike-gioco-di-ciclismo-3d
+kind: game
+status: published
+title:
+  zh: FB-BIKE — Gioco di ciclismo 3D
+  en: FB-BIKE — Gioco di ciclismo 3D
+summary:
+  zh: New version(made with the use of AI(Chatgpt Astra 6.3) of fb-bike game, the old game i realised when I was in third year of high school , for my (old) website , fb-bike.it
+  en: New version(made with the use of AI(Chatgpt Astra 6.3) of fb-bike game, the old game i realised when I was in third year of high school , for my (old) website , fb-bike.it
+author: simofb21
+repo:
+  url: https://github.com/simofb21/game.fb-bike
+play:
+  url: https://gamefb-bike-ten.vercel.app/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/simofb21--game-fb-bike--game-fb-bike/cover.webp
+genre: audio-demo
+tags:
+  - game
+  - fb
+  - bike
+controls:
+  - keyboard
+  - mouse
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: README/描述引用：New version(made with the use of AI(Chatgpt Astra 6.3) of fb-bike game, the old game i realised when I was in third year of high school , for my (old) website , fb-bike.it
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01

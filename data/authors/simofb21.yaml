@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: simofb21
+name: simofb21
+github: simofb21
+x: null
+website: null
+avatar: https://avatars.githubusercontent.com/u/154022658?v=4
+claimed: false
