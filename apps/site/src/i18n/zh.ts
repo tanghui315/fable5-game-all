@@ -132,7 +132,7 @@ export const zh: Record<MessageKey, string> = {
   'home.duelsHeading': '同题模型对决 · 边玩边投票',
   'home.duelsLede': '多款前沿模型基于同一条提示词独立生成，切换标签即可同场试玩并投票。',
   'home.duelsAll': '查看全部 {count} 组对决 →',
-  'home.arenaCta': '体验盲测模式 →',
+  'home.arenaCta': '盲测投票 →',
   'home.duelsCardCta': '同场试玩并投票 →',
   'home.ledeBefore': '打开即玩，收录 ',
   'home.ledeModelSep': '、',
@@ -208,6 +208,8 @@ export const zh: Record<MessageKey, string> = {
   'detail.similar': '同类作品',
   'detail.duelBanner': '本作参与了同题多模型对照：',
   'detail.duelCta': '对比各模型试玩与投票 →',
+  'detail.blindVoteCta': '去盲测投票 →',
+  'detail.duelFullLink': '查看完整对比',
 
   'upvote.label': '好玩',
   'upvote.voted': '已赞',
@@ -316,6 +318,7 @@ export const zh: Record<MessageKey, string> = {
   'collection.duelsHeading': '{model} 同题模型擂台',
   'collection.duelsLede':
     '同一份提示词横向对比 {model} 与其他前沿模型的实机作品，打开即玩并投票。',
+  'collection.blindVoteCta': '盲测 {model} 并投票 →',
   'collection.otherModels': '浏览其他模型合集',
   'collection.faqTitle': '常见问题（FAQ）',
   'collection.faqCountQ': '目前共收录多少款 {model} 生成的网页游戏？',
@@ -444,6 +447,7 @@ export const zh: Record<MessageKey, string> = {
   'duels.submitBody': '欢迎通过 GitHub Issue 补充共同提示词与各模型在线试玩地址。',
   'duels.openDetail': '查看独立擂台评测页 →',
   'duels.backToDuels': '← 全部模型擂台',
+  'duels.playBlindCta': '盲测模式试玩本场 →',
   'duels.detailSeoTitle': '{title} — 同题多模型 AI 游戏对决 | 票根 Stub',
   'duels.detailAnswer':
     '《{title}》同题擂台汇集了 {models} 共 {count} 个模型围绕同一段提示词独立生成的可玩网页版本（收录于 {date}），可在下方切换模型直接试玩对比与投票。',

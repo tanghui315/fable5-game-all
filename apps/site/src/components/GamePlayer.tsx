@@ -57,6 +57,7 @@ export interface GamePlayerProps {
   genre?: string | undefined;
   fallbackNext?: NextGameTarget | null | undefined;
   shuffleStrings?: ShuffleStrings | undefined;
+  duelCta?: { href: string; label: string } | undefined;
 }
 
 export default function GamePlayer({
@@ -72,6 +73,7 @@ export default function GamePlayer({
   genre,
   fallbackNext = null,
   shuffleStrings,
+  duelCta,
 }: GamePlayerProps) {
   const [coarsePointer, setCoarsePointer] = useState(false);
   const [started, setStarted] = useState(false);
@@ -265,7 +267,9 @@ export default function GamePlayer({
     recordPlayedId(targetId);
   };
 
-  const showPostPlay = Boolean(hasPlayed && (upvoteStrings || (nextGame && shuffleStrings)));
+  const showPostPlay = Boolean(
+    hasPlayed && (upvoteStrings || duelCta || (nextGame && shuffleStrings)),
+  );
   const renderPostPlay = () =>
     showPostPlay ? (
       <div className="player-postplay">
@@ -281,25 +285,34 @@ export default function GamePlayer({
             />
           </div>
         )}
-        {nextGame && shuffleStrings && (
+        {(duelCta || (nextGame && shuffleStrings)) && (
           <div className="player-postplay-next">
-            <a
-              className="btn btn-primary player-next-cta"
-              href={nextGame.href}
-              onClick={() => recordNextClick(nextGame.id)}
-            >
-              <span>{shuffleStrings.nextPrefix}</span>
-              <span className="player-next-title">{nextGame.title}</span>
-              <span aria-hidden="true">→</span>
-            </a>
-            <button
-              type="button"
-              className="btn btn-ghost player-shuffle-btn"
-              aria-label={shuffleStrings.anotherAria}
-              onClick={() => void ensurePoolAndPick(true)}
-            >
-              {shuffleStrings.another}
-            </button>
+            {duelCta && (
+              <a className="btn btn-ghost player-duel-cta" href={duelCta.href}>
+                {duelCta.label}
+              </a>
+            )}
+            {nextGame && shuffleStrings && (
+              <a
+                className="btn btn-primary player-next-cta"
+                href={nextGame.href}
+                onClick={() => recordNextClick(nextGame.id)}
+              >
+                <span>{shuffleStrings.nextPrefix}</span>
+                <span className="player-next-title">{nextGame.title}</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            )}
+            {nextGame && shuffleStrings && (
+              <button
+                type="button"
+                className="btn btn-ghost player-shuffle-btn"
+                aria-label={shuffleStrings.anotherAria}
+                onClick={() => void ensurePoolAndPick(true)}
+              >
+                {shuffleStrings.another}
+              </button>
+            )}
           </div>
         )}
         <span className="visually-hidden" aria-live="polite">
@@ -350,6 +363,11 @@ export default function GamePlayer({
               }}
             >
               {strings.openAnyway}
+            </a>
+          )}
+          {duelCta && (
+            <a className="btn btn-ghost player-duel-cta" href={duelCta.href}>
+              {duelCta.label}
             </a>
           )}
           {nextGame && shuffleStrings && (
@@ -442,6 +460,11 @@ export default function GamePlayer({
               strings={upvoteStrings}
               variant="toolbar"
             />
+          )}
+          {duelCta && (
+            <a className="btn btn-on-dark player-duel-toolbar" href={duelCta.href}>
+              {duelCta.label}
+            </a>
           )}
           <span className="player-hint">{strings.escHint}</span>
           <span className="visually-hidden" aria-live="polite">

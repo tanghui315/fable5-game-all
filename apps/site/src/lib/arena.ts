@@ -83,6 +83,18 @@ export function selectArenaContenders<T extends { embeddable: boolean; model: st
   return picked.length >= 2 ? picked : [];
 }
 
+/** True when a duel has at least two embeddable contenders from distinct models. */
+export function isBlindDuelEligible(duel: {
+  contenders: readonly { embeddable: boolean; model: string }[];
+}): boolean {
+  return selectArenaContenders(duel.contenders, 4).length >= 2;
+}
+
+/** Deep-link URL into Blind Arena pre-selected to a specific duel. */
+export function buildArenaDuelHref(arenaBasePath: string, duelId: string): string {
+  return `${arenaBasePath}?duel=${encodeURIComponent(duelId)}`;
+}
+
 /** Deterministic seeded Fisher-Yates shuffle (mulberry32 PRNG). */
 export function shuffleContenders<T>(items: readonly T[], seed: number): T[] {
   const out = [...items];

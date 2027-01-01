@@ -586,6 +586,27 @@ html:not(.js) .filter-rail-arrow {
   font-size: var(--text-13);
 }
 
+.player-duel-cta {
+  min-block-size: 36px;
+  padding: 8px 14px;
+  border-color: var(--signal);
+  color: var(--signal);
+  font-size: var(--text-13);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.player-duel-cta:hover {
+  border-color: var(--signal);
+  background: rgba(140, 155, 255, 0.16);
+  color: var(--ink-bright);
+}
+
+.player-duel-toolbar {
+  border-color: var(--signal);
+  white-space: nowrap;
+}
+
 .player-next-toolbar {
   max-width: min(100%, 260px);
   min-width: 0;
@@ -617,6 +638,38 @@ html:not(.js) .filter-rail-arrow {
 .home-shuffle-btn {
   padding: 6px 13px;
   font-size: var(--text-13);
+}
+
+.home-arena-pill {
+  min-block-size: 36px;
+  padding: 6px 13px;
+  border-color: var(--signal);
+  color: var(--signal);
+  font-size: var(--text-13);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.home-arena-pill:hover {
+  border-color: var(--signal);
+  background: rgba(140, 155, 255, 0.16);
+  color: var(--ink-bright);
+}
+
+.home-arena-cta {
+  min-block-size: 36px;
+  padding: 7px 14px;
+  font-size: var(--text-13);
+  white-space: nowrap;
+}
+
+@media (pointer: coarse) {
+  .home-arena-pill,
+  .home-arena-cta,
+  .player-duel-cta,
+  .detail-duel-blind-btn {
+    min-block-size: 44px;
+  }
 }
 
 .detail-shuffle-btn {
@@ -905,6 +958,30 @@ html[data-theater="on"] .player-controls {
 .detail-duel-banner a:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.detail-duel-banner a.detail-duel-blind-btn {
+  min-block-size: 34px;
+  padding: 6px 12px;
+  color: var(--bg);
+  font-size: var(--text-13);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.detail-duel-banner a.detail-duel-blind-btn:hover {
+  color: var(--bg);
+  text-decoration: none;
+}
+
+.detail-duel-banner a.detail-duel-secondary {
+  color: var(--muted);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.detail-duel-banner a.detail-duel-secondary:hover {
+  color: var(--ink-bright);
 }
 
 /* ---------- Receipt Share Actions ---------- */
@@ -1794,7 +1871,7 @@ html[data-theater="on"] .player-controls {
 .home-duels-links {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   gap: 8px 16px;
 }
 

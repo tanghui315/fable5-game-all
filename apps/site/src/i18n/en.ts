@@ -131,7 +131,7 @@ export const en = {
   'home.duelsLede':
     'Play builds made from the exact same prompt side by side and vote for the best one.',
   'home.duelsAll': 'All {count} duels →',
-  'home.arenaCta': 'Try blind arena →',
+  'home.arenaCta': 'Blind vote →',
   'home.duelsCardCta': 'Play & vote →',
   'home.ledeBefore': 'Playable in place across ',
   'home.ledeModelSep': ', ',
@@ -208,6 +208,8 @@ export const en = {
   'detail.similar': 'More like this',
   'detail.duelBanner': 'Part of a same-prompt Model Duel:',
   'detail.duelCta': 'Compare models & vote →',
+  'detail.blindVoteCta': 'Blind-test & vote →',
+  'detail.duelFullLink': 'View full duel',
 
   'upvote.label': 'Worth playing',
   'upvote.voted': 'Voted',
@@ -323,6 +325,7 @@ export const en = {
   'collection.duelsHeading': '{model} same-prompt duels',
   'collection.duelsLede':
     'Play {model} head-to-head against peer models built from the exact same prompt and cast a vote.',
+  'collection.blindVoteCta': 'Blind-test {model} & vote →',
   'collection.otherModels': 'Other AI model hubs',
   'collection.faqTitle': 'Frequently asked questions',
   'collection.faqCountQ': 'How many browser games made with {model} are playable here?',
@@ -453,6 +456,7 @@ export const en = {
   'duels.submitBody': 'Send us the repository and shared prompt via GitHub Issues.',
   'duels.openDetail': 'Dedicated benchmark page →',
   'duels.backToDuels': '← All model duels',
+  'duels.playBlindCta': 'Play this duel blind →',
   'duels.detailSeoTitle': '{title} — Same-Prompt AI Model Duel | Stub',
   'duels.detailAnswer':
     '{title} compares {count} playable browser builds generated from the same prompt by {models} (published {date}). Switch builds below to play in place and compare results.',

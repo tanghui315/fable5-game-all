@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import {
+  buildArenaDuelHref,
   formatBlindScoreShare,
+  isBlindDuelEligible,
   sanitizeBlindTitle,
   selectArenaContenders,
   shuffleContenders,
@@ -95,5 +97,37 @@ describe('blind arena helpers', () => {
       expect(leakRe.test(enTitle), `EN leak on ${duel.id}: "${enTitle}"`).toBe(false);
       expect(leakRe.test(zhTitle), `ZH leak on ${duel.id}: "${zhTitle}"`).toBe(false);
     }
+  });
+
+  it('checks blind eligibility and builds encoded arena deep-links', () => {
+    expect(
+      isBlindDuelEligible({
+        contenders: [
+          { embeddable: true, model: 'Claude Opus 5.6' },
+          { embeddable: true, model: 'GPT-6.3 Astra' },
+        ],
+      }),
+    ).toBe(true);
+    expect(
+      isBlindDuelEligible({
+        contenders: [
+          { embeddable: true, model: 'Claude Opus 5.6' },
+          { embeddable: false, model: 'GPT-6.3 Astra' },
+        ],
+      }),
+    ).toBe(false);
+    expect(
+      isBlindDuelEligible({
+        contenders: [
+          { embeddable: true, model: 'Claude Opus 5.6' },
+          { embeddable: true, model: 'claude opus 5.6' },
+        ],
+      }),
+    ).toBe(false);
+
+    expect(buildArenaDuelHref('/arena/', 'broad-street')).toBe('/arena/?duel=broad-street');
+    expect(buildArenaDuelHref('/zh/arena/', 'broad street/test')).toBe(
+      '/zh/arena/?duel=broad%20street%2Ftest',
+    );
   });
 });

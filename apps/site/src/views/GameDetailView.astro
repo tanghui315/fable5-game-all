@@ -27,7 +27,20 @@ import {
   similarGames,
   type GameView,
 } from '../lib/data';
-import { duelDetailPath, gamePath, genreLabel, kindLabel, localePath, modelPath, t, tagLabel, tagPath, type Lang } from '../i18n';
+import {
+  arenaPath,
+  duelDetailPath,
+  gamePath,
+  genreLabel,
+  kindLabel,
+  localePath,
+  modelPath,
+  t,
+  tagLabel,
+  tagPath,
+  type Lang,
+} from '../i18n';
+import { buildArenaDuelHref, isBlindDuelEligible } from '../lib/arena';
 import { modelDisplayName, modelShortName } from '../lib/models.mjs';
 import { buildGameSearchKeywords } from '../lib/search-keywords';
 import { gameJsonLd } from '../lib/seo';
@@ -58,6 +71,13 @@ const related: GameView[] = sameRepoGames(view);
 const similar: GameView[] = similarGames(view, 6);
 const gameDuels = duelsForGame(game.id);
 const primaryDuel = gameDuels[0] ?? null;
+const primaryBlindDuel = gameDuels.find(isBlindDuelEligible) ?? null;
+const blindArenaHref = primaryBlindDuel
+  ? buildArenaDuelHref(localePath(lang, arenaPath()), primaryBlindDuel.id)
+  : null;
+const duelCta = blindArenaHref
+  ? { href: blindArenaHref, label: t(lang, 'detail.blindVoteCta') }
+  : undefined;
 const hasModelPage = qualifyingModelSet().has(game.model.name);
 const tagPages = qualifyingTagSet();
 const checkedAt = formatMonthDay(view.health?.checked_at, lang);
@@ -191,6 +211,7 @@ const playsSummary =
         genre={game.genre}
         fallbackNext={fallbackNext}
         shuffleStrings={shuffleStrings}
+        duelCta={duelCta}
       />
     )
   }
@@ -238,9 +259,23 @@ const playsSummary =
             {primaryDuel && (
               <div class="detail-duel-banner">
                 <span>{t(lang, 'detail.duelBanner')}</span>
-                <a href={localePath(lang, duelDetailPath(primaryDuel.id))}>
-                  {t(lang, 'detail.duelCta')}
-                </a>
+                {blindArenaHref ? (
+                  <>
+                    <a class="btn btn-primary detail-duel-blind-btn" href={blindArenaHref}>
+                      {t(lang, 'detail.blindVoteCta')}
+                    </a>
+                    <a
+                      class="detail-duel-secondary"
+                      href={localePath(lang, duelDetailPath(primaryDuel.id))}
+                    >
+                      {t(lang, 'detail.duelFullLink')}
+                    </a>
+                  </>
+                ) : (
+                  <a href={localePath(lang, duelDetailPath(primaryDuel.id))}>
+                    {t(lang, 'detail.duelCta')}
+                  </a>
+                )}
               </div>
             )}
           </div>

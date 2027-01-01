@@ -288,7 +288,7 @@ const fallbackShuffleHref = fallbackShuffleGame
             <p class="home-duels-lede">{t(lang, 'home.duelsLede')}</p>
           </div>
           <div class="home-duels-links">
-            <a class="home-duels-all" href={localePath(lang, arenaPath())}>
+            <a class="btn btn-primary home-arena-cta" href={localePath(lang, arenaPath())}>
               {t(lang, 'home.arenaCta')}
             </a>
             <a class="home-duels-all" href={duelsHref}>
@@ -343,6 +343,9 @@ const fallbackShuffleHref = fallbackShuffleGame
                 variant="ghost"
                 className="home-shuffle-btn"
               />
+              <a class="btn btn-ghost home-arena-pill" href={localePath(lang, arenaPath())}>
+                {t(lang, 'home.arenaCta')}
+              </a>
             </div>
             <p class="catalogue-lede">
               {t(lang, 'home.ledeBefore')}{topLedeModels.map((entry, index) => (

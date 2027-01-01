@@ -12,6 +12,7 @@ import {
 } from '../lib/data';
 import { contenderMatchesModel, modelShortName } from '../lib/models.mjs';
 import {
+  arenaPath,
   authorPath,
   comparePath,
   duelDetailPath,
@@ -21,6 +22,7 @@ import {
   t,
   type Lang,
 } from '../i18n';
+import { buildArenaDuelHref, isBlindDuelEligible } from '../lib/arena';
 import { duelDetailJsonLd } from '../lib/seo';
 
 interface Props {
@@ -118,6 +120,9 @@ const relatedComparisons = modelComparisonPairs().filter(
     duel.contenders.some((c) => contenderMatchesModel(c.model, pair.modelB)),
 );
 const siblingDuels = duels.filter((d) => d.id !== duel.id).slice(0, 6);
+const blindDuelHref = isBlindDuelEligible(duel)
+  ? buildArenaDuelHref(localePath(lang, arenaPath()), duel.id)
+  : null;
 ---
 
 <BaseLayout
@@ -144,6 +149,11 @@ const siblingDuels = duels.filter((d) => d.id !== duel.id).slice(0, 6);
     <p class="lede">{answerParagraph}</p>
     <div class="collection-links">
       <a class="tag" href={duelsHref}>{t(lang, 'duels.backToDuels')}</a>
+      {blindDuelHref && (
+        <a class="tag arena-cta-pill" href={blindDuelHref}>
+          {t(lang, 'duels.playBlindCta')}
+        </a>
+      )}
       {relatedComparisons.map((pair) => (
         <a class="tag" href={localePath(lang, comparePath(pair.slug))}>
           {modelShortName(pair.modelA)} vs {modelShortName(pair.modelB)}

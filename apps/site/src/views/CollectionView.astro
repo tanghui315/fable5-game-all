@@ -20,6 +20,7 @@ import {
 import { buildFilterStrings, buildModelFacets, buildTagFacets } from '../lib/filter-facets';
 import { modelDisplayName, modelShortName } from '../lib/models.mjs';
 import {
+  arenaPath,
   comparePath,
   duelDetailPath,
   duelsPath,
@@ -31,6 +32,7 @@ import {
   tagPath,
   type Lang,
 } from '../i18n';
+import { buildArenaDuelHref, isBlindDuelEligible } from '../lib/arena';
 import { collectionJsonLd, type FaqEntry } from '../lib/seo';
 
 interface Props {
@@ -67,6 +69,15 @@ const modelComparisons =
     : [];
 const modelDuels = kind === 'model' ? duelsForModel(value) : [];
 const featuredModelDuels = modelDuels.slice(0, 3);
+const primaryBlindDuel =
+  kind === 'model' ? (modelDuels.find(isBlindDuelEligible) ?? null) : null;
+const modelBlindHref = primaryBlindDuel
+  ? buildArenaDuelHref(localePath(lang, arenaPath()), primaryBlindDuel.id)
+  : null;
+const modelBlindLabel =
+  kind === 'model'
+    ? t(lang, 'collection.blindVoteCta', { model: modelShortName(value) })
+    : '';
 const peerModels =
   kind === 'model' ? qualifyingModels().filter((entry) => entry.model !== value) : [];
 const asOfDate = latestPublishedDate(games) ?? new Date().toISOString().slice(0, 10);
@@ -233,8 +244,13 @@ const homeHref = localePath(lang, '/');
     <h1 class="page-title">{title}</h1>
     <p class="lede">{intro}</p>
     {
-      modelComparisons.length > 0 && (
+      (modelComparisons.length > 0 || modelBlindHref !== null) && (
         <nav class="collection-links" aria-label={t(lang, 'collection.compareHeading', { model: label })}>
+          {modelBlindHref && (
+            <a class="tag arena-cta-pill" href={modelBlindHref}>
+              {modelBlindLabel}
+            </a>
+          )}
           {modelComparisons.map((pair) => (
             <a class="tag" href={localePath(lang, comparePath(pair.slug))}>
               {modelShortName(pair.modelA)} vs {modelShortName(pair.modelB)} ({pair.duels.length})
@@ -346,9 +362,16 @@ const homeHref = localePath(lang, '/');
             </h2>
             <p class="home-duels-lede">{t(lang, 'collection.duelsLede', { model: label })}</p>
           </div>
-          <a class="home-duels-all" href={localePath(lang, duelsPath())}>
-            {t(lang, 'home.duelsAll', { count: modelDuels.length })}
-          </a>
+          <div class="home-duels-links">
+            {modelBlindHref && (
+              <a class="btn btn-primary home-arena-cta" href={modelBlindHref}>
+                {modelBlindLabel}
+              </a>
+            )}
+            <a class="home-duels-all" href={localePath(lang, duelsPath())}>
+              {t(lang, 'home.duelsAll', { count: modelDuels.length })}
+            </a>
+          </div>
         </div>
         <ul class="home-duel-grid" role="list">
           {featuredModelDuels.map((duel) => {

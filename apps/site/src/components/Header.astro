@@ -15,7 +15,7 @@ const enPath = localePath('en', path);
 const zhPath = localePath('zh', path);
 const homePath = localePath(lang, '/');
 const gamesActive = path === '/' || path.startsWith('/g/') || path.startsWith('/m/') || path.startsWith('/t/');
-const duelsActive = path.startsWith('/duels');
+const duelsActive = path.startsWith('/duels') || path.startsWith('/arena');
 const leaderboardActive = path.startsWith('/leaderboard');
 const receiptsActive = path.startsWith('/receipts');
 ---
