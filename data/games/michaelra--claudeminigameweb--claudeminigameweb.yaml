@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: michaelra--claudeminigameweb--claudeminigameweb
+slug: ruinas-distrito-7
+kind: game
+status: published
+title:
+  zh: "Ruinas: Distrito 7"
+  en: "Ruinas: Distrito 7"
+summary:
+  zh: Minijuego FPS de extracción para el navegador, hecho con Claude (Anthropic). Solo el modelo del personaje se creó con GPT Astra 6.3.
+  en: Minijuego FPS de extracción para el navegador, hecho con Claude (Anthropic). Solo el modelo del personaje se creó con GPT Astra 6.3.
+author: michaelra
+repo:
+  url: https://github.com/michaelra/claudeminigameweb
+play:
+  url: https://michaelra.github.io/ClaudeMiniGameWeb/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/michaelra--claudeminigameweb--claudeminigameweb/cover.webp
+genre: graphics-demo
+tags:
+  - claudeminigameweb
+  - game
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README/描述引用：Minijuego FPS de extracción para el navegador, hecho con Claude (Anthropic). Solo el modelo del personaje se creó con GPT Astra 6.3. | Modelo del personaje** (`assets/jorge.glb`: malla, esqueleto, cámara subjetiva y sus 9 clips): creado con **GPT Astra 6.3**."
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
