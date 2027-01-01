@@ -3,7 +3,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import GameCard from '../components/GameCard.astro';
 import Receipt from '../components/Receipt.astro';
 import SponsorSlot from '../components/SponsorSlot.astro';
-import ShuffleButton from '../components/ShuffleButton.tsx';
 import FilterBar from '../components/FilterBar';
 import {
   PLAYABLE_GENRE_SLUGS,
@@ -32,6 +31,7 @@ import {
   leaderboardPath,
   localePath,
   modelPath,
+  playPath,
   receiptsPath,
   reportPath,
   t,
@@ -106,13 +106,6 @@ const chartTabs = [
     : []),
 ];
 const filterStrings = buildFilterStrings(lang);
-const fallbackShuffleGame =
-  popularTop.find((view) => view.embeddable) ??
-  games.find((view) => view.embeddable) ??
-  null;
-const fallbackShuffleHref = fallbackShuffleGame
-  ? localePath(lang, gamePath(fallbackShuffleGame.game.slug))
-  : undefined;
 ---
 
 <BaseLayout
@@ -341,16 +334,30 @@ const fallbackShuffleHref = fallbackShuffleGame
               <span class="catalogue-count" data-catalogue-count>
                 {games.length}
               </span>
-              <ShuffleButton
-                client:idle
-                lang={lang}
-                fallbackHref={fallbackShuffleHref}
-                label={t(lang, 'shuffle.surprise')}
-                loadingLabel={t(lang, 'shuffle.loading')}
-                ariaLabel={t(lang, 'shuffle.surpriseAria')}
-                variant="ghost"
-                className="home-shuffle-btn"
-              />
+              <a
+                class="btn btn-ghost shuffle-btn home-shuffle-btn"
+                href={localePath(lang, playPath())}
+              >
+                <svg
+                  class="shuffle-icon"
+                  viewBox="0 0 20 20"
+                  width="16"
+                  height="16"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M14.5 3.5h2v2" />
+                  <path d="M14.5 14.5h2v2" />
+                  <path d="M3 6h2.8l8.7 10.5H16.5" />
+                  <path d="M16.5 3.5H14.5L11 7.7" />
+                  <path d="M3 14h2.8l2.5-3" />
+                </svg>
+                <span>{t(lang, 'header.play')}</span>
+              </a>
               <a class="btn btn-ghost home-arena-pill" href={localePath(lang, arenaPath())}>
                 {t(lang, 'home.arenaCta')}
               </a>

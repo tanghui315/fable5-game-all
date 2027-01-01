@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadData } from '@fable5/schema';
@@ -410,6 +410,14 @@ export default function feedsIntegration() {
         };
         writeFileSync(path.join(outDir, 'catalog.json'), `${JSON.stringify(catalog, null, 2)}\n`);
 
+        const dataRoot = resolveDataRoot();
+        const resolveMediaUrl = (raw, fallback) => {
+          if (!raw) return fallback;
+          if (/^https?:\/\//.test(raw)) return raw;
+          const clean = raw.startsWith('/') ? raw.slice(1) : raw;
+          return existsSync(path.join(dataRoot, clean)) ? `/${clean}` : fallback;
+        };
+
         const shuffleItems = listed
           .filter(
             (game) =>
@@ -421,16 +429,37 @@ export default function feedsIntegration() {
             const score = pop
               ? (pop.plays_7d ?? 0) * 2 + (pop.plays_30d ?? 0) + (pop.upvotes_total ?? 0) * 3
               : 0;
+            const coverUrl = resolveMediaUrl(game.media?.cover, '/cover-placeholder.svg');
+            const previewUrl = resolveMediaUrl(game.media?.preview, null);
+            const gen = game.generation;
+            const receipt = gen
+              ? {
+                  ...(gen.tool ? { tool: gen.tool } : {}),
+                  ...(gen.turns !== undefined ? { turns: gen.turns } : {}),
+                  ...(gen.duration_min !== undefined ? { durationMin: gen.duration_min } : {}),
+                  ...(gen.cost_usd !== undefined ? { costUsd: gen.cost_usd } : {}),
+                }
+              : null;
             return {
               id: game.id,
               slug: game.slug,
               kind: game.kind,
               title: game.title,
+              summary: game.summary,
               model: game.model.name,
               genre: game.genre,
               mobile: Boolean(game.mobile && game.controls.includes('touch')),
+              controls: game.controls,
               score,
-              hasPreview: Boolean(game.media?.preview),
+              hasPreview: Boolean(previewUrl),
+              playUrl: game.play.url,
+              coverUrl,
+              previewUrl,
+              author: authorMap.get(game.author)?.name ?? game.author,
+              upvotes: pop?.upvotes_total ?? 0,
+              plays7d: pop?.plays_7d ?? 0,
+              evidence: game.model.evidence,
+              receipt,
               _date: game.source.published_at ?? game.source.discovered_at,
             };
           })

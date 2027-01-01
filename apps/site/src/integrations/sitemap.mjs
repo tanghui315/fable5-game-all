@@ -119,6 +119,8 @@ function buildLastmodMap() {
     map.set('/zh/leaderboard/', siteLatest);
     map.set('/arena/', siteLatest);
     map.set('/zh/arena/', siteLatest);
+    map.set('/play/', siteLatest);
+    map.set('/zh/play/', siteLatest);
     map.set('/report/', siteLatest);
     map.set('/zh/report/', siteLatest);
   }

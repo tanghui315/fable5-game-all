@@ -22,6 +22,7 @@ import {
   leaderboardPath,
   localePath,
   modelPath,
+  playPath,
   receiptsPath,
   reportPath,
   t,
@@ -51,6 +52,7 @@ const vibeAssetFooterHref = buildPartnerHref(VIBEASSET_BASE_URL, {
       {models.map((entry) => (
         <a href={localePath(lang, modelPath(entry.model))}>{modelDisplayName(entry.model)}</a>
       ))}
+      <a href={localePath(lang, playPath())}>{t(lang, 'footer.play')}</a>
       <a href={localePath(lang, duelsPath())}>{t(lang, 'footer.duels')}</a>
       <a href={localePath(lang, arenaPath())}>{t(lang, 'footer.arena')}</a>
       <a href={localePath(lang, leaderboardPath())}>{t(lang, 'footer.leaderboard')}</a>

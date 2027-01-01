@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PlayFeed from '../components/PlayFeed.tsx';
+import { getSiteData, isListed } from '../lib/data';
+import {
+  buildInitialFeedQueue,
+  createSeededRandom,
+  gameViewToPlayFeedItem,
+} from '../lib/play-feed';
+import { localePath, otherLang, playPath, t, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const siteData = getSiteData();
+const eligibleViews = siteData.games.filter(
+  (view) =>
+    isListed(view) &&
+    view.embeddable &&
+    view.health?.embeddable !== false,
+);
+const allItems = eligibleViews.map(gameViewToPlayFeedItem);
+const totalAll = allItems.length;
+const totalMobile = allItems.filter((item) => item.mobile).length;
+const initialItems = buildInitialFeedQueue(allItems, {
+  filter: 'all',
+  initialSize: 12,
+  random: createSeededRandom(20270101),
+});
+
+const strings = {
+  title: t(lang, 'play.title'),
+  backHome: t(lang, 'play.backHome'),
+  filterAll: t(lang, 'play.filterAll'),
+  filterMobile: t(lang, 'play.filterMobile'),
+  feedLabel: t(lang, 'play.feedLabel'),
+  tapToPlay: t(lang, 'play.tapToPlay'),
+  playing: t(lang, 'play.playing'),
+  stopToSwipe: t(lang, 'play.stopToSwipe'),
+  prev: t(lang, 'play.prev'),
+  next: t(lang, 'play.next'),
+  upvote: t(lang, 'play.upvote'),
+  upvoted: t(lang, 'play.upvoted'),
+  info: t(lang, 'play.info'),
+  closeInfo: t(lang, 'play.closeInfo'),
+  share: t(lang, 'play.share'),
+  copied: t(lang, 'play.copied'),
+  fullscreen: t(lang, 'play.fullscreen'),
+  openDetails: t(lang, 'play.openDetails'),
+  openNewTab: t(lang, 'play.openNewTab'),
+  desktopHint: t(lang, 'play.desktopHint'),
+  playAnyway: t(lang, 'play.playAnyway'),
+  keysHint: t(lang, 'play.keysHint'),
+  receiptTurns: t(lang, 'play.receiptTurns'),
+  receiptDuration: t(lang, 'play.receiptDuration'),
+  by: t(lang, 'play.by'),
+  endNote: t(lang, 'play.endNote'),
+  restart: t(lang, 'play.restart'),
+  coverAlt: t(lang, 'common.coverAlt'),
+  iframeTitle: t(lang, 'player.iframeTitle'),
+  langToggleLabel: lang === 'en' ? t(lang, 'header.langZh') : t(lang, 'header.langEn'),
+};
+---
+
+<BaseLayout
+  title={t(lang, 'play.title')}
+  seoTitle={t(lang, 'play.seoTitle')}
+  description={t(lang, 'play.description')}
+  lang={lang}
+  path={playPath()}
+  immersive
+>
+  <PlayFeed
+    client:load
+    lang={lang}
+    basePath={localePath(lang, playPath())}
+    homeHref={localePath(lang, '/')}
+    counterpartBasePath={localePath(otherLang(lang), playPath())}
+    totalAll={totalAll}
+    totalMobile={totalMobile}
+    initialItems={initialItems}
+    strings={strings}
+  />
+</BaseLayout>

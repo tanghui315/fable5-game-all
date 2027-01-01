@@ -1,6 +1,6 @@
 ---
 import { GITHUB_REPO } from '../lib/data';
-import { duelsPath, leaderboardPath, localePath, receiptsPath, t, type Lang } from '../i18n';
+import { duelsPath, leaderboardPath, localePath, playPath, receiptsPath, t, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -15,6 +15,7 @@ const enPath = localePath('en', path);
 const zhPath = localePath('zh', path);
 const homePath = localePath(lang, '/');
 const gamesActive = path === '/' || path.startsWith('/g/') || path.startsWith('/m/') || path.startsWith('/t/');
+const playActive = path.startsWith('/play');
 const duelsActive = path.startsWith('/duels') || path.startsWith('/arena');
 const leaderboardActive = path.startsWith('/leaderboard');
 const receiptsActive = path.startsWith('/receipts');
@@ -52,6 +53,9 @@ const receiptsActive = path.startsWith('/receipts');
     <nav class="header-nav" aria-label={t(lang, 'header.navLabel')}>
       <a class:list={['nav-link', gamesActive && 'on']} href={homePath} aria-current={gamesActive ? 'page' : undefined}>
         {t(lang, 'header.games')}
+      </a>
+      <a class:list={['nav-link', playActive && 'on']} href={localePath(lang, playPath())} aria-current={playActive ? 'page' : undefined}>
+        {t(lang, 'header.play')}
       </a>
       <a href={`${homePath}?kind=demo`}>{t(lang, 'header.demos')}</a>
       <a class:list={['nav-link', duelsActive && 'on']} href={localePath(lang, duelsPath())} aria-current={duelsActive ? 'page' : undefined}>

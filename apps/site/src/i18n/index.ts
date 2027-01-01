@@ -98,6 +98,11 @@ export function arenaPath(): string {
   return '/arena/';
 }
 
+/** Locale-neutral path for the swipe-to-play continuous game feed page. */
+export function playPath(): string {
+  return '/play/';
+}
+
 /** Locale-neutral path for the AI Browser Games benchmark report. */
 export function reportPath(): string {
   return '/report/';

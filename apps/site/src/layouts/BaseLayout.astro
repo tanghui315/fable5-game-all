@@ -31,6 +31,8 @@ interface Props {
   ogImageAlt?: string;
   /** Structured data blocks serialized into `<script type="application/ld+json">`. */
   jsonLd?: JsonLdObject | JsonLdObject[];
+  /** Edge-to-edge immersive shell (omits site header, language hint, and footer). */
+  immersive?: boolean;
 }
 
 const {
@@ -45,6 +47,7 @@ const {
   ogImage,
   ogImageAlt,
   jsonLd,
+  immersive = false,
 } = Astro.props;
 
 const metaDescription = description ?? t(lang, 'site.description');
@@ -71,7 +74,14 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 <html lang={HTML_LANG[lang]} data-lang={lang}>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="viewport"
+      content={
+        immersive
+          ? 'width=device-width, initial-scale=1, viewport-fit=cover'
+          : 'width=device-width, initial-scale=1'
+      }
+    />
     <meta name="description" content={metaDescription} />
     {noindex && <meta name="robots" content="noindex, follow" />}
     <title>{fullTitle}</title>
@@ -111,11 +121,11 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <script is:inline src="/lang.js" defer></script>
     <script type="speculationrules" is:inline>{"prefetch":[{"where":{"or":[{"href_matches":"/g/*"},{"href_matches":"/zh/g/*"}]},"eagerness":"moderate"}]}</script>
   </head>
-  <body>
+  <body class={immersive ? 'is-immersive' : undefined}>
     <a class="skip-link" href="#main">{t(lang, 'site.skip')}</a>
-    <Header lang={lang} path={path} />
+    {!immersive && <Header lang={lang} path={path} />}
     {
-      lang === 'en' && (
+      !immersive && lang === 'en' && (
         <aside class="lang-hint" data-lang-hint hidden>
           <a href={zhPath} data-lang-hint-link data-href={zhPath}>
             {t(lang, 'langHint')}
@@ -127,12 +137,12 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
       )
     }
     <main
-      class="site-main container"
+      class={immersive ? 'play-main' : 'site-main container'}
       id="main"
       data-pagefind-body={pagefindBody ? '' : undefined}
     >
       <slot />
     </main>
-    <Footer lang={lang} />
+    {!immersive && <Footer lang={lang} />}
   </body>
 </html>
