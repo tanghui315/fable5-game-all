@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: onnipunnel-sudo--neon-coast-game--neon-coast-game
+slug: neon-coast
+kind: game
+status: published
+title:
+  zh: NEON COAST
+  en: NEON COAST
+summary:
+  zh: NEON COAST original open-world city game built by Fable 5.2 Max via Infinall
+  en: NEON COAST original open-world city game built by Fable 5.2 Max via Infinall
+author: onnipunnel-sudo
+repo:
+  url: https://github.com/onnipunnel-sudo/neon-coast-game
+play:
+  url: https://onnipunnel-sudo.github.io/neon-coast-game/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/onnipunnel-sudo--neon-coast-game--neon-coast-game/cover.webp
+genre: arcade
+tags:
+  - neon
+  - coast
+  - game
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+  evidence_notes: README/描述引用：NEON COAST original open-world city game built by Fable 5.2 Max via Infinall
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-01
