@@ -2782,7 +2782,7 @@ body.is-immersive {
 .play-stage-trigger {
   position: static;
   touch-action: pan-y;
-  transition: box-shadow 160ms ease-out, background-color 160ms ease-out, scale 150ms ease-out;
+  transition: box-shadow 160ms ease-out, background-color 160ms ease-out;
 }
 
 .play-stage-trigger::after {
@@ -2797,14 +2797,16 @@ body.is-immersive {
   outline: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .play-stage:has(.play-stage-trigger:hover) .play-stage-trigger {
-    scale: 1.04;
-  }
+/* Avoid scale/transform on .play-stage-trigger itself, which would create a
+   containing block and trap ::after inside the small pill on hover/press. */
+.play-stage:has(.play-stage-trigger:hover) .play-stage-trigger {
+  background: var(--ink-bright);
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.56), 0 0 0 4px rgba(140, 155, 255, 0.28);
+}
 
-  .play-stage:has(.play-stage-trigger:active) .play-stage-trigger {
-    scale: 0.96;
-  }
+.play-stage:has(.play-stage-trigger:active) .play-stage-trigger {
+  background: var(--ink);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45), 0 0 0 2px rgba(140, 155, 255, 0.45);
 }
 
 .play-desktop-note {
