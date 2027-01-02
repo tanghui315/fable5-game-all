@@ -2696,6 +2696,21 @@ body.is-immersive {
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
 }
 
+.play-stage:has(.play-stage-trigger) {
+  cursor: pointer;
+  transition: border-color 160ms ease-out, box-shadow 160ms ease-out;
+}
+
+.play-stage:has(.play-stage-trigger:hover) {
+  border-color: rgba(140, 155, 255, 0.55);
+  box-shadow: 0 28px 68px rgba(0, 0, 0, 0.55);
+}
+
+.play-stage:has(.play-stage-trigger:focus-visible) {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+}
+
 .play-stage.is-mounted {
   display: flex;
   flex-direction: column;
@@ -2762,6 +2777,34 @@ body.is-immersive {
   padding: 12px 24px;
   font-size: var(--text-15);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.48);
+}
+
+.play-stage-trigger {
+  position: static;
+  touch-action: pan-y;
+  transition: box-shadow 160ms ease-out, background-color 160ms ease-out, scale 150ms ease-out;
+}
+
+.play-stage-trigger::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.play-stage-trigger:focus-visible {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .play-stage:has(.play-stage-trigger:hover) .play-stage-trigger {
+    scale: 1.04;
+  }
+
+  .play-stage:has(.play-stage-trigger:active) .play-stage-trigger {
+    scale: 0.96;
+  }
 }
 
 .play-desktop-note {
@@ -3154,9 +3197,11 @@ body.is-immersive {
   }
 
   .play-center-cta {
-    top: 42%;
-    bottom: auto;
-    transform: translateY(-50%);
+    inset: 0;
+    top: 0;
+    bottom: 0;
+    transform: none;
+    padding-bottom: 16dvh;
     z-index: 4;
   }
 

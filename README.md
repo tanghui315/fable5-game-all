@@ -34,15 +34,15 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 | Game | Model | Highlight | Receipt / Source |
 | --- | --- | --- | --- |
 | [Nighthaul 3D](https://stubhall.com/g/nighthaul-3d/) | `gemini-neon-4` | A 3D alpine freight driving game built by Stub Originals with Gemini 4 Neon: 7 seed-shuffled terrain zones… | L1 |
+| [The Pelican Postman (GPT-6.3 Astra)](https://stubhall.com/g/pelican-postman-gpt63/) | `gpt-6.3` | An interactive Three.js whale-back harbor scene generated from the shared Pelican Postman prompt by GPT-6.3… | 83★ · [Prompt](https://github.com/niaonao/pelecanus/blob/main/world/pelican-postman/prompt.en.md) · [Source](https://github.com/niaonao/pelecanus) |
+| [DriftGOAT](https://stubhall.com/g/driftgoat/) | `gpt-6` | A one-button brake-only 3D WebGL racing game. In the Daily 3-Turn challenge, steering is automatic: hold Space… | L1 |
+| [PRISM BASTION](https://stubhall.com/g/prism-bastion/) | `gemini-neon-4` | A 3D optical merge roguelite tower defense game built by Stub Originals with Gemini 4 Neon: drag-merge T1–T5… | L1 |
 | [Bike Around NYC](https://stubhall.com/g/bike-around-nyc/) | `opus-5.6` | A 3D Manhattan cycling experience synthesized by over 100 Claude Opus 5.6 sub-agents from real OpenStreetMap… | L1 |
 | [Changthang Drive](https://stubhall.com/g/changthang-drive/) | `gpt-6.3` | A 3D Three.js off-road crossing across 2.4 km of the Tibetan Plateau built with GPT-6.3 Astra, featuring chase… | 105★ · [Source](https://github.com/www222fff/changthang-drive) |
 | [Rome, AD 320 (Opus 5.6)](https://stubhall.com/g/rome-ad-320-opus/) | `opus-5.6` | Peter Gostev's Claude Opus 5.6 rebuild of AD 320 Rome as a walkable 3D city for $310 — roughly 88% cheaper… | $310.00 |
-| [Photography Master](https://stubhall.com/g/photography-master/) | `opus-5.6` | A free 3D browser game and photography course built with Claude Opus 5.6: eight locations, 73 missions, and… | [Source](https://github.com/RamonLinares/photographymaster) |
 | [Vesper — The Drowned Cathedral](https://stubhall.com/g/vesper-drowned-cathedral/) | `gpt-6` | A realtime study of a drowned cathedral — isometric camera, wet-floor reflections and an ink-quill cursor… | 2,973★ · [Prompt](https://github.com/achimala/dream-loop#example) · [Source](https://github.com/achimala/dream-loop) |
 | [Nobody](https://stubhall.com/g/nobody/) | `opus-5.6` | A zero-asset real-time WebGPU face written in 17,000 lines of TypeScript and Web Audio by Claude Opus 5.6… | 1,277★ · [Source](https://github.com/EddizEge/nobody) |
 | [Standing Rain](https://stubhall.com/g/standing-rain/) | `opus-5.6` | An ultra-realistic single-file FPS set on a storm-battered offshore gas rig: hold Q to freeze every raindrop… | 1,040★ · [Prompt](https://github.com/RezAIT00/agent-demos/blob/main/prompts/standing-rain/prompt.md) · [Source](https://github.com/RezAIT00/agent-demos) |
-| [Mist-Locked Mountain Gate](https://stubhall.com/g/wumen-gate/) | `fable-5.2` | A wuxia encounter at a snowbound mountain gate — three-hit combos, parries, sword flight and a "ten thousand… | 711★ · [Source](https://github.com/op7418/guizang-game-skill) |
-| [Cinderwatch](https://stubhall.com/g/cinderwatch/) | `fable-5.2` | A self-playing 3D isometric tower defense in a single HTML file: four upgradeable towers guard a ruined keep's… | 634★ · [Source](https://github.com/kevintngo/cinderwatch) |
 <!-- catalog:end -->
 
 ## Add a "Play on Stub" badge

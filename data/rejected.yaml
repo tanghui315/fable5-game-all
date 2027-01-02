@@ -518,3 +518,7 @@
   reason: broken
   note: "线上地址仅为下载宣传页，页面按钮 Gioca online 处于禁用状态并标注 In preparazione，浏览器内没有可玩的 Web 构建，仅提供 Windows/Linux 桌面包与 Android APK，无法直接在线试玩（PR #120）。"
   date: 2027-01-01
+- repo: https://github.com/aaavesh241-ui/wgb-casino
+  reason: policy
+  note: "虚拟筹码赌场小游戏合集（含老虎机与俄罗斯轮盘等博彩主题，PR #117）；出于社区内容安全与非博彩品类定位，暂不收录模拟赌场类作品。"
+  date: 2027-01-02

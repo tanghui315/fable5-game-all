@@ -34,15 +34,15 @@
 | 作品 | 模型 | 简介 | 小票 / 源码 |
 | --- | --- | --- | --- |
 | [极限押运 · NIGHTHAUL 3D](https://stubhall.com/zh/g/nighthaul-3d/) | `gemini-neon-4` | 由 Stub Originals 基于 Gemini 4 Neon 打造的 3D 高山越野押运游戏：7… | L1 |
+| [鹈鹕邮差 · Pelican Post（GPT-6.3 Astra）](https://stubhall.com/zh/g/pelican-postman-gpt63/) | `gpt-6.3` | 来自 Pelecanus 开源基准仓库的同题作品（GPT-6.3 Astra · Persistent · Codex，耗时… | 83★ · [提示词](https://github.com/niaonao/pelecanus/blob/main/world/pelican-postman/prompt.en.md) · [源码](https://github.com/niaonao/pelecanus) |
+| [DriftGOAT 漂移车神](https://stubhall.com/zh/g/driftgoat/) | `gpt-6` | 只需控制刹车的 3D WebGL 赛车游戏。「每日三弯」中赛车自动转向，黄灯按住屏幕或空格键入弯、绿灯松开加速出弯，每个弯无擦… | L1 |
+| [棱镜壁垒 · PRISM BASTION](https://stubhall.com/zh/g/prism-bastion/) | `gemini-neon-4` | 由 Stub Originals 基于 Gemini 4 Neon 打造的 3D 光学合并肉鸽塔防：支持 T1–T5… | L1 |
 | [Bike Around NYC · 曼哈顿 3D 骑行](https://stubhall.com/zh/g/bike-around-nyc/) | `opus-5.6` | 由 100 多个 Claude Opus 5.6 子代理协作生成的 3D 曼哈顿骑行体验：基于真实… | L1 |
 | [羌塘无人区 · 藏北高原 3D 越野](https://stubhall.com/zh/g/changthang-drive/) | `gpt-6.3` | 由 GPT-6.3 Astra 打造的 Three.js 藏北高原 3D 越野穿越游戏：沿 2.4… | 105★ · [源码](https://github.com/www222fff/changthang-drive) |
 | [罗马，公元 320 年（Opus 5.6 重制版）](https://stubhall.com/zh/g/rome-ad-320-opus/) | `opus-5.6` | Peter Gostev 用 Claude Opus 5.6 重制公元 320 年罗马 3D 可漫游古城，成本仅… | $310.00 |
-| [Photography Master · 3D 摄影教学游戏](https://stubhall.com/zh/g/photography-master/) | `opus-5.6` | 把 3D 探索与摄影课程合一：8 个场景、73 个任务，内置真实相机与镜头参数模拟，走入街头与荒野取景完成拍摄挑战。由… | [源码](https://github.com/RamonLinares/photographymaster) |
 | [Vesper — The Drowned Cathedral](https://stubhall.com/zh/g/vesper-drowned-cathedral/) | `gpt-6` | 沉没大教堂里的实时场景研究：等距视角、湿地面反射与手绘羽毛笔光标，点地面走动、拖拽旋转、滚轮缩放。作者用… | 2,973★ · [提示词](https://github.com/achimala/dream-loop#example) · [源码](https://github.com/achimala/dream-loop) |
 | [Nobody · 纯代码实时 3D 真人脸（8–90 岁）](https://stubhall.com/zh/g/nobody/) | `opus-5.6` | 纯 TypeScript + WebGPU + Web Audio 零素材实时渲染的虚拟人脸演示：可捏脸回弹、泼水、吹风机、飘… | 1,277★ · [源码](https://github.com/EddizEge/nobody) |
 | [停雨钻井台 · Standing Rain](https://stubhall.com/zh/g/standing-rain/) | `opus-5.6` | 超写实单文件 FPS 射击游戏：置身风暴中的海上燃气钻井台，按住 Q 让满屏雨滴、闪电与巨浪瞬间悬停，子弹穿透雨幕钻出通道并迎… | 1,040★ · [提示词](https://github.com/RezAIT00/agent-demos/blob/main/prompts/standing-rain/prompt.md) · [源码](https://github.com/RezAIT00/agent-demos) |
-| [雾锁山门](https://stubhall.com/zh/g/wumen-gate/) | `fable-5.2` | 雪夜山门前的一场仙侠遭遇战：三段连招、格挡弹反、御剑与大招万剑归宗，打完小怪再迎战二阶段 Boss，带剧情和配音。 | 711★ · [源码](https://github.com/op7418/guizang-game-skill) |
-| [Cinderwatch · 烬守](https://stubhall.com/zh/g/cinderwatch/) | `fable-5.2` | 单文件 HTML 里的 3D 等距视角塔防：4 种三阶升级防御塔守卫五片战场的废墟烽火台，迎战 20 种怪物与每 5… | 634★ · [源码](https://github.com/kevintngo/cinderwatch) |
 <!-- catalog:end -->
 
 ## 「在票根试玩」作者徽章

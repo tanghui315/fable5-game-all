@@ -445,6 +445,16 @@ export default function PlayFeed({
         return;
       }
       if (activePlayIdRef.current !== null) return;
+      if (infoOpenId === null && (event.key === 'Enter' || event.key === ' ')) {
+        if (tag !== 'BUTTON' && tag !== 'A') {
+          const current = itemsRef.current[activeIndexRef.current];
+          if (current) {
+            event.preventDefault();
+            startPlaying(current);
+          }
+        }
+        return;
+      }
       if (event.key === 'ArrowDown' || event.key === 'j') {
         event.preventDefault();
         scrollToSlide(activeIndexRef.current + 1);
@@ -767,8 +777,15 @@ export default function PlayFeed({
                           ) : (
                             <button
                               type="button"
-                              className="btn btn-primary play-tap-btn"
-                              onClick={() => startPlaying(item)}
+                              className="btn btn-primary play-tap-btn play-stage-trigger"
+                              aria-label={`${strings.tapToPlay}: ${title}`}
+                              onClick={() => {
+                                if (isInfoOpen) {
+                                  setInfoOpenId(null);
+                                  return;
+                                }
+                                startPlaying(item);
+                              }}
                             >
                               <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
                                 <path d="M4 2.75a.75.75 0 0 1 1.14-.64l8.5 5.25a.75.75 0 0 1 0 1.28l-8.5 5.25A.75.75 0 0 1 4 13.25V2.75Z" />

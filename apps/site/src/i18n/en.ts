@@ -827,7 +827,7 @@ export const en = {
   'play.openNewTab': 'Open original',
   'play.desktopHint': 'Built for keyboard/mouse — may be tricky on touch.',
   'play.playAnyway': 'Play anyway',
-  'play.keysHint': '↑ / ↓ to swipe · Esc to stop',
+  'play.keysHint': 'Click anywhere or press Enter to play · ↑ / ↓ to swipe · Esc to stop',
   'play.receiptTurns': '{count} turns',
   'play.receiptDuration': '{count} min',
   'play.factModel': 'Model',

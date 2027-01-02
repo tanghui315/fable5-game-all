@@ -813,7 +813,7 @@ export const zh: Record<MessageKey, string> = {
   'play.openNewTab': '新标签打开',
   'play.desktopHint': '这款以键鼠操作为主，手机触控体验可能受限。',
   'play.playAnyway': '仍要试玩',
-  'play.keysHint': '↑ / ↓ 切换 · Esc 退出游玩',
+  'play.keysHint': '点击画面或按回车直接开玩 · ↑ / ↓ 切换 · Esc 退出游玩',
   'play.receiptTurns': '{count} 轮',
   'play.receiptDuration': '{count} 分钟',
   'play.factModel': '模型',
