@@ -70,6 +70,12 @@
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-10T15:15:04Z"
   },
+  "andrewgy8/hnarcade": {
+    "repo": "andrewgy8/hnarcade",
+    "last_seen": "2027-01-02T10:35:53.976Z",
+    "pushed_at": "2027-01-01T14:10:04Z",
+    "last_pr": 121
+  },
   "andyhuo520/grandma-gta": {
     "repo": "andyhuo520/grandma-gta",
     "last_seen": "2026-11-13T04:12:35Z",
@@ -464,6 +470,12 @@
     "last_seen": "2026-12-27T10:23:59.629Z",
     "pushed_at": "2026-12-15T08:20:57Z"
   },
+  "ianlamela/cebupsp": {
+    "repo": "ianlamela/cebupsp",
+    "last_seen": "2027-01-02T10:36:27.469Z",
+    "pushed_at": "2027-01-02T10:32:06Z",
+    "last_pr": 122
+  },
   "ilien-dev/quiron": {
     "repo": "ilien-dev/quiron",
     "last_seen": "2026-11-13T12:37:12.701Z",
@@ -475,6 +487,11 @@
     "last_seen": "2026-11-23T12:50:51.026Z",
     "pushed_at": "2026-11-23T05:00:34Z",
     "last_pr": 60
+  },
+  "istaivan/well-i-have-a-shovel": {
+    "repo": "istaivan/well-i-have-a-shovel",
+    "last_seen": "2027-01-02T10:36:05.292Z",
+    "pushed_at": "2026-12-22T05:20:16Z"
   },
   "ivolivares/vaquitas-de-bloque": {
     "repo": "ivolivares/vaquitas-de-bloque",
@@ -525,6 +542,12 @@
     "last_seen": "2026-12-20T09:31:07.234Z",
     "pushed_at": "2026-12-20T05:15:31Z",
     "last_pr": 94
+  },
+  "junglin830/red-cliffs": {
+    "repo": "junglin830/red-cliffs",
+    "last_seen": "2027-01-02T10:37:00.820Z",
+    "pushed_at": "2027-01-02T08:56:48Z",
+    "last_pr": 123
   },
   "junhan2/oh-my-fable": {
     "repo": "junhan2/oh-my-fable",
@@ -701,6 +724,11 @@
     "last_seen": "2026-12-29T11:05:00.153Z",
     "pushed_at": "2026-12-29T11:02:19Z"
   },
+  "nickthelegend/crasho": {
+    "repo": "nickthelegend/crasho",
+    "last_seen": "2027-01-02T10:36:10.210Z",
+    "pushed_at": "2026-12-22T00:13:36Z"
+  },
   "nickthelegend/hydra-minecraft": {
     "repo": "nickthelegend/hydra-minecraft",
     "last_seen": "2026-11-13T04:12:35Z",
@@ -795,6 +823,11 @@
     "last_seen": "2026-11-13T04:12:35Z",
     "pushed_at": "2026-11-11T18:22:31Z"
   },
+  "opendcai/gamefactory-3a": {
+    "repo": "opendcai/gamefactory-3a",
+    "last_seen": "2027-01-02T10:35:32.240Z",
+    "pushed_at": "2027-01-01T05:04:57Z"
+  },
   "oprogramadorreal/optimus-claude": {
     "repo": "oprogramadorreal/optimus-claude",
     "last_seen": "2026-12-19T09:24:09.181Z",
@@ -820,6 +853,11 @@
     "repo": "pydantic/genai-prices",
     "last_seen": "2026-12-04T04:23:14.082Z",
     "pushed_at": "2026-12-03T23:37:03Z"
+  },
+  "rankftw/rhi": {
+    "repo": "rankftw/rhi",
+    "last_seen": "2027-01-02T10:35:35.736Z",
+    "pushed_at": "2027-01-02T09:20:54Z"
   },
   "rgmarquez/claude-code-fable-game": {
     "repo": "rgmarquez/claude-code-fable-game",
