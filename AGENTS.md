@@ -18,6 +18,16 @@ All entries in StubHall must pass this zero-tolerance policy before ingestion an
 
 See [docs/design.md](docs/design.md) §2.3 and [docs/admin.md](docs/admin.md) for full curation standards.
 
+## Games-Only Curation Rule
+
+Going forward, StubHall only ingests **real playable games** — do NOT add:
+
+- Interactive educational pages, linguistics/science/history explorables, virtual museums, or emulators wrapped in documentation;
+- Audio/synth/tuning labs, instrument toys, or visualization-only tools (`kind: demo` tools/labs);
+- Text/table/dashboard-heavy interfaces whose cover looks like a web app or study sheet rather than a game, even if they bundle a few mini-quizzes or detective questions.
+
+When inspecting a candidate, judge both mechanics (clear game loop/win-lose state) **and** first-impression cover screenshot before ingesting. Record rejected non-game repos in `data/rejected.yaml` with `reason: not-a-game`.
+
 ## Commands & Workspace Conventions
 
 - Schema build: `pnpm --filter @fable5/schema build`

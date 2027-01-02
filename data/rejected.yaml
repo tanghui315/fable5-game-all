@@ -522,3 +522,7 @@
   reason: policy
   note: "虚拟筹码赌场小游戏合集（含老虎机与俄罗斯轮盘等博彩主题，PR #117）；出于社区内容安全与非博彩品类定位，暂不收录模拟赌场类作品。"
   date: 2027-01-02
+- repo: https://github.com/az9713/gemini-4-neon-projects
+  reason: not-a-game
+  note: "仓库合集为科普演示/交互实验工具（Babel's Clock 语言学演示、Setun 1958 计算机博物馆、The Microtonal Consort 微分音律制工具、The Rashomon Cut 多视角文本推理阅读界面），不符合 StubHall「只收真正游戏」的前台定位，已下架 4 条并记录拒收以免重复抓取。"
+  date: 2027-01-02
