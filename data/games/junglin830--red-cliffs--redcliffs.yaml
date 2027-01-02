@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: junglin830--red-cliffs--redcliffs
+slug: red-cliffs
+kind: game
+status: published
+title:
+  zh: 赤壁之戰 · RED CLIFFS
+  en: 赤壁之戰 · RED CLIFFS
+summary:
+  zh: Red Cliffs | A runnable example of drum timing and enemy tactics from a three-act 3D game built with GPT-6.3 Astra in Codex.
+  en: Red Cliffs | A runnable example of drum timing and enemy tactics from a three-act 3D game built with GPT-6.3 Astra in Codex.
+author: junglin830
+repo:
+  url: https://github.com/junglin830/red-cliffs
+  path: redcliffs
+play:
+  url: https://go.yuemoon-osclaw.workers.dev/redcliffs/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/junglin830--red-cliffs--redcliffs/cover.webp
+genre: audio-demo
+tags:
+  - redcliffs
+  - game
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: README/描述引用：Red Cliffs | A runnable example of drum timing and enemy tactics from a three-act 3D game built with GPT-6.3 Astra in Codex. | This is a small, runnable excerpt from the first act of Red Cliffs. The game was built with help from GPT-6.3 Astra in Codex.
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-02
