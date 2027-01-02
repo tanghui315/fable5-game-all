@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: ch-potter--scdmg--web
+slug: scdmg
+kind: game
+status: published
+title:
+  zh: "桌面科幻微缩战棋 · SCDMG"
+  en: "Super Cool Desktop Miniatures Game"
+summary:
+  zh: "由 Claude Opus 5.5 打造的漫画手绘风科幻桌面微缩战棋游戏：率领步枪农兵、铬颚甲虫或外星射线小队在桌上战场测量射程、掷骰争夺 5 个据点，支持对抗 AI、战役模式、派系编辑器与在线联机对战。"
+  en: "A cartoon sci-fi tabletop miniatures skirmish game built with Claude Opus 5.5 — measure ranges, roll initiative and combat dice, trigger CP support cards, and battle AI or friends online across custom battlefields and a built-in faction forge."
+author: ch-potter
+repo:
+  url: https://github.com/CH-Potter/SCDMG
+  license: GPL-3.0
+play:
+  url: https://ch-potter.github.io/SCDMG/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/ch-potter--scdmg--web/cover.webp
+genre: strategy
+tags:
+  - strategy
+  - canvas
+  - multiplayer
+  - single-player
+  - mobile
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库最近 30 条提交中有 29 条带 Co-Authored-By: Claude Opus 5.5 签名。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2026-12-11"

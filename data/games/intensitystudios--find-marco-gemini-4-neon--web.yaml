@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: intensitystudios--find-marco-gemini-4-neon--web
+slug: find-marco
+kind: game
+status: published
+title:
+  zh: "寻找马可 · Find Marco"
+  en: "Find Marco"
+summary:
+  zh: "由 Gemini 4 Neon（搭配 Three.js Skills）制作的纯静态 3D 微缩立体场景寻物游戏：旋转、俯仰与缩放 5 座程序化排布的海港与市集微缩世界，在倒计时结束前从人潮与混淆路人中找出马可和失散的探险队。"
+  en: "A pure-static 3D miniature diorama seek-and-find game built with Gemini 4 Neon and Three.js — orbit, tilt, and zoom five procedurally laid-out miniature worlds to spot Marco and his expedition amid lookalike decoys before time runs out, with Web Audio music and PC/mobile/gamepad support."
+author: intensitystudios
+repo:
+  url: https://github.com/IntensityStudios/Find-Marco-Gemini-4-Neon-Extra-with-Three.js-Skills-
+play:
+  url: https://intensitystudios.github.io/Find-Marco-Gemini-4-Neon-Extra-with-Three.js-Skills-/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/intensitystudios--find-marco-gemini-4-neon--web/cover.webp
+  preview: media/intensitystudios--find-marco-gemini-4-neon--web/preview.webp
+genre: puzzle
+tags:
+  - 3d
+  - threejs
+  - puzzle
+  - procedural
+  - webaudio
+  - cozy
+  - mobile
+controls:
+  - mouse
+  - touch
+  - keyboard
+  - gamepad
+mobile: true
+model:
+  name: gemini-neon-4
+  evidence: L2
+  evidence_notes: "仓库名称 Find-Marco-Gemini-4-Neon-Extra-with-Three.js-Skills- 与说明明确标注由 Gemini 4 Neon Extra 结合 Three.js Skills 生成。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2026-11-28"

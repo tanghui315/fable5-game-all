@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: maheshgaya
+name: Mahesh Gaya
+github: maheshgaya
+avatar: https://avatars.githubusercontent.com/u/11140545?v=4
+claimed: false

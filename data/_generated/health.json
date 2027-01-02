@@ -5126,5 +5126,82 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://zengxiaoqi.github.io/kunlun-skyblade/": {
+    "checked_at": "2027-01-02T04:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://intensitystudios.github.io/Find-Marco-Gemini-4-Neon-Extra-with-Three.js-Skills-/": {
+    "checked_at": "2027-01-02T04:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://artem-kaseka.github.io/nbt-style-swap/": {
+    "checked_at": "2027-01-02T04:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://taekyeong22.github.io/sailing-game/": {
+    "checked_at": "2027-01-02T04:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://vpodorozh.github.io/sunscar/": {
+    "checked_at": "2027-01-02T04:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://rupertgermann.github.io/castle-defense/": {
+    "checked_at": "2027-01-02T04:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://ch-potter.github.io/SCDMG/": {
+    "checked_at": "2027-01-02T04:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://maheshgaya.github.io/winterwild-play/": {
+    "checked_at": "2027-01-02T04:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://sahilkoditkar.github.io/game-rook-rally/": {
+    "checked_at": "2027-01-02T04:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://hydroblast.rideout.xyz/": {
+    "checked_at": "2027-01-02T04:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://wusitha.github.io/highway-play/": {
+    "checked_at": "2027-01-02T04:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

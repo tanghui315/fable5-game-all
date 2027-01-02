@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: artem-kaseka
+name: Artem
+github: artem-kaseka
+avatar: https://avatars.githubusercontent.com/u/13288564?v=4
+claimed: false

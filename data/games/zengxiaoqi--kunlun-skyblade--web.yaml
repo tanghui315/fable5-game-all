@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: zengxiaoqi--kunlun-skyblade--web
+slug: kunlun-skyblade
+kind: game
+status: published
+title:
+  zh: "昆仑御剑 · KUNLUN SKYBLADE"
+  en: "KUNLUN SKYBLADE"
+summary:
+  zh: "由 GPT-6.3 Astra 打造的单文件 Three.js 御剑飞行街机游戏：穿梭于昆仑云海与悬浮水墨仙山之间，收集灵珠连击、穿过金环延长时间，并用翻滚冲刺击碎雷暴巨石；支持键鼠、触屏与手机陀螺仪体感。"
+  en: "A single-file procedural Three.js flying-sword arcade game built with GPT-6.3 Astra for the 12 Days of Astra contest — soar through floating Kunlun ink-mountains above a dawn cloud sea, chain spirit orbs, thread golden rings for bonus time, and barrel-roll through storm rocks with mouse, touch, or phone gyroscope."
+author: zengxiaoqi
+repo:
+  url: https://github.com/zengxiaoqi/kunlun-skyblade
+  license: MIT
+play:
+  url: https://zengxiaoqi.github.io/kunlun-skyblade/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/zengxiaoqi--kunlun-skyblade--web/cover.webp
+  preview: media/zengxiaoqi--kunlun-skyblade--web/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - threejs
+  - flight
+  - arcade
+  - single-file
+  - procedural
+  - shaders
+  - webaudio
+  - mobile
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L3
+  evidence_notes: "仓库 README 与页面底栏明确标注使用 Astra 6.3（12 Days of Astra 参赛作品），并在 PROMPTS.md 公开了 5 个阶段的完整构建提示词轨迹。"
+generation:
+  prompt_url: https://github.com/zengxiaoqi/kunlun-skyblade/blob/main/PROMPTS.md
+  notes: "12 Days of Astra 3D 竞赛单文件 HTML 作品，PROMPTS.md 记录从概念、GLSL 云海/天空穹顶到玩法循环与 Web Audio 音效的完整提示词序列。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

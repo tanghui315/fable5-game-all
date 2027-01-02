@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: wusitha
+name: Wusitha Madeewa
+github: Wusitha
+avatar: https://avatars.githubusercontent.com/u/58765861?v=4
+claimed: false

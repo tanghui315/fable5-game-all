@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sahilkoditkar--game-rook-rally--web
+slug: rook-rally
+kind: game
+status: published
+title:
+  zh: "车堡拉力赛 · Rook Rally"
+  en: "Rook Rally"
+summary:
+  zh: "由 Claude Opus 5.6 与 Three.js 零外部素材纯程序化打造的 3D 拉力计时与漂移赛车游戏：覆盖森林、沙漠、雪地、海岸、群峰 5 大赛区 15 条赛段，内置车库升级、排行榜、手柄支持及双人同屏/手机半屏对战。"
+  en: "A procedural Three.js 3D rally time-trial and drift racing game built with Claude Opus 5.6 with zero external image, model, or audio assets — race 15 stages across Forest, Desert, Snow, Coast, and Peaks, with split-screen multiplayer, leaderboards, gamepad, and phone controls."
+author: sahilkoditkar
+repo:
+  url: https://github.com/sahilkoditkar/game-rook-rally
+play:
+  url: https://sahilkoditkar.github.io/game-rook-rally/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sahilkoditkar--game-rook-rally--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - racing
+  - driving
+  - procedural
+  - multiplayer
+  - gamepad
+  - mobile
+controls:
+  - keyboard
+  - gamepad
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库最近 30 条提交中有 26 条带 Co-Authored-By: Claude Opus 5.6 签名。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

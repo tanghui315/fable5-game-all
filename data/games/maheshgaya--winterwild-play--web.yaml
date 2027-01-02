@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: maheshgaya--winterwild-play--web
+slug: winterwild
+kind: game
+status: published
+title:
+  zh: "冬野滑行 · WINTERWILD"
+  en: "WINTERWILD"
+summary:
+  zh: "由 Claude Opus 5.6 打造的 3D 滑雪与单板极限运动游戏：在雷暴火山、暴风雪与林海雪原间完成特技腾跃与计时赛，挑战 120 颗赛道星标、自由滑行探索雪山度假村，并支持双人分屏同玩与手机平板滑动操控。"
+  en: "A 3D ski and snowboard browser game built with Claude Opus 5.6 — carve through blizzards, snowy pine resorts, and volcanic thunderstorms across trick runs, time trials, 120 trail stars, free roam, and 2-player split-screen on desktop or touch devices."
+author: maheshgaya
+repo:
+  url: https://github.com/maheshgaya/winterwild-play
+play:
+  url: https://maheshgaya.github.io/winterwild-play/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/maheshgaya--winterwild-play--web/cover.webp
+  preview: media/maheshgaya--winterwild-play--web/preview.webp
+genre: sports
+tags:
+  - 3d
+  - webgl
+  - sports
+  - snow
+  - racing
+  - multiplayer
+  - mobile
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库 8 条提交中有 7 条带 Co-Authored-By: Claude Opus 5.6 签名。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

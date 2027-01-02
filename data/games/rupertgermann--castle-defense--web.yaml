@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rupertgermann--castle-defense--web
+slug: castle-defense-dawnhold
+kind: game
+status: published
+title:
+  zh: "晨堡守卫战 · Castle Defense: Dawnhold"
+  en: "Castle Defense: Dawnhold"
+summary:
+  zh: "由 Claude Opus 5.5（辅以少量 Opus 5.6 润色）与 Three.js 打造的中世纪 3D 河畔城堡塔防游戏：在晨堡、霜湖、盐岬三大战场与三种难度中迎战 15 波敌军，在路旁石台上建造并升级 6 种防御塔守护城门。"
+  en: "A Three.js medieval 3D tower-defense game built primarily with Claude Opus 5.5 — defend the river keep across three scenic battlefields (Dawnhold, Frostmere, Saltreach) and three difficulties through 15 waves, with procedural worlds, Web Audio, keyboard navigation, and touch support."
+author: rupertgermann
+repo:
+  url: https://github.com/rupertgermann/castle-defense
+  license: MIT
+play:
+  url: https://rupertgermann.github.io/castle-defense/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rupertgermann--castle-defense--web/cover.webp
+genre: strategy
+tags:
+  - 3d
+  - threejs
+  - tower-defense
+  - strategy
+  - fantasy
+  - procedural
+  - webaudio
+  - mobile
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库提交历史中 44 条提交带 Co-Authored-By: Claude Opus 5.5 签名（另有 1 条后期提交使用 Claude Opus 5.6）。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2026-12-31"

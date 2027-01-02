@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: artem-kaseka--nbt-style-swap--web
+slug: your-mug-is-now-a-game
+kind: game
+status: published
+title:
+  zh: "马克杯大冒险 · Your Mug Is Now a Game"
+  en: "Your Mug Is Now a Game"
+summary:
+  zh: "由 Gemini 4 Neon 与 Nano Banana 3 联手打造的风格瞬切横版平台跳跃游戏：操控披着斗篷的咖啡杯闯过 3 道关卡，并可在跳跃途中零暂停切换圆珠笔涂鸦、代尔夫特青花瓷、复古漫画、毛毡与书桌 5 套完整手绘美术与程序化音效。"
+  en: "A style-locked 2D platformer built with Gemini 4 Neon and Nano Banana 3 — guide a caped coffee-mug hero across 3 stages while seamlessly swapping the entire visual world and procedural Web Audio timbre mid-jump between Ballpoint Doodle, Delft Porcelain, Comic, Felt, and Desk styles."
+author: artem-kaseka
+repo:
+  url: https://github.com/artem-kaseka/nbt-style-swap
+play:
+  url: https://artem-kaseka.github.io/nbt-style-swap/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/artem-kaseka--nbt-style-swap--web/cover.webp
+  preview: media/artem-kaseka--nbt-style-swap--web/preview.webp
+genre: platformer
+tags:
+  - platformer
+  - canvas
+  - webaudio
+  - casual
+  - interactive
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gemini-neon-4
+  evidence: L2
+  evidence_notes: "仓库简介标明使用 Gemini 4 Neon + Nano Banana 3 构建，仓库内 REPORT.md 详细记录了 23 项生成美术素材与 Web Audio 合成实现。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2026-12-15"

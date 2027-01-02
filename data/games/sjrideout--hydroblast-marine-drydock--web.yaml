@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sjrideout--hydroblast-marine-drydock--web
+slug: hydroblast
+kind: game
+status: published
+title:
+  zh: "高压水枪船坞 · HydroBlast"
+  en: "HydroBlast: Marine Dry-Dock"
+summary:
+  zh: "由 Claude Opus 5.6 与 Three.js WebGL2 打造的写实海港干船坞高压水枪清洗模拟游戏：基于 GPU 实时污渍侵蚀与 PBR 湿润着色器，切换 6 种喷嘴冲刷海港救生圈、游艇船体与藤壶水藻，赚取金币升级装备并支持 iPhone 触控。"
+  en: "A Three.js WebGL2 marine dry-dock power-washing simulator built with Claude Opus 5.6 — blast away harbor silt, barnacles, and waterline algae with GPU dirt-erosion shaders and PBR wetness across 17 unlockable jobs, nozzle upgrades, and full desktop + iPhone touch controls."
+author: sjrideout
+repo:
+  url: https://github.com/sjrideout/hydroblast-marine-drydock
+play:
+  url: https://hydroblast.rideout.xyz/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/sjrideout--hydroblast-marine-drydock--web/cover.webp
+  preview: media/sjrideout--hydroblast-marine-drydock--web/preview.webp
+genre: simulation
+tags:
+  - 3d
+  - threejs
+  - webgl2
+  - simulation
+  - first-person
+  - shaders
+  - water
+  - cozy
+  - mobile
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库最近 30 条提交中有 16 条带 Co-Authored-By: Claude Opus 5.6 签名。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

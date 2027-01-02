@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: vpodorozh
+name: Vlad Podorozhnyi
+github: vpodorozh
+x: vpodorozh
+website: https://vpodorozh.github.io/
+avatar: https://avatars.githubusercontent.com/u/16047928?v=4
+claimed: false

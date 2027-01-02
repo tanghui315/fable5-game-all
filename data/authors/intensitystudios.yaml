@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: intensitystudios
+name: IntensityStudios
+github: IntensityStudios
+avatar: https://avatars.githubusercontent.com/u/360937133?v=4
+claimed: false

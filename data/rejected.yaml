@@ -526,3 +526,11 @@
   reason: not-a-game
   note: "仓库合集为科普演示/交互实验工具（Babel's Clock 语言学演示、Setun 1958 计算机博物馆、The Microtonal Consort 微分音律制工具、The Rashomon Cut 多视角文本推理阅读界面），不符合 StubHall「只收真正游戏」的前台定位，已下架 4 条并记录拒收以免重复抓取。"
   date: 2027-01-02
+- repo: https://github.com/PIsberg/east-vs-west-game
+  reason: policy
+  note: "游戏封面与背景阵营设定涉及中美俄及北约地缘军事冲突（含中国国旗与武装士兵对峙画面），触及中国涉政及军事冲突红线，永久拒收。"
+  date: 2027-01-02
+- repo: https://github.com/triumphantflame/tugger-tycoon
+  reason: broken
+  note: "仓库开启了 GitHub Pages，但 https://triumphantflame.github.io/tugger-tycoon/ 返回 404，无可在线试玩页面。"
+  date: 2027-01-02

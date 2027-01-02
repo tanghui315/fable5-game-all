@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: wusitha--highway-play--web
+slug: highway-southern-expressway
+kind: game
+status: published
+title:
+  zh: "南部高速 · HIGHWAY: Southern Expressway"
+  en: "HIGHWAY: Southern Expressway"
+summary:
+  zh: "由 Claude Opus 5.6（早期含少量 Opus 5.5）打造的斯里兰卡南部高速公路 3D 驾驶游戏：在椰林夹道与暖金色落日余晖的 E01 高速公路上驰骋穿梭，感受实景地图路网、体积云天际线与真实车辆物理手感。"
+  en: "A golden-hour 3D highway driving game set along Sri Lanka's palm-lined E01 Southern Expressway, built primarily with Claude Opus 5.6 — cruise OpenStreetMap-based road geometry under volumetric clouds with tuned car physics and mobile web app support."
+author: wusitha
+repo:
+  url: https://github.com/Wusitha/highway-play
+play:
+  url: https://wusitha.github.io/highway-play/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/wusitha--highway-play--web/cover.webp
+  preview: media/wusitha--highway-play--web/preview.webp
+genre: driving
+tags:
+  - 3d
+  - webgl
+  - driving
+  - racing
+  - atmospheric
+  - physics
+  - mobile
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库提交记录包含 18 条 Co-Authored-By: Claude Opus 5.6 签名（另有 5 条早期提交使用 Claude Opus 5.5）。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

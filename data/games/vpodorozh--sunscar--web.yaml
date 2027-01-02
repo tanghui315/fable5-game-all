@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: vpodorozh--sunscar--web
+slug: sunscar
+kind: game
+status: published
+title:
+  zh: "烈日伤痕 · SUNSCAR"
+  en: "SUNSCAR"
+summary:
+  zh: "由 Claude Opus 5.5 与 Three.js 全程序化打造的黄昏沙漠 3D 要塞塔防游戏：在沙丘上建造并升级 6 类炮塔、手动操炮轰击沙虫与飞行敌群、召唤轨道光束对抗沙丘巨像，并配以自适应合成配乐与手机触屏操控。"
+  en: "A fully procedural Three.js 3D desert fortress tower defense built with Claude Opus 5.5 — place and upgrade 6 turret classes on dusk dunes, aim the Bastion Cannon by hand, call down an Orbital Lance against sandworms and the Sand Colossus, with adaptive synth audio and full phone controls."
+author: vpodorozh
+repo:
+  url: https://github.com/vpodorozh/sunscar
+play:
+  url: https://vpodorozh.github.io/sunscar/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/vpodorozh--sunscar--web/cover.webp
+  preview: media/vpodorozh--sunscar--web/preview.webp
+genre: strategy
+tags:
+  - 3d
+  - threejs
+  - tower-defense
+  - strategy
+  - procedural
+  - webaudio
+  - mobile
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L2
+  evidence_notes: "仓库最近 30 条提交记录均带 Co-Authored-By: Claude Opus 5.5 签名。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"
