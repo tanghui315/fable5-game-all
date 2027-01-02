@@ -2918,5 +2918,35 @@
     "last_commit": "2026-12-30T16:10:22Z",
     "alive": true,
     "checked_at": "2027-01-01T13:35:00.000Z"
+  },
+  "https://github.com/lateascent/the-floor-is-winning": {
+    "stars": 0,
+    "last_commit": "2027-01-01T18:15:49Z",
+    "alive": true,
+    "checked_at": "2027-01-02T02:17:24.469Z"
+  },
+  "https://github.com/abc123669/twelve-lanterns": {
+    "stars": 0,
+    "last_commit": "2027-01-01T13:04:18Z",
+    "alive": true,
+    "checked_at": "2027-01-02T02:17:24.469Z"
+  },
+  "https://github.com/cktang88/racing-game": {
+    "stars": 3,
+    "last_commit": "2027-01-01T07:43:19Z",
+    "alive": true,
+    "checked_at": "2027-01-02T02:17:24.469Z"
+  },
+  "https://github.com/violet-evergarden/forest": {
+    "stars": 0,
+    "last_commit": "2026-12-29T06:26:33Z",
+    "alive": true,
+    "checked_at": "2027-01-02T02:17:24.469Z"
+  },
+  "https://github.com/az9713/gemini-4-neon-projects": {
+    "stars": 0,
+    "last_commit": "2027-01-02T01:21:10Z",
+    "alive": true,
+    "checked_at": "2027-01-02T02:17:24.469Z"
   }
 }

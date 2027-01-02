@@ -5098,5 +5098,61 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://lateascent.github.io/the-floor-is-winning/": {
+    "checked_at": "2027-01-02T02:17:24.469Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://abc123669.github.io/twelve-lanterns/": {
+    "checked_at": "2027-01-02T02:17:24.469Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://racing-game.fly.dev/": {
+    "checked_at": "2027-01-02T02:17:24.469Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://violet-evergarden.github.io/forest/": {
+    "checked_at": "2027-01-02T02:17:24.469Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://az9713.github.io/gemini-4-neon-projects/rashomon-cut/": {
+    "checked_at": "2027-01-02T02:17:24.469Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://az9713.github.io/gemini-4-neon-projects/impossible-computer-museum/": {
+    "checked_at": "2027-01-02T02:17:24.469Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://az9713.github.io/gemini-4-neon-projects/babels-clock/": {
+    "checked_at": "2027-01-02T02:17:24.469Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://az9713.github.io/gemini-4-neon-projects/microtonal-consort/": {
+    "checked_at": "2027-01-02T02:17:24.469Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

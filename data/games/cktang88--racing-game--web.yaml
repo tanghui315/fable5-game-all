@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: cktang88--racing-game--web
+slug: turbolido
+kind: game
+status: published
+title:
+  zh: "Turbolido · 世界竞速系列赛"
+  en: "Turbolido"
+summary:
+  zh: "由 GPT-6.3 Astra 与 Claude Opus 5.6 联合打造的 Three.js 多人世界赛车游戏：支持 1–8 人同场、8 款赛车与 6 条赛道（海岸跳台、峡谷与雨夜灯笼集市），含单人系列赛、多人快速匹配/私人房间、尾流加速及车库涂装改装。"
+  en: "A Three.js multiplayer world racing game co-built with GPT-6.3 Astra and Claude Opus 5.6: 1–8 drivers, eight cars, and six circuits spanning coastal jumps, canyons, and rain-lit lantern markets, with single-player series, multiplayer quick race & private rooms, slipstream boost, and garage livery customization."
+author: cktang88
+repo:
+  url: https://github.com/cktang88/racing-game
+play:
+  url: https://racing-game.fly.dev/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/cktang88--racing-game--web/cover.webp
+  preview: media/cktang88--racing-game--web/preview.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - racing
+  - multiplayer
+  - drifting
+  - multi-model
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库简介明确标注由 GPT-6.3 Astra 与 Claude Opus 5.6 联合开发，并已部署在线多人 Three.js 版本。"
+generation:
+  notes: "Co-built with GPT-6.3 Astra and Claude Opus 5.6."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-01"

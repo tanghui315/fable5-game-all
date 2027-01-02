@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: az9713--gemini-4-neon-projects--microtonal-consort
+slug: microtonal-consort
+kind: demo
+status: published
+title:
+  zh: "微分音合奏厅 · The Microtonal Consort"
+  en: "The Microtonal Consort"
+summary:
+  zh: "由 Gemini 4 Neon 打造的可演奏微分音 Tonnetz 和声乐器与律制实验室：探索四分之一音差中庸律、印度 22 律、甘美兰、阿拉伯玛卡姆及 Partch 43 音等 7 套世界律制，支持与十二平均律即时渐变对比、WebMIDI 与无服务器 WebRTC 远程合奏。"
+  en: "A playable harmonic Tonnetz instrument and tuning lab built with Gemini 4 Neon — explore 7 historical and world tunings (Quarter-Comma Meantone, 22-Shruti Indian JI, Gamelan Slendro/Pelog, Arabic Maqam, and Harry Partch's 43-tone scale) with morphable 12-TET comparison, WebMIDI, and serverless WebRTC duets."
+author: az9713
+repo:
+  url: https://github.com/az9713/gemini-4-neon-projects
+  path: microtonal-consort
+play:
+  url: https://az9713.github.io/gemini-4-neon-projects/microtonal-consort/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/az9713--gemini-4-neon-projects--microtonal-consort/cover.webp
+  preview: media/az9713--gemini-4-neon-projects--microtonal-consort/preview.webp
+genre: music
+tags:
+  - music
+  - audio-tool
+  - webaudio
+  - synth
+  - interactive
+  - mobile
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: gemini-neon-4
+  evidence: L2
+  evidence_notes: "仓库 az9713/gemini-4-neon-projects 与项目说明 NOTES.md 明确标注为 Gemini 4 Neon 作品，并附自动化验证脚本。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

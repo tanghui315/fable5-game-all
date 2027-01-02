@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: violet-evergarden--forest--web
+slug: primal-woods-deepseek
+kind: demo
+status: published
+title:
+  zh: "幽林秘境 · Primal Woods（DeepSeek 4.1）"
+  en: "Primal Woods (DeepSeek 4.1)"
+summary:
+  zh: "用于测试 DeepSeek V4.1 Flash（DeepSeek-V4.1-Flash-1214）视觉与三维代码生成能力的 Three.js + TypeScript + WebGL 2 原始森林生态演示，包含程序化山丘崖壁、植被、动态水体、全局风场、天气变化与空间环境音效。"
+  en: "An experimental 3D procedural primeval forest ecosystem built in Three.js, TypeScript, and WebGL 2 to benchmark DeepSeek V4.1 Flash (DeepSeek-V4.1-Flash-1214), featuring procedural hills and cliffs, dense foliage, dynamic water, global wind field, weather, and spatial ambient audio."
+author: violet-evergarden
+repo:
+  url: https://github.com/violet-evergarden/forest
+play:
+  url: https://violet-evergarden.github.io/forest/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/violet-evergarden--forest--web/cover.webp
+  preview: media/violet-evergarden--forest--web/preview.webp
+genre: showcase
+tags:
+  - 3d
+  - threejs
+  - webgl2
+  - procedural
+  - atmospheric
+  - nature
+  - webaudio
+controls:
+  - keyboard
+  - mouse
+mobile: false
+model:
+  name: deepseek-4.1
+  evidence: L2
+  evidence_notes: "仓库 README 明确标注为 DeepSeek 4.1 Flash（模型标识 DeepSeek-V4.1-Flash-1214）视觉与三维代码生成测试项目。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2026-12-29"

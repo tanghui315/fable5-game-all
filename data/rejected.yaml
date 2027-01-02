@@ -442,10 +442,6 @@
   reason: duplicate
   note: "Saltline 中文版本存档（PR #102），README 自述并非原创且沿用他人作品名称与案例；PR 中文案仍含中文且模型归属混淆。"
   date: 2026-12-28
-- repo: https://github.com/cktang88/racing-game
-  reason: broken
-  note: "Astra 6.3 与 Opus 5.6 双人赛车游戏，但仓库未部署任何线上可玩地址，GitHub Pages 返回 404。"
-  date: 2026-12-28
 - repo: https://github.com/Hashiburi/Tokyo-2D
   reason: broken
   note: "Gemini 4 Helium 制作的 2D 城市游戏，未提供线上试玩地址。"

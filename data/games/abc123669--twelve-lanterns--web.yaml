@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: abc123669--twelve-lanterns--web
+slug: twelve-lanterns
+kind: game
+status: published
+title:
+  zh: "月下拾灯 · Twelve Lanterns"
+  en: "Twelve Lanterns"
+summary:
+  zh: "月色下的程序化体素园林漫步：寻遍十二盏灯笼，最终登上山顶小亭。为 12 Days of Astra 使用 GPT-6.3 Astra 打造，全作仅约 153 KB 单文件原生 WebGL 2 + GLSL，零外部资源与依赖，支持中英切换、拍照模式及手机虚拟摇杆。"
+  en: "A moonlit walk through a procedural voxel garden to find twelve scattered lanterns and climb to the hilltop pavilion. Built with GPT-6.3 Astra for 12 Days of Astra as a ~153 KB single HTML file in native WebGL 2 + GLSL with zero external assets, EN/ZH toggle, photo mode, and mobile virtual joystick."
+author: abc123669
+repo:
+  url: https://github.com/abc123669/twelve-lanterns
+play:
+  url: https://abc123669.github.io/twelve-lanterns/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/abc123669--twelve-lanterns--web/cover.webp
+  preview: media/abc123669--twelve-lanterns--web/preview.webp
+genre: adventure
+tags:
+  - 3d
+  - webgl2
+  - glsl
+  - voxel
+  - single-file
+  - exploration
+  - atmospheric
+  - bilingual
+  - mobile
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gpt-6.3
+  evidence: L2
+  evidence_notes: "仓库 README 与简介明确标注为 12 Days of Astra 使用 GPT-6.3 Astra 打造的单文件原生 WebGL 2 + GLSL 作品。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-01"

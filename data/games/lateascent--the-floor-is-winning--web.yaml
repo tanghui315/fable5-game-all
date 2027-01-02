@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: lateascent--the-floor-is-winning--web
+slug: the-floor-is-winning
+kind: game
+status: published
+title:
+  zh: "The Floor Is Winning · 独自在家设陷阱"
+  en: "The Floor Is Winning"
+summary:
+  zh: "你今年 8 岁、独自在家，两个窃贼将在 60 秒后敲门：赶快在屋里布置结冰门廊、玩具车、玻璃球、羽毛风扇、油漆桶和摇摆熨斗等陷阱迎敌。使用 Claude Opus 5.6 与 Three.js 打造，模型、贴图与音效全部由代码生成。"
+  en: "You're 8, home alone, with 60 seconds before two burglars reach the door — set icy porches, toy cars, glass baubles, feather fans, paint cans, and swinging irons around the house. Built with Claude Opus 5.6 and Three.js with all models, textures, and audio generated in code."
+author: lateascent
+repo:
+  url: https://github.com/lateascent/the-floor-is-winning
+play:
+  url: https://lateascent.github.io/the-floor-is-winning/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/lateascent--the-floor-is-winning--web/cover.webp
+  preview: media/lateascent--the-floor-is-winning--web/preview.webp
+genre: strategy
+tags:
+  - 3d
+  - threejs
+  - traps
+  - comedy
+  - procedural
+  - webaudio
+  - mobile
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库简介与 README 明确标注使用 Claude Opus 5.6 与 Three.js 制作，全部模型、贴图与音效均由代码生成。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-01"
