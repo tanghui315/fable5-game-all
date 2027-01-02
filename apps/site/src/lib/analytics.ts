@@ -11,7 +11,10 @@ export type SwipeMetric =
   | 'depth_10'
   | 'depth_20'
   | 'filter_mobile'
-  | 'share';
+  | 'share'
+  | 'cta_banner'
+  | 'cta_header'
+  | 'cta_catalogue';
 
 const MAX_SEARCH_CHARS = 64;
 

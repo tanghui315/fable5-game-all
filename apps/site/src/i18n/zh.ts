@@ -122,6 +122,11 @@ export const zh: Record<MessageKey, string> = {
   'home.trendingPopular': '本周热门',
   'home.trendingRising': '本周上升',
   'home.trendingAll': '查看全部 →',
+  'home.playBannerBadge': '刷着玩',
+  'home.playBannerTitle': '像刷短视频一样连续试玩 {count} 款 AI 游戏',
+  'home.playBannerDesc':
+    '动图预览、点击原地即玩、上下切换（含 {mobileCount} 款手机触屏游戏），无需反复跳转页面。',
+  'home.playBannerCta': '立刻刷着玩 →',
   'home.nowPlaying': '正在放映',
   'home.seoTitle': '票根 Stub - AI 网页游戏收录（Opus 5.6 / Fable 5.2 / GPT-6.3 Astra），打开即玩与生成小票',
   'home.heading': '可在线试玩的 AI 网页游戏',

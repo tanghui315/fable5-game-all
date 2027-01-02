@@ -53,8 +53,24 @@ const receiptsActive = path.startsWith('/receipts');
       <a class:list={['nav-link', gamesActive && 'on']} href={homePath} aria-current={gamesActive ? 'page' : undefined}>
         {t(lang, 'header.games')}
       </a>
-      <a class:list={['nav-link', playActive && 'on']} href={localePath(lang, playPath())} aria-current={playActive ? 'page' : undefined}>
-        {t(lang, 'header.play')}
+      <a
+        class:list={['nav-link', 'nav-link--play', playActive && 'on']}
+        href={localePath(lang, playPath())}
+        aria-current={playActive ? 'page' : undefined}
+        data-play-cta="header"
+        data-play-lang={lang}
+      >
+        <svg
+          class="nav-play-icon"
+          viewBox="0 0 16 16"
+          width="13"
+          height="13"
+          aria-hidden="true"
+          fill="currentColor"
+        >
+          <path d="M4.2 3.1a.9.9 0 0 1 1.35-.78l7.5 4.4a.9.9 0 0 1 0 1.56l-7.5 4.4A.9.9 0 0 1 4.2 11.9V3.1Z" />
+        </svg>
+        <span>{t(lang, 'header.play')}</span>
       </a>
       <a class:list={['nav-link', duelsActive && 'on']} href={localePath(lang, duelsPath())} aria-current={duelsActive ? 'page' : undefined}>
         {t(lang, 'header.duels')}

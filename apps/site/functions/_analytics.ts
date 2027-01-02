@@ -4,7 +4,7 @@ export const ALLOWED_ORIGIN = 'https://stubhall.com';
 export const GAME_ID_RE = /^[a-z0-9][a-z0-9-]*--[a-z0-9][a-z0-9-]*--[a-z0-9][a-z0-9-]*$/;
 export const PARTNER_TARGET_RE = /^[a-z0-9][a-z0-9-]{0,31}:[a-z0-9][a-z0-9_-]{0,31}$/;
 export const SWIPE_METRIC_RE =
-  /^(?:open|play_1|play_2|play_3|depth_2|depth_3|depth_5|depth_10|depth_20|filter_mobile|share)$/;
+  /^(?:open|play_1|play_2|play_3|depth_2|depth_3|depth_5|depth_10|depth_20|filter_mobile|share|cta_banner|cta_header|cta_catalogue)$/;
 export const BOT_UA_RE =
   /bot|crawler|spider|headless|lighthouse|pingdom|uptime|curl|wget|python-requests|httpclient|scrapy|go-http-client|slurp|facebookexternalhit|twitterbot|discordbot|telegrambot|whatsapp/i;
 

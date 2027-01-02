@@ -119,7 +119,7 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     }
     {jsonLdList.map((item) => <script type="application/ld+json" set:html={safeJsonLd(item)} />)}
     <script is:inline src="/lang.js" defer></script>
-    <script type="speculationrules" is:inline>{"prefetch":[{"where":{"or":[{"href_matches":"/g/*"},{"href_matches":"/zh/g/*"}]},"eagerness":"moderate"}]}</script>
+    <script type="speculationrules" is:inline>{"prefetch":[{"where":{"or":[{"href_matches":"/g/*"},{"href_matches":"/zh/g/*"},{"href_matches":"/play/"},{"href_matches":"/zh/play/"}]},"eagerness":"moderate"}]}</script>
   </head>
   <body class={immersive ? 'is-immersive' : undefined}>
     <a class="skip-link" href="#main">{t(lang, 'site.skip')}</a>

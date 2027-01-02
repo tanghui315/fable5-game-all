@@ -104,7 +104,7 @@ const vibeAssetFooterHref = buildPartnerHref(VIBEASSET_BASE_URL, {
 </footer>
 
 <script>
-  import { trackPartnerClick } from '../lib/analytics';
+  import { trackPartnerClick, trackSwipeMetric } from '../lib/analytics';
 
   const timers = new WeakMap<HTMLButtonElement, number>();
 
@@ -124,8 +124,23 @@ const vibeAssetFooterHref = buildPartnerHref(VIBEASSET_BASE_URL, {
     trackPartnerClick(partnerId, placement, trackLang);
   }
 
+  function handlePlayCtaEvent(event: MouseEvent): void {
+    if (event.type === 'auxclick' && event.button !== 1) return;
+    const targetEl =
+      event.target instanceof Element
+        ? event.target.closest<HTMLAnchorElement>('a[data-play-cta]')
+        : null;
+    if (!targetEl) return;
+    const placement = targetEl.dataset.playCta;
+    if (placement !== 'banner' && placement !== 'header' && placement !== 'catalogue') return;
+    const trackLang = targetEl.dataset.playLang === 'zh' ? 'zh' : 'en';
+    trackSwipeMetric(`cta_${placement}`, trackLang);
+  }
+
   document.addEventListener('click', handlePartnerEvent);
   document.addEventListener('auxclick', handlePartnerEvent);
+  document.addEventListener('click', handlePlayCtaEvent);
+  document.addEventListener('auxclick', handlePlayCtaEvent);
 
   async function copyRssUrl(text: string): Promise<boolean> {
     if (navigator.clipboard?.writeText) {

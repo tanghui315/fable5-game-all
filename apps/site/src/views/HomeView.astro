@@ -12,6 +12,7 @@ import {
   formatCount,
   gameSummary,
   getSiteData,
+  hasCoverArt,
   heroSlides,
   gameTitle,
   latestGames,
@@ -83,6 +84,28 @@ const tagFacets = buildTagFacets(games, lang, tagLabel);
 const hasPopular = games.some((view) => view.popularScore > 0);
 const hasRising = games.some((view) => view.risingScore > 0);
 const { popularTop, risingTop } = selectHomeCharts(games, 5);
+const swipeableViews = games.filter(
+  (view) => view.embeddable && view.health?.embeddable !== false,
+);
+const swipeableCount = swipeableViews.length;
+const swipeableMobileCount = swipeableViews.filter((view) =>
+  Boolean(view.game.mobile && view.game.controls.includes('touch')),
+).length;
+const swipeThumbPool = [
+  ...popularTop,
+  ...risingTop,
+  ...swipeableViews.filter((view) => view.previewUrl !== null),
+  ...swipeableViews,
+];
+const swipePreviewThumbs: typeof swipeableViews = [];
+const seenSwipeThumbIds = new Set<string>();
+for (const view of swipeThumbPool) {
+  if (swipePreviewThumbs.length >= 3) break;
+  if (seenSwipeThumbIds.has(view.game.id)) continue;
+  if (!view.embeddable || view.health?.embeddable === false || !hasCoverArt(view)) continue;
+  seenSwipeThumbIds.add(view.game.id);
+  swipePreviewThumbs.push(view);
+}
 const chartTabs = [
   ...(popularTop.length > 0
     ? [
@@ -231,6 +254,60 @@ const filterStrings = buildFilterStrings(lang);
   }
 
   {
+    swipeableCount > 0 && (
+      <div class="home-play-banner-shell" data-pagefind-ignore>
+        <article class="home-play-banner">
+          {swipePreviewThumbs.length > 0 && (
+            <div class="home-play-deck" aria-hidden="true">
+              {swipePreviewThumbs.map((view, index) => (
+                <img
+                  class={`home-play-thumb home-play-thumb--${index + 1}`}
+                  src={view.coverUrl}
+                  alt=""
+                  width="160"
+                  height="100"
+                  loading="lazy"
+                  decoding="async"
+                />
+              ))}
+            </div>
+          )}
+          <div class="home-play-copy">
+            <span class="home-play-kicker">
+              <svg
+                class="home-play-kicker-icon"
+                viewBox="0 0 16 16"
+                width="12"
+                height="12"
+                aria-hidden="true"
+                fill="currentColor"
+              >
+                <path d="M4.2 3.1a.9.9 0 0 1 1.35-.78l7.5 4.4a.9.9 0 0 1 0 1.56l-7.5 4.4A.9.9 0 0 1 4.2 11.9V3.1Z" />
+              </svg>
+              <span>{t(lang, 'home.playBannerBadge')}</span>
+            </span>
+            <h2 class="home-play-title" id="home-play-banner-title">
+              {t(lang, 'home.playBannerTitle', { count: formatCount(swipeableCount, lang) })}
+            </h2>
+            <p class="home-play-desc" id="home-play-banner-desc">
+              {t(lang, 'home.playBannerDesc', { mobileCount: formatCount(swipeableMobileCount, lang) })}
+            </p>
+          </div>
+          <a
+            class="btn btn-primary home-play-cta"
+            href={localePath(lang, playPath())}
+            aria-describedby="home-play-banner-desc"
+            data-play-cta="banner"
+            data-play-lang={lang}
+          >
+            {t(lang, 'home.playBannerCta')}
+          </a>
+        </article>
+      </div>
+    )
+  }
+
+  {
     chartTabs.length > 0 && (
       <section class="home-charts" data-home-charts aria-label={chartTabs[0].label}>
         <div class="home-charts-head">
@@ -341,6 +418,8 @@ const filterStrings = buildFilterStrings(lang);
               <a
                 class="btn btn-ghost shuffle-btn home-shuffle-btn"
                 href={localePath(lang, playPath())}
+                data-play-cta="catalogue"
+                data-play-lang={lang}
               >
                 <svg
                   class="shuffle-icon"

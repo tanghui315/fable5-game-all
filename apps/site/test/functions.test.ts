@@ -260,7 +260,7 @@ describe('Pages Functions analytics', () => {
     const cache = createMemoryCache();
     const now = new Date('2027-01-01T09:00:00Z');
 
-    for (const bad of ['', 'open_x', 'depth_99', 'swipe:open']) {
+    for (const bad of ['', 'open_x', 'depth_99', 'swipe:open', 'cta_unknown']) {
       const res = await handleEventPost(
         postReq({ event: 'swipe_metric', metric: bad, lang: 'en' }),
         { DB: db },
@@ -270,7 +270,7 @@ describe('Pages Functions analytics', () => {
       expect(await res.text()).toBe('Invalid metric');
     }
 
-    for (const metric of ['open', 'depth_5', 'play_2']) {
+    for (const metric of ['open', 'depth_5', 'play_2', 'cta_banner', 'cta_header', 'cta_catalogue']) {
       const body = { event: 'swipe_metric', metric, lang: 'en' };
       const first = await handleEventPost(postReq(body), { DB: db }, { cache, now });
       const second = await handleEventPost(postReq(body), { DB: db }, { cache, now });
@@ -278,11 +278,14 @@ describe('Pages Functions analytics', () => {
       expect(second.status).toBe(204);
     }
 
-    expect(calls).toHaveLength(3);
+    expect(calls).toHaveLength(6);
     expect(calls.map((c) => c.params)).toEqual([
       ['2027-01-01', 'swipe:open', 'swipe_metric', 'en'],
       ['2027-01-01', 'swipe:depth_5', 'swipe_metric', 'en'],
       ['2027-01-01', 'swipe:play_2', 'swipe_metric', 'en'],
+      ['2027-01-01', 'swipe:cta_banner', 'swipe_metric', 'en'],
+      ['2027-01-01', 'swipe:cta_header', 'swipe_metric', 'en'],
+      ['2027-01-01', 'swipe:cta_catalogue', 'swipe_metric', 'en'],
     ]);
   });
 

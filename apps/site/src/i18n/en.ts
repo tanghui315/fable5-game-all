@@ -120,6 +120,11 @@ export const en = {
   'home.trendingPopular': 'Popular this week',
   'home.trendingRising': 'Rising this week',
   'home.trendingAll': 'See all →',
+  'home.playBannerBadge': 'Swipe Play',
+  'home.playBannerTitle': 'Swipe through {count} playable AI games',
+  'home.playBannerDesc':
+    'Animated previews, instant tap-to-play in place, and {mobileCount} mobile-ready picks — zero page reloads.',
+  'home.playBannerCta': 'Start swiping →',
   'home.nowPlaying': 'Now playing',
   'home.seoTitle': 'Stub - Playable AI browser games (Opus 5.6, Fable 5.2, GPT-6.3 Astra) & receipts',
   'home.heading': 'Playable AI browser games',
