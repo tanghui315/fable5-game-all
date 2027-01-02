@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:41:52.081Z",
+  "updated_at": "2027-01-02T12:03:12.779Z",
   "games": {
     "0xcardie--opus-5-6-submarine--web": {
       "plays_7d": 1,
@@ -315,10 +315,10 @@
       "plays_total": 1
     },
     "az9713--gpt-6-3-astra-persistent-mode-demo--web": {
-      "plays_7d": 4,
+      "plays_7d": 5,
       "plays_prev_7d": 6,
-      "plays_30d": 10,
-      "plays_total": 10,
+      "plays_30d": 11,
+      "plays_total": 11,
       "upvotes_total": 2
     },
     "az9713--opus-5-5-music-visualization--husk": {
@@ -478,6 +478,12 @@
       "plays_prev_7d": 0,
       "plays_30d": 2,
       "plays_total": 2
+    },
+    "cktang88--super-shot--web": {
+      "plays_7d": 1,
+      "plays_prev_7d": 0,
+      "plays_30d": 1,
+      "plays_total": 1
     },
     "codemircan--my-gpt6-3-astra-demos--riviera-rush": {
       "plays_7d": 2,
@@ -1332,10 +1338,10 @@
       "upvotes_total": 1
     },
     "kumata4-del--anatomy-model-fable--web": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 3,
-      "plays_total": 3
+      "plays_30d": 4,
+      "plays_total": 4
     },
     "kyrob321--opus-5-6-vs-5-5--last-blockbuster": {
       "plays_7d": 1,
@@ -1448,10 +1454,10 @@
       "plays_total": 1
     },
     "maheshgaya--winterwild-play--web": {
-      "plays_7d": 1,
+      "plays_7d": 2,
       "plays_prev_7d": 0,
-      "plays_30d": 1,
-      "plays_total": 1
+      "plays_30d": 2,
+      "plays_total": 2
     },
     "manxlab--excelsior--web": {
       "plays_7d": 7,
@@ -2420,10 +2426,10 @@
       "upvotes_total": 1
     },
     "thesumiran--marwar-ring--web": {
-      "plays_7d": 3,
+      "plays_7d": 4,
       "plays_prev_7d": 0,
-      "plays_30d": 3,
-      "plays_total": 3
+      "plays_30d": 4,
+      "plays_total": 4
     },
     "thetokendesk--3d-games--gnome-wrecker": {
       "plays_7d": 2,
@@ -2530,10 +2536,10 @@
       "plays_total": 1
     },
     "vanwtus09--games-historyvibe--hoi-an-2000": {
-      "plays_7d": 2,
+      "plays_7d": 3,
       "plays_prev_7d": 0,
-      "plays_30d": 2,
-      "plays_total": 2
+      "plays_30d": 3,
+      "plays_total": 3
     },
     "viktorkav--uno-com-escada--fable": {
       "plays_7d": 1,
@@ -2654,10 +2660,10 @@
       "plays_total": 5
     },
     "xzmzm--rolly-game--opus-5-6": {
-      "plays_7d": 41,
+      "plays_7d": 42,
       "plays_prev_7d": 4,
-      "plays_30d": 45,
-      "plays_total": 45,
+      "plays_30d": 46,
+      "plays_total": 46,
       "upvotes_total": 1
     },
     "yahgoo--cold-orbit-dawnline--web": {

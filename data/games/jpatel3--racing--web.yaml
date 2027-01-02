@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: jpatel3--racing--web
+slug: rocking-f1
+kind: game
+status: published
+title:
+  zh: "极速方程式 · Rocking F1"
+  en: "Rocking F1"
+summary:
+  zh: "由 Claude Opus 5.6 与 Three.js 零外部素材打造的开轮方程式赛车游戏：10 支原创车队、240 Hz 物理引擎、软/中/硬胎配方与强制进站策略，可与多达 9 名 AI 车手竞速，并支持手机横屏触控或重力倾斜转向。"
+  en: "A zero-asset Three.js open-wheel racing game built with Claude Opus 5.6 — choose from 10 original teams, race up to 9 AI drivers with 240 Hz car physics, tyre compounds, and pit stops, complete with procedural audio and touch/tilt steering on mobile."
+author: jpatel3
+repo:
+  url: https://github.com/jpatel3/racing
+play:
+  url: https://jpatel3.github.io/racing/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/jpatel3--racing--web/cover.webp
+genre: racing
+tags:
+  - 3d
+  - threejs
+  - racing
+  - driving
+  - procedural
+  - webaudio
+  - mobile
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库全部 4 条提交均带有 Co-Authored-By: Claude Opus 5.6 签名。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

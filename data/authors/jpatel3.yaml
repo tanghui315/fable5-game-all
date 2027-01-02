@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: jpatel3
+name: Jaimin
+github: jpatel3
+x: jnptl
+website: https://atomsfrontier.substack.com
+avatar: https://avatars.githubusercontent.com/u/1363884?v=4
+claimed: false

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: decka-tan
+name: Decka-tan
+github: Decka-tan
+x: decka_tan
+avatar: https://avatars.githubusercontent.com/u/195011677?v=4
+claimed: false

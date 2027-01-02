@@ -2996,5 +2996,41 @@
     "last_commit": "2026-12-28T09:13:54Z",
     "alive": true,
     "checked_at": "2027-01-02T11:36:47.022Z"
+  },
+  "https://github.com/semjin-crom/last-road": {
+    "stars": 0,
+    "last_commit": "2027-01-02T06:42:11Z",
+    "alive": true,
+    "checked_at": "2027-01-02T11:55:00.000Z"
+  },
+  "https://github.com/junglin830/red-cliffs": {
+    "stars": 0,
+    "last_commit": "2027-01-02T08:56:48Z",
+    "alive": true,
+    "checked_at": "2027-01-02T11:55:00.000Z"
+  },
+  "https://github.com/rupertgermann/ashfall": {
+    "stars": 0,
+    "last_commit": "2027-01-02T11:45:46Z",
+    "alive": true,
+    "checked_at": "2027-01-02T11:55:00.000Z"
+  },
+  "https://github.com/Decka-tan/prompt-rivals-chess": {
+    "stars": 0,
+    "last_commit": "2027-01-02T11:39:34Z",
+    "alive": true,
+    "checked_at": "2027-01-02T11:55:00.000Z"
+  },
+  "https://github.com/bjorkgard/gorillas": {
+    "stars": 0,
+    "last_commit": "2027-01-02T11:50:57Z",
+    "alive": true,
+    "checked_at": "2027-01-02T11:55:00.000Z"
+  },
+  "https://github.com/jpatel3/racing": {
+    "stars": 0,
+    "last_commit": "2027-01-02T11:48:28Z",
+    "alive": true,
+    "checked_at": "2027-01-02T11:55:00.000Z"
   }
 }

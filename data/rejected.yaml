@@ -534,3 +534,11 @@
   reason: broken
   note: "仓库开启了 GitHub Pages，但 https://triumphantflame.github.io/tugger-tycoon/ 返回 404，无可在线试玩页面。"
   date: 2027-01-02
+- repo: https://github.com/andrewgy8/hnarcade
+  reason: not-a-game
+  note: "Hacker News Show HN 游戏聚合目录站（PR #121），本身并非单个可玩游戏，且仓库无明确 AI 模型生成证据。"
+  date: 2027-01-02
+- repo: https://github.com/ianlamela/cebupsp
+  reason: not-a-game
+  note: "StickWalk 为 PSP/网页像素散步漫游玩具（PR #122），缺少核心游戏目标与胜负循环，且页面大面积为键位说明框，不符合「只收真正游戏」的前台收录标准。"
+  date: 2027-01-02

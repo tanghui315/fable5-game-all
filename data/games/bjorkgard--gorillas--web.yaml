@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: bjorkgard--gorillas--web
+slug: gorillas-3d
+kind: game
+status: published
+title:
+  zh: "纽约金刚 3D · Gorillas"
+  en: "Gorillas 3D"
+summary:
+  zh: "由 Claude Opus 5.6 打造的 1991 年经典 QBasic《Gorillas》3D 网页重制版：两只金刚伫立在霓虹夜色中的纽约帝国大厦与摩天楼顶，调节仰角与初速度互掷爆裂巨石，支持人机对战、同屏双人、在线联机与锦标赛模式。"
+  en: "A 3D WebGL2 browser remake of the 1991 QBasic classic Gorillas built with Claude Opus 5.6 — stand atop a glowing nighttime New York skyline, dial in angle and velocity to hurl exploding stones against a bot, local 2P rival, online opponents, or tournament brackets."
+author: bjorkgard
+repo:
+  url: https://github.com/bjorkgard/gorillas
+play:
+  url: https://gorillas.natcraft.studio/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/bjorkgard--gorillas--web/cover.webp
+  preview: media/bjorkgard--gorillas--web/preview.webp
+genre: arcade
+tags:
+  - 3d
+  - webgl2
+  - arcade
+  - physics
+  - city
+  - multiplayer
+  - retro
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库最近 30 条提交中有 14 条带有 Co-Authored-By: Claude Opus 5.6 签名；页面响应头含 X-Frame-Options: SAMEORIGIN，需新窗口打开试玩。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

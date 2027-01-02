@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: rupertgermann--ashfall--web
+slug: ashfall
+kind: game
+status: published
+title:
+  zh: "灰烬逃生 · Ashfall: Volcano Descent"
+  en: "Ashfall: Volcano Descent"
+summary:
+  zh: "由 Claude Opus 5.6 与 Three.js 打造的火山喷发 3D 单板滑雪逃生游戏：冲下正在喷发的火山雪坡甩开火山灰，飞跃岩浆裂缝、躲避倒木与雪崩并营救受困者，横跨五大地形区并内置全球同图每日赛道。"
+  en: "A Three.js 3D volcano-snowboarding escape game built with Claude Opus 5.6 — carve down an erupting mountain ahead of the ash cloud, leap lava fissures, dodge falling trees and avalanches, rescue stranded hikers across five regions, and compete on a shared daily route."
+author: rupertgermann
+repo:
+  url: https://github.com/rupertgermann/ashfall
+play:
+  url: https://rupertgermann.github.io/ashfall/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/rupertgermann--ashfall--web/cover.webp
+  preview: media/rupertgermann--ashfall--web/preview.webp
+genre: sports
+tags:
+  - 3d
+  - threejs
+  - webgl2
+  - sports
+  - snow
+  - runner
+  - procedural
+  - mobile
+controls:
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库 27 条提交中有 15 条带有 Co-Authored-By: Claude Opus 5.6 签名。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

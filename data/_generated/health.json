@@ -5203,5 +5203,47 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://semjin-crom.github.io/last-road/": {
+    "checked_at": "2027-01-02T11:55:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://go.yuemoon-osclaw.workers.dev/redcliffs/": {
+    "checked_at": "2027-01-02T11:55:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://rupertgermann.github.io/ashfall/": {
+    "checked_at": "2027-01-02T11:55:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://decka-tan.github.io/prompt-rivals-chess/": {
+    "checked_at": "2027-01-02T11:55:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://gorillas.natcraft.studio/": {
+    "checked_at": "2027-01-02T11:55:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://jpatel3.github.io/racing/": {
+    "checked_at": "2027-01-02T11:55:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }

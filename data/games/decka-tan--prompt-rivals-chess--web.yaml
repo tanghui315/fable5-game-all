@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: decka-tan--prompt-rivals-chess--web
+slug: prompt-rivals-chess
+kind: game
+status: published
+title:
+  zh: "模型棋局 · Prompt Rivals: Chess Simulator"
+  en: "Prompt Rivals: Chess Simulator"
+summary:
+  zh: "由 Claude Opus 5.6 与 Three.js 打造的 3D AI 吉祥物国际象棋游戏：在剧情模式中从第 9 名 Qwen 一路挑战至榜首模型，也可在 ELO 100–2500 自由对局、联机开房，甚至通过 MCP 让真实 AI Agent 坐上棋盘一决高下。"
+  en: "A stylized 3D browser chess game built with Claude Opus 5.6 and Three.js — battle nine expressive AI model mascots across Story mode, Free Play (ELO 100–2500), online multiplayer rooms, or plug real AI coding agents straight onto the board via MCP."
+author: decka-tan
+repo:
+  url: https://github.com/Decka-tan/prompt-rivals-chess
+  license: GPL-3.0
+play:
+  url: https://decka-tan.github.io/prompt-rivals-chess/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/decka-tan--prompt-rivals-chess--web/cover.webp
+  preview: media/decka-tan--prompt-rivals-chess--web/preview.webp
+genre: strategy
+tags:
+  - 3d
+  - threejs
+  - strategy
+  - ai
+  - multiplayer
+  - single-player
+  - mobile
+controls:
+  - mouse
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L2
+  evidence_notes: "仓库最近 30 条提交全部带有 Co-Authored-By: Claude Opus 5.6 签名。"
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"
