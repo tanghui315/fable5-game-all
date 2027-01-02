@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: unmesh
+name: Unmesh Gundecha
+github: null
+x: null
+website: https://unmesh.dev
+avatar: null
+claimed: false

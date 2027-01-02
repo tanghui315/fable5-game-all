@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: renaissance-ai-solutions--canyon-crossing--web
+slug: canyon-crossing
+kind: game
+status: published
+title:
+  zh: "Canyon Crossing · 峡谷机器人工程挑战"
+  en: "Canyon Crossing"
+summary:
+  zh: "由 GPT-6.3 Astra 打造、Claude Fable 5.2 完善运行器与规则的机器人工程挑战游戏：在 10,000 美元零件预算内搭配发射单元、机翼、桥接件与刹车，把机器人送过 30 米红岩峡谷并在终点线前停稳；按距离、速度与结余计分，含两次设计机会与公开榜单。"
+  en: "A physics engineering challenge game for humans and AI models: with a $10,000 parts budget, assemble a robot from launch cells, wings, bridges and brakes, then fly it across a 30 m red-rock canyon and stop before the line. Distance, speed and savings set the score, with a two-attempt redesign and public standings; GPT-6.3 Astra built the game while Claude Fable 5.2 built the runner and refined the rules."
+author: renaissance-ai-solutions
+repo:
+  url: https://github.com/Renaissance-AI-Solutions/canyon-crossing
+  license: MIT
+play:
+  url: https://renaissanceai.solutions/play/canyon-crossing/index.html
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/renaissance-ai-solutions--canyon-crossing--web/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - physics
+  - puzzle
+  - simulation
+  - single-player
+controls:
+  - mouse
+  - keyboard
+mobile: false
+model:
+  name: gpt-6.3
+  evidence: L1
+  evidence_notes: "README states 'GPT-6.3 Astra built the game and Claude Fable 5.2 built the runner and refined the rules'; the 31 December 2026 contest brief and MIT-licensed source are public."
+generation:
+  notes: "Game by GPT-6.3 Astra; runner and rules refined by Claude Fable 5.2; deterministic side-view flight simulation with public brief and harness."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

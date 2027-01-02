@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: duozokker--moonarchy--web
+slug: moonarchy
+kind: game
+status: published
+title:
+  zh: "Moonarchy · 天空岛农场大乱斗"
+  en: "Moonarchy"
+summary:
+  zh: "Claude Opus 5.6 领衔、DeepSeek V4.1 Flash、Gemini 4 Neon 与 GPT-6.3 Astra 共同参与的农场对农场实时战略游戏：繁育鸡、牛、羊、猪并给它们武装升级，在十六格浮空岛上混战至只剩一座市政厅，支持单人打机器人或最多四人联机，含 8 个农场 Boss、12 座巡回岛屿与每日新图。"
+  en: "A farm-vs-farm real-time strategy brawler for up to four players in the browser: breed chickens, cows, sheep and pigs, arm them, and fight over sixteen floating hexes until one town hall stands. Led by Claude Opus 5.6 with DeepSeek V4.1 Flash, Gemini 4 Neon and GPT-6.3 Astra helpers across two prompts and 24 hours, with eight farm bosses and twelve Farm Tour islands."
+author: duozokker
+repo:
+  url: https://github.com/duozokker/moonarchy
+  license: MIT
+play:
+  url: https://moonarchy.up.railway.app/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/duozokker--moonarchy--web/cover.webp
+  preview: media/duozokker--moonarchy--web/preview.webp
+genre: strategy
+tags:
+  - strategy
+  - 3d
+  - threejs
+  - multiplayer
+  - single-player
+  - mobile
+  - webaudio
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README states Claude Opus 5.6 led and checked the work with 75 helpers from four model families (DeepSeek V4.1 Flash, Gemini 4 Neon, GPT-6.3 Astra), built from two prompts in 24 hours. The host sends CSP frame-ancestors 'self', so embeddable is false."
+generation:
+  tool: "Claude Code"
+  prompt_url: https://github.com/duozokker/moonarchy/blob/main/PROMPT.md
+  notes: "Two prompts across 24 hours; Opus 5.6 led rules, engine, 3D and UI with DeepSeek V4.1 Flash, Gemini 4 Neon and GPT-6.3 Astra helpers; includes a 95,366-match balance lab."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

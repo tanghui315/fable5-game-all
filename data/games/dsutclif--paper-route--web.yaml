@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dsutclif--paper-route--web
+slug: paper-route
+kind: game
+status: published
+title:
+  zh: "Paper Route · 纸飞机送信"
+  en: "Paper Route"
+summary:
+  zh: "第一人称纸飞机送信游戏：把写给奶奶的信折成纸镖，从清晨孩子的窗前出发，掠过城市屋顶、穿过办公室、图书馆、洗衣店、楼梯间与地铁，在夜色降临前降落在奶奶的餐桌上；四幕路线由自主运行的 Claude 会话接力完成，Opus 5.6 负责设计、整合与评审，任意手机浏览器均可游玩。"
+  en: "A first-person paper-dart flight game: carry a letter folded into a dart from a kid's window at dawn to Grandma's window at night, gliding over rooftops and through an office, a library, a laundromat, a stairwell and the subway. Four handcrafted acts built by autonomous Claude sessions with Opus 5.6 handling design, integration and review; plays in any phone browser."
+author: dsutclif
+repo:
+  url: https://github.com/dsutclif/paper-route
+play:
+  url: https://dsutclif.github.io/paper-route/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/dsutclif--paper-route--web/cover.webp
+genre: arcade
+tags:
+  - 3d
+  - arcade
+  - flight
+  - single-player
+  - mobile
+  - webaudio
+controls:
+  - mouse
+  - touch
+  - keyboard
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README records autonomous Claude sessions building the game, with Opus 5.6 for design, integration and review (session 6: Opus 5.6 review, flight, library rebuild) alongside Sonnet workers and Haiku checks; four acts are live."
+generation:
+  tool: "Claude Code"
+  notes: "Built by autonomous Claude sessions with hand-off logs, a project budget, deterministic solver tests and four live acts (attic, office, library, night rooftops)."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

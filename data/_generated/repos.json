@@ -3032,5 +3032,65 @@
     "last_commit": "2027-01-02T11:48:28Z",
     "alive": true,
     "checked_at": "2027-01-02T11:55:00.000Z"
+  },
+  "https://github.com/duozokker/rum-and-ruin": {
+    "stars": 0,
+    "last_commit": "2027-01-01T21:27:31Z",
+    "alive": true,
+    "checked_at": "2027-01-02T13:30:00.000Z"
+  },
+  "https://github.com/duozokker/moonarchy": {
+    "stars": 0,
+    "last_commit": "2027-01-02T00:24:53Z",
+    "alive": true,
+    "checked_at": "2027-01-02T13:30:00.000Z"
+  },
+  "https://github.com/dylanpulver/keepers-watch": {
+    "stars": 0,
+    "last_commit": "2026-12-31T19:38:14Z",
+    "alive": true,
+    "checked_at": "2027-01-02T13:30:00.000Z"
+  },
+  "https://github.com/sylxjtu/densha-city": {
+    "stars": 0,
+    "last_commit": "2027-01-02T12:48:46Z",
+    "alive": true,
+    "checked_at": "2027-01-02T13:30:00.000Z"
+  },
+  "https://github.com/EyeSeeThru/unwitnessed-gemini-neon": {
+    "stars": 0,
+    "last_commit": "2026-12-31T12:31:14Z",
+    "alive": true,
+    "checked_at": "2027-01-02T13:30:00.000Z"
+  },
+  "https://github.com/EyeSeeThru/unwitnessed-chatgpt-sol": {
+    "stars": 0,
+    "last_commit": "2026-12-31T12:31:13Z",
+    "alive": true,
+    "checked_at": "2027-01-02T13:30:00.000Z"
+  },
+  "https://github.com/EyeSeeThru/unwitnessed-mistral-nemochonk": {
+    "stars": 0,
+    "last_commit": "2026-12-31T12:31:16Z",
+    "alive": true,
+    "checked_at": "2027-01-02T13:30:00.000Z"
+  },
+  "https://github.com/dsutclif/paper-route": {
+    "stars": 0,
+    "last_commit": "2027-01-02T12:19:40Z",
+    "alive": true,
+    "checked_at": "2027-01-02T13:30:00.000Z"
+  },
+  "https://github.com/Lexun2/Moon": {
+    "stars": 0,
+    "last_commit": "2026-12-30T07:46:06Z",
+    "alive": true,
+    "checked_at": "2027-01-02T13:30:00.000Z"
+  },
+  "https://github.com/Renaissance-AI-Solutions/canyon-crossing": {
+    "stars": 0,
+    "last_commit": "2027-01-01T15:32:16Z",
+    "alive": true,
+    "checked_at": "2027-01-02T13:30:00.000Z"
   }
 }

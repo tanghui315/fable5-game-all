@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: dylanpulver--keepers-watch--web
+slug: keepers-watch
+kind: game
+status: published
+title:
+  zh: "守灯人 · Keeper's Watch"
+  en: "Keeper's Watch"
+summary:
+  zh: "由 Claude Opus 5.5 在 Claude Code 中设计并编写全部代码的雾夜灯塔策略游戏：六个夜晚、五位船长与一盏灯，点选渔船逐条下达航向指令、抛锚避让、避开雾中暗礁并按旗帜颜色引导入港；搭配 ElevenLabs 配音与音效，桌面与手机均可游玩。"
+  en: "A fog-bound lighthouse strategy game: six nights, five fishing captains and one lamp. Pick each boat, give it a heading, anchor it to let others pass and steer it to the berth matching its flag while rocks lurk in the fog; every spoken line and sound effect is voiced with ElevenLabs, and Claude Opus 5.5 designed and coded the whole game in Claude Code."
+author: dylanpulver
+repo:
+  url: https://github.com/dylanpulver/keepers-watch
+play:
+  url: https://dylanpulver.github.io/keepers-watch/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/dylanpulver--keepers-watch--web/cover.webp
+genre: strategy
+tags:
+  - strategy
+  - puzzle
+  - single-player
+  - mobile
+  - webaudio
+  - atmospheric
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.5
+  evidence: L1
+  evidence_notes: "README credits Claude Opus 5.5 (claude-opus-5-5) in Claude Code for game design, rules, all code, six nights and script; ElevenLabs supplies voices and SFX and OpenAI GPT Image 2.6 Flare supplies key art."
+generation:
+  tool: "Claude Code"
+  notes: "Built for the Starfield Labs Ultimate AI Game Hackathon; deterministic simulation with a space-time A* test bot, six nights, and a procedural Web Audio score."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

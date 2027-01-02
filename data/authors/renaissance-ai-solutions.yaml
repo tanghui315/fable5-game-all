@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: renaissance-ai-solutions
+name: Renaissance AI Solutions
+github: Renaissance-AI-Solutions
+x: null
+website: https://renaissanceai.solutions
+avatar: https://avatars.githubusercontent.com/u/211927771?v=4
+claimed: false

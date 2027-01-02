@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: sylxjtu--densha-city--web
+slug: densha-city
+kind: game
+status: published
+title:
+  zh: "Densha City · 轨道都市电车"
+  en: "Densha City"
+summary:
+  zh: "完全由 Google Gemini Neon 编写代码的 24 公里旋转奥尼尔太空栖息地电车驾驶游戏：操作 14 档通勤控制器，在站台标线精准停车、通过限时直达并通过信号灯，准点驾驶会让拓荒小镇逐步长成 360 度环形轨道大都市；含 6 条线路、4 种车型、英中界面与自动驾驶辅助。"
+  en: "A precision train-driving game set inside a 24 km spinning O'Neill space habitat: work a 14-notch commuter controller, hit station marks and timed express passes, obey signals and grow pioneer towns into a 360-degree orbital megacity across six routes and four train classes. Every line of code was written by Google's Gemini Neon under human direction, with English and Chinese UI and assist options."
+author: sylxjtu
+repo:
+  url: https://github.com/sylxjtu/densha-city
+  license: MIT
+play:
+  url: https://densha.shenyulin.men/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/sylxjtu--densha-city--web/cover.webp
+genre: simulation
+tags:
+  - 3d
+  - webgl
+  - simulation
+  - space
+  - procedural
+  - mobile
+  - webaudio
+controls:
+  - keyboard
+  - mouse
+  - touch
+mobile: true
+model:
+  name: gemini-neon-4
+  evidence: L1
+  evidence_notes: "Repository description and README state 100% of code, physics, GLSL shaders, procedural Blender scripts, Web Audio synth, Z3 proofs and tests were written exclusively by Google's Gemini Neon model under human direction. The host sends X-Frame-Options: DENY and CSP frame-ancestors 'none', so embeddable is false."
+generation:
+  notes: "Solely built by Gemini Neon; WebGL2 + GLSL, procedural Blender 3D scripts, Web Audio synth and Z3 formal proofs; English and Simplified Chinese."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

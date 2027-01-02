@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: dylanpulver
+name: Dylan Pulver
+github: dylanpulver
+x: dylanryanpulver
+website: https://dylanpulver.com
+avatar: https://avatars.githubusercontent.com/u/35541198?v=4
+claimed: false

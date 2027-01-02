@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: eyeseethru--unwitnessed-gemini-neon--web
+slug: unwitnessed-gemini-neon
+kind: game
+status: published
+title:
+  zh: "Unwitnessed · 隐形魔法（Gemini 4 Neon）"
+  en: "Unwitnessed (Gemini 4 Neon)"
+summary:
+  zh: "「Unwitnessed 魔法基准」的 Gemini 4 Neon 变体：在这个魔法真实存在的 3D 世界里，只要没人盯着就能踏空而行，一旦被红色视线扫中重力立刻恢复并坠落；用 WASD 移动、空格眨眼让所有眼睛短暂闭合，在不被看见的情况下通过全部 12 关。单文件 HTML 完全在浏览器本地运行。"
+  en: "The Gemini 4 Neon variant of the Unwitnessed magic benchmark: a 3D browser game where magic is real, so you can walk on empty air — but only while nobody is looking. When a red gaze lands on you gravity returns and you fall; move with WASD, blink with Space to close every eye for a moment, and cross all twelve levels unseen. A single self-contained HTML file that runs entirely in the browser."
+author: eyeseethru
+repo:
+  url: https://github.com/EyeSeeThru/unwitnessed-gemini-neon
+play:
+  url: https://eyeseethru.github.io/unwitnessed-gemini-neon/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/eyeseethru--unwitnessed-gemini-neon--web/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - webgl
+  - puzzle
+  - single-file
+  - single-player
+  - atmospheric
+controls:
+  - keyboard
+mobile: false
+model:
+  name: gemini-neon-4
+  evidence: L1
+  evidence_notes: "Repository description and README identify this as the Gemini Neon variant of the Unwitnessed magic-benchmark experiment, a single self-contained HTML file built by an LLM with twelve levels."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: duozokker--rum-and-ruin--web
+slug: rum-and-ruin
+kind: game
+status: published
+title:
+  zh: "Rum & Ruin · 木筏海盗大乱斗"
+  en: "Rum & Ruin"
+summary:
+  zh: "由 Claude Opus 5.6 领衔、GPT-6.3 Astra 与 Gemini 4 Neon 等 29 个助手协同打造的同屏/联机海盗对战游戏：从一块木板开始拼装木筏，扬帆出海炮轰对手并打捞残骸扩建战船，支持单人对战机器人或最多 8 名船长同场混战，手机、平板与电脑均可游玩。"
+  en: "A free pixel-art pirate brawler for up to eight captains: build your raft plank by plank, sail into battle, blast rivals and haul in their wreckage to grow your ship. Led by Claude Opus 5.6 with 29 helpers from GPT-6.3 Astra, Gemini 4 Neon and more — built from one late-night prompt in Claude Code with no borrowed art or sound."
+author: duozokker
+repo:
+  url: https://github.com/duozokker/rum-and-ruin
+  license: MIT
+play:
+  url: https://rumandruin.up.railway.app/
+  embeddable: false
+  mirror_url: null
+media:
+  cover: media/duozokker--rum-and-ruin--web/cover.webp
+genre: action
+tags:
+  - pixel-art
+  - multiplayer
+  - action
+  - procedural-generation
+  - webaudio
+  - mobile
+controls:
+  - mouse
+  - keyboard
+  - touch
+mobile: true
+model:
+  name: opus-5.6
+  evidence: L1
+  evidence_notes: "README credits Claude Opus 5.6 as lead with 29 helpers from GPT-6.3 Astra, Gemini 4 Neon and other models; built from one prompt in Claude Code in 4h45m. The host sends CSP frame-ancestors 'none', so embeddable is false."
+generation:
+  tool: "Claude Code"
+  prompt_url: https://github.com/duozokker/rum-and-ruin/blob/main/PROMPT.md
+  duration_min: 285
+  notes: "One voice-chat prompt pasted into Claude Code; Opus 5.6 led rendering, engine, UI and audio while GPT-6.3 Astra handled simulation, bots and review and Gemini 4 Neon handled speed and playtesting."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

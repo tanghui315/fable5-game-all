@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../packages/schema/json/author.schema.json
+id: eyeseethru
+name: EyeSeeThru
+github: EyeSeeThru
+x: eyeseethru
+website: https://eyeseethru.com
+avatar: https://avatars.githubusercontent.com/u/97013062?v=4
+claimed: false

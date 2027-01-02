@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: eyeseethru--unwitnessed-mistral-nemochonk--web
+slug: unwitnessed-mistral-nemochonk
+kind: game
+status: published
+title:
+  zh: "Unwitnessed · 隐形魔法（Mistral Nemochonk）"
+  en: "Unwitnessed (Mistral Nemochonk)"
+summary:
+  zh: "「Unwitnessed 魔法基准」的 Nemochonk（Mistral 本地模型，经 Bishop 运行）变体：在这个魔法真实存在的 3D 世界里，只要没人盯着就能踏空而行，一旦被红色视线扫中重力立刻恢复并坠落；用 WASD 移动、空格眨眼让所有眼睛短暂闭合，在不被看见的情况下通过全部 12 关。单文件 HTML 完全在浏览器本地运行。"
+  en: "The Nemochonk (Mistral, run locally via Bishop) variant of the Unwitnessed magic benchmark: a 3D browser game where magic is real, so you can walk on empty air — but only while nobody is looking. When a red gaze lands on you gravity returns and you fall; move with WASD, blink with Space to close every eye for a moment, and cross all twelve levels unseen. A single self-contained HTML file that runs entirely in the browser."
+author: eyeseethru
+repo:
+  url: https://github.com/EyeSeeThru/unwitnessed-mistral-nemochonk
+play:
+  url: https://eyeseethru.github.io/unwitnessed-mistral-nemochonk/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/eyeseethru--unwitnessed-mistral-nemochonk--web/cover.webp
+genre: puzzle
+tags:
+  - 3d
+  - webgl
+  - puzzle
+  - single-file
+  - single-player
+  - atmospheric
+controls:
+  - keyboard
+mobile: false
+model:
+  name: mistral-5
+  evidence: L1
+  evidence_notes: "Repository description identifies this as the Nemochonk game variant by Mistral, run locally via Bishop, built as a single self-contained HTML file for the Unwitnessed magic-benchmark experiment."
+source:
+  discovered_by: github-search
+  discovered_at: "2027-01-02"
+  published_at: "2027-01-02"

@@ -22,13 +22,13 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 <!-- catalog:start -->
 ## Browse & Featured Games
 
-**742 playable browser games** (**187** built with **Fable 5.2**) by **454** authors — **331** with published generation receipts (prompts, turns, or API cost).
+**752 playable browser games** (**187** built with **Fable 5.2**) by **462** authors — **336** with published generation receipts (prompts, turns, or API cost).
 
 - **Play all games**: [stubhall.com](https://stubhall.com/) ([中文版](https://stubhall.com/zh/))
-- **Model duels**: [Same-prompt AI game benchmarks & voting (65 duels)](https://stubhall.com/duels/)
-- **Model hubs**: [opus-5.6 (240)](https://stubhall.com/m/opus-5.6/) · [fable-5.2 (187)](https://stubhall.com/m/fable-5.2/) · [gpt-6.3 (186)](https://stubhall.com/m/gpt-6.3/) · [opus-5.5 (46)](https://stubhall.com/m/opus-5.5/) · [gemini-neon-4 (19)](https://stubhall.com/m/gemini-neon-4/) · [sonnet-5.6 (17)](https://stubhall.com/m/sonnet-5.6/) · [deepseek-4.1 (12)](https://stubhall.com/m/deepseek-4.1/) · [gemini-4 (8)](https://stubhall.com/m/gemini-4/) · [sonnet-5.5 (8)](https://stubhall.com/m/sonnet-5.5/) · [gpt-6.2 (5)](https://stubhall.com/m/gpt-6.2/)
-- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (331)](https://stubhall.com/receipts/#maker)
-- **Topic hubs**: [3D (515)](https://stubhall.com/t/3d/) · [Three.js (335)](https://stubhall.com/t/threejs/) · [Mobile (276)](https://stubhall.com/t/mobile/) · [Touch (228)](https://stubhall.com/t/touch/) · [Single-player (207)](https://stubhall.com/t/single-player/) · [WebGL (193)](https://stubhall.com/t/webgl/) · [Single file (151)](https://stubhall.com/t/single-file/) · [Procedural (140)](https://stubhall.com/t/procedural/) · [Arcade (133)](https://stubhall.com/t/arcade/) · [Model duel (131)](https://stubhall.com/t/model-duel/) · [Atmospheric (122)](https://stubhall.com/t/atmospheric/) · [Web Audio (122)](https://stubhall.com/t/webaudio/)
+- **Model duels**: [Same-prompt AI game benchmarks & voting (67 duels)](https://stubhall.com/duels/)
+- **Model hubs**: [opus-5.6 (243)](https://stubhall.com/m/opus-5.6/) · [gpt-6.3 (188)](https://stubhall.com/m/gpt-6.3/) · [fable-5.2 (187)](https://stubhall.com/m/fable-5.2/) · [opus-5.5 (47)](https://stubhall.com/m/opus-5.5/) · [gemini-neon-4 (21)](https://stubhall.com/m/gemini-neon-4/) · [sonnet-5.6 (17)](https://stubhall.com/m/sonnet-5.6/) · [deepseek-4.1 (12)](https://stubhall.com/m/deepseek-4.1/) · [gemini-4 (8)](https://stubhall.com/m/gemini-4/) · [sonnet-5.5 (8)](https://stubhall.com/m/sonnet-5.5/) · [gpt-6.2 (6)](https://stubhall.com/m/gpt-6.2/)
+- **Benchmarks & receipt maker**: [Generation receipts & 1200×675 card maker (336)](https://stubhall.com/receipts/#maker)
+- **Topic hubs**: [3D (523)](https://stubhall.com/t/3d/) · [Three.js (337)](https://stubhall.com/t/threejs/) · [Mobile (281)](https://stubhall.com/t/mobile/) · [Touch (227)](https://stubhall.com/t/touch/) · [Single-player (215)](https://stubhall.com/t/single-player/) · [WebGL (198)](https://stubhall.com/t/webgl/) · [Single file (154)](https://stubhall.com/t/single-file/) · [Procedural (141)](https://stubhall.com/t/procedural/) · [Arcade (133)](https://stubhall.com/t/arcade/) · [Model duel (131)](https://stubhall.com/t/model-duel/) · [Web Audio (127)](https://stubhall.com/t/webaudio/) · [Atmospheric (126)](https://stubhall.com/t/atmospheric/)
 - **Feeds & AI/data endpoints**: [RSS](https://stubhall.com/rss.xml) · [Catalog JSON](https://stubhall.com/catalog.json) · [llms.txt](https://stubhall.com/llms.txt) · [llms-full.txt](https://stubhall.com/llms-full.txt)
 
 | Game | Model | Highlight | Receipt / Source |
@@ -38,11 +38,11 @@ The site defaults to English at `/`, with a Chinese mirror under `/zh/`. Every g
 | [DriftGOAT](https://stubhall.com/g/driftgoat/) | `gpt-6` | A one-button brake-only 3D WebGL racing game. In the Daily 3-Turn challenge, steering is automatic: hold Space… | L1 |
 | [PRISM BASTION](https://stubhall.com/g/prism-bastion/) | `gemini-neon-4` | A 3D optical merge roguelite tower defense game built by Stub Originals with Gemini 4 Neon: drag-merge T1–T5… | L1 |
 | [Bike Around NYC](https://stubhall.com/g/bike-around-nyc/) | `opus-5.6` | A 3D Manhattan cycling experience synthesized by over 100 Claude Opus 5.6 sub-agents from real OpenStreetMap… | L1 |
-| [Changthang Drive](https://stubhall.com/g/changthang-drive/) | `gpt-6.3` | A 3D Three.js off-road crossing across 2.4 km of the Tibetan Plateau built with GPT-6.3 Astra, featuring chase… | 105★ · [Source](https://github.com/www222fff/changthang-drive) |
+| [Changthang Drive](https://stubhall.com/g/changthang-drive/) | `gpt-6.3` | A 3D Three.js off-road crossing across 2.4 km of the Tibetan Plateau built with GPT-6.3 Astra, featuring chase… | 108★ · [Source](https://github.com/www222fff/changthang-drive) |
 | [Rome, AD 320 (Opus 5.6)](https://stubhall.com/g/rome-ad-320-opus/) | `opus-5.6` | Peter Gostev's Claude Opus 5.6 rebuild of AD 320 Rome as a walkable 3D city for $310 — roughly 88% cheaper… | $310.00 |
-| [Vesper — The Drowned Cathedral](https://stubhall.com/g/vesper-drowned-cathedral/) | `gpt-6` | A realtime study of a drowned cathedral — isometric camera, wet-floor reflections and an ink-quill cursor… | 2,973★ · [Prompt](https://github.com/achimala/dream-loop#example) · [Source](https://github.com/achimala/dream-loop) |
-| [Nobody](https://stubhall.com/g/nobody/) | `opus-5.6` | A zero-asset real-time WebGPU face written in 17,000 lines of TypeScript and Web Audio by Claude Opus 5.6… | 1,277★ · [Source](https://github.com/EddizEge/nobody) |
-| [Standing Rain](https://stubhall.com/g/standing-rain/) | `opus-5.6` | An ultra-realistic single-file FPS set on a storm-battered offshore gas rig: hold Q to freeze every raindrop… | 1,040★ · [Prompt](https://github.com/RezAIT00/agent-demos/blob/main/prompts/standing-rain/prompt.md) · [Source](https://github.com/RezAIT00/agent-demos) |
+| [Vesper — The Drowned Cathedral](https://stubhall.com/g/vesper-drowned-cathedral/) | `gpt-6` | A realtime study of a drowned cathedral — isometric camera, wet-floor reflections and an ink-quill cursor… | 2,991★ · [Prompt](https://github.com/achimala/dream-loop#example) · [Source](https://github.com/achimala/dream-loop) |
+| [Nobody](https://stubhall.com/g/nobody/) | `opus-5.6` | A zero-asset real-time WebGPU face written in 17,000 lines of TypeScript and Web Audio by Claude Opus 5.6… | 1,317★ · [Source](https://github.com/EddizEge/nobody) |
+| [Standing Rain](https://stubhall.com/g/standing-rain/) | `opus-5.6` | An ultra-realistic single-file FPS set on a storm-battered offshore gas rig: hold Q to freeze every raindrop… | 1,044★ · [Prompt](https://github.com/RezAIT00/agent-demos/blob/main/prompts/standing-rain/prompt.md) · [Source](https://github.com/RezAIT00/agent-demos) |
 <!-- catalog:end -->
 
 ## Add a "Play on Stub" badge

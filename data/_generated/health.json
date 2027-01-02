@@ -5245,5 +5245,82 @@
     "http_status": 200,
     "embeddable": true,
     "consecutive_failures": 0
+  },
+  "https://rumandruin.up.railway.app/": {
+    "checked_at": "2027-01-02T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://moonarchy.up.railway.app/": {
+    "checked_at": "2027-01-02T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://dylanpulver.github.io/keepers-watch/": {
+    "checked_at": "2027-01-02T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://densha.shenyulin.men/": {
+    "checked_at": "2027-01-02T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": false,
+    "consecutive_failures": 0
+  },
+  "https://eyeseethru.github.io/unwitnessed-gemini-neon/": {
+    "checked_at": "2027-01-02T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://eyeseethru.github.io/unwitnessed-chatgpt-sol/": {
+    "checked_at": "2027-01-02T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://eyeseethru.github.io/unwitnessed-mistral-nemochonk/": {
+    "checked_at": "2027-01-02T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://dsutclif.github.io/paper-route/": {
+    "checked_at": "2027-01-02T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://metro-sim.unmesh.dev/": {
+    "checked_at": "2027-01-02T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://lexun2.github.io/Moon/": {
+    "checked_at": "2027-01-02T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
+  },
+  "https://renaissanceai.solutions/play/canyon-crossing/index.html": {
+    "checked_at": "2027-01-02T13:30:00.000Z",
+    "status": "ok",
+    "http_status": 200,
+    "embeddable": true,
+    "consecutive_failures": 0
   }
 }
