@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../packages/schema/json/game.schema.json
+id: andrewgy8--hnarcade--hnarcade
+slug: the-hn-arcade
+kind: demo
+status: published
+title:
+  zh: The HN Arcade
+  en: The HN Arcade
+summary:
+  zh: The HN Arcade - https://news.ycombinator.com/item?id=46793693
+  en: The HN Arcade - https://news.ycombinator.com/item?id=46793693
+author: andrewgy8
+repo:
+  url: https://github.com/andrewgy8/hnarcade
+  license: MIT
+play:
+  url: https://hnarcade.com/
+  embeddable: true
+  mirror_url: null
+media:
+  cover: media/andrewgy8--hnarcade--hnarcade/cover.webp
+genre: tech-demo
+tags:
+  - hnarcade
+  - demo
+controls:
+  - mouse
+mobile: false
+model:
+  name: fable-5.2
+  evidence: L1
+source:
+  discovered_by: github-search
+  discovered_at: 2027-01-02
